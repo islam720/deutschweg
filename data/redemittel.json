@@ -1248,29 +1248,145 @@
     "A2-3": [
       {
         "id": "A2-3-red-0",
-        "use": "الرأي في التقنية",
-        "de": "Ich finde … praktisch, weil …",
-        "example": "Ich finde die App praktisch, weil sie übersichtlich ist."
+        "use": "إبداء الرأي في التقنية",
+        "de": "Ich finde, dass … viel praktischer ist als …",
+        "example": "Ich finde, dass ein Tablet unterwegs viel praktischer ist als ein schwerer Laptop.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
       },
       {
         "id": "A2-3-red-1",
-        "use": "طلب شرح",
-        "de": "Kannst du mir erklären, wie …?",
-        "example": "Kannst du mir erklären, wie die App funktioniert?"
+        "use": "ذكر ميزة تقنية",
+        "de": "Ein großer Vorteil von … ist, dass …",
+        "example": "Ein großer Vorteil von Lern-Apps ist, dass man überall kurz üben kann.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-2",
+        "use": "ذكر عيب أو تحفظ",
+        "de": "Ein Nachteil ist jedoch, dass …",
+        "example": "Ein Nachteil ist jedoch, dass man oft zu lange auf den Bildschirm schaut.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-3",
+        "use": "المقارنة والتساوي",
+        "de": "… ist genauso wichtig / nützlich wie …",
+        "example": "Datenschutz ist genauso wichtig wie eine schnelle Internetverbindung.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-4",
+        "use": "الإبلاغ عن عطل تقني",
+        "de": "Leider funktioniert … nicht mehr richtig.",
+        "example": "Leider funktioniert mein Mikrofon seit dem letzten Update nicht mehr richtig.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-5",
+        "use": "سؤال مهذب لخدمة العملاء",
+        "de": "Können Sie mir bitte sagen, ob …?",
+        "example": "Können Sie mir bitte sagen, ob die Reparatur unter die Garantie fällt?",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-6",
+        "use": "إعطاء نصيحة تقنية عملية",
+        "de": "Es ist wichtig, … regelmäßig zu …",
+        "example": "Es ist wichtig, wichtige Dokumente regelmäßig in der Cloud zu sichern.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-7",
+        "use": "تفضيل وسيلة على أخرى",
+        "de": "Ich arbeite / lerne am liebsten mit …",
+        "example": "Ich lerne am liebsten mit kurzen Podcasts und digitalen Karteikarten.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-8",
+        "use": "طلب إرسال ملف أو رابط",
+        "de": "Kannst du mir die Datei bitte als Anhang weiterleiten?",
+        "example": "Kannst du mir die Datei bitte als Anhang weiterleiten? Ich drucke sie dann aus.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
+      },
+      {
+        "id": "A2-3-red-9",
+        "use": "تقييم مصداقية خبر",
+        "de": "Bevor ich das glaube, überprüfe ich lieber eine zweite Quelle.",
+        "example": "Die Meldung klingt extrem – ich überprüfe lieber zuerst eine zweite Quelle.",
+        "source": "Spektrum/A2-Themen · Kapitel 3"
       }
     ],
     "A2-4": [
       {
         "id": "A2-4-red-0",
-        "use": "تهنئة",
-        "de": "Herzlichen Glückwunsch zu …!",
-        "example": "Herzlichen Glückwunsch zur Hochzeit!"
+        "use": "التهنئة الحارة بمناسبة",
+        "de": "Herzlichen Glückwunsch zu + Dat.!",
+        "example": "Herzlichen Glückwunsch zur bestandenen Prüfung! Du kannst stolz auf dich sein.",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
       },
       {
         "id": "A2-4-red-1",
-        "use": "شعور",
-        "de": "Ich freue mich darüber, dass …",
-        "example": "Ich freue mich darüber, dass du kommst."
+        "use": "التهنئة بالفعل gratulieren",
+        "de": "Ich gratuliere dir / Ihnen ganz herzlich zu + Dat.",
+        "example": "Ich gratuliere dir ganz herzlich zum Geburtstag und wünsche dir viel Gesundheit!",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-2",
+        "use": "التطلع بشوق لموعد قادم",
+        "de": "Ich freue mich schon riesig auf + Akk.!",
+        "example": "Ich freue mich schon riesig auf unser Treffen am Wochenende!",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-3",
+        "use": "الفرح بهدية أو دعوة حالية",
+        "de": "Ich freue mich sehr über + Akk.!",
+        "example": "Vielen Dank! Ich freue mich wirklich sehr über deine liebe Einladung.",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-4",
+        "use": "توجيه دعوة ودية",
+        "de": "Ich möchte dich herzlich zu … einladen.",
+        "example": "Ich möchte dich herzlich zu meiner kleinen Feier am Samstag einladen.",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-5",
+        "use": "التعبير عن الارتياح والفخر",
+        "de": "Ich bin so erleichtert und stolz auf …",
+        "example": "Nach dem Gespräch bin ich so erleichtert und stolz auf unser ganzes Team.",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-6",
+        "use": "تهدئة شخص قلق",
+        "de": "Mach dir keine Sorgen – das wird schon klappen!",
+        "example": "Mach dir keine Sorgen vor der Prüfung, du bist super vorbereitet!",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-7",
+        "use": "الحديث عن عادة عند التوتر",
+        "de": "Wenn ich Stress habe, entspanne ich mich bei …",
+        "example": "Wenn ich Stress habe, entspanne ich mich bei einem Spaziergang im Park.",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-8",
+        "use": "إظهار التناقض الإيجابي",
+        "de": "Obwohl …, war die Stimmung wunderbar.",
+        "example": "Obwohl es den ganzen Abend regnete, war die Stimmung wunderbar.",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
+      },
+      {
+        "id": "A2-4-red-9",
+        "use": "تمني التوفيق والنجاح",
+        "de": "Ich drücke dir die Daumen und wünsche dir viel Erfolg!",
+        "example": "Morgen ist dein Gespräch – ich drücke dir die Daumen und wünsche dir viel Erfolg!",
+        "source": "Spektrum/A2-Themen · Kapitel 4"
       }
     ],
     "A2-5": [

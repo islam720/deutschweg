@@ -10,88 +10,2203 @@
       15,
       19
     ],
-    "rule": "للمقارنة: schneller als؛ للتساوي: so schnell wie؛ للتفضيل: am schnellsten. بعض الصفات غير منتظمة (gut–besser–am besten). بعد dass يأتي الفعل المصرف آخر الجملة للتعبير عن الرأي أو ما تعرفه.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "قارن بين الأجهزة والوسائط الرقمية بدقة باستخدام Komparativ/Superlativ و`als`/`so … wie`، وعبّر عن رأيك التقني بجمل `dass` والأسئلة غير المباشرة (`ob`/W-Fragen) ومصدر `zu`، وتدرب على مفردات التقنية وأمان البيانات في القراءة والاستماع والكتابة والتحدث.",
+    "rule": "للمقارنة نضيف -er مع als (schneller als)، وللتساوي so … wie، وللتفضيل am …-sten (am schnellsten) مع الانتباه للصفات غير المنتظمة (gut–besser–am besten, viel–mehr–am meisten, gern–lieber–am liebsten, hoch–höher–am höchsten). بعد dass و ob و W-Wörter في الجمل الفرعية ينتقل الفعل المصرف إلى آخر الجملة.",
     "words": [
       {
-        "de": "die App, -s",
+        "de": "das Gerät",
+        "ar": "جهاز"
+      },
+      {
+        "de": "der Laptop",
+        "ar": "كمبيوتر محمول (لابتوب)"
+      },
+      {
+        "de": "das Tablet",
+        "ar": "جهاز لوحي (تابلت)"
+      },
+      {
+        "de": "das Smartphone",
+        "ar": "هاتف ذكي"
+      },
+      {
+        "de": "der Bildschirm",
+        "ar": "شاشة"
+      },
+      {
+        "de": "die Tastatur",
+        "ar": "لوحة مفاتيح"
+      },
+      {
+        "de": "die Maus",
+        "ar": "فأرة الحاسوب"
+      },
+      {
+        "de": "der Drucker",
+        "ar": "طابعة"
+      },
+      {
+        "de": "das Ladegerät",
+        "ar": "شاحن"
+      },
+      {
+        "de": "der Akku",
+        "ar": "بطارية قابلة للشحن"
+      },
+      {
+        "de": "das Kabel",
+        "ar": "سلك / كابل"
+      },
+      {
+        "de": "der Kopfhörer",
+        "ar": "سماعة رأس / أذن"
+      },
+      {
+        "de": "der Lautsprecher",
+        "ar": "مكبر صوت"
+      },
+      {
+        "de": "das Mikrofon",
+        "ar": "ميكروفون"
+      },
+      {
+        "de": "die Kamera",
+        "ar": "كاميرا"
+      },
+      {
+        "de": "der USB-Stick",
+        "ar": "فلاشة USB"
+      },
+      {
+        "de": "die Festplatte",
+        "ar": "قرص صلب"
+      },
+      {
+        "de": "der Router",
+        "ar": "راوتر (موجّه إنترنت)"
+      },
+      {
+        "de": "die Taste",
+        "ar": "زر / مفتاح"
+      },
+      {
+        "de": "der Stecker",
+        "ar": "قابس كهربائي (فيشة)"
+      },
+      {
+        "de": "die App",
         "ar": "تطبيق"
       },
       {
-        "de": "das Projekt, -e",
+        "de": "das Programm",
+        "ar": "برنامج"
+      },
+      {
+        "de": "die Webseite",
+        "ar": "موقع إلكتروني / صفحة ويب"
+      },
+      {
+        "de": "das WLAN",
+        "ar": "الواي فاي (الشبكة اللاسلكية)"
+      },
+      {
+        "de": "die Verbindung",
+        "ar": "اتصال (بالإنترنت)"
+      },
+      {
+        "de": "die Datei",
+        "ar": "ملف رقمي"
+      },
+      {
+        "de": "der Ordner",
+        "ar": "مجلد"
+      },
+      {
+        "de": "der Anhang",
+        "ar": "مرفق (في البريد)"
+      },
+      {
+        "de": "der Link",
+        "ar": "رابط إلكتروني"
+      },
+      {
+        "de": "die Suchmaschine",
+        "ar": "محرك بحث"
+      },
+      {
+        "de": "das Konto",
+        "ar": "حساب (إلكتروني/بنكي)"
+      },
+      {
+        "de": "das Profil",
+        "ar": "ملف شخصي (بروفايل)"
+      },
+      {
+        "de": "das Passwort",
+        "ar": "كلمة المرور"
+      },
+      {
+        "de": "der Benutzername",
+        "ar": "اسم المستخدم"
+      },
+      {
+        "de": "die Einstellung",
+        "ar": "إعداد / ضبط"
+      },
+      {
+        "de": "das Update",
+        "ar": "تحديث برمجي"
+      },
+      {
+        "de": "der Speicher",
+        "ar": "ذاكرة التخزين"
+      },
+      {
+        "de": "die Cloud",
+        "ar": "التخزين السحابي"
+      },
+      {
+        "de": "der Download",
+        "ar": "تحميل / تنزيل"
+      },
+      {
+        "de": "das Projekt",
         "ar": "مشروع"
       },
       {
-        "de": "das Gerät, -e",
-        "ar": "جهاز"
+        "de": "das Medium",
+        "ar": "وسيلة إعلام"
+      },
+      {
+        "de": "die Nachricht",
+        "ar": "رسالة / خبر"
+      },
+      {
+        "de": "die Nachrichten",
+        "ar": "الأخبار (نشرة الأخبار)"
+      },
+      {
+        "de": "die Sprachnachricht",
+        "ar": "رسالة صوتية"
+      },
+      {
+        "de": "die Videokonferenz",
+        "ar": "اجتماع فيديو"
+      },
+      {
+        "de": "der Artikel",
+        "ar": "مقال"
+      },
+      {
+        "de": "der Beitrag",
+        "ar": "منشور / مساهمة إعلامية"
+      },
+      {
+        "de": "der Kommentar",
+        "ar": "تعليق"
+      },
+      {
+        "de": "der Podcast",
+        "ar": "بودكاست (برنامج صوتي)"
+      },
+      {
+        "de": "die Sendung",
+        "ar": "برنامج إذاعي أو تلفزيوني"
+      },
+      {
+        "de": "der Kanal",
+        "ar": "قناة (يوتيوب/تلفزيون)"
+      },
+      {
+        "de": "die Zeitschrift",
+        "ar": "مجلة"
+      },
+      {
+        "de": "die Zeitung",
+        "ar": "جريدة / صحيفة"
+      },
+      {
+        "de": "das Radio",
+        "ar": "راديو / مذياع"
+      },
+      {
+        "de": "die Werbung",
+        "ar": "إعلان / دعاية"
+      },
+      {
+        "de": "die Information",
+        "ar": "معلومة"
+      },
+      {
+        "de": "die Quelle",
+        "ar": "مصدر"
+      },
+      {
+        "de": "die Meinung",
+        "ar": "رأي"
+      },
+      {
+        "de": "der Vorteil",
+        "ar": "ميزة"
+      },
+      {
+        "de": "der Nachteil",
+        "ar": "عيب / سلبية"
+      },
+      {
+        "de": "die Störung",
+        "ar": "عطل / خلل (في الشبكة)"
+      },
+      {
+        "de": "der Fehler",
+        "ar": "خطأ تقني"
+      },
+      {
+        "de": "die Lösung",
+        "ar": "حل"
+      },
+      {
+        "de": "der Kundenservice",
+        "ar": "خدمة العملاء"
+      },
+      {
+        "de": "die Gebrauchsanweisung",
+        "ar": "دليل الاستخدام"
+      },
+      {
+        "de": "die Garantie",
+        "ar": "ضمان"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "فاتورة"
+      },
+      {
+        "de": "die Reparatur",
+        "ar": "تصليح / صيانة"
+      },
+      {
+        "de": "die Sicherheit",
+        "ar": "أمان"
+      },
+      {
+        "de": "der Datenschutz",
+        "ar": "حماية البيانات"
+      },
+      {
+        "de": "die Daten",
+        "ar": "البيانات"
+      },
+      {
+        "de": "das Virus",
+        "ar": "فيروس (حاسوبي)"
+      },
+      {
+        "de": "die Gefahr",
+        "ar": "خطر"
+      },
+      {
+        "de": "die Sucht",
+        "ar": "إدمان"
+      },
+      {
+        "de": "die Bildschirmzeit",
+        "ar": "وقت استخدام الشاشة"
+      },
+      {
+        "de": "der Vergleich",
+        "ar": "مقارنة"
+      },
+      {
+        "de": "benutzen",
+        "ar": "يستخدم"
+      },
+      {
+        "de": "einschalten",
+        "ar": "يشغّل (جهازاً)"
+      },
+      {
+        "de": "ausschalten",
+        "ar": "يطفئ (جهازاً)"
+      },
+      {
+        "de": "aufladen",
+        "ar": "يشحن (البطارية)"
+      },
+      {
+        "de": "herunterladen",
+        "ar": "يحمّل / ينزّل ملفاً"
+      },
+      {
+        "de": "hochladen",
+        "ar": "يرفع ملفاً على الإنترنت"
+      },
+      {
+        "de": "speichern",
+        "ar": "يحفظ ملفاً"
+      },
+      {
+        "de": "löschen",
+        "ar": "يحذف"
+      },
+      {
+        "de": "ausdrucken",
+        "ar": "يطبع ورقة"
+      },
+      {
+        "de": "kopieren",
+        "ar": "ينسخ"
+      },
+      {
+        "de": "installieren",
+        "ar": "يثبّت برنامجاً"
+      },
+      {
+        "de": "funktionieren",
+        "ar": "يعمل (بشكل سليم)"
+      },
+      {
+        "de": "sich anmelden",
+        "ar": "يسجّل الدخول"
+      },
+      {
+        "de": "sich einloggen",
+        "ar": "يدخل إلى الحساب"
+      },
+      {
+        "de": "weiterleiten",
+        "ar": "يعيد توجيه / إرسال"
+      },
+      {
+        "de": "teilen",
+        "ar": "يشارك (محتوى/شاشة)"
+      },
+      {
+        "de": "klicken",
+        "ar": "ينقر بالماوس"
+      },
+      {
+        "de": "tippen",
+        "ar": "يكتب على لوحة المفاتيح"
+      },
+      {
+        "de": "vergleichen",
+        "ar": "يقارن"
+      },
+      {
+        "de": "überprüfen",
+        "ar": "يتحقق من / يفحص"
+      },
+      {
+        "de": "schützen",
+        "ar": "يحمي"
+      },
+      {
+        "de": "erreichbar sein",
+        "ar": "يكون متاحاً للتواصل"
       },
       {
         "de": "praktisch",
         "ar": "عملي"
       },
       {
-        "de": "die Nachricht, -en",
-        "ar": "رسالة"
+        "de": "nützlich",
+        "ar": "مفيد"
+      },
+      {
+        "de": "zuverlässig",
+        "ar": "موثوق / يُعتمد عليه"
+      },
+      {
+        "de": "benutzerfreundlich",
+        "ar": "سهل الاستخدام"
+      },
+      {
+        "de": "kompliziert",
+        "ar": "معقد"
+      },
+      {
+        "de": "modern",
+        "ar": "حديث / عصري"
+      },
+      {
+        "de": "veraltet",
+        "ar": "قديم / متقادم"
+      },
+      {
+        "de": "defekt",
+        "ar": "معطل / تالف"
+      },
+      {
+        "de": "kabellos",
+        "ar": "لاسلكي"
+      },
+      {
+        "de": "digital",
+        "ar": "رقمي"
+      },
+      {
+        "de": "kostenlos",
+        "ar": "مجاني"
+      },
+      {
+        "de": "aktuell",
+        "ar": "حالي / محدّث"
+      },
+      {
+        "de": "sicher",
+        "ar": "آمن"
+      },
+      {
+        "de": "hilfreich",
+        "ar": "مساعد / مفيد جداً"
       }
+    ],
+    "grammarSections": [
+      [
+        "Komparativ & Superlativ (Regelmäßig & Unregelmäßig)",
+        "لتكوين صيغة المقارنة نضيف `-er` وللتفضيل `am …-(e)sten`. الصفات القصيرة ذات الحروف a/o/u تأخذ غالبًا Umlaut (`alt → älter`, `kurz → kürzer`, `stark → stärker`). الصفات المنتهية بـ `-el/-er` تحذف `e` في المقارنة (`dunkel → dunkler`, `teuer → teurer`). واحفظ الخمس الشاذة الأساسية: `gut – besser – am besten`, `viel – mehr – am meisten`, `gern – lieber – am liebsten`, `hoch – höher – am höchsten`, `nah – näher – am nächsten`.",
+        "Das Tablet ist leichter als der Laptop. | Diese App ist besser als die alte. | Ich lerne am liebsten mit Podcasts. | Das neue Modell ist teurer, aber am schnellsten."
+      ],
+      [
+        "Vergleiche: als vs. (genauso) so … wie",
+        "عند وجود اختلاف نستخدم `Komparativ + als` (أسرع من / أخف من). أما عند التساوي فنستخدم `so + Grundform + wie` أو للتأكيد `genauso … wie` (بنفس سرعة). وللتعبير عن التدرج المتزايد نستخدم `immer + Komparativ` (أكثر فأكثر).",
+        "Mein Handy ist kleiner als dein Tablet. | Der Laptop ist genauso wichtig wie das Internet. | Technik wird immer moderner und kleiner. | Heute lese ich nicht so oft Zeitung wie früher."
+      ],
+      [
+        "Nebensätze mit dass (Meinungen & Fakten)",
+        "نستخدم `dass` للتعبير عن الرأي أو الاعتقاد أو نقل معلومة (`Ich finde, dass …`, `Ich glaube, dass …`, `Es ist wichtig, dass …`). في جملة `dass` يذهب الفعل المصرف دائمًا إلى نهاية الجملة، وإذا كان الفعل منفصلاً يلتصق مرة أخرى (`dass er den Laptop einschaltet`).",
+        "Ich finde, dass Online-Kurse sehr praktisch sind. | Er sagt, dass der Drucker wieder funktioniert. | Es ist wichtig, dass du deine Dateien speicherst. | Ich hoffe, dass die Verbindung stabil bleibt."
+      ],
+      [
+        "Indirekte Fragen mit W-Wörtern & ob (Technik-Support)",
+        "للسؤال بأدب مع خدمة العملاء أو الزملاء نحول السؤال المباشر إلى سؤال غير مباشر: مع أسئلة `W-` نحتفظ بأداة الاستفهام (`wann, wie, warum, wo`)، ومع أسئلة نعم/لا نستخدم `ob`، وينتقل الفعل المصرف إلى آخر الجملة.",
+        "Können Sie mir sagen, wie viel die Reparatur kostet? | Ich möchte wissen, ob das Gerät noch Garantie hat. | Weißt du, warum das WLAN nicht funktioniert? | Kannst du prüfen, ob der Anhang dabei ist?"
+      ],
+      [
+        "Erste Infinitivsätze mit zu (A2-Struktur)",
+        "بعد تعبيرات مثل `Es ist wichtig/praktisch/einfach/schwer, …` أو أفعال مثل `versuchen, vergessen, anfangen, planen` نستخدم `zu + Infinitiv` في نهاية الجملة. مع الأفعال المنفصلة تدخل `zu` في المنتصف (`einzuschalten`, `herunterzuladen`, `auszudrucken`).",
+        "Es ist wichtig, ein sicheres Passwort zu wählen. | Vergiss nicht, die Datei zu speichern! | Ich versuche, abends mein Handy auszuschalten. | Es ist einfach, die App herunterzuladen."
+      ],
+      [
+        "Perfekt bei Technik-Verben (-ieren & trennbare Verben)",
+        "الأفعال المنتهية بـ `-ieren` لا تأخذ `ge-` في التصريف الثالث (`installiert`, `kopiert`, `funktioniert`, `repariert`). الأفعال المنفصلة تأخذ `-ge-` بين البادئة والجذر (`eingeschaltet`, `heruntergeladen`, `ausgedruckt`, `weitergeleitet`). والأفعال غير المنفصلة (`überprüfen`, `vergleichen`) لا تأخذ `ge-`.",
+        "Ich habe die App gestern installiert. | Hast du das Dokument schon ausgedruckt? | Er hat die E-Mail sofort weitergeleitet. | Wir haben alle Preise verglichen und überprüft."
+      ],
+      [
+        "Man + Modalverben (Tipps & Regeln für Medien)",
+        "لإعطاء نصائح عامة أو قواعد استخدام للأجهزة والإنترنت نستخدم الفاعل العام `man` (دائمًا مفرد مثل `er/sie/es`) مع الأفعال الناقصة `kann, muss, darf, sollte`.",
+        "Man sollte seine Daten regelmäßig sichern. | Hier darf man keine Fotos machen. | Mit dieser App kann man auch offline lernen. | Man muss das Passwort alle paar Monate ändern."
+      ]
+    ],
+    "verbTable": [
+      [
+        "benutzen",
+        "hat benutzt",
+        "يستخدم"
+      ],
+      [
+        "einschalten",
+        "hat eingeschaltet",
+        "يشغّل (جهازاً)"
+      ],
+      [
+        "ausschalten",
+        "hat ausgeschaltet",
+        "يطفئ (جهازاً)"
+      ],
+      [
+        "aufladen",
+        "hat aufgeladen",
+        "يشحن البطارية"
+      ],
+      [
+        "herunterladen",
+        "hat heruntergeladen",
+        "ينزّل / يحمّل ملفاً"
+      ],
+      [
+        "hochladen",
+        "hat hochgeladen",
+        "يرفع ملفاً"
+      ],
+      [
+        "speichern",
+        "hat gespeichert",
+        "يحفظ"
+      ],
+      [
+        "löschen",
+        "hat gelöscht",
+        "يحذف"
+      ],
+      [
+        "ausdrucken",
+        "hat ausgedruckt",
+        "يطبع"
+      ],
+      [
+        "kopieren",
+        "hat kopiert",
+        "ينسخ"
+      ],
+      [
+        "einfügen",
+        "hat eingefügt",
+        "يلصق / يُدرج"
+      ],
+      [
+        "installieren",
+        "hat installiert",
+        "يثبّت برنامجاً"
+      ],
+      [
+        "aktualisieren",
+        "hat aktualisiert",
+        "يحدّث (نظام/تطبيق)"
+      ],
+      [
+        "funktionieren",
+        "hat funktioniert",
+        "يعمل بشكل سليم"
+      ],
+      [
+        "reparieren",
+        "hat repariert",
+        "يصلّح"
+      ],
+      [
+        "sich anmelden",
+        "hat sich angemeldet",
+        "يسجل الدخول"
+      ],
+      [
+        "sich abmelden",
+        "hat sich abgemeldet",
+        "يسجل الخروج"
+      ],
+      [
+        "sich einloggen",
+        "hat sich eingeloggt",
+        "يدخل إلى الحساب"
+      ],
+      [
+        "weiterleiten",
+        "hat weitergeleitet",
+        "يعيد إرسال / توجيه"
+      ],
+      [
+        "teilen",
+        "hat geteilt",
+        "يشارك"
+      ],
+      [
+        "klicken",
+        "hat geklickt",
+        "ينقر"
+      ],
+      [
+        "tippen",
+        "hat getippt",
+        "يكتب على الكيبورد"
+      ],
+      [
+        "vergleichen",
+        "hat verglichen",
+        "يقارن"
+      ],
+      [
+        "überprüfen",
+        "hat überprüft",
+        "يفحص / يتحقق"
+      ],
+      [
+        "schützen",
+        "hat geschützt",
+        "يحمي"
+      ],
+      [
+        "sichern",
+        "hat gesichert",
+        "يحفظ نسخة احتياطية"
+      ],
+      [
+        "streamen",
+        "hat gestreamt",
+        "يبث / يشاهد أونلاين"
+      ],
+      [
+        "abonnieren",
+        "hat abonniert",
+        "يشترك في قناة"
+      ]
     ],
     "examples": [
       {
-        "de": "Mein Tablet ist leichter als mein Laptop.",
-        "ar": "جهازي اللوحي أخف من الكمبيوتر المحمول."
+        "de": "Mein neues Tablet ist leichter als mein alter Laptop.",
+        "ar": "جهازي اللوحي الجديد أخف من حاسوبي المحمول القديم."
       },
       {
-        "de": "Ich finde, dass die App sehr praktisch ist.",
-        "ar": "أرى أن التطبيق عملي جدًا."
+        "de": "Diese Lern-App ist genauso praktisch wie ein Kursbuch.",
+        "ar": "تطبيق التعلم هذا عملي بنفس قدر كتاب الدورة."
+      },
+      {
+        "de": "Ich finde, dass digitale Notizen viel übersichtlicher sind.",
+        "ar": "أرى أن الملاحظات الرقمية أكثر تنظيمًا بكثير."
+      },
+      {
+        "de": "Können Sie mir sagen, ob das Gerät noch Garantie hat?",
+        "ar": "هل يمكنك إخباري ما إذا كان الجهاز ما زال عليه ضمان؟"
+      },
+      {
+        "de": "Es ist wichtig, deine Daten regelmäßig in der Cloud zu sichern.",
+        "ar": "من المهم حفظ نسخة احتياطية من بياناتك بانتظام على السحابة."
+      },
+      {
+        "de": "Ich habe die PDF-Datei schon heruntergeladen und ausgedruckt.",
+        "ar": "لقد قمت بالفعل بتنزيل ملف PDF وطباعته."
       }
     ],
     "quiz": [
       {
-        "stem": "Das Handy ist ___ als das alte. (gut)",
+        "stem": "Das neue Smartphone ist ___ als das alte Modell. (gut)",
         "correct": "besser",
         "options": [
           "besser",
           "guter",
           "am besten"
         ],
-        "why": "gut → besser عند المقارنة."
+        "whyDe": "Unregelmäßiger Komparativ von „gut“ ist „besser“.",
+        "why": "المقارنة الشاذة من gut هي besser."
       },
       {
-        "stem": "Ich glaube, dass das Internet wichtig ___.",
+        "stem": "Mit Podcasts lerne ich ___ als nur mit langen Texten. (gern)",
+        "correct": "lieber",
+        "options": [
+          "lieber",
+          "gerner",
+          "am liebsten"
+        ],
+        "whyDe": "Komparativ von „gern“ ist „lieber“.",
+        "why": "المقارنة الشاذة من gern هي lieber."
+      },
+      {
+        "stem": "Welcher Laptop hat ___ Speicher? (viel)",
+        "correct": "am meisten",
+        "options": [
+          "am meisten",
+          "am vielsten",
+          "mehrer"
+        ],
+        "whyDe": "Superlativ von „viel“ lautet „am meisten“.",
+        "why": "التفضيل الشاذ من viel هو am meisten."
+      },
+      {
+        "stem": "Mein Tablet ist fast so schnell ___ mein Computer.",
+        "correct": "wie",
+        "options": [
+          "wie",
+          "als",
+          "denn"
+        ],
+        "whyDe": "Bei Gleichheit steht „so … wie“.",
+        "why": "عند التساوي نستخدم so … wie."
+      },
+      {
+        "stem": "Ein Drucker zu Hause ist praktischer ___ jeden Tag in den Copyshop zu gehen.",
+        "correct": "als",
+        "options": [
+          "als",
+          "wie",
+          "ob"
+        ],
+        "whyDe": "Nach dem Komparativ („praktischer“) steht immer „als“.",
+        "why": "بعد صيغة المقارنة (-er) نستخدم als دائمًا."
+      },
+      {
+        "stem": "Der Preis für das neue Gerät ist viel ___ als erwartet. (hoch)",
+        "correct": "höher",
+        "options": [
+          "höher",
+          "hocher",
+          "höcher"
+        ],
+        "whyDe": "„hoch“ verliert im Komparativ das „c“ und bekommt Umlaut: „höher“.",
+        "why": "hoch تصبح höher في المقارنة (بدون c ومع Umlaut)."
+      },
+      {
+        "stem": "Dieser Bildschirm ist zwar ___, aber die Qualität ist top. (teuer)",
+        "correct": "teurer",
+        "options": [
+          "teurer",
+          "teuerer",
+          "teure"
+        ],
+        "whyDe": "Adjektive auf „-er“ verlieren im Komparativ das erste „e“: „teurer“.",
+        "why": "الصفات المنتهية بـ -er تحذف e الأولى في المقارنة: teurer."
+      },
+      {
+        "stem": "Ich glaube, dass ein gutes Passwort sehr wichtig ___.",
         "correct": "ist",
         "options": [
           "ist",
           "sein",
           "sind"
         ],
-        "why": "dass يجعل الفعل في النهاية."
+        "whyDe": "Im Nebensatz mit „dass“ steht das konjugierte Verb am Ende.",
+        "why": "بعد dass يأتي الفعل المصرف في آخر الجملة."
+      },
+      {
+        "stem": "Er sagt, dass er abends sein Handy immer ___. (ausschalten)",
+        "correct": "ausschaltet",
+        "options": [
+          "ausschaltet",
+          "schaltet aus",
+          "auszuschalten"
+        ],
+        "whyDe": "Im „dass“-Satz bleiben trennbare Verben am Satzende zusammen: „ausschaltet“.",
+        "why": "في جملة dass لا ينفصل الفعل المنفصل ويأتي مجمعًا في النهاية."
+      },
+      {
+        "stem": "Es ist klar, dass wir die Datei zuerst ___ müssen.",
+        "correct": "speichern",
+        "options": [
+          "speichern",
+          "gespeichert",
+          "speichert"
+        ],
+        "whyDe": "Mit Modalverb am Nebensatzende steht der Infinitiv vor dem konjugierten Modalverb.",
+        "why": "مع الفعل الناقص في نهاية الجملة الفرعية يأتي المصدر قبل الفعل الناقص المصرف."
+      },
+      {
+        "stem": "Können Sie mir sagen, ___ der Kundenservice heute geöffnet ist?",
+        "correct": "ob",
+        "options": [
+          "ob",
+          "dass",
+          "wenn"
+        ],
+        "whyDe": "Indirekte Ja/Nein-Fragen beginnen mit „ob“.",
+        "why": "الأسئلة غير المباشرة (نعم/لا) تبدأ بـ ob."
+      },
+      {
+        "stem": "Weißt du, ___ mein Drucker plötzlich nicht mehr reagiert?",
+        "correct": "warum",
+        "options": [
+          "warum",
+          "ob",
+          "dass"
+        ],
+        "whyDe": "Hier wird nach einem Grund gefragt → W-Wort „warum“.",
+        "why": "السؤال عن السبب في السؤال غير المباشر يستخدم warum."
+      },
+      {
+        "stem": "Ich möchte wissen, wie lange die Reparatur ___.",
+        "correct": "dauert",
+        "options": [
+          "dauert",
+          "dauern",
+          "gedauert"
+        ],
+        "whyDe": "In indirekten Fragen steht das Verb am Satzende (3. Person Singular: dauert).",
+        "why": "في السؤال غير المباشر يأتي الفعل المصرف آخر الجملة."
+      },
+      {
+        "stem": "Es ist sehr praktisch, alle Notizen auf dem Tablet ___ .",
+        "correct": "zu speichern",
+        "options": [
+          "zu speichern",
+          "speichern",
+          "gespeichert"
+        ],
+        "whyDe": "Nach „Es ist praktisch“ folgt der Infinitiv mit „zu“.",
+        "why": "بعد Es ist praktisch نستخدم zu + المصدر."
+      },
+      {
+        "stem": "Vergiss bitte nicht, den Computer am Abend ___ . (ausschalten)",
+        "correct": "auszuschalten",
+        "options": [
+          "auszuschalten",
+          "zu ausschalten",
+          "ausschalten zu"
+        ],
+        "whyDe": "Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Stamm: „auszuschalten“.",
+        "why": "مع الأفعال المنفصلة تدخل zu بين البادئة والجذر: auszuschalten."
+      },
+      {
+        "stem": "Ich habe die App gestern Abend auf meinem Handy ___. (installieren)",
+        "correct": "installiert",
+        "options": [
+          "installiert",
+          "geinstalliert",
+          "installierte"
+        ],
+        "whyDe": "Verben auf „-ieren“ bilden das Partizip II ohne „ge-“.",
+        "why": "الأفعال المنتهية بـ -ieren لا تأخذ ge- في التصريف الثالث."
+      },
+      {
+        "stem": "Hast du die PDF-Datei schon ___? (herunterladen)",
+        "correct": "heruntergeladen",
+        "options": [
+          "heruntergeladen",
+          "geherunterladen",
+          "herunterladen"
+        ],
+        "whyDe": "„herunterladen“ ist trennbar: „herunter- + ge- + laden“.",
+        "why": "الفعل منفصل فتدخل ge بين البادئة والجذر: heruntergeladen."
+      },
+      {
+        "stem": "Wir haben alle Angebote im Internet genau ___. (vergleichen)",
+        "correct": "verglichen",
+        "options": [
+          "verglichen",
+          "geverglichen",
+          "vergleicht"
+        ],
+        "whyDe": "„ver-“ ist untrennbar (kein „ge-“), Stammvokal wechselt: „verglichen“.",
+        "why": "ver- غير منفصلة فلا نضيف ge-، والتصريف الشاذ هو verglichen."
+      },
+      {
+        "stem": "Der Techniker hat die Verbindung zweimal ___. (überprüfen)",
+        "correct": "überprüft",
+        "options": [
+          "überprüft",
+          "übergeprüft",
+          "geüberprüft"
+        ],
+        "whyDe": "„überprüfen“ ist untrennbar → Partizip II ohne „ge-“: „überprüft“.",
+        "why": "überprüfen فعل غير منفصل فتصريفه überprüft بدون ge-."
+      },
+      {
+        "stem": "___ sollte niemals dasselbe Passwort für alle Konten benutzen.",
+        "correct": "Man",
+        "options": [
+          "Man",
+          "Mann",
+          "Einen"
+        ],
+        "whyDe": "Das unpersönliche Pronomen „man“ wird mit einem „n“ geschrieben.",
+        "why": "الضمير العام man يُكتب بحرف n واحد ويأخذ تصريف المفرد."
+      },
+      {
+        "stem": "Mein Akku ist leer. Hast du vielleicht ein ___ dabei?",
+        "correct": "Ladegerät",
+        "options": [
+          "Ladegerät",
+          "Passwort",
+          "Konto"
+        ],
+        "whyDe": "Mit einem Ladegerät lädt man den Akku auf.",
+        "why": "شحن البطارية يحتاج إلى Ladegerät (شاحن)."
+      },
+      {
+        "stem": "Ich habe meinen Lebenslauf als ___ mit der E-Mail geschickt.",
+        "correct": "Anhang",
+        "options": [
+          "Anhang",
+          "Stecker",
+          "Lautsprecher"
+        ],
+        "whyDe": "Dateien in einer E-Mail nennt man „Anhang“.",
+        "why": "الملف المرفق في الإيميل هو der Anhang."
+      },
+      {
+        "stem": "Wegen einer ___ im Netz kann ich gerade keine E-Mails abrufen.",
+        "correct": "Störung",
+        "options": [
+          "Störung",
+          "Garantie",
+          "Werbung"
+        ],
+        "whyDe": "Ein technisches Problem im Netz ist eine „Störung“.",
+        "why": "العطل التقني في الشبكة يسمى die Störung."
+      },
+      {
+        "stem": "Ich habe alle wichtigen Fotos in der ___ gesichert.",
+        "correct": "Cloud",
+        "options": [
+          "Cloud",
+          "Tastatur",
+          "Taste"
+        ],
+        "whyDe": "Online-Speicherplatz nennt man „Cloud“.",
+        "why": "التخزين السحابي عبر الإنترنت هو die Cloud."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Bildschirm ist sehr hell.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Bildschirm“ ist maskulin (wie „der Schirm“).",
+        "why": "الكلمة المركبة تأخذ أداة الجزء الأخير: der Schirm → der Bildschirm."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Datei ist zu groß für die E-Mail.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "„die Datei“ ist feminin (Plural: die Dateien).",
+        "why": "die Datei مؤنثة وجمعها die Dateien."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Ladegerät liegt auf dem Tisch.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Gerät“ ist neutral → auch „das Ladegerät“.",
+        "why": "das Gerät محايد، لذلك das Ladegerät محايد أيضًا."
+      },
+      {
+        "stem": "Die neue Version arbeitet ___ schneller als die alte.",
+        "correct": "immer",
+        "options": [
+          "immer",
+          "am",
+          "wie"
+        ],
+        "whyDe": "„immer + Komparativ“ beschreibt eine laufende Steigerung.",
+        "why": "immer + صيغة المقارنة تعني تزايدًا مستمرًا (أسرع فأسرع)."
       }
     ],
-    "speaking": "قارن بين التعلم من الفيديو والتعلم في مجموعة.",
-    "writing": "اكتب رأيك عن استخدام الهاتف في التعلم.",
-    "model": "Ich finde, dass mein Handy praktisch ist. Mit einer Sprach-App lerne ich schneller als früher.",
-    "listening": "Lena benutzt gern ihren Laptop. Für kurze Nachrichten findet sie das Handy praktischer.",
+    "speaking": "قارن لمدة 90 ثانية بين المذاكرة بالهاتف أو اللابتوب وبين الكتاب الورقي. اذكر ميزتين وعيبًا واحدًا باستخدام Komparativ (`besser/leichter als`) و`dass`.",
+    "writing": "اكتب فقرة (70–95 كلمة) عن دور الهاتف والإنترنت في يومك الدراسي أو العملي: ما التطبيقات التي تستخدمها؟ ما المميزات والعيوب؟ وكيف تحمي وقتك وبياناتك؟",
+    "model": "Ich finde, dass digitale Geräte meinen Alltag deutlich einfacher machen. Für längere Texte benutze ich lieber meinen Laptop, weil die Tastatur praktischer ist als das kleine Display meines Handys. Unterwegs höre ich aber am liebsten deutsche Podcasts mit Kopfhörern. Ein großer Vorteil ist, dass man überall lernen kann. Ein Nachteil ist jedoch die lange Bildschirmzeit. Deshalb versuche ich, das Handy eine Stunde vor dem Schlafen auszuschalten und meine Daten mit starken Passwörtern zu schützen.",
+    "listening": "Jonas und Samira arbeiten im selben Pflegeteam und sprechen in der Pause über ihre neuen digitalen Dienstpläne. Früher hing der Plan nur auf Papier an der Wand im Stationszimmer. Jetzt benutzt das Krankenhaus eine interne App. Jonas findet, dass die App viel praktischer ist als die alte Papierliste, weil er zu Hause sofort sehen kann, ob sich seine Schicht geändert hat. Samira stimmt zu, findet aber einen Nachteil: Sie bekommt manchmal auch an ihrem freien Tag Nachrichten aus der Arbeitsgruppe. Deshalb hat sie gestern in den Einstellungen die Benachrichtigungen für das Wochenende ausgeschaltet. Jonas findet diese Idee super und möchte das heute Abend auch einstellen.",
     "listenQ": {
-      "stem": "Was findet Lena für Nachrichten praktischer?",
-      "correct": "Das Handy.",
+      "stem": "Was hat Samira gestern in den Einstellungen geändert?",
+      "correct": "Sie hat die Benachrichtigungen für das Wochenende ausgeschaltet.",
       "options": [
-        "Das Handy.",
-        "Den Drucker.",
-        "Die Kamera."
+        "Sie hat die Benachrichtigungen für das Wochenende ausgeschaltet.",
+        "Sie hat die App komplett gelöscht.",
+        "Sie hat einen neuen Dienstplan ausgedruckt."
       ],
-      "why": "الهاتف أكثر عملية."
+      "whyDe": "Samira möchte an freien Tagen Ruhe haben und hat die Benachrichtigungen fürs Wochenende deaktiviert.",
+      "why": "أغلقت إشعارات نهاية الأسبوع في الإعدادات حتى لا تُزعَج في أيام إجازتها."
     },
-    "reading": {
-      "text": "Der alte Laptop funktioniert noch, ist aber langsam. Das neue Tablet ist kleiner und leichter. Für lange Texte ist mir der Laptop trotzdem lieber.",
-      "q": {
-        "stem": "Wofür bevorzugt die Person den Laptop?",
-        "correct": "Für lange Texte.",
+    "listenQuestions": [
+      {
+        "stem": "Wie wurde der Dienstplan früher auf der Station gezeigt?",
+        "correct": "Auf Papier an der Wand.",
         "options": [
-          "Für lange Texte.",
-          "Für Fotos.",
-          "Für kurze Nachrichten."
+          "Auf Papier an der Wand.",
+          "In einer Cloud-App.",
+          "Per Sprachnachricht."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Im Text heißt es: „Früher hing der Plan nur auf Papier an der Wand.“",
+        "why": "كان الجدول معلقًا على ورق على الحائط سابقًا."
+      },
+      {
+        "stem": "Warum findet Jonas die neue App praktischer?",
+        "correct": "Er sieht Schichtänderungen sofort von zu Hause.",
+        "options": [
+          "Er sieht Schichtänderungen sofort von zu Hause.",
+          "Sie spart Strom auf seinem Handy.",
+          "Er muss keine Passwörter mehr benutzen."
+        ],
+        "whyDe": "Er kann zu Hause sofort prüfen, ob sich seine Schicht geändert hat.",
+        "why": "لأنه يستطيع معرفة تغييرات الشيفت فورًا من المنزل."
+      },
+      {
+        "stem": "Welchen Nachteil nennt Samira?",
+        "correct": "Sie bekommt manchmal an freien Tagen Arbeitsnachrichten.",
+        "options": [
+          "Sie bekommt manchmal an freien Tagen Arbeitsnachrichten.",
+          "Die App funktioniert auf ihrem Handy nicht.",
+          "Der Speicher ihres Handys ist voll."
+        ],
+        "whyDe": "Sie bekommt auch an freien Tagen Nachrichten aus der Gruppe.",
+        "why": "تصلها أحيانًا رسائل من جروب العمل في أيام إجازتها."
+      },
+      {
+        "stem": "Was hat Samira als Lösung gemacht?",
+        "correct": "Sie hat die Benachrichtigungen fürs Wochenende ausgeschaltet.",
+        "options": [
+          "Sie hat die Benachrichtigungen fürs Wochenende ausgeschaltet.",
+          "Sie hat ein neues Smartphone gekauft.",
+          "Sie hat die Gruppe verlassen."
+        ],
+        "whyDe": "Sie hat in den Einstellungen die Benachrichtigungen für das Wochenende deaktiviert.",
+        "why": "أوقفت الإشعارات في عطلة نهاية الأسبوع من الإعدادات."
       }
-    }
+    ],
+    "reading": {
+      "text": "Digital lernen – aber mit klaren Grenzen\n\nImmer mehr Lernende nutzen heute Laptops, Tablets und Smartphones, um eine neue Sprache zu lernen. Im Vergleich zu früher ist das Lernen viel flexibler geworden: Man kann im Bus Vokabeln wiederholen, beim Kochen einen Podcast hören und abends an einer Online-Übung teilnehmen. Außerdem ist es sehr hilfreich, dass man Aussprache und Beispiele sofort anhören kann.\n\nTrotzdem berichten viele Kursteilnehmer, dass ständige Nachrichten auf dem Handy die Konzentration stören. Wer alle fünf Minuten auf den Bildschirm schaut, braucht für eine kurze Grammatikübung doppelt so lange wie ohne Ablenkung. Sprachlehrer empfehlen deshalb eine einfache Regel: Beim Lernen das Handy in den Flugmodus schalten oder nur die Lern-App geöffnet lassen. Außerdem hilft es, schwierige Sätze ab und zu mit der Hand in ein Heft zu schreiben. So kombiniert man die Geschwindigkeit moderner Technik mit der Ruhe des klassischen Lernens.",
+      "q": {
+        "stem": "Was empfehlen Sprachlehrer gegen Ablenkung beim Lernen?",
+        "correct": "Das Handy in den Flugmodus schalten oder nur die Lern-App offen lassen.",
+        "options": [
+          "Das Handy in den Flugmodus schalten oder nur die Lern-App offen lassen.",
+          "Komplett ohne Internet und Apps lernen.",
+          "Nur noch spät nachts am Laptop üben."
+        ],
+        "whyDe": "Sie raten zum Flugmodus oder dazu, nur die Lern-App geöffnet zu lassen.",
+        "why": "ينصح المعلمون بوضع الطيران أو إبقاء تطبيق التعلم فقط مفتوحًا."
+      },
+      "questions": [
+        {
+          "stem": "Warum ist das Sprachenlernen heute flexibler als früher?",
+          "correct": "Man kann unterwegs Vokabeln üben und Podcasts hören.",
+          "options": [
+            "Man kann unterwegs Vokabeln üben und Podcasts hören.",
+            "Die Grammatik ist einfacher geworden.",
+            "Man braucht keine Übungen mehr zu machen."
+          ],
+          "whyDe": "Der Text nennt Lernen im Bus, Podcasts beim Kochen und Online-Übungen am Abend.",
+          "why": "لأنه يمكن المراجعة في المواصلات والاستماع للبودكاست في أي وقت."
+        },
+        {
+          "stem": "Welches Problem entsteht durch ständige Nachrichten auf dem Handy?",
+          "correct": "Sie stören die Konzentration und man braucht länger.",
+          "options": [
+            "Sie stören die Konzentration und man braucht länger.",
+            "Der Akku geht sofort kaputt.",
+            "Die Lern-App löscht alle Daten."
+          ],
+          "whyDe": "Wer oft auf den Bildschirm schaut, braucht doppelt so lange für eine kurze Übung.",
+          "why": "تشتت التركيز وتجعل التمرين القصير يستغرق ضعف الوقت."
+        },
+        {
+          "stem": "Was empfehlen die Sprachlehrer zusätzlich zur Lern-App?",
+          "correct": "Schwierige Sätze ab und zu mit der Hand aufschreiben.",
+          "options": [
+            "Schwierige Sätze ab und zu mit der Hand aufschreiben.",
+            "Jeden Tag ein neues Gerät kaufen.",
+            "Alle Artikel auswendig ohne Kontext lesen."
+          ],
+          "whyDe": "Es hilft, schwierige Sätze manchmal mit der Hand in ein Heft zu schreiben.",
+          "why": "كتابة الجمل الصعبة باليد في دفتر أحيانًا."
+        },
+        {
+          "stem": "Welche Hauptidee fasst den Text am besten zusammen?",
+          "correct": "Digitale Technik ist sehr nützlich, wenn man sie bewusst und ohne Ablenkung nutzt.",
+          "options": [
+            "Digitale Technik ist sehr nützlich, wenn man sie bewusst und ohne Ablenkung nutzt.",
+            "Papierhefte sind heute völlig nutzlos.",
+            "Smartphones sind für das Lernen ungeeignet."
+          ],
+          "whyDe": "Der Text verbindet die Vorteile moderner Technik mit klaren Grenzen gegen Ablenkung.",
+          "why": "التقنية مفيدة جدًا عند استخدامها بوعي وبحدود واضحة ضد التشتت."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Kundenservice-Chat: Problem mit dem neuen Drucker",
+        "text": "Kunde (Tarek): Guten Tag! Ich habe letzte Woche bei Ihnen einen kabellosen Drucker bestellt. Heute wollte ich meine Bewerbungsunterlagen ausdrucken, aber der Drucker verbindet sich nicht mit meinem WLAN. Können Sie mir sagen, ob das an den Einstellungen liegt?\n\nService (Frau Weber): Guten Tag, Herr Tarek! Das lösen wir schnell. Zuerst möchte ich fragen, ob das kleine blaue Licht neben dem WLAN-Symbol blinkt oder dauerhaft leuchtet.\n\nKunde: Es blinkt die ganze Zeit und auf meinem Laptop erscheint die Meldung „Drucker offline“.\n\nService: Alles klar! Wenn das Licht blinkt, hat der Drucker noch kein stabiles Signal vom Router. Bitte starten Sie zuerst den Router kurz neu und drücken Sie dann fünf Sekunden lang die WLAN-Taste am Drucker. Danach wählen Sie in der Drucker-App Ihr Heimnetz aus und geben das Passwort ein.\n\nKunde: Moment, ich probiere das gerade aus … Ja! Jetzt leuchtet das Licht dauerhaft blau und die Testseite wird gedruckt. Vielen Dank für die schnelle Hilfe!\n\nService: Sehr gern! Falls wieder eine Störung auftritt, haben Sie übrigens zwei Jahre Garantie – bewahren Sie dafür bitte einfach Ihre Rechnung digital auf.",
+        "questions": [
+          {
+            "stem": "Was wollte Tarek heute ausdrucken?",
+            "correct": "Seine Bewerbungsunterlagen.",
+            "options": [
+              "Seine Bewerbungsunterlagen.",
+              "Seine Zugtickets.",
+              "Die Gebrauchsanweisung."
+            ],
+            "whyDe": "Er schreibt: „Heute wollte ich meine Bewerbungsunterlagen ausdrucken.“",
+            "why": "أراد طباعة أوراق التقديم للعمل."
+          },
+          {
+            "stem": "Was bedeutet das blinkende blaue Licht am Drucker?",
+            "correct": "Der Drucker hat noch keine stabile WLAN-Verbindung.",
+            "options": [
+              "Der Drucker hat noch keine stabile WLAN-Verbindung.",
+              "Der Drucker hat kein Papier mehr.",
+              "Die Garantie ist abgelaufen."
+            ],
+            "whyDe": "Frau Weber erklärt, dass der Drucker dann noch kein stabiles Signal vom Router hat.",
+            "why": "يعني أنه لم يستقر الاتصال بالراوتر بعد."
+          },
+          {
+            "stem": "Was soll Tarek zuerst machen?",
+            "correct": "Den Router kurz neu starten.",
+            "options": [
+              "Den Router kurz neu starten.",
+              "Den Drucker zurückschicken.",
+              "Ein neues Kabel kaufen."
+            ],
+            "whyDe": "Er soll zuerst den Router neu starten und dann die WLAN-Taste drücken.",
+            "why": "إعادة تشغيل الراوتر أولاً ثم الضغط على زر الواي فاي."
+          },
+          {
+            "stem": "Welchen Hinweis gibt Frau Weber am Ende?",
+            "correct": "Tarek hat zwei Jahre Garantie und soll die Rechnung aufbewahren.",
+            "options": [
+              "Tarek hat zwei Jahre Garantie und soll die Rechnung aufbewahren.",
+              "Die Reparatur kostet 50 Euro.",
+              "Er muss jeden Monat ein Update kaufen."
+            ],
+            "whyDe": "Sie erwähnt zwei Jahre Garantie und rät, die Rechnung digital aufzubewahren.",
+            "why": "لديه ضمان سنتان وعليه الاحتفاظ بالفاتورة رقميًا."
+          }
+        ]
+      },
+      {
+        "title": "Sicher im Netz: Vier einfache Regeln für den Alltag",
+        "text": "Viele Menschen erledigen heute fast alles online: Bankgeschäfte, Einkäufe, Arzttermine und Behördengänge. Das spart enorm viel Zeit, bringt aber auch Risiken mit sich. IT-Experten betonen, dass die meisten Probleme durch einfache Sicherheitsregeln vermieden werden können.\n\nErstens: Benutzen Sie für jedes wichtige Konto ein eigenes, langes Passwort mit Buchstaben, Zahlen und Sonderzeichen. Zweitens: Klicken Sie niemals sofort auf Links in unerwarteten E-Mails oder SMS, die angeblich von Ihrer Bank oder einem Paketdienst kommen. Prüfen Sie die Adresse lieber direkt auf der offiziellen Webseite. Drittens: Installieren Sie Updates für Smartphone und Laptop zeitnah, weil Updates oft wichtige Sicherheitslücken schließen. Viertens: Sichern Sie wichtige Fotos und Dokumente regelmäßig auf einer externen Festplatte oder in einer geschützten Cloud. Wenn ein Gerät einmal verloren geht oder defekt ist, bleiben Ihre Daten trotzdem sicher.",
+        "questions": [
+          {
+            "stem": "Warum sind Updates laut dem Text wichtig?",
+            "correct": "Sie schließen oft wichtige Sicherheitslücken.",
+            "options": [
+              "Sie schließen oft wichtige Sicherheitslücken.",
+              "Sie machen den Bildschirm größer.",
+              "Sie löschen automatisch alle alten Fotos."
+            ],
+            "whyDe": "Updates schließen oft wichtige Sicherheitslücken.",
+            "why": "لأن التحديثات تغلق ثغرات أمنية مهمة."
+          },
+          {
+            "stem": "Was soll man bei einer unerwarteten SMS von einer angeblichen Bank tun?",
+            "correct": "Nicht auf den Link klicken, sondern die offizielle Webseite direkt prüfen.",
+            "options": [
+              "Nicht auf den Link klicken, sondern die offizielle Webseite direkt prüfen.",
+              "Sofort das Passwort per Antwort-SMS schicken.",
+              "Den Link an Freunde weiterleiten."
+            ],
+            "whyDe": "Man soll nicht auf verdächtige Links klicken, sondern die offizielle Webseite selbst aufrufen.",
+            "why": "عدم النقر على الرابط والتحقق عبر الموقع الرسمي مباشرة."
+          },
+          {
+            "stem": "Wie sollte ein sicheres Passwort aussehen?",
+            "correct": "Lang, einzigartig und mit Buchstaben, Zahlen und Sonderzeichen.",
+            "options": [
+              "Lang, einzigartig und mit Buchstaben, Zahlen und Sonderzeichen.",
+              "Kurz und für alle Konten identisch.",
+              "Nur aus dem eigenen Geburtsdatum bestehen."
+            ],
+            "whyDe": "Der Text empfiehlt ein eigenes, langes Passwort mit verschiedenen Zeichenarten.",
+            "why": "طويل وفريد لكل حساب ويجمع بين الحروف والأرقام والرموز."
+          },
+          {
+            "stem": "Wovor schützt eine regelmäßige Datensicherung (Backup)?",
+            "correct": "Vor Datenverlust, wenn ein Gerät verloren geht oder kaputtgeht.",
+            "options": [
+              "Vor Datenverlust, wenn ein Gerät verloren geht oder kaputtgeht.",
+              "Vor Werbung auf Webseiten.",
+              "Vor einem leeren Akku."
+            ],
+            "whyDe": "Bei Verlust oder Defekt bleiben Fotos und Dokumente trotzdem erhalten.",
+            "why": "تحمي من ضياع البيانات إذا فُقد الجهاز أو تلف."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Welches Gerät soll ich kaufen?",
+        "text": "Hallo Lina, ich brauche deinen Rat! Mein alter Laptop ist mittlerweile sechs Jahre alt und viel langsamer als früher. Nächsten Monat fange ich einen Online-Deutschkurs an und möchte außerdem Präsentationen für meine Ausbildung erstellen. Jetzt überlege ich, ob ein Tablet mit Tastatur reicht oder ob ein neuer Laptop besser ist. Ein Tablet ist natürlich leichter und billiger als ein Laptop, aber ich habe gehört, dass manche Schreibprogramme auf dem Laptop zuverlässiger funktionieren. Kannst du mir sagen, womit du lieber arbeitest? Ruf mich gern heute Abend kurz an!",
+        "questions": [
+          {
+            "stem": "Warum möchte der Sprecher ein neues Gerät kaufen?",
+            "correct": "Sein alter Laptop ist sehr langsam und er beginnt bald einen Online-Kurs.",
+            "options": [
+              "Sein alter Laptop ist sehr langsam und er beginnt bald einen Online-Kurs.",
+              "Sein Tablet wurde gestohlen.",
+              "Sein Drucker ist defekt."
+            ],
+            "whyDe": "Der Laptop ist sechs Jahre alt, langsam, und ein Online-Kurs steht bevor.",
+            "why": "لأن لابتوبه القديم بطيء وسيبدأ دورة ألماني أونلاين وتحضير عروض."
+          },
+          {
+            "stem": "Welchen Vorteil hat ein Tablet laut dem Sprecher?",
+            "correct": "Es ist leichter und billiger als ein Laptop.",
+            "options": [
+              "Es ist leichter und billiger als ein Laptop.",
+              "Es hat eine größere Festplatte.",
+              "Es braucht kein WLAN."
+            ],
+            "whyDe": "Er sagt: „Ein Tablet ist natürlich leichter und billiger als ein Laptop.“",
+            "why": "أخف وزنًا وأرخص سعرًا من اللابتوب."
+          },
+          {
+            "stem": "Welches Bedenken hat er beim Tablet?",
+            "correct": "Manche Schreibprogramme funktionieren auf dem Laptop zuverlässiger.",
+            "options": [
+              "Manche Schreibprogramme funktionieren auf dem Laptop zuverlässiger.",
+              "Tablets haben keine Kamera.",
+              "Man kann damit keine Podcasts hören."
+            ],
+            "whyDe": "Er hat gehört, dass Schreibprogramme auf dem Laptop zuverlässiger laufen.",
+            "why": "بعض برامج الكتابة تعمل بثبات أكبر على اللابتوب."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Umfrage – Wie informieren Sie sich täglich?",
+        "text": "Reporterin: Entschuldigung, dürfen wir Sie kurz fragen, wie Sie sich über aktuelle Nachrichten informieren?\nMann: Klar! Morgens beim Frühstück höre ich meistens Radio, weil ich dann noch nicht auf einen Bildschirm schauen möchte. In der Mittagspause lese ich aber kurze Artikel auf einer seriösen Nachrichten-App. Mir ist wichtig, dass ich nicht alles sofort glaube, was in sozialen Netzwerken steht. Wenn eine Meldung extrem klingt, überprüfe ich immer eine zweite Quelle. Gedruckte Zeitungen kaufe ich nur noch am Sonntag – das ist für mich entspannter als das Handy.",
+        "questions": [
+          {
+            "stem": "Wie informiert sich der Mann morgens beim Frühstück?",
+            "correct": "Er hört Radio.",
+            "options": [
+              "Er hört Radio.",
+              "Er liest soziale Netzwerke.",
+              "Er schaut Videos am Laptop."
+            ],
+            "whyDe": "Morgens hört er Radio, weil er noch nicht auf einen Bildschirm schauen will.",
+            "why": "يستمع للراديو صباحًا لتجنب النظر للشاشة مبكرًا."
+          },
+          {
+            "stem": "Wie prüft er ungewöhnliche Meldungen aus sozialen Netzwerken?",
+            "correct": "Er überprüft eine zweite Quelle.",
+            "options": [
+              "Er überprüft eine zweite Quelle.",
+              "Er teilt sie sofort mit Freunden.",
+              "Er ruft beim Kundenservice an."
+            ],
+            "whyDe": "Bei extremen Meldungen prüft er immer eine zweite Quelle.",
+            "why": "يتحقق دائمًا من مصدر ثانٍ موثوق."
+          },
+          {
+            "stem": "Wann kauft er noch eine gedruckte Zeitung?",
+            "correct": "Am Sonntag.",
+            "options": [
+              "Am Sonntag.",
+              "Jeden Morgen.",
+              "Nie mehr."
+            ],
+            "whyDe": "Er kauft nur noch am Sonntag eine gedruckte Zeitung.",
+            "why": "يشتري الصحيفة المطبوعة يوم الأحد فقط."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Nachricht an den Kundenservice (Gerät defekt)",
+        "prompt": "اكتب رسالة قصيرة رسمية (60–80 كلمة) لخدمة العملاء لأن سماعاتك أو الشاحن الذي اشتريته قبل أسبوع لا يعمل. استخدم `dass` وسؤالاً غير مباشر بـ `ob` واطلب حلاً (استبدال أو صيانة).",
+        "model": "Sehr geehrte Damen und Herren, letzte Woche habe ich in Ihrem Online-Shop kabellose Kopfhörer bestellt (Rechnungsnummer 4821). Leider muss ich Ihnen mitteilen, dass der rechte Kopfhörer nicht mehr funktioniert und sich nicht aufladen lässt. Ich habe bereits überprüft, ob das Kabel richtig steckt, aber das Problem bleibt. Können Sie mir bitte sagen, ob ich das Gerät kostenlos umtauschen kann und wohin ich das Paket schicken soll? Vielen Dank im Voraus. Mit freundlichen Grüßen, Karim Hassan",
+        "check": "ذكر رقم الفاتورة والمشكلة بجملة dass · سؤال غير مباشر بـ ob أو wohin · نبرة رسمية مهذبة."
+      },
+      {
+        "title": "Forenbeitrag: Vorteile und Nachteile von Online-Lernen",
+        "prompt": "اكتب مشاركة قصيرة في منتدى تعليمي (65–85 كلمة) تقارن فيها بين الكورس الأونلاين والكورس الحضوري. استخدم صيغتي مقارنة (`als` و`so … wie`) ونصيحة باستخدام `Es ist wichtig, … zu + Infinitiv`.",
+        "model": "Ich finde, dass Online-Kurse genauso effektiv sein können wie Präsenzkurse, wenn man regelmäßig übt. Für Berufstätige ist ein Online-Kurs sogar praktischer als ein Kurs vor Ort, weil man keinen langen Arbeitsweg hat. Allerdings ist der persönliche Kontakt im Klassenzimmer oft lebendiger. Deshalb ist es wichtig, im Online-Kurs aktiv mitzusprechen und das Handy während des Unterrichts auszuschalten.",
+        "check": "مقارنة بـ genauso … wie ومقارنة بـ -er + als · جملة dass · بنية Es ist wichtig, … zu + Infinitiv."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Alltagssituation: Technik-Hilfe am Telefon",
+        "prompt": "تخيل أن زميلك يتصل بك لأن ملف PDF لا يفتح أو الإنترنت ضعيف قبل اجتماع مهم. أعطه 4 خطوات عملية قصيرة باستخدام الأفعال المنفصلة (`ausschalten, neu starten, überprüfen, herunterladen`).",
+        "model": "Kein Problem, wir lösen das zusammen! Überprüfe bitte zuerst, ob dein WLAN richtig verbunden ist. Wenn das Signal schwach ist, starte den Router kurz neu. Danach schalte deinen Laptop einmal aus und wieder ein. Falls die Datei immer noch nicht öffnet, schicke ich sie dir noch einmal als Anhang – lade sie dann einfach neu herunter!",
+        "check": "أفعال منفصلة واضحة · جمل أمر مهذبة · ترتيب منطقي للخطوات."
+      },
+      {
+        "title": "Meinungsaustausch: Wie viel Smartphone ist gesund?",
+        "prompt": "تحدث لمدة دقيقة عن عاداتك مع الهاتف: ما أكثر تطبيق تستخدمه؟ هل تقلل وقت الشاشة قبل النوم؟ استخدم `am meisten`, `am liebsten`, `Ich finde, dass …`.",
+        "model": "Ich benutze mein Smartphone am meisten für Nachrichten und zum Deutschlernen. Am liebsten höre ich morgens einen kurzen Podcast. Ich finde aber, dass man abends feste Pausen braucht. Deshalb schalte ich ab 22 Uhr die Benachrichtigungen aus – seitdem schlafe ich deutlich besser als früher.",
+        "check": "استخدام am meisten / am liebsten · جملة dass · مقارنة واضحة بـ besser als."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "das Gerät",
+      "form": "die Geräte",
+      "ar": "جهاز",
+      "example": "Dieses neue Gerät spart viel Strom im Alltag.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Laptop",
+      "form": "die Laptops",
+      "ar": "كمبيوتر محمول (لابتوب)",
+      "example": "Mein Laptop ist leichter als mein alter Computer.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Tablet",
+      "form": "die Tablets",
+      "ar": "جهاز لوحي (تابلت)",
+      "example": "Im Zug lese ich Artikel gern auf meinem Tablet.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Smartphone",
+      "form": "die Smartphones",
+      "ar": "هاتف ذكي",
+      "example": "Ohne mein Smartphone finde ich fremde Adressen schwerer.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Bildschirm",
+      "form": "die Bildschirme",
+      "ar": "شاشة",
+      "example": "Nach acht Stunden vor dem Bildschirm sind meine Augen müde.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Tastatur",
+      "form": "die Tastaturen",
+      "ar": "لوحة مفاتيح",
+      "example": "Mit einer externen Tastatur tippe ich viel schneller.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Maus",
+      "form": "die Mäuse",
+      "ar": "فأرة الحاسوب",
+      "example": "Die kabellose Maus braucht eine neue Batterie.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Drucker",
+      "form": "die Drucker",
+      "ar": "طابعة",
+      "example": "Der Drucker im Büro hat heute leider kein Papier mehr.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Ladegerät",
+      "form": "die Ladegeräte",
+      "ar": "شاحن",
+      "example": "Hast du mein Ladegerät gesehen? Mein Akku ist fast leer.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Akku",
+      "form": "die Akkus",
+      "ar": "بطارية قابلة للشحن",
+      "example": "Der Akku meines Handys hält den ganzen Tag.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Kabel",
+      "form": "die Kabel",
+      "ar": "سلك / كابل",
+      "example": "Dieses Kabel passt leider nicht an meinen Laptop.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Kopfhörer",
+      "form": "die Kopfhörer",
+      "ar": "سماعة رأس / أذن",
+      "example": "Mit Kopfhörern kann ich im Bus ruhig Deutsch hören.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Lautsprecher",
+      "form": "die Lautsprecher",
+      "ar": "مكبر صوت",
+      "example": "Mach bitte den Lautsprecher etwas leiser.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Mikrofon",
+      "form": "die Mikrofone",
+      "ar": "ميكروفون",
+      "example": "Im Online-Kurs schalten wir das Mikrofon beim Zuhören aus.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Kamera",
+      "form": "die Kameras",
+      "ar": "كاميرا",
+      "example": "Die Kamera meines neuen Handys macht sehr scharfe Fotos.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der USB-Stick",
+      "form": "die USB-Sticks",
+      "ar": "فلاشة USB",
+      "example": "Ich habe die Präsentation auf einem USB-Stick gespeichert.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Festplatte",
+      "form": "die Festplatten",
+      "ar": "قرص صلب",
+      "example": "Mach regelmäßig eine Sicherung auf einer externen Festplatte.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Router",
+      "form": "die Router",
+      "ar": "راوتر (موجّه إنترنت)",
+      "example": "Als das WLAN ausfiel, habe ich den Router neu gestartet.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Taste",
+      "form": "die Tasten",
+      "ar": "زر / مفتاح",
+      "example": "Drücken Sie diese Taste, um das Gerät einzuschalten.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Stecker",
+      "form": "die Stecker",
+      "ar": "قابس كهربائي (فيشة)",
+      "example": "Zieh bitte den Stecker, bevor du das Gerät reinigst.",
+      "category": "Geräte & Hardware · الأجهزة والمعدات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die App",
+      "form": "die Apps",
+      "ar": "تطبيق",
+      "example": "Ich finde, dass diese Lern-App sehr praktisch ist.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Programm",
+      "form": "die Programme",
+      "ar": "برنامج",
+      "example": "Welches Programm benutzt du für deine Präsentationen?",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Webseite",
+      "form": "die Webseiten",
+      "ar": "موقع إلكتروني / صفحة ويب",
+      "example": "Auf der Webseite der Stadt stehen alle Öffnungszeiten.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das WLAN",
+      "form": "Sg.",
+      "ar": "الواي فاي (الشبكة اللاسلكية)",
+      "example": "Gibt es hier im Café kostenloses WLAN?",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Verbindung",
+      "form": "die Verbindungen",
+      "ar": "اتصال (بالإنترنت)",
+      "example": "Die Internetverbindung ist im Keller leider sehr schwach.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Datei",
+      "form": "die Dateien",
+      "ar": "ملف رقمي",
+      "example": "Kannst du mir die Datei bitte als PDF schicken?",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Ordner",
+      "form": "die Ordner",
+      "ar": "مجلد",
+      "example": "Alle meine Lerndokumente liegen im Ordner Deutsch A2.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Anhang",
+      "form": "die Anhänge",
+      "ar": "مرفق (في البريد)",
+      "example": "Ich habe meinen Lebenslauf als Anhang beigefügt.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Link",
+      "form": "die Links",
+      "ar": "رابط إلكتروني",
+      "example": "Klick bitte nicht auf verdächtige Links in fremden E-Mails.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Suchmaschine",
+      "form": "die Suchmaschinen",
+      "ar": "محرك بحث",
+      "example": "Über eine Suchmaschine finde ich schnell aktuelle Informationen.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Konto",
+      "form": "die Konten",
+      "ar": "حساب (إلكتروني/بنكي)",
+      "example": "Für diese Plattform musst du zuerst ein Konto anlegen.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Profil",
+      "form": "die Profile",
+      "ar": "ملف شخصي (بروفايل)",
+      "example": "Sie hat ein neues Foto in ihr Profil hochgeladen.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Passwort",
+      "form": "die Passwörter",
+      "ar": "كلمة المرور",
+      "example": "Ein sicheres Passwort sollte lang und schwer zu erraten sein.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Benutzername",
+      "form": "die Benutzernamen",
+      "ar": "اسم المستخدم",
+      "example": "Ich habe meinen Benutzernamen leider vergessen.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Einstellung",
+      "form": "die Einstellungen",
+      "ar": "إعداد / ضبط",
+      "example": "In den Einstellungen kannst du die Sprache auf Deutsch ändern.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Update",
+      "form": "die Updates",
+      "ar": "تحديث برمجي",
+      "example": "Das System installiert gerade ein wichtiges Sicherheits-Update.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Speicher",
+      "form": "die Speicher",
+      "ar": "ذاكرة التخزين",
+      "example": "Der Speicher meines Telefons ist wegen vieler Videos voll.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Cloud",
+      "form": "die Clouds",
+      "ar": "التخزين السحابي",
+      "example": "Ich sichere wichtige Fotos automatisch in der Cloud.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Download",
+      "form": "die Downloads",
+      "ar": "تحميل / تنزيل",
+      "example": "Der Download der großen Datei dauert nur zehn Sekunden.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Projekt",
+      "form": "die Projekte",
+      "ar": "مشروع",
+      "example": "Wir arbeiten online gemeinsam an einem neuen Projekt.",
+      "category": "Internet & Apps · الإنترنت والتطبيقات",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Medium",
+      "form": "die Medien",
+      "ar": "وسيلة إعلام",
+      "example": "Digitale Medien spielen heute im Studium eine große Rolle.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Nachricht",
+      "form": "die Nachrichten",
+      "ar": "رسالة / خبر",
+      "example": "Ich schicke dir sofort eine kurze Nachricht, wenn ich ankomme.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Nachrichten",
+      "form": "Plural",
+      "ar": "الأخبار (نشرة الأخبار)",
+      "example": "Abends schaue ich oft die Nachrichten auf Deutsch.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Sprachnachricht",
+      "form": "die Sprachnachrichten",
+      "ar": "رسالة صوتية",
+      "example": "Unterwegs schicke ich lieber eine Sprachnachricht als einen langen Text.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Videokonferenz",
+      "form": "die Videokonferenzen",
+      "ar": "اجتماع فيديو",
+      "example": "Unser Team hat jeden Montagmorgen eine Videokonferenz.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Artikel",
+      "form": "die Artikel",
+      "ar": "مقال",
+      "example": "Ich habe heute einen interessanten Artikel über Pflege in Deutschland gelesen.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Beitrag",
+      "form": "die Beiträge",
+      "ar": "منشور / مساهمة إعلامية",
+      "example": "Sein Beitrag im Forum hat mir sehr geholfen.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Kommentar",
+      "form": "die Kommentare",
+      "ar": "تعليق",
+      "example": "Unter dem Video stehen über zweihundert positive Kommentare.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Podcast",
+      "form": "die Podcasts",
+      "ar": "بودكاست (برنامج صوتي)",
+      "example": "Beim Spazierengehen höre ich jeden Tag einen deutschen Podcast.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Sendung",
+      "form": "die Sendungen",
+      "ar": "برنامج إذاعي أو تلفزيوني",
+      "example": "Diese Sendung erklärt komplexe Themen sehr einfach.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Kanal",
+      "form": "die Kanäle",
+      "ar": "قناة (يوتيوب/تلفزيون)",
+      "example": "Ich habe zwei Lernkanäle auf YouTube abonniert.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Zeitschrift",
+      "form": "die Zeitschriften",
+      "ar": "مجلة",
+      "example": "In der Bibliothek lese ich gern eine medizinische Zeitschrift.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Zeitung",
+      "form": "die Zeitungen",
+      "ar": "جريدة / صحيفة",
+      "example": "Mein Vater liest die Zeitung immer noch lieber auf Papier.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Radio",
+      "form": "die Radios",
+      "ar": "راديو / مذياع",
+      "example": "Im Auto höre ich morgens immer Radio.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Werbung",
+      "form": "die Werbungen",
+      "ar": "إعلان / دعاية",
+      "example": "Zu viel Werbung auf einer Webseite nervt mich.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Information",
+      "form": "die Informationen",
+      "ar": "معلومة",
+      "example": "Man sollte jede Information im Internet kritisch prüfen.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Quelle",
+      "form": "die Quellen",
+      "ar": "مصدر",
+      "example": "Vertraust du dieser Quelle oder suchst du noch eine zweite?",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Meinung",
+      "form": "die Meinungen",
+      "ar": "رأي",
+      "example": "Meiner Meinung nach erleichtert Technik das Lernen enorm.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Vorteil",
+      "form": "die Vorteile",
+      "ar": "ميزة",
+      "example": "Ein großer Vorteil von Online-Kursen ist die zeitliche Flexibilität.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Nachteil",
+      "form": "die Nachteile",
+      "ar": "عيب / سلبية",
+      "example": "Ein Nachteil ist, dass man oft zu lange auf den Bildschirm schaut.",
+      "category": "Kommunikation & Medien · الإعلام والتواصل",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Störung",
+      "form": "die Störungen",
+      "ar": "عطل / خلل (في الشبكة)",
+      "example": "Wegen einer Störung funktioniert das Internet heute nicht.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Fehler",
+      "form": "die Fehler",
+      "ar": "خطأ تقني",
+      "example": "Beim Speichern ist ein unbekannter Fehler aufgetreten.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Lösung",
+      "form": "die Lösungen",
+      "ar": "حل",
+      "example": "Zum Glück haben wir schnell eine einfache Lösung gefunden.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Kundenservice",
+      "form": "Sg.",
+      "ar": "خدمة العملاء",
+      "example": "Wenn der Drucker nicht reagiert, rufe ich den Kundenservice an.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Gebrauchsanweisung",
+      "form": "die Gebrauchsanweisungen",
+      "ar": "دليل الاستخدام",
+      "example": "Lies zuerst die Gebrauchsanweisung, bevor du das Gerät startest.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Garantie",
+      "form": "die Garantien",
+      "ar": "ضمان",
+      "example": "Auf diesen Laptop habe ich noch zwei Jahre Garantie.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Rechnung",
+      "form": "die Rechnungen",
+      "ar": "فاتورة",
+      "example": "Bewahre die Rechnung gut auf, falls das Gerät kaputtgeht.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Reparatur",
+      "form": "die Reparaturen",
+      "ar": "تصليح / صيانة",
+      "example": "Die Reparatur des Displays dauert ungefähr drei Tage.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Sicherheit",
+      "form": "Sg.",
+      "ar": "أمان",
+      "example": "Datensicherheit ist beim Online-Banking besonders wichtig.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Datenschutz",
+      "form": "Sg.",
+      "ar": "حماية البيانات",
+      "example": "In Deutschland gibt es strenge Regeln für den Datenschutz.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Daten",
+      "form": "Plural",
+      "ar": "البيانات",
+      "example": "Gib deine persönlichen Daten niemals auf unsicheren Seiten ein.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "das Virus",
+      "form": "die Viren",
+      "ar": "فيروس (حاسوبي)",
+      "example": "Ein gutes Schutzprogramm erkennt Viren rechtzeitig.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Gefahr",
+      "form": "die Gefahren",
+      "ar": "خطر",
+      "example": "Kinder sollten die Gefahren im Internet früh kennenlernen.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Sucht",
+      "form": "die Süchte",
+      "ar": "إدمان",
+      "example": "Ständiges Scrollen kann zu einer Handy-Sucht führen.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "die Bildschirmzeit",
+      "form": "die Bildschirmzeiten",
+      "ar": "وقت استخدام الشاشة",
+      "example": "Ich möchte abends meine Bildschirmzeit deutlich reduzieren.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "der Vergleich",
+      "form": "die Vergleiche",
+      "ar": "مقارنة",
+      "example": "Im Vergleich zum Vorjahr nutze ich das Tablet viel öfter.",
+      "category": "Probleme & Sicherheit · المشكلات والأمان",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "benutzen",
+      "form": "hat benutzt",
+      "ar": "يستخدم",
+      "example": "Welche App benutzt du zum Vokabellernen?",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "einschalten",
+      "form": "hat eingeschaltet",
+      "ar": "يشغّل (جهازاً)",
+      "example": "Morgens schalte ich zuerst meinen Laptop ein.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "ausschalten",
+      "form": "hat ausgeschaltet",
+      "ar": "يطفئ (جهازاً)",
+      "example": "Vor dem Schlafen schalte ich das WLAN am Handy aus.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "aufladen",
+      "form": "lädt auf · hat aufgeladen",
+      "ar": "يشحن (البطارية)",
+      "example": "Ich muss mein Handy schnell aufladen, es hat nur noch fünf Prozent.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "herunterladen",
+      "form": "lädt herunter · hat heruntergeladen",
+      "ar": "يحمّل / ينزّل ملفاً",
+      "example": "Ich habe das Arbeitsblatt direkt heruntergeladen.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "hochladen",
+      "form": "lädt hoch · hat hochgeladen",
+      "ar": "يرفع ملفاً على الإنترنت",
+      "example": "Bitte lade deine Hausaufgabe bis Freitag hoch.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "speichern",
+      "form": "hat gespeichert",
+      "ar": "يحفظ ملفاً",
+      "example": "Vergiss nicht, das Dokument regelmäßig zu speichern!",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "löschen",
+      "form": "hat gelöscht",
+      "ar": "يحذف",
+      "example": "Ich habe alte Fotos gelöscht, um mehr Speicherplatz zu bekommen.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "ausdrucken",
+      "form": "hat ausgedruckt",
+      "ar": "يطبع ورقة",
+      "example": "Kannst du mir bitte das Ticket ausdrucken?",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "kopieren",
+      "form": "hat kopiert",
+      "ar": "ينسخ",
+      "example": "Ich habe den Link kopiert und in den Chat eingefügt.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "installieren",
+      "form": "hat installiert",
+      "ar": "يثبّت برنامجاً",
+      "example": "Gestern habe ich eine neue Wörterbuch-App installiert.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "funktionieren",
+      "form": "hat funktioniert",
+      "ar": "يعمل (بشكل سليم)",
+      "example": "Nach dem Neustart funktioniert das Mikrofon wieder einwandfrei.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "sich anmelden",
+      "form": "hat sich angemeldet",
+      "ar": "يسجّل الدخول",
+      "example": "Melde dich mit deiner E-Mail-Adresse und dem Passwort an.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "sich einloggen",
+      "form": "hat sich eingeloggt",
+      "ar": "يدخل إلى الحساب",
+      "example": "Ich kann mich heute leider nicht in mein Konto einloggen.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "weiterleiten",
+      "form": "hat weitergeleitet",
+      "ar": "يعيد توجيه / إرسال",
+      "example": "Ich leite dir die E-Mail mit dem Stundenplan sofort weiter.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "teilen",
+      "form": "hat geteilt",
+      "ar": "يشارك (محتوى/شاشة)",
+      "example": "In der Videokonferenz teilt die Lehrerin ihren Bildschirm.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "klicken",
+      "form": "hat geklickt",
+      "ar": "ينقر بالماوس",
+      "example": "Klicken Sie auf „Weiter“, um die Anmeldung abzuschließen.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "tippen",
+      "form": "hat getippt",
+      "ar": "يكتب على لوحة المفاتيح",
+      "example": "Auf dem Laptop tippe ich doppelt so schnell wie auf dem Handy.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "vergleichen",
+      "form": "hat verglichen",
+      "ar": "يقارن",
+      "example": "Vor dem Kauf vergleiche ich immer Preise und Bewertungen.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "überprüfen",
+      "form": "hat überprüft",
+      "ar": "يتحقق من / يفحص",
+      "example": "Bitte überprüfe zuerst, ob das Kabel richtig steckt.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "schützen",
+      "form": "hat geschützt",
+      "ar": "يحمي",
+      "example": "Ein starkes Passwort schützt deine persönlichen Daten.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "erreichbar sein",
+      "form": "ist erreichbar gewesen",
+      "ar": "يكون متاحاً للتواصل",
+      "example": "Im Urlaub möchte ich nicht rund um die Uhr erreichbar sein.",
+      "category": "Verben rund um Technik · أفعال التقنية",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "praktisch",
+      "form": "praktischer · am praktischsten",
+      "ar": "عملي",
+      "example": "Ein kleines Tablet ist auf Reisen sehr praktisch.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "nützlich",
+      "form": "nützlicher · am nützlichsten",
+      "ar": "مفيد",
+      "example": "Digitale Karteikarten sind beim Sprachenlernen extrem nützlich.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "zuverlässig",
+      "form": "zuverlässiger · am zuverlässigsten",
+      "ar": "موثوق / يُعتمد عليه",
+      "example": "Diese neue Verbindung ist deutlich zuverlässiger als früher.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "benutzerfreundlich",
+      "form": "benutzerfreundlicher",
+      "ar": "سهل الاستخدام",
+      "example": "Die App ist sehr übersichtlich und benutzerfreundlich.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "kompliziert",
+      "form": "komplizierter · am kompliziertesten",
+      "ar": "معقد",
+      "example": "Die neue Software sieht am Anfang kompliziert aus.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "modern",
+      "form": "moderner · am modernsten",
+      "ar": "حديث / عصري",
+      "example": "Unser Krankenhaus arbeitet mit moderner Technik.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "veraltet",
+      "form": "Adjektiv",
+      "ar": "قديم / متقادم",
+      "example": "Mein alter Computer ist veraltet und startet sehr langsam.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "defekt",
+      "form": "Adjektiv",
+      "ar": "معطل / تالف",
+      "example": "Das Ladegerät ist defekt, ich muss ein neues kaufen.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "kabellos",
+      "form": "Adjektiv",
+      "ar": "لاسلكي",
+      "example": "Ich benutze lieber kabellose Kopfhörer beim Sport.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "digital",
+      "form": "Adjektiv",
+      "ar": "رقمي",
+      "example": "Viele Patientenakten sind heute komplett digital.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "kostenlos",
+      "form": "Adjektiv",
+      "ar": "مجاني",
+      "example": "Die Grundversion der App ist komplett kostenlos.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "aktuell",
+      "form": "aktueller · am aktuellsten",
+      "ar": "حالي / محدّث",
+      "example": "Im Internet findet man immer die aktuellsten Nachrichten.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "sicher",
+      "form": "sicherer · am sichersten",
+      "ar": "آمن",
+      "example": "Welcher Browser ist am sichersten für Online-Einkäufe?",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    },
+    {
+      "de": "hilfreich",
+      "form": "hilfreicher · am hilfreichsten",
+      "ar": "مساعد / مفيد جداً",
+      "example": "Deine Tipps gegen das WLAN-Problem waren sehr hilfreich.",
+      "category": "Eigenschaften & Meinungen · الصفات والآراء",
+      "source": "Spektrum/A2-Themen · Kapitel 3"
+    }
+  ]
 }
