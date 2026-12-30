@@ -5700,5 +5700,286 @@
       "das Arbeitszeugnis — شهادة الخبرة",
       "das Abschlusszeugnis — شهادة التخرج"
     ]
+  },
+  "herunterladen": {
+    "root": "lad",
+    "parts": "herunter + laden",
+    "type": "sep",
+    "forms": "lädt herunter · lud herunter · hat heruntergeladen",
+    "prep": "etwas (Akk.) herunterladen",
+    "example": "Ich habe die Datei direkt heruntergeladen.",
+    "tip": "فعل منفصل؛ تدخل -ge- في التصريف الثالث و-zu- في المصدر: herunterzuladen.",
+    "related": [
+      "hochladen — يرفع ملفًا",
+      "aufladen — يشحن",
+      "der Download — التنزيل",
+      "das Ladegerät — الشاحن"
+    ]
+  },
+  "einschalten": {
+    "root": "schalt",
+    "parts": "ein + schalten",
+    "type": "sep",
+    "forms": "schaltet ein · schaltete ein · hat eingeschaltet",
+    "prep": "ein Gerät (Akk.) einschalten",
+    "example": "Schalte bitte den Laptop ein.",
+    "tip": "عكسه ausschalten (يطفئ). في جملة dass يلتصق الفعل: dass er es einschaltet.",
+    "related": [
+      "ausschalten — يطفئ",
+      "umschalten — يبدّل القناة",
+      "der Schalter — المفتاح الكهربائي"
+    ]
+  },
+  "ausdrucken": {
+    "root": "druck",
+    "parts": "aus + drucken",
+    "type": "sep",
+    "forms": "druckt aus · druckte aus · hat ausgedruckt",
+    "prep": "ein Dokument (Akk.) ausdrucken",
+    "example": "Kannst du das Ticket bitte ausdrucken?",
+    "tip": "انتبه للفرق بين drucken (يطبع — بدون Umlaut) و drücken (يضغط — مع Umlaut).",
+    "related": [
+      "der Drucker — الطابعة",
+      "drucken — يطبع",
+      "der Ausdruck — الطبعة / التعبير"
+    ]
+  },
+  "speichern": {
+    "root": "speicher",
+    "parts": "speicher + n",
+    "type": "base",
+    "forms": "speichert · speicherte · hat gespeichert",
+    "prep": "etwas auf/in + Dat. speichern",
+    "example": "Speichere das Dokument in der Cloud.",
+    "tip": "فعل منتظم مهم جدًا في عالم التقنية؛ الاسم المشتق منه مذكر: der Speicher.",
+    "related": [
+      "der Speicher — الذاكرة",
+      "der Speicherplatz — مساحة التخزين",
+      "abspeichern — يحفظ نهائيًا"
+    ]
+  },
+  "vergleichen": {
+    "root": "gleich",
+    "parts": "ver + gleichen",
+    "type": "non",
+    "forms": "vergleicht · verglich · hat verglichen",
+    "prep": "etwas (Akk.) mit + Dat. vergleichen",
+    "example": "Ich vergleiche Preise immer vor dem Kauf.",
+    "tip": "البادئة ver- غير منفصلة (لا تأخذ ge- في التصريف الثالث).",
+    "related": [
+      "der Vergleich — المقارنة",
+      "gleich — متساوٍ",
+      "vergleichbar — قابل للمقارنة"
+    ]
+  },
+  "bildschirm": {
+    "root": "schirm",
+    "parts": "Bild + Schirm",
+    "type": "noun",
+    "forms": "der Bildschirm · die Bildschirme",
+    "prep": "vor dem Bildschirm sitzen",
+    "example": "Der Bildschirm ist sehr scharf.",
+    "tip": "كلمة مركبة (Kompositum) تأخذ أداة الجزء الأخير: der Schirm → der Bildschirm.",
+    "related": [
+      "das Bild — الصورة",
+      "die Bildschirmzeit — وقت الشاشة",
+      "der Regenschirm — المظلة"
+    ]
+  },
+  "ladegerät": {
+    "root": "gerät",
+    "parts": "Lade + Gerät",
+    "type": "noun",
+    "forms": "das Ladegerät · die Ladegeräte",
+    "prep": "—",
+    "example": "Mein Ladegerät liegt im Rucksack.",
+    "tip": "اسم مركب من laden + das Gerät → محايد دائمًا (das).",
+    "related": [
+      "das Gerät — الجهاز",
+      "aufladen — يشحن",
+      "der Akku — البطارية"
+    ]
+  },
+  "datenschutz": {
+    "root": "schutz",
+    "parts": "Daten + Schutz",
+    "type": "noun",
+    "forms": "der Datenschutz (Sg.)",
+    "prep": "—",
+    "example": "Datenschutz ist im Krankenhaus sehr wichtig.",
+    "tip": "يأخذ أداة الجزء الأخير: der Schutz → der Datenschutz.",
+    "related": [
+      "die Daten (Pl.) — البيانات",
+      "schützen — يحمي",
+      "die Sicherheit — الأمان"
+    ]
+  },
+  "verbindung": {
+    "root": "bind",
+    "parts": "Ver + bind + ung",
+    "type": "noun",
+    "forms": "die Verbindung · die Verbindungen",
+    "prep": "Verbindung mit/zu + Dat.",
+    "example": "Die WLAN-Verbindung ist heute sehr stabil.",
+    "tip": "كل الأسماء المنتهية بـ -ung مؤنثة دائمًا (die).",
+    "related": [
+      "verbinden — يربط / يوصل",
+      "verbunden — متصل",
+      "die Internetverbindung — اتصال الإنترنت"
+    ]
+  },
+  "gebrauchsanweisung": {
+    "root": "weis",
+    "parts": "Gebrauch + s + Anweisung",
+    "type": "noun",
+    "forms": "die Gebrauchsanweisung · die Gebrauchsanweisungen",
+    "prep": "—",
+    "example": "Lies zuerst die Gebrauchsanweisung.",
+    "tip": "كلمة مركبة مع حرف الربط -s- وتنتهي بـ -ung فهي مؤنثة دائمًا (die).",
+    "related": [
+      "brauchen — يحتاج",
+      "die Anweisung — التعليمات",
+      "gebrauchen — يستعمل"
+    ]
+  },
+  "zufriedenheit": {
+    "root": "fried",
+    "parts": "zu + frieden + heit",
+    "type": "noun",
+    "forms": "die Zufriedenheit (Sg.)",
+    "prep": "—",
+    "example": "Zufriedenheit beginnt oft mit Dankbarkeit.",
+    "tip": "اللاحقة -heit تحوّل الصفة إلى اسم مؤنث دائمًا (die).",
+    "related": [
+      "zufrieden — راضٍ",
+      "unzufrieden — غير راضٍ",
+      "der Frieden — السلام"
+    ]
+  },
+  "dankbarkeit": {
+    "root": "dank",
+    "parts": "Dank + bar + keit",
+    "type": "noun",
+    "forms": "die Dankbarkeit (Sg.)",
+    "prep": "Dankbarkeit für + Akk.",
+    "example": "Sie zeigte große Dankbarkeit für die Hilfe.",
+    "tip": "اللاحقة -keit تجعل الاسم مؤنثًا دائمًا (die).",
+    "related": [
+      "dankbar — ممتن",
+      "danken — يشكر",
+      "sich bedanken — يتقدم بالشكر",
+      "der Dank — الشكر"
+    ]
+  },
+  "überraschung": {
+    "root": "rasch",
+    "parts": "über + rasch + ung",
+    "type": "noun",
+    "forms": "die Überraschung · die Überraschungen",
+    "prep": "—",
+    "example": "Die Party war eine gelungene Überraschung.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة (die)، والفعل überraschen غير منفصل.",
+    "related": [
+      "überraschen — يفاجئ",
+      "überrascht — متفاجئ",
+      "überraschend — مفاجئ"
+    ]
+  },
+  "erinnerung": {
+    "root": "inner",
+    "parts": "er + inner + ung",
+    "type": "noun",
+    "forms": "die Erinnerung · die Erinnerungen",
+    "prep": "Erinnerung an + Akk.",
+    "example": "Ich habe schöne Erinnerungen an diesen Tag.",
+    "tip": "الفعل sich erinnern an + Akk. غير منفصل، والاسم die Erinnerung مؤنث.",
+    "related": [
+      "sich erinnern an — يتذكر",
+      "erinnern — يذكّر"
+    ]
+  },
+  "freundschaft": {
+    "root": "freund",
+    "parts": "Freund + schaft",
+    "type": "noun",
+    "forms": "die Freundschaft · die Freundschaften",
+    "prep": "Freundschaft mit + Dat.",
+    "example": "Unsere Freundschaft hält schon zehn Jahre.",
+    "tip": "اللاحقة -schaft تصنع أسماء مؤنثة دائمًا (die).",
+    "related": [
+      "der Freund — الصديق",
+      "die Freundin — الصديقة",
+      "freundlich — ودود"
+    ]
+  },
+  "erlebnis": {
+    "root": "leb",
+    "parts": "er + leb + nis",
+    "type": "noun",
+    "forms": "das Erlebnis · die Erlebnisse",
+    "prep": "—",
+    "example": "Das Konzert war ein unvergessliches Erlebnis.",
+    "tip": "أغلب الأسماء المنتهية بـ -nis محايدة (das)، وتضاعف s في الجمع: -nisse.",
+    "related": [
+      "erleben — يعيش تجربة",
+      "das Leben — الحياة",
+      "lebendig — حيوي"
+    ]
+  },
+  "glückwunsch": {
+    "root": "wunsch",
+    "parts": "Glück + Wunsch",
+    "type": "noun",
+    "forms": "der Glückwunsch · die Glückwünsche",
+    "prep": "Glückwunsch zu + Dat.",
+    "example": "Herzlichen Glückwunsch zur Hochzeit!",
+    "tip": "الجزء الأخير der Wunsch مذكر، والجمع بأوملاوت: die Glückwünsche.",
+    "related": [
+      "das Glück — السعادة/الحظ",
+      "wünschen — يتمنى",
+      "die Glückwunschkarte — بطاقة تهنئة"
+    ]
+  },
+  "freuen": {
+    "root": "freu",
+    "parts": "sich + freuen",
+    "type": "base",
+    "forms": "freut sich · freute sich · hat sich gefreut",
+    "prep": "auf + Akk. (Zukunft) / über + Akk. (Gegenwart/Vergangenheit)",
+    "example": "Ich freue mich auf den Urlaub und über dein Geschenk.",
+    "tip": "انتبه جيدًا للفرق بين auf (للمستقبل) و über (للحاضر والماضي).",
+    "related": [
+      "die Freude — الفرح",
+      "erfreulich — مفرح",
+      "sich mitfreuen — يشارك الفرحة"
+    ]
+  },
+  "ärgern": {
+    "root": "ärger",
+    "parts": "sich + ärgern",
+    "type": "base",
+    "forms": "ärgert sich · ärgerte sich · hat sich geärgert",
+    "prep": "über + Akk.",
+    "example": "Ärgere dich nicht über kleine Fehler.",
+    "tip": "فعل انعكاسي مع über + Akk.؛ والاسم المشتق منه مذكر: der Ärger.",
+    "related": [
+      "der Ärger — الغضب",
+      "ärgerlich — مزعج",
+      "verärgert — منزعج"
+    ]
+  },
+  "entspannen": {
+    "root": "spann",
+    "parts": "ent + spannen",
+    "type": "non",
+    "forms": "entspannt sich · entspannte sich · hat sich entspannt",
+    "prep": "bei + Dat.",
+    "example": "Abends entspanne ich mich bei ruhiger Musik.",
+    "tip": "البادئة ent- غير منفصلة (لا تأخذ ge-) وتفيد إزالة التوتر (Spannung).",
+    "related": [
+      "die Entspannung — الاسترخاء",
+      "entspannt — مسترخٍ",
+      "spannend — مثير"
+    ]
   }
 }

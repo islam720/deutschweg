@@ -9,88 +9,2203 @@
       12,
       20
     ],
-    "rule": "Wenn يستخدم للشروط والأحداث المتكررة: Wenn … Verb am Ende, Verb … . أفعال انعكاسية: ich freue mich, du freust dich, er freut sich. sich freuen auf لشيء مستقبلي، über لشيء حدث أو موجود.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "تحدّث عن المشاعر واللحظات السعيدة والمناسبات الخاصة بطلاقة باستخدام الأفعال الانعكاسية (`mich/dich/sich` و`mir/dir`), وحروف الجر الثابتة (`sich freuen auf` مقابل `über`), وجمل الشرط والزمن (`wenn` مقابل `als`), والسبب والتناقض (`weil`, `denn`, `obwohl`).",
+    "rule": "مع الأفعال الانعكاسية نصرّف الضمير الانعكاسي حسب الفاعل (ich freue mich, du freust dich, er/sie freut sich, wir freuen uns, ihr freut euch, sie freuen sich)؛ ويصبح Dativ (mir/dir) إذا وجد مفعول به آخر (Ich wünsche mir ein Buch). نستخدم sich freuen auf للمستقبل و über للحاضر أو الماضي. وتذكر: wenn للشرط أو التكرار، و als لحدث واحد في الماضي.",
     "words": [
       {
-        "de": "die Überraschung, -en",
+        "de": "das Glück",
+        "ar": "السعادة / الحظ"
+      },
+      {
+        "de": "die Freude",
+        "ar": "الفرح / البهجة"
+      },
+      {
+        "de": "das Gefühl",
+        "ar": "شعور / إحساس"
+      },
+      {
+        "de": "die Stimmung",
+        "ar": "المزاج / الأجواء"
+      },
+      {
+        "de": "die gute Laune",
+        "ar": "المزاج الجيد"
+      },
+      {
+        "de": "die schlechte Laune",
+        "ar": "المزاج السيئ"
+      },
+      {
+        "de": "die Zufriedenheit",
+        "ar": "الرضا / القناعة"
+      },
+      {
+        "de": "die Dankbarkeit",
+        "ar": "الامتنان / الشكر"
+      },
+      {
+        "de": "die Hoffnung",
+        "ar": "الأمل"
+      },
+      {
+        "de": "die Aufregung",
+        "ar": "التوتر الإيجابي / الحماس"
+      },
+      {
+        "de": "die Angst",
+        "ar": "الخوف / القلق"
+      },
+      {
+        "de": "der Stress",
+        "ar": "الضغط النفسي / التوتر"
+      },
+      {
+        "de": "der Ärger",
+        "ar": "الغضب / الانزعاج"
+      },
+      {
+        "de": "die Enttäuschung",
+        "ar": "خيبة الأمل"
+      },
+      {
+        "de": "die Erleichterung",
+        "ar": "الارتياح"
+      },
+      {
+        "de": "die Ruhe",
+        "ar": "الهدوء / السكينة"
+      },
+      {
+        "de": "der Stolz",
+        "ar": "الفخر"
+      },
+      {
+        "de": "das Lächeln",
+        "ar": "الابتسامة"
+      },
+      {
+        "de": "die Träne",
+        "ar": "دمعة"
+      },
+      {
+        "de": "das Heimweh",
+        "ar": "الحنين إلى الوطن"
+      },
+      {
+        "de": "die Erinnerung",
+        "ar": "ذكرى"
+      },
+      {
+        "de": "der Moment",
+        "ar": "لحظة"
+      },
+      {
+        "de": "die Feier",
+        "ar": "حفلة / احتفال"
+      },
+      {
+        "de": "das Fest",
+        "ar": "عيد / احتفال كبير"
+      },
+      {
+        "de": "die Hochzeit",
+        "ar": "حفل زفاف"
+      },
+      {
+        "de": "die Überraschung",
         "ar": "مفاجأة"
       },
       {
-        "de": "die Hochzeit, -en",
-        "ar": "زفاف"
+        "de": "die Einladung",
+        "ar": "دعوة"
+      },
+      {
+        "de": "das Geschenk",
+        "ar": "هدية"
+      },
+      {
+        "de": "der Glückwunsch",
+        "ar": "تهنئة"
+      },
+      {
+        "de": "der Gast",
+        "ar": "ضيف"
+      },
+      {
+        "de": "der Gastgeber",
+        "ar": "المُضيف"
+      },
+      {
+        "de": "die Gastgeberin",
+        "ar": "المُضيفة"
+      },
+      {
+        "de": "der Blumenstrauß",
+        "ar": "باقة ورد"
+      },
+      {
+        "de": "die Kerze",
+        "ar": "شمعة"
+      },
+      {
+        "de": "die Torte",
+        "ar": "تورتة / كعكة"
+      },
+      {
+        "de": "der Anlass",
+        "ar": "مناسبة"
+      },
+      {
+        "de": "die Tradition",
+        "ar": "تقليد / عادة متوارثة"
+      },
+      {
+        "de": "der Feiertag",
+        "ar": "يوم عطلة رسمية / عيد"
+      },
+      {
+        "de": "das Jubiläum",
+        "ar": "يوبيل / ذكرى سنوية"
+      },
+      {
+        "de": "die Glückwunschkarte",
+        "ar": "بطاقة تهنئة"
+      },
+      {
+        "de": "die Rede",
+        "ar": "خطاب / كلمة احتفالية"
+      },
+      {
+        "de": "der Wunsch",
+        "ar": "أمنية / رغبة"
+      },
+      {
+        "de": "der Erfolg",
+        "ar": "نجاح"
+      },
+      {
+        "de": "das Erlebnis",
+        "ar": "تجربة / موقف مُعاش"
+      },
+      {
+        "de": "der Traum",
+        "ar": "حلم"
+      },
+      {
+        "de": "das Ziel",
+        "ar": "هدف"
+      },
+      {
+        "de": "die Freundschaft",
+        "ar": "صداقة"
+      },
+      {
+        "de": "die Beziehung",
+        "ar": "علاقة"
+      },
+      {
+        "de": "das Vertrauen",
+        "ar": "الثقة"
+      },
+      {
+        "de": "die Unterstützung",
+        "ar": "دعم / مساندة"
+      },
+      {
+        "de": "der Zufall",
+        "ar": "صدفة"
+      },
+      {
+        "de": "das Pech",
+        "ar": "سوء حظ"
+      },
+      {
+        "de": "der Glücksbringer",
+        "ar": "تميمة / رمز لجلب الحظ"
+      },
+      {
+        "de": "die Entscheidung",
+        "ar": "قرار"
+      },
+      {
+        "de": "die Veränderung",
+        "ar": "تغيير"
+      },
+      {
+        "de": "der Mut",
+        "ar": "شجاعة"
+      },
+      {
+        "de": "die Geduld",
+        "ar": "صبر"
+      },
+      {
+        "de": "die Gesundheit",
+        "ar": "الصحة"
+      },
+      {
+        "de": "die Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "de": "das Kompliment",
+        "ar": "مجاملة / إطراء"
+      },
+      {
+        "de": "sich freuen auf + Akk.",
+        "ar": "يتطلع بشوق إلى (مستقبل)"
+      },
+      {
+        "de": "sich freuen über + Akk.",
+        "ar": "يفرح بـ (حاضر أو ماضٍ)"
+      },
+      {
+        "de": "sich ärgern über + Akk.",
+        "ar": "ينزعج / يغضب من"
+      },
+      {
+        "de": "sich interessieren für + Akk.",
+        "ar": "يهتم بـ"
+      },
+      {
+        "de": "sich erinnern an + Akk.",
+        "ar": "يتذكر"
+      },
+      {
+        "de": "sich bedanken für + Akk.",
+        "ar": "يشكر على"
+      },
+      {
+        "de": "sich entschuldigen für + Akk.",
+        "ar": "يعتذر عن"
+      },
+      {
+        "de": "sich entspannen",
+        "ar": "يسترخي"
+      },
+      {
+        "de": "sich wohlfühlen",
+        "ar": "يشعر بالراحة والاطمئنان"
+      },
+      {
+        "de": "sich treffen mit + Dat.",
+        "ar": "يلتقي بـ"
+      },
+      {
+        "de": "sich unterhalten mit + Dat.",
+        "ar": "يتحادث / يدردش مع"
+      },
+      {
+        "de": "sich verlieben in + Akk.",
+        "ar": "يقع في حب"
+      },
+      {
+        "de": "sich streiten mit + Dat.",
+        "ar": "يتشاجر مع"
+      },
+      {
+        "de": "sich vertragen",
+        "ar": "يتصالح / ينسجم"
+      },
+      {
+        "de": "sich Sorgen machen um + Akk.",
+        "ar": "يقلق على"
+      },
+      {
+        "de": "sich wünschen",
+        "ar": "يتمنى لنفسه"
+      },
+      {
+        "de": "gratulieren zu + Dat.",
+        "ar": "يهنئ بـ"
+      },
+      {
+        "de": "feiern",
+        "ar": "يحتفل"
+      },
+      {
+        "de": "einladen zu + Dat.",
+        "ar": "يدعو إلى"
+      },
+      {
+        "de": "überraschen",
+        "ar": "يفاجئ"
+      },
+      {
+        "de": "genießen",
+        "ar": "يستمتع بـ"
+      },
+      {
+        "de": "lachen über + Akk.",
+        "ar": "يضحك على"
+      },
+      {
+        "de": "lächeln",
+        "ar": "يبتسم"
+      },
+      {
+        "de": "weinen",
+        "ar": "يبكي"
+      },
+      {
+        "de": "hoffen auf + Akk.",
+        "ar": "يأمل في"
+      },
+      {
+        "de": "träumen von + Dat.",
+        "ar": "يحلم بـ"
+      },
+      {
+        "de": "schenken",
+        "ar": "يُهدي"
+      },
+      {
+        "de": "umarmen",
+        "ar": "يعانق"
+      },
+      {
+        "de": "glücklich über + Akk.",
+        "ar": "سعيد بـ"
+      },
+      {
+        "de": "zufrieden mit + Dat.",
+        "ar": "راضٍ عن"
       },
       {
         "de": "stolz auf + Akk.",
         "ar": "فخور بـ"
       },
       {
-        "de": "sich freuen auf/über",
-        "ar": "يتطلع / يفرح بـ"
+        "de": "dankbar für + Akk.",
+        "ar": "ممتن لـ"
       },
       {
-        "de": "die gute Laune",
-        "ar": "مزاج جيد"
+        "de": "froh über + Akk.",
+        "ar": "مسرور / سعيد بـ"
+      },
+      {
+        "de": "erleichtert",
+        "ar": "مرتاح البال"
+      },
+      {
+        "de": "begeistert von + Dat.",
+        "ar": "متحمس / منبهر بـ"
+      },
+      {
+        "de": "aufgeregt",
+        "ar": "متوتر بحماس / منفعل"
+      },
+      {
+        "de": "entspannt",
+        "ar": "مسترخٍ / هادئ"
+      },
+      {
+        "de": "traurig über + Akk.",
+        "ar": "حزين على"
+      },
+      {
+        "de": "enttäuscht von + Dat.",
+        "ar": "خائب الأمل من"
+      },
+      {
+        "de": "wütend auf + Akk.",
+        "ar": "غاضب من"
+      },
+      {
+        "de": "nervös",
+        "ar": "متوتر / عصبي"
+      },
+      {
+        "de": "überrascht",
+        "ar": "متفاجئ"
+      },
+      {
+        "de": "unvergesslich",
+        "ar": "لا يُنسى"
+      },
+      {
+        "de": "besonders",
+        "ar": "خاص / مميز"
+      },
+      {
+        "de": "herzlich",
+        "ar": "حار / من القلب"
+      },
+      {
+        "de": "gemütlich",
+        "ar": "دافئ ومريح"
+      },
+      {
+        "de": "fröhlich",
+        "ar": "مرح / بشوش"
+      },
+      {
+        "de": "optimistisch",
+        "ar": "متفائل"
+      },
+      {
+        "de": "pessimistisch",
+        "ar": "متشائم"
+      },
+      {
+        "de": "ehrlich",
+        "ar": "صادق / صريح"
+      },
+      {
+        "de": "hilfsbereit",
+        "ar": "مستعد للمساعدة / متعاون"
+      },
+      {
+        "de": "gespannt auf + Akk.",
+        "ar": "متشوق / متلهف لمعرفة"
       }
+    ],
+    "grammarSections": [
+      [
+        "Reflexive Verben: Akkusativ (mich/dich) vs. Dativ (mir/dir)",
+        "الأفعال الانعكاسية الشائعة للمشاعر تستخدم الضمير في Akkusativ: `mich, dich, sich, uns, euch, sich`. لكن عند وجود مفعول به ثانٍ في Akkusativ (مثل `Ich kaufe mir ein Geschenk` أو `Ich wünsche mir Ruhe` أو `Ich mache mir Sorgen`) يتغير فقط `mich → mir` و`dich → dir` (الباقي كما هو!).",
+        "Ich freue mich über das Geschenk. | Du ärgerst dich über den Regen. | Ich wünsche mir viel Gesundheit. | Mach dir keine Sorgen!"
+      ],
+      [
+        "sich freuen auf vs. sich freuen über (+ weitere Präpositionen)",
+        "فرق ذهبي في امتحانات A2/B1: `sich freuen auf + Akk.` يُستخدم لشيء **قادم في المستقبل** (أتطلع إلى)، بينما `sich freuen über + Akk.` يُستخدم لشيء **موجود الآن أو حدث بالفعل** (أفرح بـ). وتعلم أيضًا: `stolz auf + Akk.`, `zufrieden mit + Dat.`, `dankbar für + Akk.`, `sich ärgern über + Akk.`, `sich erinnern an + Akk.`.",
+        "Ich freue mich auf die Hochzeit nächste Woche. | Ich freue mich sehr über deine Einladung heute! | Wir sind stolz auf deinen Erfolg. | Sie ist zufrieden mit ihrer neuen Stelle."
+      ],
+      [
+        "Nebensätze mit wenn (Bedingung & wiederholt) + Verb-Komma-Verb",
+        "نستخدم `wenn` للشرط (إذا/لو) أو للعادة المتكررة (كلما). في جملة `wenn` يذهب الفعل المصرف للنهاية. وإذا بدأت الجملة بـ `Wenn …`, يأتي الفعل المصرف للجملة الرئيسية **مباشرة بعد الفاصلة** (قاعدة Verb-Komma-Verb!).",
+        "Wenn ich frei habe, treffe ich meine Freunde. | Ich bin glücklich, wenn die Sonne scheint. | Immer wenn wir feiern, backt meine Mutter eine Torte. | Wenn es regnet, sitzen wir gemütlich drinnen."
+      ],
+      [
+        "Zeit in der Vergangenheit: als vs. wenn",
+        "لحدث وقع **مرة واحدة فقط في الماضي** نستخدم `als` (`Als ich die Prüfung bestand, …`). أما إذا تكرر الحدث عدة مرات في الماضي أو كان في الحاضر/المستقبل فنستخدم `wenn` (`Immer wenn ich früher Geburtstag hatte, …`).",
+        "Als ich meinen Vertrag bekam, war ich überglücklich. | Als wir in Berlin ankamen, schien die Sonne. | Immer wenn wir im Sommer am Meer waren, spielten wir Volleyball. | Wenn ich morgen frei habe, besuche ich dich."
+      ],
+      [
+        "Gründe und Gegensätze: weil / denn & obwohl / trotzdem",
+        "`weil` (جملة فرعية — الفعل في النهاية) و`denn` (جملة رئيسية — المركز 0 ولا يغير الترتيب) يعبران عن السبب. وللتعبير عن التناقض نستخدم `obwohl` (رغم أن — الفعل في النهاية) مقابل `trotzdem` (مع ذلك — المركز 1 وبعده الفعل مباشرة).",
+        "Ich bin froh, weil alle meine Freunde kommen. | Ich bin froh, denn alle meine Freunde kommen. | Obwohl es regnete, war die Stimmung wunderbar. | Es regnete; trotzdem war die Stimmung wunderbar."
+      ],
+      [
+        "Wortbildung für Gefühle: -heit, -keit, -ung (immer „die“!)",
+        "قاعدة رائعة لتثبيت الجنس (اللون الأحمر `die`): كل اسم ينتهي بـ `-heit`, `-keit`, `-ung` أو `-schaft` يكون **مؤنثًا دائمًا (`die`)**! مثل: `die Gesundheit`, `die Zufriedenheit`, `die Dankbarkeit`, `die Überraschung`, `die Erinnerung`, `die Freundschaft`.",
+        "zufrieden → die Zufriedenheit | dankbar → die Dankbarkeit | überraschen → die Überraschung | Freund → die Freundschaft"
+      ],
+      [
+        "Glückwünsche & Einladungen (Dativ bei zu!)",
+        "مع الفعل `gratulieren` نستخدم شخصًا في Dativ + `zu + Dativ` (`Ich gratuliere dir zum Geburtstag / zur Hochzeit`). ومع `einladen` نستخدم شخصًا في Akkusativ + `zu + Dativ` (`Ich lade dich zu meiner Feier ein`).",
+        "Herzlichen Glückwunsch zum Geburtstag! | Ich gratuliere dir zur bestandenen Prüfung! | Ich lade dich herzlich zu meiner Party ein. | Alles Gute für dein neues Lebensjahr!"
+      ]
+    ],
+    "verbTable": [
+      [
+        "sich freuen auf/über",
+        "hat sich gefreut",
+        "يتطلع إلى / يفرح بـ"
+      ],
+      [
+        "sich ärgern über",
+        "hat sich geärgert",
+        "ينزعج من"
+      ],
+      [
+        "sich erinnern an",
+        "hat sich erinnert",
+        "يتذكر"
+      ],
+      [
+        "sich bedanken für",
+        "hat sich bedankt",
+        "يشكر على"
+      ],
+      [
+        "sich entschuldigen für",
+        "hat sich entschuldigt",
+        "يعتذر عن"
+      ],
+      [
+        "sich interessieren für",
+        "hat sich interessiert",
+        "يهتم بـ"
+      ],
+      [
+        "sich entspannen",
+        "hat sich entspannt",
+        "يسترخي"
+      ],
+      [
+        "sich wohlfühlen",
+        "hat sich wohlgefühlt",
+        "يشعر بالراحة"
+      ],
+      [
+        "sich treffen mit",
+        "hat sich getroffen",
+        "يلتقي بـ"
+      ],
+      [
+        "sich unterhalten mit",
+        "hat sich unterhalten",
+        "يتحادث مع"
+      ],
+      [
+        "sich verlieben in",
+        "hat sich verliebt",
+        "يقع في حب"
+      ],
+      [
+        "sich streiten mit",
+        "hat sich gestritten",
+        "يتشاجر مع"
+      ],
+      [
+        "sich vertragen",
+        "hat sich vertragen",
+        "يتصالح"
+      ],
+      [
+        "sich Sorgen machen",
+        "hat sich Sorgen gemacht",
+        "يقلق"
+      ],
+      [
+        "sich wünschen",
+        "hat sich gewünscht",
+        "يتمنى لنفسه"
+      ],
+      [
+        "gratulieren zu",
+        "hat gratuliert",
+        "يهنئ بـ"
+      ],
+      [
+        "feiern",
+        "hat gefeiert",
+        "يحتفل"
+      ],
+      [
+        "einladen zu",
+        "hat eingeladen",
+        "يدعو إلى"
+      ],
+      [
+        "überraschen",
+        "hat überrascht",
+        "يفاجئ"
+      ],
+      [
+        "genießen",
+        "hat genossen",
+        "يستمتع بـ"
+      ],
+      [
+        "lachen über",
+        "hat gelacht",
+        "يضحك على"
+      ],
+      [
+        "lächeln",
+        "hat gelächelt",
+        "يبتسم"
+      ],
+      [
+        "weinen",
+        "hat geweint",
+        "يبكي"
+      ],
+      [
+        "hoffen auf",
+        "hat gehofft",
+        "يأمل في"
+      ],
+      [
+        "träumen von",
+        "hat geträumt",
+        "يحلم بـ"
+      ],
+      [
+        "schenken",
+        "hat geschenkt",
+        "يُهدي"
+      ],
+      [
+        "umarmen",
+        "hat umarmt",
+        "يعانق"
+      ],
+      [
+        "danken für",
+        "hat gedankt",
+        "يشكر على"
+      ]
     ],
     "examples": [
       {
-        "de": "Wenn ich frei habe, treffe ich meine Freunde.",
-        "ar": "عندما أكون متفرغًا أقابل أصدقائي."
+        "de": "Wenn ich frei habe, treffe ich mich am liebsten mit guten Freunden.",
+        "ar": "عندما أكون متفرغًا، أحب أن ألتقي بأصدقاء مقربين."
       },
       {
-        "de": "Ich freue mich auf den Urlaub.",
-        "ar": "أتطلع إلى الإجازة."
+        "de": "Ich freue mich schon sehr auf das Fest am Samstag.",
+        "ar": "أتطلع كثيرًا إلى الحفل يوم السبت."
+      },
+      {
+        "de": "Sie hat sich riesig über die schöne Überraschung gefreut.",
+        "ar": "فرحت كثيرًا بالمفاجأة الجميلة."
+      },
+      {
+        "de": "Als ich die Nachricht bekam, war ich total erleichtert.",
+        "ar": "عندما تلقيت الخبر شعرت بارتياح كبير."
+      },
+      {
+        "de": "Obwohl es regnete, hatten wir eine wunderbare Stimmung.",
+        "ar": "رغم أنها أمطرت، كانت الأجواء رائعة."
+      },
+      {
+        "de": "Ich gratuliere dir ganz herzlich zur bestandenen Prüfung!",
+        "ar": "أهنئك من كل قلبي على اجتياز الامتحان!"
       }
     ],
     "quiz": [
       {
-        "stem": "Wenn ich Zeit habe, ___ ich Sport.",
+        "stem": "Wenn ich Zeit habe, ___ ich gern mit Freunden Sport.",
         "correct": "mache",
         "options": [
           "mache",
           "ich mache",
           "machen"
         ],
-        "why": "عند بدء الجملة بـ wenn يأتي فعل الرئيسية مباشرة بعد الفاصلة."
+        "whyDe": "Beginnt der Satz mit „Wenn …“, folgt nach dem Komma direkt das Verb (Verb-Komma-Verb).",
+        "why": "عند بدء الجملة بـ wenn يأتي الفعل المصرف مباشرة بعد الفاصلة."
       },
       {
-        "stem": "Ich freue ___ auf die Reise.",
+        "stem": "Ich freue ___ schon sehr auf unsere Reise im Sommer.",
         "correct": "mich",
         "options": [
           "mich",
           "mir",
           "sich"
         ],
-        "why": "مع ich: mich."
+        "whyDe": "„sich freuen“ steht mit Akkusativ → ich freue mich.",
+        "why": "sich freuen يأخذ Akkusativ، ومع ich يكون mich."
+      },
+      {
+        "stem": "Mach ___ keine Sorgen, die Prüfung schaffst du bestimmt!",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "sich"
+        ],
+        "whyDe": "„Sorgen“ ist schon das Akkusativobjekt → Reflexivpronomen im Dativ: „dir“.",
+        "why": "لوجود مفعول به آخر (Sorgen) يتحول الضمير الانعكاسي مع du إلى Dativ: dir."
+      },
+      {
+        "stem": "Ich wünsche ___ zum Geburtstag einfach einen ruhigen Tag.",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "sich"
+        ],
+        "whyDe": "„einen ruhigen Tag“ ist Akkusativ → „ich wünsche mir“ (Dativ).",
+        "why": "وجود مفعول به ثانٍ في Akkusativ يجعل الضمير مع ich في Dativ: mir."
+      },
+      {
+        "stem": "Wir freuen uns schon sehr ___ das Konzert nächsten Freitag.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "über",
+          "mit"
+        ],
+        "whyDe": "Für etwas in der Zukunft steht „sich freuen auf + Akk.“.",
+        "why": "لشيء قادم في المستقبل نستخدم sich freuen auf."
+      },
+      {
+        "stem": "Vielen Dank! Ich freue mich sehr ___ dein schönes Geschenk!",
+        "correct": "über",
+        "options": [
+          "über",
+          "auf",
+          "an"
+        ],
+        "whyDe": "Für etwas Gegenwärtiges oder Vergangenes steht „sich freuen über + Akk.“.",
+        "why": "لشيء موجود الآن أو حدث بالفعل نستخدم sich freuen über."
+      },
+      {
+        "stem": "Du kannst wirklich stolz ___ deinen großen Erfolg sein!",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "mit",
+          "von"
+        ],
+        "whyDe": "Feste Verbindung: „stolz auf + Akk.“.",
+        "why": "التركيبة الثابتة هي stolz auf + Akk."
+      },
+      {
+        "stem": "Bist du ___ deiner neuen Wohnung zufrieden?",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "auf",
+          "über"
+        ],
+        "whyDe": "Feste Verbindung: „zufrieden mit + Dat.“.",
+        "why": "التركيبة الثابتة هي zufrieden mit + Dat."
+      },
+      {
+        "stem": "Ich bin dir sehr dankbar ___ deine schnelle Unterstützung.",
+        "correct": "für",
+        "options": [
+          "für",
+          "über",
+          "mit"
+        ],
+        "whyDe": "Feste Verbindung: „dankbar für + Akk.“.",
+        "why": "التركيبة الثابتة هي dankbar für + Akk."
+      },
+      {
+        "stem": "Ich erinnere mich noch genau ___ unseren ersten Urlaub am Meer.",
+        "correct": "an",
+        "options": [
+          "an",
+          "über",
+          "für"
+        ],
+        "whyDe": "Feste Verbindung: „sich erinnern an + Akk.“.",
+        "why": "التركيبة الثابتة هي sich erinnern an + Akk."
+      },
+      {
+        "stem": "Warum ärgerst du ___ so sehr über das Wetter?",
+        "correct": "dich",
+        "options": [
+          "dich",
+          "dir",
+          "sich"
+        ],
+        "whyDe": "„sich ärgern“ steht mit Akkusativ → du ärgerst dich.",
+        "why": "sich ärgern يأخذ Akkusativ، ومع du يصبح dich."
+      },
+      {
+        "stem": "___ ich mein Diplom bekam, habe ich vor Freude gelacht.",
+        "correct": "Als",
+        "options": [
+          "Als",
+          "Wenn",
+          "Ob"
+        ],
+        "whyDe": "Einmaliges Ereignis in der Vergangenheit → „Als“.",
+        "why": "حدث وقع مرة واحدة في الماضي نستخدم له Als."
+      },
+      {
+        "stem": "Immer ___ es am Wochenende sonnig ist, frühstücken wir im Garten.",
+        "correct": "wenn",
+        "options": [
+          "wenn",
+          "als",
+          "obwohl"
+        ],
+        "whyDe": "Für wiederholte Ereignisse oder Bedingungen steht „wenn“.",
+        "why": "للأحداث المتكررة نستخدم wenn وليس als."
+      },
+      {
+        "stem": "___ der Regen sehr stark war, blieb die Stimmung auf der Feier super.",
+        "correct": "Obwohl",
+        "options": [
+          "Obwohl",
+          "Weil",
+          "Denn"
+        ],
+        "whyDe": "„Obwohl“ drückt einen Gegensatz (Konzession) aus, Verb am Ende.",
+        "why": "Obwohl تعبر عن التناقض (رغم أن) وتضع الفعل في النهاية."
+      },
+      {
+        "stem": "Es war sehr spät; ___ wollten die Gäste noch nicht nach Hause gehen.",
+        "correct": "trotzdem",
+        "options": [
+          "trotzdem",
+          "obwohl",
+          "weil"
+        ],
+        "whyDe": "„trotzdem“ steht im Hauptsatz auf Position 1 (direkt vor dem Verb).",
+        "why": "trotzdem تأتي في الجملة الرئيسية ويليها الفعل مباشرة."
+      },
+      {
+        "stem": "Ich habe heute gute Laune, ___ mein bester Freund zu Besuch kommt.",
+        "correct": "weil",
+        "options": [
+          "weil",
+          "denn",
+          "aber"
+        ],
+        "whyDe": "Das Verb „kommt“ steht am Satzende → Nebensatz mit „weil“.",
+        "why": "وجود الفعل kommt في نهاية الجملة يتطلب أداة ربط فرعية مثل weil."
+      },
+      {
+        "stem": "Wir feiern heute im Wohnzimmer, ___ draußen ist es zu kalt.",
+        "correct": "denn",
+        "options": [
+          "denn",
+          "weil",
+          "obwohl"
+        ],
+        "whyDe": "Nach „denn“ bleibt die Hauptsatz-Wortstellung (Verb auf Position 2).",
+        "why": "بعد denn يبقى ترتيب الجملة الرئيسية (الفعل في المركز الثاني)."
+      },
+      {
+        "stem": "Ich gratuliere ___ ganz herzlich zur Hochzeit!",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "du"
+        ],
+        "whyDe": "„gratulieren“ verlangt immer Dativ (jemandem zu etwas gratulieren).",
+        "why": "الفعل gratulieren يأخذ Dativ دائمًا: dir."
+      },
+      {
+        "stem": "Ich lade ___ herzlich zu meiner Geburtstagsfeier am Samstag ein.",
+        "correct": "dich",
+        "options": [
+          "dich",
+          "dir",
+          "dein"
+        ],
+        "whyDe": "„einladen“ steht mit Akkusativ (jemanden zu etwas einladen).",
+        "why": "الفعل einladen يأخذ Akkusativ: dich."
+      },
+      {
+        "stem": "Gestern haben wir uns zwei Stunden lang gut ___. (sich unterhalten)",
+        "correct": "unterhalten",
+        "options": [
+          "unterhalten",
+          "geunterhalten",
+          "unterhaltet"
+        ],
+        "whyDe": "„unterhalten“ (untrennbar) hat im Partizip II kein „ge-“: „unterhalten“.",
+        "why": "unterhalten غير منفصل في هذا المعنى وتصريفه unterhalten بدون ge-."
+      },
+      {
+        "stem": "Er hat sich bei allen Kollegen für die Hilfe ___. (sich bedanken)",
+        "correct": "bedankt",
+        "options": [
+          "bedankt",
+          "gebedankt",
+          "bedanken"
+        ],
+        "whyDe": "„be-“ ist untrennbar → kein „ge-“: „bedankt“.",
+        "why": "be- بادئة غير منفصلة فتصريفه bedankt بدون ge-."
+      },
+      {
+        "stem": "Wir haben den ruhigen Nachmittag im Park sehr ___. (genießen)",
+        "correct": "genossen",
+        "options": [
+          "genossen",
+          "genießt",
+          "gegenossen"
+        ],
+        "whyDe": "Unregelmäßiges Partizip II von „genießen“: „genossen“.",
+        "why": "التصريف الثالث الشاذ من genießen هو genossen."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Zufriedenheit ist sehr wichtig.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "Alle Nomen auf „-heit“ sind feminin: „die Zufriedenheit“.",
+        "why": "كل الأسماء المنتهية بـ -heit مؤنثة دائمًا: die."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Überraschung ist wirklich gelungen!“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "Alle Nomen auf „-ung“ sind feminin: „die Überraschung“.",
+        "why": "كل الأسماء المنتهية بـ -ung مؤنثة دائمًا: die."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Erlebnis werde ich nie vergessen.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Erlebnis“ ist neutral (Plural: die Erlebnisse).",
+        "why": "das Erlebnis محايد وجمعه die Erlebnisse."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Glückwunsch kommt von Herzen.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Wunsch“ ist maskulin → auch „der Glückwunsch“.",
+        "why": "der Wunsch مذكر، ولذلك der Glückwunsch مذكر أيضًا."
+      },
+      {
+        "stem": "Alle Gäste waren von der selbst gebackenen Torte total ___.",
+        "correct": "begeistert",
+        "options": [
+          "begeistert",
+          "enttäuscht",
+          "wütend"
+        ],
+        "whyDe": "Positives Gefühl der Freude und Bewunderung: „begeistert von + Dat.“.",
+        "why": "begeistert von تعني منبهر/معجب جدًا."
+      },
+      {
+        "stem": "Nach dem langen Arbeitstag möchte ich mich heute Abend einfach ___.",
+        "correct": "entspannen",
+        "options": [
+          "entspannen",
+          "ärgern",
+          "streiten"
+        ],
+        "whyDe": "Nach einem langen Tag will man Ruhe finden: „sich entspannen“.",
+        "why": "sich entspannen تعني يسترخي."
       }
     ],
-    "speaking": "احكِ عن موقف أسعدك، وماذا تفعل عندما تكون حزينًا.",
-    "writing": "اكتب دعوة قصيرة لصديق إلى مناسبة.",
-    "model": "Hallo! Am Freitag feiere ich meinen Geburtstag. Ich freue mich, wenn du kommst.",
-    "listening": "Omar hat am Samstag frei. Wenn das Wetter schön ist, trifft er seine Freunde im Park.",
+    "speaking": "احكِ لمدة 90 ثانية عن موقف أو يوم أسعدك جدًا مؤخرًا، وماذا تفعل عادة عندما تشعر بالتوتر أو الحزن. استخدم `als`, `wenn`, `sich freuen über`, و`obwohl`.",
+    "writing": "اكتب دعوة ودية (70–95 كلمة) لصديق أو زميل لحفلة صغيرة بمناسبة نجاحك أو عيد ميلادك: اذكر المكان والموعد، ماذا ستفعلون إذا كان الجو جميلاً أو ممطرًا (`wenn`), وعبّر عن سعادتك بحضوره (`sich freuen auf`).",
+    "model": "Liebe Nadia, ich habe endlich meine Prüfung bestanden und möchte diesen besonderen Moment mit meinen Lieblingsmenschen feiern! Deshalb lade ich dich ganz herzlich am Samstag ab 18 Uhr zu mir ein. Wenn das Wetter schön ist, sitzen wir gemütlich im Garten und grillen zusammen. Wenn es regnet, machen wir es uns im Wohnzimmer bequem. Du brauchst nichts mitzubringen – für Essen und eine selbst gebackene Torte ist gesorgt. Ich freue mich riesig auf dich! Sag mir bitte bis Donnerstag kurz Bescheid, ob du kommen kannst. Herzliche Grüße, Omar",
+    "listening": "Nadia erzählt ihrem Kollegen Lukas von ihrem letzten Wochenende. Am Samstag hatte ihre ältere Schwester Leila ihren dreißigsten Geburtstag. Die ganze Familie hatte wochenlang heimlich eine Überraschungsparty vorbereitet. Leila dachte, sie geht nur mit ihrem Mann ruhig essen. Als sie die Tür zum Restaurant öffnete, standen plötzlich fünfundzwanzig Verwandte und Freunde da und riefen laut „Herzlichen Glückwunsch!“. Leila war so überrascht, dass sie zuerst sprachlos war und dann Tränen vor Freude in den Augen hatte. Obwohl es draußen den ganzen Abend stark regnete, war die Stimmung drinnen warm und unvergesslich. Nadia sagt, dass sie noch nie so dankbar für ihre Familie war.",
     "listenQ": {
-      "stem": "Wann trifft Omar seine Freunde?",
-      "correct": "Wenn das Wetter schön ist.",
+      "stem": "Was dachte Leila, was am Samstagabend passiert?",
+      "correct": "Sie dachte, sie geht nur ruhig mit ihrem Mann essen.",
       "options": [
-        "Wenn das Wetter schön ist.",
-        "Wenn er arbeiten muss.",
-        "Wenn es schneit."
+        "Sie dachte, sie geht nur ruhig mit ihrem Mann essen.",
+        "Sie wusste genau von der großen Party.",
+        "Sie wollte den Abend allein zu Hause bleiben."
       ],
-      "why": "عندما يكون الجو جميلًا."
+      "whyDe": "Sie dachte, sie geht nur mit ihrem Mann ruhig essen – die Party war eine Überraschung.",
+      "why": "كانت تظن أنها ستتناول عشاءً هادئًا مع زوجها فقط."
     },
-    "reading": {
-      "text": "Morgen feiern wir einen Geburtstag. Wenn das Wetter schön ist, sitzen wir im Garten. Bei Regen treffen wir uns in der Küche.",
-      "q": {
-        "stem": "Wo findet die Feier bei Regen statt?",
-        "correct": "In der Küche.",
+    "listenQuestions": [
+      {
+        "stem": "Welchen Anlass hat die Familie am Samstag gefeiert?",
+        "correct": "Den dreißigsten Geburtstag von Leila.",
         "options": [
-          "In der Küche.",
-          "Im Garten.",
-          "Im Restaurant."
+          "Den dreißigsten Geburtstag von Leila.",
+          "Die Hochzeit von Nadia.",
+          "Ein Firmenjubiläum."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Leila feierte ihren dreißigsten Geburtstag.",
+        "why": "عيد ميلاد أختها ليلى الثلاثين."
+      },
+      {
+        "stem": "Wie viele Verwandte und Freunde warteten im Restaurant?",
+        "correct": "Fünfundzwanzig.",
+        "options": [
+          "Fünfundzwanzig.",
+          "Fünfzehn.",
+          "Fünfzig."
+        ],
+        "whyDe": "Im Text heißt es: „standen plötzlich fünfundzwanzig Verwandte und Freunde da“.",
+        "why": "خمسة وعشرون قريبًا وصديقًا."
+      },
+      {
+        "stem": "Wie hat Leila auf die Überraschung reagiert?",
+        "correct": "Sie war zuerst sprachlos und hatte dann Freudentränen in den Augen.",
+        "options": [
+          "Sie war zuerst sprachlos und hatte dann Freudentränen in den Augen.",
+          "Sie hat sich über den Lärm geärgert.",
+          "Sie ist sofort wieder gegangen."
+        ],
+        "whyDe": "Sie war überrascht, sprachlos und weinte vor Freude.",
+        "why": "ذهلت في البداية ثم دمعت عيناها من الفرح."
+      },
+      {
+        "stem": "Wie war die Stimmung trotz des starken Regens?",
+        "correct": "Warm und unvergesslich.",
+        "options": [
+          "Warm und unvergesslich.",
+          "Ruhig und enttäuschend.",
+          "Stressig und laut."
+        ],
+        "whyDe": "Obwohl es stark regnete, war die Stimmung drinnen warm und unvergesslich.",
+        "why": "كانت الأجواء دافئة ولا تُنسى رغم المطر."
       }
-    }
+    ],
+    "reading": {
+      "text": "Was macht Menschen im Alltag wirklich glücklich?\n\nWenn man Menschen fragt, was für sie Glück bedeutet, denken viele zuerst an große Ereignisse: eine Traumreise, eine Hochzeit oder einen neuen Job. Psychologen haben jedoch in vielen Studien herausgefunden, dass dauerhafte Zufriedenheit vor allem aus kleinen, regelmäßigen Momenten entsteht.\n\nEin wichtiger Faktor sind gute Beziehungen. Wer sich regelmäßig mit Freunden trifft, sich ehrlich unterhält und Unterstützung spürt, ist langfristig deutlich glücklicher als jemand, der viel allein bleibt. Außerdem spielt Dankbarkeit eine große Rolle: Wenn man abends drei Dinge aufschreibt, über die man sich am Tag gefreut hat, trainiert man den Blick für positive Erlebnisse. Auch Bewegung an der frischen Luft hilft enorm, weil sie Stress abbaut und schnell für bessere Laune sorgt. Große Erfolge sind zwar wunderschön, aber das wahre Geheimnis liegt darin, auch den gewöhnlichen Dienstag bewusst zu genießen.",
+      "q": {
+        "stem": "Woraus entsteht laut Psychologen dauerhafte Zufriedenheit vor allem?",
+        "correct": "Aus kleinen, regelmäßigen Momenten im Alltag.",
+        "options": [
+          "Aus kleinen, regelmäßigen Momenten im Alltag.",
+          "Nur aus teuren Reisen und großen Geschenken.",
+          "Ausschließlich aus beruflichem Erfolg."
+        ],
+        "whyDe": "Der Text betont kleine, regelmäßige Momente statt nur großer Ereignisse.",
+        "why": "تنشأ من اللحظات الصغيرة المنتظمة في الحياة اليومية."
+      },
+      "questions": [
+        {
+          "stem": "Woran denken viele Menschen zuerst, wenn sie an Glück denken?",
+          "correct": "An große Ereignisse wie Reisen, Hochzeiten oder einen neuen Job.",
+          "options": [
+            "An große Ereignisse wie Reisen, Hochzeiten oder einen neuen Job.",
+            "An Bewegung im Park.",
+            "An ein Dankbarkeitstagebuch."
+          ],
+          "whyDe": "Im ersten Absatz werden Traumreise, Hochzeit und neuer Job genannt.",
+          "why": "يفكرون أولاً في الأحداث الكبيرة كالسفر والزواج والعمل الجديد."
+        },
+        {
+          "stem": "Warum sind gute Beziehungen so wichtig für das Glück?",
+          "correct": "Regelmäßige Treffen, ehrliche Gespräche und Unterstützung machen langfristig glücklicher.",
+          "options": [
+            "Regelmäßige Treffen, ehrliche Gespräche und Unterstützung machen langfristig glücklicher.",
+            "Freunde bezahlen immer die Rechnungen.",
+            "Man muss dann nicht mehr arbeiten."
+          ],
+          "whyDe": "Der Text nennt Treffen, ehrliche Gespräche und spürbare Unterstützung.",
+          "why": "لأن اللقاءات المنتظمة والحديث الصادق والدعم تزيد السعادة على المدى الطويل."
+        },
+        {
+          "stem": "Welche einfache Übung für den Abend empfiehlt der Text?",
+          "correct": "Drei Dinge aufschreiben, über die man sich am Tag gefreut hat.",
+          "options": [
+            "Drei Dinge aufschreiben, über die man sich am Tag gefreut hat.",
+            "Drei Stunden lang fernsehen.",
+            "Alle Nachrichten vor dem Schlafen beantworten."
+          ],
+          "whyDe": "Das Aufschreiben von drei positiven Dingen trainiert die Dankbarkeit.",
+          "why": "كتابة ثلاثة أشياء أسعدتك خلال اليوم لتدريب الامتنان."
+        },
+        {
+          "stem": "Wie hilft Bewegung an der frischen Luft?",
+          "correct": "Sie baut Stress ab und sorgt für bessere Laune.",
+          "options": [
+            "Sie baut Stress ab und sorgt für bessere Laune.",
+            "Sie ersetzt gute Freunde.",
+            "Sie garantiert sofort eine Beförderung."
+          ],
+          "whyDe": "Bewegung reduziert Stress und verbessert die Stimmung.",
+          "why": "تخفف التوتر وتحسّن المزاج سريعًا."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Mein unvergesslichster Moment im ersten Jahr in Deutschland",
+        "text": "Als ich vor einem Jahr nach Hamburg kam, war am Anfang fast alles fremd für mich. Obwohl ich schon A2 gelernt hatte, war ich bei Gesprächen auf der Straße oft nervös und hatte manchmal starkes Heimweh. Besonders vor meiner ersten mündlichen Prüfung im Berufssprachkurs habe ich mir große Sorgen gemacht.\n\nAm Tag der Prüfung war mein Herz ganz laut. Mein Prüfungspartner war zum Glück sehr freundlich, und wir haben uns im Dialog gut unterstützt. Als die Prüferin eine Stunde später lächelte und sagte: „Herzlichen Glückwunsch, Sie haben mit einem tollen Ergebnis bestanden!“, fiel mir eine riesige Last von den Schultern. Ich war so erleichtert und stolz auf mich! Abends haben meine Mitschüler spontan eine kleine Feier mit Kaffee, Musik und Kuchen organisiert. In diesem Moment habe ich gemerkt: Ich bin hier wirklich angekommen und habe neue Freunde gefunden.",
+        "questions": [
+          {
+            "stem": "Wie fühlte sich der Erzähler am Anfang in Hamburg?",
+            "correct": "Oft nervös bei Gesprächen und manchmal mit starkem Heimweh.",
+            "options": [
+              "Oft nervös bei Gesprächen und manchmal mit starkem Heimweh.",
+              "Sofort völlig entspannt und gelangweilt.",
+              "Wütend auf seine Mitschüler."
+            ],
+            "whyDe": "Er schreibt, dass vieles fremd war und er nervös war sowie Heimweh hatte.",
+            "why": "كان متوترًا في المحادثات ويشعر أحيانًا بالحنين للوطن."
+          },
+          {
+            "stem": "Wer half ihm während der mündlichen Prüfung indirekt durch gute Zusammenarbeit?",
+            "correct": "Sein freundlicher Prüfungspartner.",
+            "options": [
+              "Sein freundlicher Prüfungspartner.",
+              "Sein Vermieter.",
+              "Ein unbekannter Nachbar."
+            ],
+            "whyDe": "Er und sein Prüfungspartner unterstützten sich im Dialog gegenseitig.",
+            "why": "شريكه الودود في الامتحان الشفوي."
+          },
+          {
+            "stem": "Wie reagierte er auf das positive Ergebnis?",
+            "correct": "Er war sehr erleichtert und stolz auf sich.",
+            "options": [
+              "Er war sehr erleichtert und stolz auf sich.",
+              "Er war enttäuscht über die Note.",
+              "Er wollte sofort abreisen."
+            ],
+            "whyDe": "Es fiel ihm eine Last von den Schultern; er war erleichtert und stolz.",
+            "why": "شعر بارتياح كبير وفخر بنفسه."
+          },
+          {
+            "stem": "Was machten seine Mitschüler am Abend?",
+            "correct": "Sie organisierten spontan eine kleine Feier mit Kaffee und Kuchen.",
+            "options": [
+              "Sie organisierten spontan eine kleine Feier mit Kaffee und Kuchen.",
+              "Sie schrieben eine Beschwerde.",
+              "Sie lernten noch fünf Stunden Grammatik."
+            ],
+            "whyDe": "Die Mitschüler organisierten eine kleine Feier mit Kaffee, Musik und Kuchen.",
+            "why": "نظم زملاؤه حفلة صغيرة عفوية بالقهوة والموسيقى والكعك."
+          }
+        ]
+      },
+      {
+        "title": "Einladung zum Sommerfest im Garten",
+        "text": "Liebe Freunde und Kollegen,\n\nder Sommer ist endlich da – und das ist der beste Anlass, um wieder einmal gemeinsam zu lachen und zu entspannen! Am kommenden Sonntag, den 14. Juli, lade ich euch ab 15 Uhr herzlich zu einem kleinen Sommerfest in meinen Garten ein.\n\nIch bereite gegrilltes Gemüse, frische Salate, kalte Getränke und eine Erdbeertorte vor. Wenn ihr möchtet, könnt ihr gern eine Kleinigkeit für das Buffet oder eure Lieblingsmusik mitbringen – das ist aber natürlich kein Muss. Wichtig ist vor allem gute Laune! Falls das Wetter wider Erwarten schlecht wird und es regnet, feiern wir einfach gemütlich in meiner großen Küche.\n\nBitte gebt mir bis Freitag kurz per Nachricht Bescheid, ob ihr kommen könnt und ob ihr jemand anderen mitbringt. Ich freue mich schon riesig auf euch und auf einen entspannten Nachmittag!\n\nHerzliche Grüße\nEuer Sami",
+        "questions": [
+          {
+            "stem": "Wann beginnt das Sommerfest bei Sami?",
+            "correct": "Am Sonntag, den 14. Juli, ab 15 Uhr.",
+            "options": [
+              "Am Sonntag, den 14. Juli, ab 15 Uhr.",
+              "Am Freitag ab 18 Uhr.",
+              "Am Samstag um 14 Uhr."
+            ],
+            "whyDe": "In der Einladung steht: „Am kommenden Sonntag, den 14. Juli, … ab 15 Uhr“.",
+            "why": "يوم الأحد 14 يوليو ابتداءً من الساعة 3 عصرًا."
+          },
+          {
+            "stem": "Was bereitet Sami selbst vor?",
+            "correct": "Gegrilltes Gemüse, Salate, Getränke und Erdbeertorte.",
+            "options": [
+              "Gegrilltes Gemüse, Salate, Getränke und Erdbeertorte.",
+              "Nur Kaffee und Kekse.",
+              "Gar nichts, alle Gäste bringen alles mit."
+            ],
+            "whyDe": "Sami kümmert sich um Gemüse, Salate, Getränke und Erdbeertorte.",
+            "why": "خضار مشوي وسلطات ومشروبات باردة وتورتة فراولة."
+          },
+          {
+            "stem": "Was passiert, wenn es am Sonntag regnet?",
+            "correct": "Alle feiern gemütlich in Samis großer Küche.",
+            "options": [
+              "Alle feiern gemütlich in Samis großer Küche.",
+              "Das Fest wird abgesagt.",
+              "Sie gehen in ein Kino."
+            ],
+            "whyDe": "Bei Regen feiern sie gemütlich in der großen Küche.",
+            "why": "سيحتفلون بأجواء مريحة داخل مطبخ سامي الكبير."
+          },
+          {
+            "stem": "Bis wann bittet Sami um eine Rückmeldung?",
+            "correct": "Bis Freitag.",
+            "options": [
+              "Bis Freitag.",
+              "Bis Sonntagmorgen.",
+              "Bis Montag."
+            ],
+            "whyDe": "Er schreibt: „Bitte gebt mir bis Freitag kurz per Nachricht Bescheid.“",
+            "why": "يطلب الرد حتى يوم الجمعة."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Ein besonderer Glücksbringer",
+        "text": "Hallo, ich bin Mona. Viele fragen mich, warum ich bei wichtigen Terminen immer denselben kleinen silbernen Stift dabeihabe. Den Stift hat mir mein Großvater vor fünf Jahren geschenkt, als ich mit meinem Studium begonnen habe. Er sagte damals: „Wenn du fleißig arbeitest und an dich glaubst, brauchst du kein Wunder – aber dieser Stift soll dich immer daran erinnern, wie stolz ich auf dich bin.“ Seitdem habe ich fast jede wichtige Klausur mit diesem Stift geschrieben. Natürlich weiß ich, dass nicht der Stift die Fragen beantwortet, trotzdem macht er mich sofort ruhiger und optimistischer.",
+        "questions": [
+          {
+            "stem": "Von wem hat Mona den silbernen Stift bekommen?",
+            "correct": "Von ihrem Großvater.",
+            "options": [
+              "Von ihrem Großvater.",
+              "Von ihrer Professorin.",
+              "Von einer Kollegin."
+            ],
+            "whyDe": "Ihr Großvater schenkte ihr den Stift vor fünf Jahren.",
+            "why": "من جدها قبل خمس سنوات."
+          },
+          {
+            "stem": "Wann bekam sie den Stift geschenkt?",
+            "correct": "Als sie mit ihrem Studium begonnen hat.",
+            "options": [
+              "Als sie mit ihrem Studium begonnen hat.",
+              "Zu ihrer Hochzeit.",
+              "Nach dem ersten Arbeitstag."
+            ],
+            "whyDe": "Sie bekam ihn zu Beginn ihres Studiums.",
+            "why": "عندما بدأت دراستها الجامعية."
+          },
+          {
+            "stem": "Welche Wirkung hat der Stift heute auf Mona?",
+            "correct": "Er macht sie ruhiger und optimistischer.",
+            "options": [
+              "Er macht sie ruhiger und optimistischer.",
+              "Er macht sie nervöser.",
+              "Sie benutzt ihn nie wieder."
+            ],
+            "whyDe": "Trotzdem macht der Stift sie sofort ruhiger und optimistischer.",
+            "why": "يجعلها أكثر هدوءًا وتفاؤلاً."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Auf der Party – Wiedersehen nach drei Jahren",
+        "text": "Lukas: Hallo Amir! Was für eine riesige Überraschung! Wie schön, dich wiederzusehen!\nAmir: Lukas! Ich freue mich total! Es ist fast drei Jahre her, seit wir zusammen im Deutschkurs waren.\nLukas: Stimmt! Wie läuft es bei dir? Bist du mit deiner neuen Stelle im Krankenhaus zufrieden?\nAmir: Ja, sehr! Am Anfang war ich ziemlich aufgeregt, weil alles neu war. Aber die Kollegen sind unglaublich hilfsbereit, und mittlerweile fühle ich mich richtig wohl. Und bei dir?\nLukas: Ich habe letzte Woche meine B2-Prüfung bestanden! Ich bin so erleichtert!\nAmir: Wow, herzlichen Glückwunsch! Darauf müssen wir unbedingt anstoßen – du kannst echt stolz auf dich sein!",
+        "questions": [
+          {
+            "stem": "Woher kennen sich Lukas und Amir?",
+            "correct": "Aus einem gemeinsamen Deutschkurs vor etwa drei Jahren.",
+            "options": [
+              "Aus einem gemeinsamen Deutschkurs vor etwa drei Jahren.",
+              "Aus derselben Nachbarschaft.",
+              "Aus dem Krankenhaus."
+            ],
+            "whyDe": "Sie waren vor fast drei Jahren zusammen im Deutschkurs.",
+            "why": "كانا معًا في دورة لغة ألمانية قبل ثلاث سنوات تقريبًا."
+          },
+          {
+            "stem": "Warum fühlt sich Amir auf seiner neuen Stelle wohl?",
+            "correct": "Weil die Kollegen sehr hilfsbereit sind.",
+            "options": [
+              "Weil die Kollegen sehr hilfsbereit sind.",
+              "Weil er nur zwei Tage pro Woche arbeitet.",
+              "Weil er schon alles kannte."
+            ],
+            "whyDe": "Die Kollegen sind unglaublich hilfsbereit.",
+            "why": "لأن زملاءه متعاونون جدًا."
+          },
+          {
+            "stem": "Welchen Erfolg feiert Lukas?",
+            "correct": "Er hat letzte Woche seine B2-Prüfung bestanden.",
+            "options": [
+              "Er hat letzte Woche seine B2-Prüfung bestanden.",
+              "Er hat eine neue Wohnung gekauft.",
+              "Er hat geheiratet."
+            ],
+            "whyDe": "Lukas hat letzte Woche seine B2-Prüfung bestanden.",
+            "why": "اجتاز امتحان B2 الأسبوع الماضي."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Glückwunschkarte zur bestandenen Prüfung",
+        "prompt": "اكتب رسالة تهنئة قصيرة ودافئة (55–75 كلمة) لصديق نجح في امتحان مهم. استخدم `gratulieren zu + Dat.`, `stolz auf`, `sich freuen über`, و`Alles Gute`.",
+        "model": "Lieber Youssef, ich habe gerade gehört, dass du deine Prüfung bestanden hast – ich gratuliere dir ganz herzlich zu diesem tollen Erfolg! Ich freue mich riesig über diese Nachricht. Du hast in den letzten Monaten so fleißig gelernt und kannst wirklich stolz auf dich sein. Wann feiern wir das zusammen? Ich wünsche dir alles Gute für deinen nächsten Schritt! Dein Freund, Tarek",
+        "check": "gratulieren zu + Dat. · sich freuen über · stolz auf · أمنية صادقة في الختام."
+      },
+      {
+        "title": "Tagebucheintrag: Ein Tag, an dem ich wirklich glücklich war",
+        "prompt": "اكتب فقرة قصيرة (65–85 كلمة) عن يوم شعرت فيه بسعادة أو ارتياح كبير. استخدم `als` (لحدث ماضٍ)، و`obwohl` أو `trotzdem`، وفعلين انعكاسيين.",
+        "model": "Letzten Freitag hatte ich einen wirklich besonderen Tag. Obwohl ich morgens sehr müde war und mir Sorgen wegen eines wichtigen Gesprächs machte, lief alles viel besser als erwartet. Als ich am Nachmittag das positive Feedback bekam, fühlte ich mich unglaublich erleichtert. Abends habe ich mich mit meinen besten Freunden getroffen und wir haben zusammen gelacht und gut gegessen. An diesen Tag werde ich mich noch lange erinnern.",
+        "check": "استخدام obwohl أو trotzdem · استخدام als للماضي · فعلان انعكاسيان صحيحان."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Alltagssituation: Auf eine Einladung reagieren",
+        "prompt": "دعاك زميلك لحفل زفافه أو عيد ميلاده. تدرّب بصوت عالٍ على: (1) قبول الدعوة بحماس (`Ich freue mich sehr über … / auf …`), ثم (2) الاعتذار بأدب إذا كان عندك شيفت عمل، مع اقتراح لقاء بديل.",
+        "model": "1) Vielen Dank für deine liebe Einladung! Ich freue mich riesig über die Nachricht und komme sehr gern. Soll ich einen Salat oder Nachtisch mitbringen? 2) Oh, vielen Dank für die Einladung! Es tut mir wirklich leid, aber an diesem Samstag habe ich leider Spätdienst. Ich wünsche euch aber eine wunderbare Feier! Können wir uns nächste Woche zum Kaffee treffen?",
+        "check": "شكر واضح على الدعوة · تفريق صحيح بين freuen über و freuen auf · بديل مهذب في حالة الاعتذار."
+      },
+      {
+        "title": "Gespräch: Was machst du bei schlechter Laune oder Stress?",
+        "prompt": "اشرح لصديق في دقيقة ماذا تفعل عندما يكون مزاجك سيئًا أو عندك ضغط في العمل أو الدراسة. استخدم `Wenn ich … bin, …` و`sich entspannen`.",
+        "model": "Wenn ich nach einer langen Schicht viel Stress habe, versuche ich zuerst, mich kurz zu entspannen. Ich mache mir einen warmen Tee, lege das Handy weg und gehe zwanzig Minuten spazieren. Wenn das Wetter schlecht ist, rufe ich meine Familie an oder höre ruhige Musik. Danach habe ich meistens sofort wieder bessere Laune.",
+        "check": "قاعدة Verb-Komma-Verb بعد Wenn · فعل انعكاسي صحيح · تعبيرات المشاعر والمزاج."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "das Glück",
+      "form": "Sg.",
+      "ar": "السعادة / الحظ",
+      "example": "Gesundheit und gute Freunde bedeuten für mich echtes Glück.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Freude",
+      "form": "die Freuden",
+      "ar": "الفرح / البهجة",
+      "example": "Die gute Nachricht hat mir eine riesige Freude gemacht.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Gefühl",
+      "form": "die Gefühle",
+      "ar": "شعور / إحساس",
+      "example": "Nach der bestandenen Prüfung hatte ich ein wunderbares Gefühl.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Stimmung",
+      "form": "die Stimmungen",
+      "ar": "المزاج / الأجواء",
+      "example": "Auf der Geburtstagsfeier war die Stimmung den ganzen Abend super.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die gute Laune",
+      "form": "Sg.",
+      "ar": "المزاج الجيد",
+      "example": "Wenn die Sonne scheint, habe ich sofort gute Laune.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die schlechte Laune",
+      "form": "Sg.",
+      "ar": "المزاج السيئ",
+      "example": "Nach wenig Schlaf hat er morgens manchmal schlechte Laune.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Zufriedenheit",
+      "form": "Sg.",
+      "ar": "الرضا / القناعة",
+      "example": "Zufriedenheit im Beruf ist mir wichtiger als viel Geld.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Dankbarkeit",
+      "form": "Sg.",
+      "ar": "الامتنان / الشكر",
+      "example": "Ich empfinde große Dankbarkeit für die Unterstützung meiner Familie.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Hoffnung",
+      "form": "die Hoffnungen",
+      "ar": "الأمل",
+      "example": "Verliere nie die Hoffnung, auch wenn eine Prüfung schwer ist.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Aufregung",
+      "form": "Sg.",
+      "ar": "التوتر الإيجابي / الحماس",
+      "example": "Vor meinem ersten Arbeitstag war die Aufregung sehr groß.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Angst",
+      "form": "die Ängste",
+      "ar": "الخوف / القلق",
+      "example": "Wenn ich gut vorbereitet bin, habe ich weniger Angst vor der Prüfung.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Stress",
+      "form": "Sg.",
+      "ar": "الضغط النفسي / التوتر",
+      "example": "Bei viel Stress hilft mir ein langer Spaziergang im Park.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Ärger",
+      "form": "Sg.",
+      "ar": "الغضب / الانزعاج",
+      "example": "Wegen der Zugverspätung gab es am Bahnhof viel Ärger.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Enttäuschung",
+      "form": "die Enttäuschungen",
+      "ar": "خيبة الأمل",
+      "example": "Die Absage war zuerst eine Enttäuschung, aber dann fand ich eine bessere Stelle.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Erleichterung",
+      "form": "Sg.",
+      "ar": "الارتياح",
+      "example": "Als das Ergebnis positiv war, spürte ich große Erleichterung.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Ruhe",
+      "form": "Sg.",
+      "ar": "الهدوء / السكينة",
+      "example": "Am Wochenende genieße ich die Ruhe auf dem Balkon.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Stolz",
+      "form": "Sg.",
+      "ar": "الفخر",
+      "example": "Mit großem Stolz zeigte sie ihren Eltern das Zertifikat.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Lächeln",
+      "form": "Sg.",
+      "ar": "الابتسامة",
+      "example": "Ein freundliches Lächeln macht den Tag für Patienten sofort leichter.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Träne",
+      "form": "die Tränen",
+      "ar": "دمعة",
+      "example": "Bei der Hochzeit hatte ihre Mutter Tränen vor Freude in den Augen.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Heimweh",
+      "form": "Sg.",
+      "ar": "الحنين إلى الوطن",
+      "example": "In den ersten Monaten im Ausland hatte ich manchmal Heimweh.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Erinnerung",
+      "form": "die Erinnerungen",
+      "ar": "ذكرى",
+      "example": "An diesen Sommerabend habe ich nur schöne Erinnerungen.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Moment",
+      "form": "die Momente",
+      "ar": "لحظة",
+      "example": "Manchmal sind die kleinen Momente im Alltag die schönsten.",
+      "category": "Gefühle & Stimmung · المشاعر والمزاج",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Feier",
+      "form": "die Feiern",
+      "ar": "حفلة / احتفال",
+      "example": "Vielen Dank für die Einladung zu deiner Feier!",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Fest",
+      "form": "die Feste",
+      "ar": "عيد / احتفال كبير",
+      "example": "Bei uns feiert die ganze Familie das Fest zusammen.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Hochzeit",
+      "form": "die Hochzeiten",
+      "ar": "حفل زفاف",
+      "example": "Nächsten Samstag sind wir zu einer Hochzeit eingeladen.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Überraschung",
+      "form": "die Überraschungen",
+      "ar": "مفاجأة",
+      "example": "Meine Freunde haben eine tolle Überraschung für mich geplant.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Einladung",
+      "form": "die Einladungen",
+      "ar": "دعوة",
+      "example": "Ich freue mich sehr über deine Einladung zum Abendessen.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Geschenk",
+      "form": "die Geschenke",
+      "ar": "هدية",
+      "example": "Wir haben zusammen ein persönliches Geschenk für sie ausgesucht.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Glückwunsch",
+      "form": "die Glückwünsche",
+      "ar": "تهنئة",
+      "example": "Herzlichen Glückwunsch zur bestandenen Prüfung!",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Gast",
+      "form": "die Gäste",
+      "ar": "ضيف",
+      "example": "Zur Party am Samstag kommen ungefähr zwanzig Gäste.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Gastgeber",
+      "form": "die Gastgeber",
+      "ar": "المُضيف",
+      "example": "Der Gastgeber begrüßte alle Gäste freundlich an der Tür.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Gastgeberin",
+      "form": "die Gastgeberinnen",
+      "ar": "المُضيفة",
+      "example": "Wir bringen der Gastgeberin einen schönen Blumenstrauß mit.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Blumenstrauß",
+      "form": "die Blumensträuße",
+      "ar": "باقة ورد",
+      "example": "Auf dem Tisch stand ein frischer Blumenstrauß.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Kerze",
+      "form": "die Kerzen",
+      "ar": "شمعة",
+      "example": "Auf dem Geburtstagskuchen brannten dreißig Kerzen.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Torte",
+      "form": "die Torten",
+      "ar": "تورتة / كعكة",
+      "example": "Meine Schwester hat eine Schokoladentorte selbst gebacken.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Anlass",
+      "form": "die Anlässe",
+      "ar": "مناسبة",
+      "example": "Der Abschluss der Ausbildung ist ein wunderbarer Anlass zum Feiern.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Tradition",
+      "form": "die Traditionen",
+      "ar": "تقليد / عادة متوارثة",
+      "example": "Jedes Land hat eigene Traditionen bei Hochzeiten.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Feiertag",
+      "form": "die Feiertage",
+      "ar": "يوم عطلة رسمية / عيد",
+      "example": "An diesem Feiertag bleiben alle Geschäfte geschlossen.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Jubiläum",
+      "form": "die Jubiläen",
+      "ar": "يوبيل / ذكرى سنوية",
+      "example": "Die Klinik feiert dieses Jahr ihr fünfzigjähriges Jubiläum.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Glückwunschkarte",
+      "form": "die Glückwunschkarten",
+      "ar": "بطاقة تهنئة",
+      "example": "Alle Kollegen haben auf der Glückwunschkarte unterschrieben.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Rede",
+      "form": "die Reden",
+      "ar": "خطاب / كلمة احتفالية",
+      "example": "Der Vater der Braut hielt eine sehr emotionale Rede.",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Wunsch",
+      "form": "die Wünsche",
+      "ar": "أمنية / رغبة",
+      "example": "Ich schicke dir meine besten Wünsche für das neue Lebensjahr!",
+      "category": "Feste & Feiern · الحفلات والمناسبات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Erfolg",
+      "form": "die Erfolge",
+      "ar": "نجاح",
+      "example": "Viel Erfolg bei deinem Vorstellungsgespräch morgen!",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Erlebnis",
+      "form": "die Erlebnisse",
+      "ar": "تجربة / موقف مُعاش",
+      "example": "Die Reise in die Alpen war ein unvergessliches Erlebnis.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Traum",
+      "form": "die Träume",
+      "ar": "حلم",
+      "example": "Mein großer Traum ist es, sicher und fließend Deutsch zu sprechen.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "هدف",
+      "example": "Wenn man klare Ziele hat, bleibt man motivierter.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Freundschaft",
+      "form": "die Freundschaften",
+      "ar": "صداقة",
+      "example": "Echte Freundschaft hält auch über große Entfernungen.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Beziehung",
+      "form": "die Beziehungen",
+      "ar": "علاقة",
+      "example": "Vertrauen ist die wichtigste Basis für jede gute Beziehung.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Vertrauen",
+      "form": "Sg.",
+      "ar": "الثقة",
+      "example": "Ich bedanke mich für Ihr Vertrauen in unsere Arbeit.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Unterstützung",
+      "form": "die Unterstützungen",
+      "ar": "دعم / مساندة",
+      "example": "Ohne deine Unterstützung hätte ich das nicht geschafft.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Zufall",
+      "form": "die Zufälle",
+      "ar": "صدفة",
+      "example": "Was für ein schöner Zufall, dass wir uns hier treffen!",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Pech",
+      "form": "Sg.",
+      "ar": "سوء حظ",
+      "example": "So ein Pech – gerade als wir losgehen wollten, begann es zu regnen.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Glücksbringer",
+      "form": "die Glücksbringer",
+      "ar": "تميمة / رمز لجلب الحظ",
+      "example": "Viele Menschen schenken zu Neujahr einen kleinen Glücksbringer.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Entscheidung",
+      "form": "die Entscheidungen",
+      "ar": "قرار",
+      "example": "Der Umzug war eine schwierige, aber sehr gute Entscheidung.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Veränderung",
+      "form": "die Veränderungen",
+      "ar": "تغيير",
+      "example": "Jede große Veränderung braucht am Anfang etwas Mut.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "der Mut",
+      "form": "Sg.",
+      "ar": "شجاعة",
+      "example": "Es braucht Mut, in einem neuen Land neu anzufangen.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Geduld",
+      "form": "Sg.",
+      "ar": "صبر",
+      "example": "Beim Sprachenlernen braucht man vor allem Ausdauer und Geduld.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Gesundheit",
+      "form": "Sg.",
+      "ar": "الصحة",
+      "example": "Wir wünschen dir vor allem Gesundheit und viel Freude.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "Sg.",
+      "ar": "وقت الفراغ",
+      "example": "Wenn ich Freizeit habe, koche ich gern für meine Freunde.",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "das Kompliment",
+      "form": "die Komplimente",
+      "ar": "مجاملة / إطراء",
+      "example": "Vielen Dank für das nette Kompliment!",
+      "category": "Glück & Beziehungen · النجاح والعلاقات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich freuen auf + Akk.",
+      "form": "hat sich gefreut",
+      "ar": "يتطلع بشوق إلى (مستقبل)",
+      "example": "Ich freue mich schon riesig auf unseren Urlaub im Sommer.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich freuen über + Akk.",
+      "form": "hat sich gefreut",
+      "ar": "يفرح بـ (حاضر أو ماضٍ)",
+      "example": "Sie hat sich sehr über den Blumenstrauß gefreut.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich ärgern über + Akk.",
+      "form": "hat sich geärgert",
+      "ar": "ينزعج / يغضب من",
+      "example": "Ich ärgere mich oft über unpünktliche Züge.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich interessieren für + Akk.",
+      "form": "hat sich interessiert",
+      "ar": "يهتم بـ",
+      "example": "Er interessiert sich sehr für Musik und Fotografie.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich erinnern an + Akk.",
+      "form": "hat sich erinnert",
+      "ar": "يتذكر",
+      "example": "Ich erinnere mich noch genau an meinen ersten Tag in Berlin.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich bedanken für + Akk.",
+      "form": "hat sich bedankt",
+      "ar": "يشكر على",
+      "example": "Wir bedanken uns herzlich für eure tolle Hilfe.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich entschuldigen für + Akk.",
+      "form": "hat sich entschuldigt",
+      "ar": "يعتذر عن",
+      "example": "Er hat sich für die Verspätung höflich entschuldigt.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich entspannen",
+      "form": "hat sich entspannt",
+      "ar": "يسترخي",
+      "example": "Am Sonntag entspanne ich mich bei einer Tasse Tee.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich wohlfühlen",
+      "form": "hat sich wohlgefühlt",
+      "ar": "يشعر بالراحة والاطمئنان",
+      "example": "In unserem neuen Team fühle ich mich sehr wohl.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich treffen mit + Dat.",
+      "form": "trifft sich · hat sich getroffen",
+      "ar": "يلتقي بـ",
+      "example": "Wenn ich frei habe, treffe ich mich gern mit Freunden.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich unterhalten mit + Dat.",
+      "form": "unterhält sich · hat sich unterhalten",
+      "ar": "يتحادث / يدردش مع",
+      "example": "Auf der Feier habe ich mich lange mit deiner Schwester unterhalten.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich verlieben in + Akk.",
+      "form": "hat sich verliebt",
+      "ar": "يقع في حب",
+      "example": "Sie hat sich sofort in diese kleine Stadt am Meer verliebt.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich streiten mit + Dat.",
+      "form": "hat sich gestritten",
+      "ar": "يتشاجر مع",
+      "example": "Gute Freunde streiten sich manchmal, vertragen sich aber schnell wieder.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich vertragen",
+      "form": "verträgt sich · hat sich vertragen",
+      "ar": "يتصالح / ينسجم",
+      "example": "Nach dem Gespräch haben sich beide sofort wieder vertragen.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich Sorgen machen um + Akk.",
+      "form": "hat sich Sorgen gemacht",
+      "ar": "يقلق على",
+      "example": "Mach dir keine Sorgen, es wird alles gut gehen!",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "sich wünschen",
+      "form": "hat sich gewünscht",
+      "ar": "يتمنى لنفسه",
+      "example": "Ich wünsche mir zum Geburtstag ein gutes Buch.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "gratulieren zu + Dat.",
+      "form": "hat gratuliert",
+      "ar": "يهنئ بـ",
+      "example": "Ich gratuliere dir ganz herzlich zum Geburtstag!",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "feiern",
+      "form": "hat gefeiert",
+      "ar": "يحتفل",
+      "example": "Nächste Woche feiern wir das Ende des Kurses.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "einladen zu + Dat.",
+      "form": "lädt ein · hat eingeladen",
+      "ar": "يدعو إلى",
+      "example": "Ich möchte dich herzlich zu meiner Feier einladen.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "überraschen",
+      "form": "hat überrascht",
+      "ar": "يفاجئ",
+      "example": "Deine Nachricht hat mich wirklich positiv überrascht!",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "genießen",
+      "form": "hat genossen",
+      "ar": "يستمتع بـ",
+      "example": "Wir haben den sonnigen Nachmittag im Garten sehr genossen.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "lachen über + Akk.",
+      "form": "hat gelacht",
+      "ar": "يضحك على",
+      "example": "Wir haben zusammen über seine lustigen Geschichten gelacht.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "lächeln",
+      "form": "hat gelächelt",
+      "ar": "يبتسم",
+      "example": "Als sie das Geschenk öffnete, lächelte sie glücklich.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "weinen",
+      "form": "hat geweint",
+      "ar": "يبكي",
+      "example": "Bei traurigen Filmen muss ich manchmal weinen.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "hoffen auf + Akk.",
+      "form": "hat gehofft",
+      "ar": "يأمل في",
+      "example": "Wir hoffen alle auf gutes Wetter am Samstag.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "träumen von + Dat.",
+      "form": "hat geträumt",
+      "ar": "يحلم بـ",
+      "example": "Viele träumen von einem ruhigen Haus am See.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "schenken",
+      "form": "hat geschenkt",
+      "ar": "يُهدي",
+      "example": "Was schenkst du deinem Bruder zur Hochzeit?",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "umarmen",
+      "form": "hat umarmt",
+      "ar": "يعانق",
+      "example": "Nach einem Jahr Trennung umarmten sich die beiden herzlich.",
+      "category": "Reflexive & Gefühlsverben · أفعال المشاعر والانعكاس",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "glücklich über + Akk.",
+      "form": "glücklicher · am glücklichsten",
+      "ar": "سعيد بـ",
+      "example": "Ich bin so glücklich über meinen neuen Arbeitsvertrag.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "zufrieden mit + Dat.",
+      "form": "zufriedener · am zufriedensten",
+      "ar": "راضٍ عن",
+      "example": "Bist du mit deinem Ergebnis im Test zufrieden?",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "stolz auf + Akk.",
+      "form": "stolzer · am stolzesten",
+      "ar": "فخور بـ",
+      "example": "Du kannst wirklich stolz auf deine Fortschritte sein!",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "dankbar für + Akk.",
+      "form": "dankbarer · am dankbarsten",
+      "ar": "ممتن لـ",
+      "example": "Ich bin dir sehr dankbar für deine Geduld.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "froh über + Akk.",
+      "form": "froher · am frohsten",
+      "ar": "مسرور / سعيد بـ",
+      "example": "Ich bin froh, dass du heute kommen konntest.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "erleichtert",
+      "form": "Adjektiv",
+      "ar": "مرتاح البال",
+      "example": "Nach dem Gespräch war sie sichtlich erleichtert.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "begeistert von + Dat.",
+      "form": "Adjektiv",
+      "ar": "متحمس / منبهر بـ",
+      "example": "Alle Gäste waren von dem leckeren Essen begeistert.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "aufgeregt",
+      "form": "aufgeregter",
+      "ar": "متوتر بحماس / منفعل",
+      "example": "Vor der Hochzeit war das Brautpaar ziemlich aufgeregt.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "entspannt",
+      "form": "entspannter",
+      "ar": "مسترخٍ / هادئ",
+      "example": "Im Urlaub bin ich immer viel entspannter als im Alltag.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "traurig über + Akk.",
+      "form": "trauriger · am traurigsten",
+      "ar": "حزين على",
+      "example": "Er war traurig, weil sein bester Freund umgezogen ist.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "enttäuscht von + Dat.",
+      "form": "Adjektiv",
+      "ar": "خائب الأمل من",
+      "example": "Sie war enttäuscht, dass es am Tag der Feier regnete.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "wütend auf + Akk.",
+      "form": "wütender",
+      "ar": "غاضب من",
+      "example": "Wenn jemand unehrlich ist, werde ich schnell wütend.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "nervös",
+      "form": "nervöser",
+      "ar": "متوتر / عصبي",
+      "example": "Vor mündlichen Prüfungen bin ich immer etwas nervös.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "überrascht",
+      "form": "Adjektiv",
+      "ar": "متفاجئ",
+      "example": "Ich war total überrascht, als plötzlich alle im Raum standen.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "unvergesslich",
+      "form": "Adjektiv",
+      "ar": "لا يُنسى",
+      "example": "Unser erster gemeinsamer Abend in München war unvergesslich.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "besonders",
+      "form": "Adjektiv/Adverb",
+      "ar": "خاص / مميز",
+      "example": "Heute feiern wir einen ganz besonderen Moment.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "herzlich",
+      "form": "Adjektiv",
+      "ar": "حار / من القلب",
+      "example": "Herzlichen Dank für deine wunderbare Einladung!",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "gemütlich",
+      "form": "gemütlicher",
+      "ar": "دافئ ومريح",
+      "example": "Bei Regen sitzen wir gemütlich bei Kaffee und Kuchen in der Küche.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "fröhlich",
+      "form": "fröhlicher",
+      "ar": "مرح / بشوش",
+      "example": "Mit ihrer fröhlichen Art steckt sie alle Kollegen an.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "optimistisch",
+      "form": "optimistischer",
+      "ar": "متفائل",
+      "example": "Trotz der vielen Arbeit bleibe ich optimistisch.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "pessimistisch",
+      "form": "pessimistischer",
+      "ar": "متشائم",
+      "example": "Sei nicht so pessimistisch – du hast fleißig geübt!",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "ehrlich",
+      "form": "ehrlicher",
+      "ar": "صادق / صريح",
+      "example": "Ehrliche Freunde sagen einem auch, wenn etwas nicht gut war.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "hilfsbereit",
+      "form": "hilfsbereiter",
+      "ar": "مستعد للمساعدة / متعاون",
+      "example": "Meine Nachbarn sind unglaublich freundlich und hilfsbereit.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    },
+    {
+      "de": "gespannt auf + Akk.",
+      "form": "Adjektiv",
+      "ar": "متشوق / متلهف لمعرفة",
+      "example": "Ich bin sehr gespannt auf deine Fotos von der Hochzeit.",
+      "category": "Adjektive & Ausdrücke · الصفات والتعبيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 4"
+    }
+  ]
 }
