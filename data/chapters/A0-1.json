@@ -1,0 +1,1311 @@
+{
+  "chapter": {
+    "id": "A0-1",
+    "num": 1,
+    "level": "A0",
+    "title": "Alphabet & Aussprache",
+    "ar": "الأبجدية والنطق الصحيح للأصوات الألمانية",
+    "topics": [],
+    "rule": "تتكوّن الأبجدية الألمانية من 26 حرفًا بالإضافة إلى أربعة رموز مهمة: ä, ö, ü, ß. تُكتب جميع الأسماء (Nomen) بحرف كبير دائمًا. ركّز مبكرًا على التركيبات الصوتية الأساسية: ei (/aɪ/) و ie (/iː/) و eu/äu (/ɔʏ/) و sch (/ʃ/) و sp/st في بداية الكلمة (/ʃp/, /ʃt/) و z (/ts/).",
+    "words": [
+      {
+        "de": "das Alphabet",
+        "form": "die Alphabete",
+        "ar": "الأبجدية",
+        "example": "Das deutsche Alphabet hat 26 Buchstaben plus ä, ö, ü und ß.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Buchstabe",
+        "form": "die Buchstaben",
+        "ar": "الحرف",
+        "example": "Mein Vorname hat fünf Buchstaben.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "buchstabieren",
+        "form": "hat buchstabiert",
+        "ar": "يتهجّى الحروف",
+        "example": "Können Sie Ihren Namen bitte buchstabieren?",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Aussprache",
+        "form": "Singular",
+        "ar": "النطق",
+        "example": "Wir üben heute die deutsche Aussprache.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "aussprechen",
+        "form": "hat ausgesprochen (spricht aus)",
+        "ar": "ينطق",
+        "example": "Wie spricht man dieses Wort aus?",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Vokal",
+        "form": "die Vokale",
+        "ar": "حرف العلة (a, e, i, o, u)",
+        "example": "A, E, I, O und U sind Vokale.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Umlaut",
+        "form": "die Umlaute (ä, ö, ü)",
+        "ar": "حرف الإمالة (ä, ö, ü)",
+        "example": "In „schön“ und „Müller“ gibt es einen Umlaut.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Konsonant",
+        "form": "die Konsonanten",
+        "ar": "الحرف الساكن",
+        "example": "B, D, G und T sind Konsonanten.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Eszett (ß)",
+        "form": "das scharfe S",
+        "ar": "حرف ß (يُنطق s حادة بعد مد)",
+        "example": "In „Straße“ und „heißen“ schreibt man ß.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Laut",
+        "form": "die Laute",
+        "ar": "الصوت اللغوي",
+        "example": "Der Laut „sch“ ist im Deutschen sehr häufig.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Silbe",
+        "form": "die Silben",
+        "ar": "المقطع الصوتي",
+        "example": "Das Wort „Deutsch-land“ hat zwei Silben.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Betonung",
+        "form": "die Betonungen",
+        "ar": "التشديد الصوتي (النبرة)",
+        "example": "Meist liegt die Betonung auf der ersten Silbe.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Wort",
+        "form": "die Wörter",
+        "ar": "الكلمة",
+        "example": "Wie schreibt man das Wort „Schule“?",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Satz",
+        "form": "die Sätze",
+        "ar": "الجملة",
+        "example": "Lies bitte den ersten Satz laut vor.",
+        "category": "Buchstaben & Laute · الحروف والأصوات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Name",
+        "form": "die Namen",
+        "ar": "الاسم",
+        "example": "Mein Name ist Rami.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Vorname",
+        "form": "die Vornamen",
+        "ar": "الاسم الأول",
+        "example": "Mein Vorname ist Sara.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Nachname",
+        "form": "die Nachnamen",
+        "ar": "اسم العائلة / اللقب",
+        "example": "Wie ist Ihr Nachname? – Hassan.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Straße",
+        "form": "die Straßen",
+        "ar": "الشارع",
+        "example": "Ich wohne in der Schulstraße.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Stadt",
+        "form": "die Städte",
+        "ar": "المدينة",
+        "example": "München ist eine große Stadt.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Land",
+        "form": "die Länder",
+        "ar": "البلد / الدولة",
+        "example": "Ich komme aus dem Land Ägypten.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Sprache",
+        "form": "die Sprachen",
+        "ar": "اللغة",
+        "example": "Deutsch ist eine interessante Sprache.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Schule",
+        "form": "die Schulen",
+        "ar": "المدرسة",
+        "example": "In der Schule lernen wir lesen und schreiben.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Kurs",
+        "form": "die Kurse",
+        "ar": "الدورة / الكورس",
+        "example": "Unser Deutschkurs beginnt um neun Uhr.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Buch",
+        "form": "die Bücher",
+        "ar": "الكتاب",
+        "example": "Das Buch liegt auf dem Tisch.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Heft",
+        "form": "die Hefte",
+        "ar": "الدفتر / الكراسة",
+        "example": "Ich schreibe neue Wörter in mein Heft.",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Stift",
+        "form": "die Stifte",
+        "ar": "القلم",
+        "example": "Hast du einen Stift für mich?",
+        "category": "Name & Schreiben · الاسم والكتابة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Übung",
+        "form": "die Übungen",
+        "ar": "التمرين",
+        "example": "Wir machen jetzt Übung eins.",
+        "category": "Kurs & Kommunikation · الفصل والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Frage",
+        "form": "die Fragen",
+        "ar": "السؤال",
+        "example": "Ich habe eine Frage zur Aussprache.",
+        "category": "Kurs & Kommunikation · الفصل والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Antwort",
+        "form": "die Antworten",
+        "ar": "الإجابة",
+        "example": "Die Antwort ist richtig.",
+        "category": "Kurs & Kommunikation · الفصل والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Beispiel",
+        "form": "die Beispiele",
+        "ar": "المثال",
+        "example": "Hören Sie das Beispiel und sprechen Sie nach.",
+        "category": "Kurs & Kommunikation · الفصل والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "groß",
+        "form": "großschreiben",
+        "ar": "كبير (حرف كبير)",
+        "example": "Nomen schreibt man im Deutschen immer groß.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "klein",
+        "form": "kleinschreiben",
+        "ar": "صغير (حرف صغير)",
+        "example": "Verben schreibt man im Satz klein.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "lang",
+        "form": "langer Vokal",
+        "ar": "طويل (صوت ممدود)",
+        "example": "Das „i“ in „liegen“ ist lang.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "kurz",
+        "form": "kurzer Vokal",
+        "ar": "قصير (صوت قصير)",
+        "example": "Das „o“ in „kommen“ ist kurz.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "laut",
+        "form": "Adjektiv / Adverb",
+        "ar": "بصوت عالٍ / مسموع",
+        "example": "Sprich bitte laut und deutlich.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "leise",
+        "form": "Adjektiv / Adverb",
+        "ar": "بصوت منخفض / هادئ",
+        "example": "Bitte sprich nicht so leise.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "deutlich",
+        "form": "Adjektiv / Adverb",
+        "ar": "واضح (في النطق)",
+        "example": "Die Lehrerin spricht langsam und deutlich.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "langsam",
+        "form": "Adjektiv / Adverb",
+        "ar": "بطيء / ببطء",
+        "example": "Sprechen Sie bitte etwas langsam.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "richtig",
+        "form": "Adjektiv",
+        "ar": "صحيح",
+        "example": "Ja, das ist genau richtig!",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "falsch",
+        "form": "Adjektiv",
+        "ar": "خاطئ",
+        "example": "Kein Problem, wir üben es noch einmal.",
+        "category": "Eigenschaften · الصفات",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "schreiben",
+        "form": "hat geschrieben",
+        "ar": "يكتب",
+        "example": "Wie schreibt man „Österreich“?",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "lesen",
+        "form": "hat gelesen (liest)",
+        "ar": "يقرأ",
+        "example": "Ich lese das Wort laut vor.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "hören",
+        "form": "hat gehört",
+        "ar": "يسمع",
+        "example": "Hören Sie zuerst genau zu.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sprechen",
+        "form": "hat gesprochen (spricht)",
+        "ar": "يتحدث",
+        "example": "Wir sprechen jeden Tag ein bisschen Deutsch.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "nachsprechen",
+        "form": "hat nachgesprochen",
+        "ar": "يكرر النطق خلف المتحدث",
+        "example": "Höre den Satz und sprich sofort nach.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wiederholen",
+        "form": "hat wiederholt",
+        "ar": "يكرر / يراجع",
+        "example": "Bitte wiederholen Sie das Wort noch einmal.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "verstehen",
+        "form": "hat verstanden",
+        "ar": "يفهم",
+        "example": "Entschuldigung, ich verstehe das Wort nicht.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "üben",
+        "form": "hat geübt",
+        "ar": "يتدرب",
+        "example": "Ich übe die Umlaute jeden Abend.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "lernen",
+        "form": "hat gelernt",
+        "ar": "يتعلم",
+        "example": "Wir lernen zuerst das Alphabet.",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "fragen",
+        "form": "hat gefragt",
+        "ar": "يسأل",
+        "example": "Wenn du etwas nicht verstehst, frag einfach!",
+        "category": "Lernverben · أفعال التعلم",
+        "source": "Eigener Grundkurs · A0"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Wie schreibt man „Müller“? – M, ü, l, l, e, r.",
+        "ar": "كيف يُكتب «مولر»؟ – M، ü، l، l، e، r."
+      },
+      {
+        "de": "Das „ei“ in „mein“ klingt wie „ai“, aber „ie“ in „sie“ ist ein langes „i“.",
+        "ar": "التركيب ei في mein يُنطق «آي»، أما ie في sie فصوت «إي» طويل."
+      },
+      {
+        "de": "Alle Nomen schreibt man groß: der Name, die Straße, das Buch.",
+        "ar": "كل الأسماء تُكتب بحرف كبير: der Name، die Straße، das Buch."
+      },
+      {
+        "de": "Wie spricht man „Schule“ aus? – Mit „sch“ am Anfang.",
+        "ar": "كيف تُنطق كلمة Schule؟ – بصوت «ش» في البداية."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Welcher Umlaut steht im Namen „Müller“?",
+        "correct": "ü",
+        "options": [
+          "ü",
+          "u",
+          "ö"
+        ],
+        "whyDe": "„Müller“ schreibt man mit dem Umlaut ü.",
+        "why": "الاسم Müller يحتوي على حرف الإمالة ü."
+      },
+      {
+        "stem": "Wie spricht man „ei“ im Wort „mein“ aus?",
+        "correct": "wie „ai“ (/aɪ/)",
+        "options": [
+          "wie „ai“ (/aɪ/)",
+          "wie langes „i“ (/iː/)",
+          "wie „eu“ (/ɔʏ/)"
+        ],
+        "whyDe": "„ei“ klingt im Deutschen immer wie /aɪ/ (z. B. mein, eins, nein).",
+        "why": "التركيب ei يُنطق دائمًا مثل «آي» (/aɪ/)."
+      },
+      {
+        "stem": "Wie spricht man „ie“ im Wort „sieben“ aus?",
+        "correct": "langes „i“ (/iː/)",
+        "options": [
+          "langes „i“ (/iː/)",
+          "wie „ai“ (/aɪ/)",
+          "wie „e“"
+        ],
+        "whyDe": "„ie“ ist im Deutschen ein langes i (sieben, liegen, wie).",
+        "why": "التركيب ie يُنطق صوت i ممدود طويل."
+      },
+      {
+        "stem": "Wie spricht man „eu“ in „Deutsch“ und „äu“ in „Häuser“ aus?",
+        "correct": "wie „oi“ (/ɔʏ/)",
+        "options": [
+          "wie „oi“ (/ɔʏ/)",
+          "wie „au“ (/aʊ/)",
+          "wie „ei“ (/aɪ/)"
+        ],
+        "whyDe": "Sowohl „eu“ als auch „äu“ klingen wie /ɔʏ/ (Deutsch, neun, Häuser).",
+        "why": "التركيبان eu و äu يُنطقان «أوي» (/ɔʏ/)."
+      },
+      {
+        "stem": "Wie klingt „z“ im Wort „Zimmer“ oder „zehn“?",
+        "correct": "wie „ts“ (/ts/)",
+        "options": [
+          "wie „ts“ (/ts/)",
+          "wie weiches „s“",
+          "wie „sch“"
+        ],
+        "whyDe": "Das deutsche „z“ spricht man immer stimmlos als /ts/ aus.",
+        "why": "حرف z في الألمانية يُنطق دائمًا «تس» (/ts/)."
+      },
+      {
+        "stem": "Wie klingt „w“ im Wort „Wort“ oder „wie“?",
+        "correct": "wie englisches „v“ (/v/)",
+        "options": [
+          "wie englisches „v“ (/v/)",
+          "wie englisches „w“",
+          "wie „f“"
+        ],
+        "whyDe": "Das deutsche „w“ ist ein /v/-Laut (Wort, Wasser, wie).",
+        "why": "حرف w بالألمانية يُنطق مثل v الإنجليزية (/v/)."
+      },
+      {
+        "stem": "Wie spricht man „v“ in den deutschen Wörtern „Vater“ und „vier“ meist aus?",
+        "correct": "wie „f“ (/f/)",
+        "options": [
+          "wie „f“ (/f/)",
+          "wie „w“ (/v/)",
+          "wie „b“"
+        ],
+        "whyDe": "In einheimischen deutschen Wörtern klingt „v“ meist wie /f/ (Vater, vier, viel).",
+        "why": "في الكلمات الألمانية الأصلية يُنطق v غالبًا مثل f (Vater, vier)."
+      },
+      {
+        "stem": "Welches Wort ist richtig großgeschrieben?",
+        "correct": "das Buch",
+        "options": [
+          "das Buch",
+          "das buch",
+          "Das buch"
+        ],
+        "whyDe": "Im Deutschen schreibt man alle Nomen mit großem Anfangsbuchstaben.",
+        "why": "الأسماء (Nomen) في الألمانية تُكتب دائمًا بحرف أول كبير."
+      },
+      {
+        "stem": "Wie spricht man „st“ am Anfang von „Straße“ und „Stadt“ aus?",
+        "correct": "wie „scht“ (/ʃt/)",
+        "options": [
+          "wie „scht“ (/ʃt/)",
+          "wie „st“ (/st/)",
+          "wie „zt“"
+        ],
+        "whyDe": "Am Wort- oder Silbenanfang wird „st“ als /ʃt/ und „sp“ als /ʃp/ gesprochen.",
+        "why": "في بداية الكلمة يُنطق st مثل «شت» و sp مثل «شب»."
+      },
+      {
+        "stem": "Wann klingt „ch“ wie im Wort „Buch“ (hinten im Rachen, /x/)?",
+        "correct": "nach a, o, u, au",
+        "options": [
+          "nach a, o, u, au",
+          "nach i, e, ä, ö, ü",
+          "am Wortanfang vor e"
+        ],
+        "whyDe": "Nach a, o, u, au spricht man den Ach-Laut (/x/): Buch, Nacht, auch.",
+        "why": "بعد a, o, u, au يُنطق ch مثل الخاء (Ach-Laut) كما في Buch و Nacht."
+      },
+      {
+        "stem": "Wann klingt „ch“ weich wie im Wort „ich“ (Ich-Laut, /ç/)?",
+        "correct": "nach i, e, ä, ö, ü, ei, eu",
+        "options": [
+          "nach i, e, ä, ö, ü, ei, eu",
+          "nach a, o, u",
+          "nur nach r"
+        ],
+        "whyDe": "Nach hellen Vokalen wie i, e, ä, ö, ü sowie ei/eu spricht man den Ich-Laut: ich, nicht, sprechen.",
+        "why": "بعد الحروف الأمامية i, e, ä, ö, ü, ei, eu يُنطق ch خفيفًا (Ich-Laut) كما في ich."
+      },
+      {
+        "stem": "Wie nennt man das Zeichen „ß“ in „Straße“ und „heißen“?",
+        "correct": "Eszett (scharfes S)",
+        "options": [
+          "Eszett (scharfes S)",
+          "Umlaut",
+          "Doppel-Z"
+        ],
+        "whyDe": "„ß“ heißt Eszett oder scharfes S und steht nach langen Vokalen oder Diphthongen.",
+        "why": "يُسمى ß «إس-تسِت» أو S حادة، ويأتي بعد الحروف الممدودة مثل Straße و heißen."
+      },
+      {
+        "stem": "Welche Frage benutzt man, um nach der Schreibweise zu fragen?",
+        "correct": "Wie schreibt man das?",
+        "options": [
+          "Wie schreibt man das?",
+          "Woher schreibt man das?",
+          "Wer schreibt man das?"
+        ],
+        "whyDe": "„Wie schreibt man …?“ fragt nach den Buchstaben eines Wortes.",
+        "why": "للسؤال عن طريقة كتابة كلمة نستخدم: Wie schreibt man das?"
+      },
+      {
+        "stem": "Was bedeutet „buchstabieren“?",
+        "correct": "ein Wort Buchstabe für Buchstabe sagen",
+        "options": [
+          "ein Wort Buchstabe für Buchstabe sagen",
+          "ein Wort schnell übersetzen",
+          "einen Satz leise lesen"
+        ],
+        "whyDe": "Buchstabieren heißt, die einzelnen Buchstaben nennen (z. B. A – l – e – x).",
+        "why": "الفعل buchstabieren يعني تهجّي الكلمة حرفًا حرفًا."
+      },
+      {
+        "stem": "Welches Wort hat einen langen Vokal (erkennbar am Dehnungs-h)?",
+        "correct": "wohnen",
+        "options": [
+          "wohnen",
+          "kommen",
+          "bitte"
+        ],
+        "whyDe": "Das stumme „h“ nach einem Vokal macht den Vokal lang (wohnen, zahlen, nehmen).",
+        "why": "حرف h الصامت بعد حرف العلة يمدّه طويلًا كما في wohnen."
+      },
+      {
+        "stem": "Welches Wort hat einen kurzen Vokal (erkennbar am Doppelkonsonanten)?",
+        "correct": "kommen",
+        "options": [
+          "kommen",
+          "lesen",
+          "Name"
+        ],
+        "whyDe": "Ein Doppelkonsonant wie „mm“ in „kommen“ zeigt einen kurzen Vokal an.",
+        "why": "تكرار الحرف الساكن مثل mm في kommen يدل على قِصَر صوت العلة قبله."
+      }
+    ],
+    "speaking": "تهجَّ اسمك الأول واسم عائلتك واسم مدينتك بصوت واضح بالألمانية، ثم اقرأ 5 كلمات تحتوي على الأصوات: ei (mein)، ie (sieben)، sch (Schule)، sp (sprechen)، ü (üben).",
+    "writing": "اكتب 4 جمل تعريفية قصيرة مع مراعاة الحرف الكبير لكل اسم (Nomen): اسمك، تهجئته، بلدك، وما تتعلمه الآن.",
+    "model": "Hallo! Mein Vorname ist Rami. Ich buchstabiere: R – a – m – i. Ich komme aus Ägypten und lerne jetzt das deutsche Alphabet. Die Aussprache übe ich jeden Tag laut.",
+    "listening": "Lehrerin: Guten Tag! Willkommen im Deutschkurs A0. Wie ist bitte Ihr Vorname und Nachname?\nTeilnehmer: Guten Tag! Ich heiße Omar Nabil.\nLehrerin: Können Sie Ihren Nachnamen bitte buchstabieren?\nTeilnehmer: Ja, gern: N – a – b – i – l. Und ich habe eine Frage: Wie spricht man das Wort „Schule“ aus?\nLehrerin: Man spricht „sch“ am Anfang weich zusammen und das „u“ lang: Schu-le. Hören Sie zu und sprechen Sie laut nach: Schule!\nTeilnehmer: Schule! Danke schön, jetzt ist es klar.",
+    "listenQ": {
+      "stem": "Wie heißt der Teilnehmer mit Nachnamen?",
+      "correct": "Nabil",
+      "options": [
+        "Nabil",
+        "Omar",
+        "Müller"
+      ],
+      "whyDe": "Er buchstabiert seinen Nachnamen: N – a – b – i – l.",
+      "why": "تهجّى اسم عائلته N – a – b – i – l."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Wie heißt der Teilnehmer mit Nachnamen?",
+        "correct": "Nabil",
+        "options": [
+          "Nabil",
+          "Omar",
+          "Müller"
+        ],
+        "whyDe": "Er sagt „Omar Nabil“ und buchstabiert N – a – b – i – l.",
+        "why": "اسمه العائلي هو Nabil."
+      },
+      {
+        "stem": "Welches Niveau hat der Kurs?",
+        "correct": "A0",
+        "options": [
+          "A0",
+          "A2",
+          "B1"
+        ],
+        "whyDe": "Die Lehrerin sagt: „Willkommen im Deutschkurs A0.“",
+        "why": "ذكرت المعلمة أنه كورس A0."
+      },
+      {
+        "stem": "Nach welchem Wort fragt Omar?",
+        "correct": "Schule",
+        "options": [
+          "Schule",
+          "Straße",
+          "Buch"
+        ],
+        "whyDe": "Omar fragt: „Wie spricht man das Wort ‚Schule‘ aus?“",
+        "why": "سأل عمر عن نطق كلمة Schule."
+      },
+      {
+        "stem": "Wie soll Omar das Wort nachsprechen?",
+        "correct": "Laut.",
+        "options": [
+          "Laut.",
+          "Sehr schnell.",
+          "Leise."
+        ],
+        "whyDe": "Die Lehrerin sagt: „sprechen Sie laut nach“.",
+        "why": "طلبت منه أن ينطقها بصوت مسموع (laut)."
+      }
+    ],
+    "reading": {
+      "text": "Hallo! Ich bin Tina und ich lerne seit dieser Woche Deutsch. Am Anfang lerne ich das Alphabet und die wichtigsten Laute. Besonders neu für mich sind die Umlaute ä, ö, ü und das scharfe S (ß) wie in „Straße“ und „heißen“. Ein guter Tipp aus unserem Kurs ist: Man schreibt alle Nomen groß und lernt jedes neue Wort sofort laut. Wenn ich ein Wort nicht verstehe, frage ich meine Lehrerin: „Wie schreibt man das? Können Sie das bitte langsam wiederholen?“",
+      "questions": [
+        {
+          "stem": "Seit wann lernt Tina Deutsch?",
+          "correct": "Seit dieser Woche.",
+          "options": [
+            "Seit dieser Woche.",
+            "Seit einem Jahr.",
+            "Seit drei Monaten."
+          ],
+          "whyDe": "Im Text steht: „ich lerne seit dieser Woche Deutsch.“",
+          "why": "تتعلم تينا الألمانية منذ هذا الأسبوع."
+        },
+        {
+          "stem": "Welche Buchstaben sind für Tina besonders neu?",
+          "correct": "Die Umlaute ä, ö, ü und ß.",
+          "options": [
+            "Die Umlaute ä, ö, ü und ß.",
+            "Nur A, B und C.",
+            "Die Zahlen von eins bis zehn."
+          ],
+          "whyDe": "„Besonders neu für mich sind die Umlaute ä, ö, ü und das scharfe S (ß).“",
+          "why": "الحروف الجديدة عليها هي ä, ö, ü و ß."
+        },
+        {
+          "stem": "Was schreibt man im Deutschen laut Text immer groß?",
+          "correct": "Alle Nomen.",
+          "options": [
+            "Alle Nomen.",
+            "Alle Verben.",
+            "Alle Zahlen."
+          ],
+          "whyDe": "„Man schreibt alle Nomen groß.“",
+          "why": "تُكتب كل الأسماء (Nomen) بحرف كبير."
+        },
+        {
+          "stem": "Was macht Tina, wenn sie ein Wort nicht versteht?",
+          "correct": "Sie fragt ihre Lehrerin.",
+          "options": [
+            "Sie fragt ihre Lehrerin.",
+            "Sie schließt das Buch.",
+            "Sie geht nach Hause."
+          ],
+          "whyDe": "„Wenn ich ein Wort nicht verstehe, frage ich meine Lehrerin.“",
+          "why": "تسأل معلمتها عن الكتابة أو تطلب التكرار ببطء."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "grammarSections": [
+      [
+        "Das deutsche Alphabet & Sonderzeichen (ä, ö, ü, ß)",
+        "تتكوّن الأبجدية من 26 حرفًا لاتينيًا + ثلاثة أحرف إمالة (Umlaute: ä, ö, ü) + حرف ß (Eszett). هذه الأربعة أصوات مستقلة تغير معنى الكلمة (مثل schon «بالفعل» مقابل schön «جميل»).",
+        "A, B, C … Z + Ä, Ö, Ü, ß | schon ≠ schön | Bruder ≠ Brüder | Straße · heißen"
+      ],
+      [
+        "Wichtige Vokalkombinationen: ei, ie, eu/äu",
+        "أهم قاعدة قراءة للمبتدئ: ei يُنطق «آي» (mein)، أما ie فيُنطق «إي» طويلة (sieben)، و eu/äu يُنطقان «أوي» (Deutsch, Häuser). لا تخلط بين ei و ie!",
+        "ei: mein, eins, heißen | ie: sie, sieben, lieben | eu/äu: Deutsch, neun, Häuser"
+      ],
+      [
+        "Konsonanten-Regeln: ch, sch, sp/st, z, w, v",
+        "حرف ch له نطقان: خفيف بعد i/e/ä/ö/ü (ich) وثقيل بعد a/o/u/au (Buch). التركيب sch = «ش»، وفي بداية الكلمة sp/st = «شب/شت». حرف z = «تس»، و w = «ف/v»، و v غالبًا «ف/f».",
+        "ich, sprechen (Ich-Laut) | Buch, Nacht (Ach-Laut) | Schule, Straße, sprechen | zehn, Wort, Vater"
+      ],
+      [
+        "Lange und kurze Vokale",
+        "يمتد حرف العلة طويلًا إذا تبعه حرف ساكن واحد أو h صامتة (wohnen) أو تكرر (Kaffee). ويقصر إذا تبعه حرفان ساكنان متشابهان (kommen, bitte).",
+        "Lang: Name, wohnen, lesen, Kaffee | Kurz: kommen, bitte, Mann, essen"
+      ],
+      [
+        "Großschreibung von Nomen",
+        "قاعدة ذهبية في الألمانية: كل اسم (Nomen) يُكتب بحرف أول كبير سواء في بداية الجملة أو وسطها أو آخرها، ويجب حفظه بأداته (der/die/das).",
+        "der Name · die Sprache · das Wort | Ich lerne jeden Tag neue Wörter."
+      ]
+    ],
+    "verbTable": [
+      [
+        "buchstabieren",
+        "hat buchstabiert",
+        "يتهجى"
+      ],
+      [
+        "aussprechen",
+        "hat ausgesprochen",
+        "ينطق"
+      ],
+      [
+        "schreiben",
+        "hat geschrieben",
+        "يكتب"
+      ],
+      [
+        "lesen",
+        "hat gelesen",
+        "يقرأ"
+      ],
+      [
+        "hören",
+        "hat gehört",
+        "يسمع"
+      ],
+      [
+        "sprechen",
+        "hat gesprochen",
+        "يتحدث"
+      ],
+      [
+        "nachsprechen",
+        "hat nachgesprochen",
+        "يكرر النطق"
+      ],
+      [
+        "wiederholen",
+        "hat wiederholt",
+        "يكرر / يراجع"
+      ],
+      [
+        "verstehen",
+        "hat verstanden",
+        "يفهم"
+      ],
+      [
+        "üben",
+        "hat geübt",
+        "يتدرب"
+      ],
+      [
+        "lernen",
+        "hat gelernt",
+        "يتعلم"
+      ],
+      [
+        "fragen",
+        "hat gefragt",
+        "يسأل"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Am Empfang in der Sprachschule",
+        "text": "Sekretärin: Guten Morgen! Möchten Sie sich für den Deutschkurs anmelden?\nKarim: Ja, bitte. Ich beginne ganz von vorn mit A0.\nSekretärin: Wunderbar! Wie ist Ihr Familienname, bitte?\nKarim: Mein Nachname ist Mansour. Ich buchstabiere: M – a – n – s – o – u – r.\nSekretärin: Danke, und Ihr Vorname?\nKarim: Karim – K – a – r – i – m.\nSekretärin: Sehr gut! Hier ist Ihr Kursbuch. Der Kurs ist im Raum vier im ersten Stock.",
+        "questions": [
+          {
+            "stem": "Wo ist Karim?",
+            "correct": "In einer Sprachschule.",
+            "options": [
+              "In einer Sprachschule.",
+              "Im Krankenhaus.",
+              "Im Supermarkt."
+            ],
+            "whyDe": "Karim meldet sich für einen Deutschkurs an.",
+            "why": "كريم في مدرسة لغات للتسجيل في كورس ألماني."
+          },
+          {
+            "stem": "Mit welchem Niveau beginnt Karim?",
+            "correct": "Mit A0.",
+            "options": [
+              "Mit A0.",
+              "Mit A2.",
+              "Mit B2."
+            ],
+            "whyDe": "„Ich beginne ganz von vorn mit A0.“",
+            "why": "يبدأ من الصفر بمستوى A0."
+          },
+          {
+            "stem": "In welchem Raum ist der Kurs?",
+            "correct": "In Raum vier.",
+            "options": [
+              "In Raum vier.",
+              "In Raum eins.",
+              "In Raum zehn."
+            ],
+            "whyDe": "„Der Kurs ist im Raum vier im ersten Stock.“",
+            "why": "في القاعة رقم 4."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Aussprache-Training im Kurs",
+        "text": "Heute üben wir fünf wichtige deutsche Laute. Zuerst das „ei“ wie in „mein Name“ und „eins, zwei, drei“. Dann das lange „ie“ wie in „sieben“ und „wie bitte“. Jetzt kommt das „eu“ wie in „Deutsch“ und „neun“. Achte auch auf „sch“ am Anfang von „Schule“ und „schreiben“. Zum Schluss üben wir die Umlaute: „ä“ wie in „Ägypten“, „ö“ wie in „hören“ und „ü“ wie in „üben“. Sprich jedes Wort langsam und deutlich nach!",
+        "questions": [
+          {
+            "stem": "Welches Wort ist im Text ein Beispiel für „ie“?",
+            "correct": "sieben",
+            "options": [
+              "sieben",
+              "neun",
+              "drei"
+            ],
+            "whyDe": "Im Hörtext heißt es: „das lange ‚ie‘ wie in ‚sieben‘“.",
+            "why": "الكلمة المذكورة كمثال لصوت ie هي sieben."
+          },
+          {
+            "stem": "Welches Wort ist ein Beispiel für den Umlaut „ö“?",
+            "correct": "hören",
+            "options": [
+              "hören",
+              "üben",
+              "Ägypten"
+            ],
+            "whyDe": "„‚ö‘ wie in ‚hören‘“.",
+            "why": "مثال حرف ö في النص هو hören."
+          },
+          {
+            "stem": "Wie soll man die Wörter nachsprechen?",
+            "correct": "Langsam und deutlich.",
+            "options": [
+              "Langsam und deutlich.",
+              "Schnell und leise.",
+              "Nur im Kopf."
+            ],
+            "whyDe": "„Sprich jedes Wort langsam und deutlich nach!“",
+            "why": "ببطء ووضوح (langsam und deutlich)."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Anmeldeformular ausfüllen",
+        "prompt": "اكتب بياناتك الأساسية كما في استمارة تسجيل لكورس لغة: Vorname و Nachname (مع التهجئة)، Stadt، Land، Sprache.",
+        "model": "Vorname: Nadia (N – a – d – i – a). Nachname: Salem (S – a – l – e – m). Stadt: Alexandria. Land: Ägypten. Sprache: Arabisch und ein bisschen Deutsch.",
+        "check": "كل الأسماء تبدأ بحرف كبير · تهجئة صحيحة للاسم · وضوح المعلومات."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Namen buchstabieren und nachfragen",
+        "prompt": "تدرّب بصوت عالٍ على موقف في مكتب الاستقبال: قل اسمك، وتهجَّه حرفًا حرفًا، ثم اسأل عن كيفية كتابة اسم الشارع.",
+        "model": "Guten Tag! Ich heiße Tarek Adel. Ich buchstabiere: T – a – r – e – k, A – d – e – l. Entschuldigung, wie schreibt man den Straßennamen? Können Sie das bitte langsam wiederholen?",
+        "check": "نطق واضح للحروف الألمانية · استخدام Wie schreibt man …? و langsam wiederholen."
+      }
+    ],
+    "studyGoal": "تعلّم الأبجدية الألمانية والأصوات الأساسية (ä, ö, ü, ß, ei, ie, eu, ch, sch, sp/st) وتهجئة الأسماء بثقة قبل الانتقال للأرقام والتحيات."
+  },
+  "glossary": [
+    {
+      "de": "das Alphabet",
+      "form": "die Alphabete",
+      "ar": "الأبجدية",
+      "example": "Das deutsche Alphabet hat 26 Buchstaben plus ä, ö, ü und ß.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Buchstabe",
+      "form": "die Buchstaben",
+      "ar": "الحرف",
+      "example": "Mein Vorname hat fünf Buchstaben.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "buchstabieren",
+      "form": "hat buchstabiert",
+      "ar": "يتهجّى الحروف",
+      "example": "Können Sie Ihren Namen bitte buchstabieren?",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Aussprache",
+      "form": "Singular",
+      "ar": "النطق",
+      "example": "Wir üben heute die deutsche Aussprache.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "aussprechen",
+      "form": "hat ausgesprochen (spricht aus)",
+      "ar": "ينطق",
+      "example": "Wie spricht man dieses Wort aus?",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Vokal",
+      "form": "die Vokale",
+      "ar": "حرف العلة (a, e, i, o, u)",
+      "example": "A, E, I, O und U sind Vokale.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Umlaut",
+      "form": "die Umlaute (ä, ö, ü)",
+      "ar": "حرف الإمالة (ä, ö, ü)",
+      "example": "In „schön“ und „Müller“ gibt es einen Umlaut.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Konsonant",
+      "form": "die Konsonanten",
+      "ar": "الحرف الساكن",
+      "example": "B, D, G und T sind Konsonanten.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Eszett (ß)",
+      "form": "das scharfe S",
+      "ar": "حرف ß (يُنطق s حادة بعد مد)",
+      "example": "In „Straße“ und „heißen“ schreibt man ß.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Laut",
+      "form": "die Laute",
+      "ar": "الصوت اللغوي",
+      "example": "Der Laut „sch“ ist im Deutschen sehr häufig.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Silbe",
+      "form": "die Silben",
+      "ar": "المقطع الصوتي",
+      "example": "Das Wort „Deutsch-land“ hat zwei Silben.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Betonung",
+      "form": "die Betonungen",
+      "ar": "التشديد الصوتي (النبرة)",
+      "example": "Meist liegt die Betonung auf der ersten Silbe.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Wort",
+      "form": "die Wörter",
+      "ar": "الكلمة",
+      "example": "Wie schreibt man das Wort „Schule“?",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Satz",
+      "form": "die Sätze",
+      "ar": "الجملة",
+      "example": "Lies bitte den ersten Satz laut vor.",
+      "category": "Buchstaben & Laute · الحروف والأصوات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Name",
+      "form": "die Namen",
+      "ar": "الاسم",
+      "example": "Mein Name ist Rami.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Vorname",
+      "form": "die Vornamen",
+      "ar": "الاسم الأول",
+      "example": "Mein Vorname ist Sara.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Nachname",
+      "form": "die Nachnamen",
+      "ar": "اسم العائلة / اللقب",
+      "example": "Wie ist Ihr Nachname? – Hassan.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Straße",
+      "form": "die Straßen",
+      "ar": "الشارع",
+      "example": "Ich wohne in der Schulstraße.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Stadt",
+      "form": "die Städte",
+      "ar": "المدينة",
+      "example": "München ist eine große Stadt.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Land",
+      "form": "die Länder",
+      "ar": "البلد / الدولة",
+      "example": "Ich komme aus dem Land Ägypten.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Sprache",
+      "form": "die Sprachen",
+      "ar": "اللغة",
+      "example": "Deutsch ist eine interessante Sprache.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Schule",
+      "form": "die Schulen",
+      "ar": "المدرسة",
+      "example": "In der Schule lernen wir lesen und schreiben.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Kurs",
+      "form": "die Kurse",
+      "ar": "الدورة / الكورس",
+      "example": "Unser Deutschkurs beginnt um neun Uhr.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Buch",
+      "form": "die Bücher",
+      "ar": "الكتاب",
+      "example": "Das Buch liegt auf dem Tisch.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Heft",
+      "form": "die Hefte",
+      "ar": "الدفتر / الكراسة",
+      "example": "Ich schreibe neue Wörter in mein Heft.",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Stift",
+      "form": "die Stifte",
+      "ar": "القلم",
+      "example": "Hast du einen Stift für mich?",
+      "category": "Name & Schreiben · الاسم والكتابة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Übung",
+      "form": "die Übungen",
+      "ar": "التمرين",
+      "example": "Wir machen jetzt Übung eins.",
+      "category": "Kurs & Kommunikation · الفصل والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Frage",
+      "form": "die Fragen",
+      "ar": "السؤال",
+      "example": "Ich habe eine Frage zur Aussprache.",
+      "category": "Kurs & Kommunikation · الفصل والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Antwort",
+      "form": "die Antworten",
+      "ar": "الإجابة",
+      "example": "Die Antwort ist richtig.",
+      "category": "Kurs & Kommunikation · الفصل والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Beispiel",
+      "form": "die Beispiele",
+      "ar": "المثال",
+      "example": "Hören Sie das Beispiel und sprechen Sie nach.",
+      "category": "Kurs & Kommunikation · الفصل والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "groß",
+      "form": "großschreiben",
+      "ar": "كبير (حرف كبير)",
+      "example": "Nomen schreibt man im Deutschen immer groß.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "klein",
+      "form": "kleinschreiben",
+      "ar": "صغير (حرف صغير)",
+      "example": "Verben schreibt man im Satz klein.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "lang",
+      "form": "langer Vokal",
+      "ar": "طويل (صوت ممدود)",
+      "example": "Das „i“ in „liegen“ ist lang.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "kurz",
+      "form": "kurzer Vokal",
+      "ar": "قصير (صوت قصير)",
+      "example": "Das „o“ in „kommen“ ist kurz.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "laut",
+      "form": "Adjektiv / Adverb",
+      "ar": "بصوت عالٍ / مسموع",
+      "example": "Sprich bitte laut und deutlich.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "leise",
+      "form": "Adjektiv / Adverb",
+      "ar": "بصوت منخفض / هادئ",
+      "example": "Bitte sprich nicht so leise.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "deutlich",
+      "form": "Adjektiv / Adverb",
+      "ar": "واضح (في النطق)",
+      "example": "Die Lehrerin spricht langsam und deutlich.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "langsam",
+      "form": "Adjektiv / Adverb",
+      "ar": "بطيء / ببطء",
+      "example": "Sprechen Sie bitte etwas langsam.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "richtig",
+      "form": "Adjektiv",
+      "ar": "صحيح",
+      "example": "Ja, das ist genau richtig!",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "falsch",
+      "form": "Adjektiv",
+      "ar": "خاطئ",
+      "example": "Kein Problem, wir üben es noch einmal.",
+      "category": "Eigenschaften · الصفات",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "schreiben",
+      "form": "hat geschrieben",
+      "ar": "يكتب",
+      "example": "Wie schreibt man „Österreich“?",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "lesen",
+      "form": "hat gelesen (liest)",
+      "ar": "يقرأ",
+      "example": "Ich lese das Wort laut vor.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "hören",
+      "form": "hat gehört",
+      "ar": "يسمع",
+      "example": "Hören Sie zuerst genau zu.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sprechen",
+      "form": "hat gesprochen (spricht)",
+      "ar": "يتحدث",
+      "example": "Wir sprechen jeden Tag ein bisschen Deutsch.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "nachsprechen",
+      "form": "hat nachgesprochen",
+      "ar": "يكرر النطق خلف المتحدث",
+      "example": "Höre den Satz und sprich sofort nach.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wiederholen",
+      "form": "hat wiederholt",
+      "ar": "يكرر / يراجع",
+      "example": "Bitte wiederholen Sie das Wort noch einmal.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "verstehen",
+      "form": "hat verstanden",
+      "ar": "يفهم",
+      "example": "Entschuldigung, ich verstehe das Wort nicht.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "üben",
+      "form": "hat geübt",
+      "ar": "يتدرب",
+      "example": "Ich übe die Umlaute jeden Abend.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "lernen",
+      "form": "hat gelernt",
+      "ar": "يتعلم",
+      "example": "Wir lernen zuerst das Alphabet.",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "fragen",
+      "form": "hat gefragt",
+      "ar": "يسأل",
+      "example": "Wenn du etwas nicht verstehst, frag einfach!",
+      "category": "Lernverben · أفعال التعلم",
+      "source": "Eigener Grundkurs · A0"
+    }
+  ]
+}

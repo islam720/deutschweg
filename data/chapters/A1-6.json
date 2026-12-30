@@ -1,0 +1,3581 @@
+{
+  "chapter": {
+    "id": "A1-6",
+    "num": 6,
+    "level": "A1",
+    "title": "Zeit mit Freunden",
+    "ar": "وقت الفراغ واللقاءات",
+    "topics": [],
+    "rule": "الأعداد الترتيبية غالبًا -te حتى 19 و-ste من 20؛ عند التاريخ am نضيف نهاية -n. الفعل المنفصل ينقسم في الجملة الرئيسية، ويبقى معًا مصدرًا بعد Modalverb. الضمير في المفعول المباشر Akkusativ: mich/dich/ihn/sie/es/uns/euch/sie/Sie.",
+    "words": [
+      {
+        "de": "feiern",
+        "ar": "يحتفل"
+      },
+      {
+        "de": "das Fitnessstudio",
+        "ar": "صالة رياضية"
+      },
+      {
+        "de": "die Freizeitaktivität",
+        "ar": "نشاط في وقت الفراغ"
+      },
+      {
+        "de": "glauben",
+        "ar": "يعتقد"
+      },
+      {
+        "de": "klettern",
+        "ar": "يتسلق"
+      },
+      {
+        "de": "der Ski",
+        "ar": "زلاجة"
+      },
+      {
+        "de": "wandern",
+        "ar": "يتنزه مشيًا"
+      },
+      {
+        "de": "die Pantomime",
+        "ar": "تمثيل صامت"
+      },
+      {
+        "de": "das Ratebild",
+        "ar": "صورة للتخمين"
+      },
+      {
+        "de": "denn",
+        "ar": "يا ترى / لأن"
+      },
+      {
+        "de": "echt",
+        "ar": "حقيقي / فعلًا؟"
+      },
+      {
+        "de": "einladen",
+        "ar": "يدعو"
+      },
+      {
+        "de": "die Fahrradtour",
+        "ar": "جولة بالدراجة"
+      },
+      {
+        "de": "hi",
+        "ar": "مرحبا (غير رسمي)"
+      },
+      {
+        "de": "klar",
+        "ar": "واضح / بالتأكيد"
+      },
+      {
+        "de": "klingen",
+        "ar": "يبدو من الصوت / يرن"
+      },
+      {
+        "de": "das Picknick",
+        "ar": "نزهة مع طعام"
+      },
+      {
+        "de": "schenken",
+        "ar": "يهدي"
+      },
+      {
+        "de": "die Überraschung",
+        "ar": "مفاجأة"
+      },
+      {
+        "de": "wen",
+        "ar": "مَن (مفعول به)"
+      },
+      {
+        "de": "werden",
+        "ar": "يصبح / يبلغ عمرًا"
+      },
+      {
+        "de": "besonders",
+        "ar": "خصوصًا"
+      },
+      {
+        "de": "das Datum",
+        "ar": "تاريخ"
+      },
+      {
+        "de": "die Ordinalzahl",
+        "ar": "عدد ترتيبي"
+      },
+      {
+        "de": "aufstellen",
+        "ar": "يقيم / يصطف بحسب السياق"
+      },
+      {
+        "de": "abholen",
+        "ar": "يستلم / يذهب لإحضار شخص"
+      },
+      {
+        "de": "Achtung",
+        "ar": "انتبه / تحذير"
+      },
+      {
+        "de": "anfangen",
+        "ar": "يبدأ"
+      },
+      {
+        "de": "anrufen",
+        "ar": "يتصل هاتفيًا"
+      },
+      {
+        "de": "der Ausflug",
+        "ar": "رحلة قصيرة"
+      },
+      {
+        "de": "der Betreff",
+        "ar": "موضوع الرسالة"
+      },
+      {
+        "de": "einsammeln",
+        "ar": "يجمع من عدة أشخاص"
+      },
+      {
+        "de": "das Geschenk",
+        "ar": "هدية"
+      },
+      {
+        "de": "hoffentlich",
+        "ar": "نأمل / يا رب"
+      },
+      {
+        "de": "mitbringen",
+        "ar": "يحضر معه"
+      },
+      {
+        "de": "mitkommen",
+        "ar": "يأتي مع شخص"
+      },
+      {
+        "de": "mitmachen",
+        "ar": "يشارك"
+      },
+      {
+        "de": "der Regen",
+        "ar": "مطر"
+      },
+      {
+        "de": "schicken",
+        "ar": "يرسل"
+      },
+      {
+        "de": "der Treffpunkt",
+        "ar": "مكان اللقاء"
+      },
+      {
+        "de": "der Überraschungstag",
+        "ar": "يوم المفاجأة"
+      },
+      {
+        "de": "wissen",
+        "ar": "يعرف معلومة"
+      },
+      {
+        "de": "trennbar",
+        "ar": "قابل للانفصال"
+      },
+      {
+        "de": "aufhören",
+        "ar": "يتوقف"
+      },
+      {
+        "de": "das Fest",
+        "ar": "احتفال"
+      },
+      {
+        "de": "die Anrede",
+        "ar": "صيغة المخاطبة"
+      },
+      {
+        "de": "die Einladungs-Mail",
+        "ar": "بريد دعوة"
+      },
+      {
+        "de": "herzlich",
+        "ar": "ودي / بحرارة"
+      },
+      {
+        "de": "die Mail",
+        "ar": "رسالة بريد إلكتروني"
+      },
+      {
+        "de": "die Apfelsaftschorle",
+        "ar": "عصير تفاح ممزوج بماء غازي"
+      },
+      {
+        "de": "bestellen",
+        "ar": "يطلب طعامًا / سلعة"
+      },
+      {
+        "de": "die Bestellung",
+        "ar": "طلب"
+      },
+      {
+        "de": "bringen",
+        "ar": "يحضر"
+      },
+      {
+        "de": "dich",
+        "ar": "إياك / أنت مفعول به"
+      },
+      {
+        "de": "euch",
+        "ar": "إياكم / لكم"
+      },
+      {
+        "de": "ihn",
+        "ar": "إياه / هو مفعول به"
+      },
+      {
+        "de": "mich",
+        "ar": "إياي / أنا مفعول به"
+      },
+      {
+        "de": "natürlich",
+        "ar": "طبعًا"
+      },
+      {
+        "de": "sie",
+        "ar": "إياها / إياهم حسب السياق"
+      },
+      {
+        "de": "der Teil",
+        "ar": "جزء"
+      },
+      {
+        "de": "passieren",
+        "ar": "يحدث"
+      },
+      {
+        "de": "verboten",
+        "ar": "ممنوع"
+      },
+      {
+        "de": "das Eis",
+        "ar": "آيس كريم / ثلج"
+      },
+      {
+        "de": "die Pommes",
+        "ar": "بطاطس مقلية"
+      },
+      {
+        "de": "die Salami",
+        "ar": "سلامي / سجق مجفف"
+      },
+      {
+        "de": "das Schnitzel",
+        "ar": "شريحة لحم مقلية غالبًا"
+      },
+      {
+        "de": "die Speisekarte",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "de": "die Tomatensuppe",
+        "ar": "شوربة طماطم"
+      },
+      {
+        "de": "die Gabel",
+        "ar": "شوكة"
+      },
+      {
+        "de": "der Löffel",
+        "ar": "ملعقة"
+      },
+      {
+        "de": "das Messer",
+        "ar": "سكين"
+      },
+      {
+        "de": "die Serviette",
+        "ar": "منديل مائدة"
+      },
+      {
+        "de": "die Tasse",
+        "ar": "فنجان / كوب بمقبض"
+      },
+      {
+        "de": "der Teller",
+        "ar": "طبق"
+      },
+      {
+        "de": "bezahlen",
+        "ar": "يدفع الحساب"
+      },
+      {
+        "de": "getrennt",
+        "ar": "منفصلًا"
+      },
+      {
+        "de": "ordnen",
+        "ar": "يرتب"
+      },
+      {
+        "de": "stimmen",
+        "ar": "يصح / يكون صحيحًا"
+      },
+      {
+        "de": "zahlen",
+        "ar": "يدفع"
+      },
+      {
+        "de": "geben",
+        "ar": "يعطي"
+      },
+      {
+        "de": "das Trinkgeld",
+        "ar": "بقشيش"
+      },
+      {
+        "de": "danke schön",
+        "ar": "شكرًا جزيلًا"
+      },
+      {
+        "de": "der Durst",
+        "ar": "عطش"
+      },
+      {
+        "de": "der Hunger",
+        "ar": "جوع"
+      },
+      {
+        "de": "wieder",
+        "ar": "مرة أخرى"
+      },
+      {
+        "de": "der Besuch",
+        "ar": "زيارة"
+      },
+      {
+        "de": "kalt",
+        "ar": "بارد"
+      },
+      {
+        "de": "das Präteritum",
+        "ar": "الماضي البسيط"
+      },
+      {
+        "de": "warm",
+        "ar": "دافئ"
+      },
+      {
+        "de": "an",
+        "ar": "عند / على (بحسب المكان)"
+      },
+      {
+        "de": "die Bank",
+        "ar": "مقعد"
+      },
+      {
+        "de": "das Beisl",
+        "ar": "حانة أو مطعم صغير في النمسا"
+      },
+      {
+        "de": "die Beiz",
+        "ar": "حانة أو مطعم بسيط في سويسرا"
+      },
+      {
+        "de": "der Biergarten",
+        "ar": "مكان جلوس خارجي تابع لمطعم"
+      },
+      {
+        "de": "Co.",
+        "ar": "وما شابه"
+      },
+      {
+        "de": "draußen",
+        "ar": "في الخارج"
+      },
+      {
+        "de": "geöffnet",
+        "ar": "مفتوح"
+      },
+      {
+        "de": "das Kaffeehaus",
+        "ar": "مقهى (خاصة في النمسا)"
+      },
+      {
+        "de": "die Kneipe",
+        "ar": "حانة"
+      },
+      {
+        "de": "das Lokal",
+        "ar": "محل أكل أو شرب"
+      },
+      {
+        "de": "der/das Sandwich",
+        "ar": "ساندويتش"
+      },
+      {
+        "de": "selbst",
+        "ar": "بنفسه"
+      },
+      {
+        "de": "die Selbstbedienung",
+        "ar": "خدمة ذاتية"
+      },
+      {
+        "de": "die Sonne",
+        "ar": "شمس"
+      },
+      {
+        "de": "der Spielplatz",
+        "ar": "ملعب أطفال"
+      },
+      {
+        "de": "die Strandbar",
+        "ar": "بار على الشاطئ"
+      },
+      {
+        "de": "typisch",
+        "ar": "نموذجي / شائع"
+      },
+      {
+        "de": "überall",
+        "ar": "في كل مكان"
+      },
+      {
+        "de": "voll",
+        "ar": "ممتلئ"
+      },
+      {
+        "de": "das Wetter",
+        "ar": "طقس"
+      },
+      {
+        "de": "die Anmeldung",
+        "ar": "تسجيل"
+      },
+      {
+        "de": "die Anzeige",
+        "ar": "إعلان"
+      },
+      {
+        "de": "die Atmosphäre",
+        "ar": "أجواء"
+      },
+      {
+        "de": "aufpassen",
+        "ar": "ينتبه"
+      },
+      {
+        "de": "der Beginn",
+        "ar": "بداية"
+      },
+      {
+        "de": "beginnen",
+        "ar": "يبدأ"
+      },
+      {
+        "de": "besondere",
+        "ar": "خاص / مميز"
+      },
+      {
+        "de": "das Double Feature",
+        "ar": "عرض فيلمين متتاليين"
+      },
+      {
+        "de": "der Eintritt",
+        "ar": "دخول / رسم دخول"
+      },
+      {
+        "de": "extra",
+        "ar": "إضافي / خصيصًا"
+      },
+      {
+        "de": "fehlen",
+        "ar": "ينقص / يغيب"
+      },
+      {
+        "de": "der Franken",
+        "ar": "فرنك سويسري"
+      },
+      {
+        "de": "früh",
+        "ar": "مبكر"
+      },
+      {
+        "de": "genießen",
+        "ar": "يستمتع بـ"
+      },
+      {
+        "de": "der Halbmarathon",
+        "ar": "نصف ماراثون"
+      },
+      {
+        "de": "die Karte",
+        "ar": "تذكرة / بطاقة"
+      },
+      {
+        "de": "der Konzertbeginn",
+        "ar": "بداية الحفل الموسيقي"
+      },
+      {
+        "de": "die Kultur-Nacht",
+        "ar": "ليلة ثقافية"
+      },
+      {
+        "de": "laufen",
+        "ar": "يجري / يمشي"
+      },
+      {
+        "de": "los sein",
+        "ar": "يحدث / يجري"
+      },
+      {
+        "de": "der Marathon",
+        "ar": "ماراثون"
+      },
+      {
+        "de": "die Museumsnacht",
+        "ar": "ليلة المتاحف"
+      },
+      {
+        "de": "die Nacht",
+        "ar": "ليلة"
+      },
+      {
+        "de": "die Natur",
+        "ar": "طبيعة"
+      },
+      {
+        "de": "das Open-Air-Kino",
+        "ar": "سينما في الهواء الطلق"
+      },
+      {
+        "de": "das Programm",
+        "ar": "برنامج"
+      },
+      {
+        "de": "die Aktivität",
+        "ar": "نشاط"
+      },
+      {
+        "de": "das Fußballspiel",
+        "ar": "مباراة كرة قدم"
+      },
+      {
+        "de": "die Lust",
+        "ar": "رغبة"
+      },
+      {
+        "de": "warum",
+        "ar": "لماذا"
+      },
+      {
+        "de": "das Ereignis",
+        "ar": "حدث"
+      },
+      {
+        "de": "die Präposition",
+        "ar": "حرف جر"
+      },
+      {
+        "de": "enden",
+        "ar": "ينتهي"
+      },
+      {
+        "de": "die Verabredung",
+        "ar": "اتفاق على لقاء / موعد"
+      },
+      {
+        "de": "zusagen",
+        "ar": "يوافق على دعوة"
+      },
+      {
+        "de": "die Absage",
+        "ar": "اعتذار عن حضور / إلغاء"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "فاتورة / حساب"
+      },
+      {
+        "de": "die Vorspeise",
+        "ar": "طبق مقبلات"
+      },
+      {
+        "de": "das Hauptgericht",
+        "ar": "طبق رئيسي"
+      },
+      {
+        "de": "der Nachtisch",
+        "ar": "تحلية"
+      },
+      {
+        "de": "die Reservierung",
+        "ar": "حجز"
+      },
+      {
+        "de": "reservieren",
+        "ar": "يحجز"
+      },
+      {
+        "de": "gemeinsam",
+        "ar": "معًا / مشترك"
+      },
+      {
+        "de": "mitnehmen",
+        "ar": "يأخذ معه"
+      },
+      {
+        "de": "die Eintrittskarte",
+        "ar": "تذكرة دخول"
+      },
+      {
+        "de": "das Lammfleisch",
+        "ar": "لحم الضأن"
+      },
+      {
+        "de": "das Rindfleisch",
+        "ar": "لحم بقري"
+      },
+      {
+        "de": "das Schweinefleisch",
+        "ar": "لحم خنزير"
+      },
+      {
+        "de": "die Forelle",
+        "ar": "سمك التروتة"
+      },
+      {
+        "de": "der Tunfisch",
+        "ar": "تونة"
+      },
+      {
+        "de": "der Lachs",
+        "ar": "سلمون"
+      },
+      {
+        "de": "die Garnele",
+        "ar": "جمبري"
+      },
+      {
+        "de": "der Hummer",
+        "ar": "كركند / لوبستر"
+      },
+      {
+        "de": "das Eigelb",
+        "ar": "صفار البيض"
+      },
+      {
+        "de": "das Eiweiß",
+        "ar": "بياض البيض / بروتين بحسب السياق"
+      },
+      {
+        "de": "der Quark",
+        "ar": "جبن خثارة طازج"
+      },
+      {
+        "de": "die Sahne",
+        "ar": "كريمة"
+      },
+      {
+        "de": "die Süßkartoffel",
+        "ar": "بطاطا حلوة"
+      },
+      {
+        "de": "der Lauch",
+        "ar": "كراث"
+      },
+      {
+        "de": "das Radieschen",
+        "ar": "فجل صغير"
+      },
+      {
+        "de": "die Frühlingszwiebel",
+        "ar": "بصل أخضر"
+      },
+      {
+        "de": "die Rote Bete",
+        "ar": "شمندر / بنجر"
+      },
+      {
+        "de": "der Kopfsalat",
+        "ar": "خس رأسي"
+      },
+      {
+        "de": "der Eisbergsalat",
+        "ar": "خس آيسبرغ"
+      },
+      {
+        "de": "der Rotkohl",
+        "ar": "كرنب أحمر"
+      },
+      {
+        "de": "der Weißkohl",
+        "ar": "كرنب أبيض"
+      },
+      {
+        "de": "der Blumenkohl",
+        "ar": "قرنبيط"
+      },
+      {
+        "de": "der Brokkoli",
+        "ar": "بروكلي"
+      },
+      {
+        "de": "die Aubergine",
+        "ar": "باذنجان"
+      },
+      {
+        "de": "die Okraschote",
+        "ar": "قرن بامية"
+      },
+      {
+        "de": "die Chilischote",
+        "ar": "قرن فلفل حار"
+      },
+      {
+        "de": "der Mais",
+        "ar": "ذرة"
+      },
+      {
+        "de": "schälen",
+        "ar": "يقشّر"
+      },
+      {
+        "de": "roh",
+        "ar": "نيء"
+      },
+      {
+        "de": "gegart",
+        "ar": "مطهو"
+      },
+      {
+        "de": "das Püree",
+        "ar": "مهروس"
+      },
+      {
+        "de": "die Brombeere",
+        "ar": "توت أسود"
+      },
+      {
+        "de": "die Himbeere",
+        "ar": "توت العليق"
+      },
+      {
+        "de": "die Heidelbeere",
+        "ar": "توت أزرق"
+      },
+      {
+        "de": "die Weintraube",
+        "ar": "حبة عنب"
+      },
+      {
+        "de": "die Nektarine",
+        "ar": "نكتارين "
+      },
+      {
+        "de": "die Aprikose",
+        "ar": "مشمش"
+      },
+      {
+        "de": "die Honigmelone",
+        "ar": "شمام عسلي"
+      },
+      {
+        "de": "die Wassermelone",
+        "ar": "بطيخ"
+      },
+      {
+        "de": "die Limette",
+        "ar": "ليمون أخضر"
+      },
+      {
+        "de": "die Clementine",
+        "ar": "كلمنتينا / يوسفي"
+      },
+      {
+        "de": "die Grapefruit",
+        "ar": "جريب فروت"
+      },
+      {
+        "de": "der Essig",
+        "ar": "خل"
+      },
+      {
+        "de": "das Olivenöl",
+        "ar": "زيت زيتون"
+      },
+      {
+        "de": "die Pfeffermühle",
+        "ar": "مطحنة فلفل"
+      },
+      {
+        "de": "der Senf",
+        "ar": "خردل / مستردة"
+      },
+      {
+        "de": "die Mayonnaise",
+        "ar": "مايونيز"
+      },
+      {
+        "de": "die Sojasoße",
+        "ar": "صوص الصويا"
+      },
+      {
+        "de": "das Vollkornbrot",
+        "ar": "خبز حبوب كاملة"
+      },
+      {
+        "de": "das Fladenbrot",
+        "ar": "خبز مسطح"
+      },
+      {
+        "de": "das Weißbrot",
+        "ar": "خبز أبيض"
+      },
+      {
+        "de": "die Scheibe",
+        "ar": "شريحة"
+      },
+      {
+        "de": "der Kräutertee",
+        "ar": "شاي أعشاب"
+      },
+      {
+        "de": "der Teebeutel",
+        "ar": "كيس شاي"
+      },
+      {
+        "de": "der Becher",
+        "ar": "كوب بدون مقبض"
+      },
+      {
+        "de": "der Deckel",
+        "ar": "غطاء"
+      },
+      {
+        "de": "der Lieferservice",
+        "ar": "خدمة توصيل"
+      },
+      {
+        "de": "liefern",
+        "ar": "يوصل"
+      },
+      {
+        "de": "der Eintopf",
+        "ar": "يخنة في وعاء واحد"
+      },
+      {
+        "de": "das Stäbchen",
+        "ar": "عود أكل صغير"
+      },
+      {
+        "de": "der Essteller",
+        "ar": "طبق طعام"
+      },
+      {
+        "de": "das Wasserglas",
+        "ar": "كأس ماء"
+      },
+      {
+        "de": "der Dessertlöffel",
+        "ar": "ملعقة حلوى"
+      },
+      {
+        "de": "der Suppenlöffel",
+        "ar": "ملعقة شوربة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich lade dich am Samstag ein.",
+        "ar": "أدعوك يوم السبت."
+      },
+      {
+        "de": "Am dritten Mai habe ich frei.",
+        "ar": "أنا متفرغ في الثالث من مايو."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich rufe dich morgen ___.",
+        "correct": "an",
+        "options": [
+          "an",
+          "auf",
+          "ein"
+        ],
+        "why": "anrufen → rufe … an."
+      },
+      {
+        "stem": "Er besucht ___ (ich).",
+        "correct": "mich",
+        "options": [
+          "mich",
+          "mir",
+          "ich"
+        ],
+        "why": "besuchen + Akkusativ."
+      },
+      {
+        "stem": "Heute ist der ___ Mai. (3.)",
+        "correct": "dritte",
+        "options": [
+          "dritte",
+          "dreite",
+          "dritten"
+        ],
+        "why": "استثناء drei → dritte."
+      },
+      {
+        "stem": "Wir feiern am ___ Juli. (7.)",
+        "correct": "siebten",
+        "options": [
+          "siebten",
+          "sieben",
+          "siebte"
+        ],
+        "why": "am + Dativ."
+      },
+      {
+        "stem": "Heute ist der ___ August. (20.)",
+        "correct": "zwanzigste",
+        "options": [
+          "zwanzigste",
+          "zwanzigte",
+          "zwanzigsten"
+        ],
+        "why": "ab 20: -ste."
+      },
+      {
+        "stem": "Geburtstag am 21.3.?",
+        "correct": "am einundzwanzigsten März",
+        "options": [
+          "am einundzwanzigsten März",
+          "am einundzwanzigste März",
+          "im einundzwanzigsten März"
+        ],
+        "why": "-sten بعد am."
+      },
+      {
+        "stem": "Wir feiern ___ Dezember.",
+        "correct": "im",
+        "options": [
+          "im",
+          "am",
+          "um"
+        ],
+        "why": "الشهر im."
+      },
+      {
+        "stem": "Wir treffen uns ___ Samstag.",
+        "correct": "am",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "why": "اليوم am."
+      },
+      {
+        "stem": "Die Party fängt ___ halb sieben an.",
+        "correct": "um",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "why": "الساعة um."
+      },
+      {
+        "stem": "Sie ___ uns zur Party ___. (einladen)",
+        "correct": "lädt / ein",
+        "options": [
+          "lädt / ein",
+          "ladet / ein",
+          "einlädt / –"
+        ],
+        "why": "sie مفرد lädt … ein."
+      },
+      {
+        "stem": "Der Film ___ um acht ___.",
+        "correct": "fängt / an",
+        "options": [
+          "fängt / an",
+          "fangt / an",
+          "anfängt / –"
+        ],
+        "why": "fängt an."
+      },
+      {
+        "stem": "___ du mich morgen ___? (abholen)",
+        "correct": "Holst / ab",
+        "options": [
+          "Holst / ab",
+          "Abholst / –",
+          "Holt / ab"
+        ],
+        "why": "سؤال يبدأ بالفعل."
+      },
+      {
+        "stem": "Ich will dich ___.",
+        "correct": "anrufen",
+        "options": [
+          "anrufen",
+          "rufe an",
+          "anzu rufen"
+        ],
+        "why": "مصدر متصل."
+      },
+      {
+        "stem": "Wir können etwas ___.",
+        "correct": "mitbringen",
+        "options": [
+          "mitbringen",
+          "bringen mit",
+          "mitbringt"
+        ],
+        "why": "المصدر في النهاية."
+      },
+      {
+        "stem": "Bringt bitte Saft ___!",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "an",
+          "aus"
+        ],
+        "why": "mitbringen."
+      },
+      {
+        "stem": "Ich sehe den Mann. Ich sehe ___.",
+        "correct": "ihn",
+        "options": [
+          "ihn",
+          "ihm",
+          "er"
+        ],
+        "why": "Akkusativ."
+      },
+      {
+        "stem": "Ich kenne Anna. Ich kenne ___.",
+        "correct": "sie",
+        "options": [
+          "sie",
+          "ihr",
+          "ihn"
+        ],
+        "why": "Akkusativ مؤنث."
+      },
+      {
+        "stem": "Das Kind ist hier. Ich sehe ___.",
+        "correct": "es",
+        "options": [
+          "es",
+          "ihm",
+          "er"
+        ],
+        "why": "محايد Akk."
+      },
+      {
+        "stem": "Rufst du ___ morgen an? (ich)",
+        "correct": "mich",
+        "options": [
+          "mich",
+          "mir",
+          "ich"
+        ],
+        "why": "anrufen + Akk."
+      },
+      {
+        "stem": "Wir besuchen ___. (ihr)",
+        "correct": "euch",
+        "options": [
+          "euch",
+          "ihr",
+          "sie"
+        ],
+        "why": "ihr → euch."
+      },
+      {
+        "stem": "Er lädt ___ ein. (wir)",
+        "correct": "uns",
+        "options": [
+          "uns",
+          "wir",
+          "ihnen"
+        ],
+        "why": "wir → uns."
+      },
+      {
+        "stem": "Ich sehe ___ morgen, Frau Klein.",
+        "correct": "Sie",
+        "options": [
+          "Sie",
+          "sie",
+          "Ihnen"
+        ],
+        "why": "الرسمي Akkusativ Sie."
+      },
+      {
+        "stem": "Das ist für ___. (du)",
+        "correct": "dich",
+        "options": [
+          "dich",
+          "dir",
+          "du"
+        ],
+        "why": "für + Akkusativ."
+      },
+      {
+        "stem": "Ich fahre mit ___. (du)",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "du"
+        ],
+        "why": "mit + Dativ."
+      },
+      {
+        "stem": "Gestern ___ wir im Café.",
+        "correct": "waren",
+        "options": [
+          "waren",
+          "war",
+          "wart"
+        ],
+        "why": "wir waren."
+      },
+      {
+        "stem": "Ihr ___ gestern viel Spaß.",
+        "correct": "hattet",
+        "options": [
+          "hattet",
+          "hatte",
+          "hatten"
+        ],
+        "why": "ihr hattet."
+      },
+      {
+        "stem": "___ du am Samstag im Kino?",
+        "correct": "Warst",
+        "options": [
+          "Warst",
+          "Waren",
+          "War"
+        ],
+        "why": "du warst."
+      },
+      {
+        "stem": "Ich ___ gestern Hunger.",
+        "correct": "hatte",
+        "options": [
+          "hatte",
+          "war",
+          "habe gewesen"
+        ],
+        "why": "Hunger haben."
+      },
+      {
+        "stem": "Die Getränke ___ warm.",
+        "correct": "waren",
+        "options": [
+          "waren",
+          "war",
+          "hatten"
+        ],
+        "why": "Plural waren."
+      },
+      {
+        "stem": "Wir gehen ___ Kino.",
+        "correct": "ins",
+        "options": [
+          "ins",
+          "im",
+          "in der"
+        ],
+        "why": "وجهة in das."
+      },
+      {
+        "stem": "Wir sind ___ Park.",
+        "correct": "im",
+        "options": [
+          "im",
+          "in den",
+          "ans"
+        ],
+        "why": "موقع in dem."
+      },
+      {
+        "stem": "Was bedeutet „Ich lade dich ein“?",
+        "correct": "أدعوك / حسب السياق سأدفع لك",
+        "options": [
+          "أدعوك / حسب السياق سأدفع لك",
+          "أستلمك من المحطة",
+          "أعتذر منك"
+        ],
+        "why": "einladen."
+      },
+      {
+        "stem": "Wir möchten die Rechnung. Was passt?",
+        "correct": "Zahlen, bitte.",
+        "options": [
+          "Zahlen, bitte.",
+          "Ich möchte einen Termin.",
+          "Wann stehen Sie auf?"
+        ],
+        "why": "طلب الحساب."
+      },
+      {
+        "stem": "Wir zahlen einzeln. Was sagen wir?",
+        "correct": "Getrennt, bitte.",
+        "options": [
+          "Getrennt, bitte.",
+          "Zusammen, bitte.",
+          "Auf Wiederhören."
+        ],
+        "why": "كل على حدة."
+      },
+      {
+        "stem": "Was ist höflicher im Restaurant?",
+        "correct": "Ich hätte gern einen Tee.",
+        "options": [
+          "Ich hätte gern einen Tee.",
+          "Gib Tee!",
+          "Ich muss Tee haben."
+        ],
+        "why": "طلب مهذب."
+      },
+      {
+        "stem": "„Hast du schon was vor?“ heißt …",
+        "correct": "Hast du schon etwas vor?",
+        "options": [
+          "Hast du schon etwas vor?",
+          "Hast du das schon bezahlt?",
+          "Hast du Hunger?"
+        ],
+        "why": "عبارة يومية للسؤال عن الخطط."
+      }
+    ],
+    "speaking": "صف هوايتين وخطّط للقاء مع صديق، واقترح تاريخًا ووقتًا ومكانًا. مثل حوار مطعم واطلب الحساب.",
+    "writing": "اكتب دعوة إلى احتفال من 7–9 جمل: Betreff، التاريخ، الوقت، المكان، ما الذي يجب إحضاره، اقتراح بديل إذا لم يستطع الحضور، والخاتمة.",
+    "model": "Betreff: Einladung zum Geburtstag\nLiebe Lina, am dritten Mai habe ich Geburtstag. Wir feiern am Samstag um halb sechs bei mir. Ich bringe Kuchen und Saft. Kannst du etwas Obst mitbringen? Ruf mich bitte am Freitag an. Ich freue mich auf dich! Liebe Grüße, Ben",
+    "listening": "Ben lädt Lina am Freitag ins Kino ein. Der Film beginnt um acht Uhr. A: Lina, hast du am Freitag schon etwas vor? B: Nein, noch nicht. A: Ich habe zwei Kinokarten. Möchtest du mitkommen? B: Gern! Wo treffen wir uns? A: Vor dem Kino um Viertel vor acht. Danach können wir ins Restaurant gehen. B: Schön! Ich bringe dir dein Buch mit. A: Danke. Wir können auch zusammen nach Hause fahren. B: Das ist eine gute Idee. Mein letzter Bus fährt um elf. A: Dann gehen wir rechtzeitig los.",
+    "listenQ": {
+      "stem": "Wann beginnt der Film?",
+      "correct": "Um acht.",
+      "options": [
+        "Um acht.",
+        "Um sechs.",
+        "Am Samstag."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Hallo Tom, ich habe am Samstag Zeit. Wollen wir um drei Uhr ins Kino gehen? Danach können wir Pizza essen. Meine Schwester Lea möchte auch mitkommen. Sie hat am Sonntag Geburtstag, aber am Samstag hat sie frei. Der Film beginnt um Viertel nach drei. Treffen wir uns um halb drei vor dem Kino. Eine Karte kostet acht Euro. Ich kaufe die Karten online. Bitte bring etwas Geld für das Essen mit. Nach dem Restaurant können wir noch im Park spazieren gehen. Schreib mir bitte bis Freitag. Liebe Grüße, Ben.",
+      "q": {
+        "stem": "Was machen sie zuerst?",
+        "correct": "Sie gehen ins Kino.",
+        "options": [
+          "Sie gehen ins Kino.",
+          "Sie essen Pizza.",
+          "Sie besuchen die Familie."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Was machen sie zuerst?",
+          "correct": "Sie gehen ins Kino.",
+          "options": [
+            "Sie gehen ins Kino.",
+            "Sie essen Pizza.",
+            "Sie besuchen die Familie."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Wer möchte noch mitkommen?",
+          "correct": "Lea.",
+          "options": [
+            "Lea.",
+            "Toms Vater.",
+            "Ein Kollege."
+          ],
+          "why": "أخت Ben."
+        },
+        {
+          "stem": "Wann treffen sie sich?",
+          "correct": "Um 14:30 Uhr.",
+          "options": [
+            "Um 14:30 Uhr.",
+            "Um 15:15 Uhr.",
+            "Um 16 Uhr."
+          ],
+          "why": "halb drei."
+        },
+        {
+          "stem": "Was kosten drei Karten?",
+          "correct": "24 Euro.",
+          "options": [
+            "24 Euro.",
+            "16 Euro.",
+            "8 Euro."
+          ],
+          "why": "8×3."
+        },
+        {
+          "stem": "Bis wann soll Tom antworten?",
+          "correct": "Bis Freitag.",
+          "options": [
+            "Bis Freitag.",
+            "Bis Sonntag.",
+            "Bis Montag."
+          ],
+          "why": "الجمعة."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "خطط ليوم مع الأصدقاء، قل التاريخ بالشكل الصحيح، اكتب دعوة وردًا وقبولًا أو اعتذارًا، استعمل trennbare Verben وAkkusativpronomen وfür، اطلب الطعام واحكِ عن أمس بـ war/hatte.",
+    "grammarSections": [
+      [
+        "Modul 1 · Datum وOrdinalzahlen",
+        "من 1–19 غالبًا -te، مع erste/dritte/siebte/achte؛ من 20 -ste. Heute ist der … (Nominativ)؛ am + Dativ يعطينا -ten/-sten. في التاريخ المكتوب نجد نقطة: 3. Mai.",
+        "der erste Januar – am ersten Januar | der dritte März – am dritten März | der siebte Juli – am siebten Juli | der zwanzigste August – am zwanzigsten August"
+      ],
+      [
+        "Zeitangaben · um / am / im",
+        "um الساعة، am اليوم والتاريخ، im الشهر والفصل. التاريخ في دعوة: am Samstag, dem 14. Juni أو am Samstag, den 14. Juni (تعبير شائع). عند ذكر السنة: 2025 أو im Jahr 2025.",
+        "um sieben | am Montag | am fünften Mai | im Juli | im Sommer | im Jahr 2025"
+      ],
+      [
+        "Trennbare Verben · Satzklammer",
+        "einladen، anrufen، abholen، mitbringen، mitkommen، anfangen. البادئة المنفصلة في نهاية الجملة بعد تصريف الجذر، مع W-Frage أو نعم/لا أيضًا.",
+        "Ich lade dich ein. | Er fängt um zehn an. | Wann rufst du mich an? | Bringst du Kuchen mit? | Heute hole ich dich ab."
+      ],
+      [
+        "Modalverb + Infinitiv",
+        "مع können أو wollen أو müssen أو möchten، يبقى الفعل المنفصل كلمة واحدة في آخر الجملة. في سؤال الأمر للجمع: Bringt … mit! لا تخلط بين المصدر والفعل المصرف.",
+        "Wir wollen euch einladen. | Kannst du mich abholen? | Ich muss noch einkaufen. | Bringt bitte Getränke mit!"
+      ],
+      [
+        "Modul 2 · Akkusativpronomen",
+        "ich→mich, du→dich, er→ihn, sie→sie, es→es, wir→uns, ihr→euch, sie جمع→sie, Sie→Sie. استبدل الاسم بالضمير إذا كان معروفًا. في هذه الأمثلة sehen/kennen/treffen/anrufen/besuchen يحتاج المفعول Akkusativ.",
+        "Ich sehe den Hund. Ich sehe ihn. | Wir besuchen Lea. Wir besuchen sie. | Rufst du mich an? | Ich lade euch ein. | Ich kenne Sie."
+      ],
+      [
+        "für + Akkusativ ، mit + Dativ",
+        "für يحدد المستفيد أو الغرض ويأخذ Akkusativ؛ mit يحدد المصاحبة أو الوسيلة ويأخذ Dativ. لا تترجم العربي فقط؛ اختبر الحالة.",
+        "Das Geschenk ist für dich. | Ich kaufe Wasser für den Hund. | Ich gehe mit dir ins Café. | Wir fahren mit dem Fahrrad."
+      ],
+      [
+        "Präteritum von sein und haben",
+        "تستخدم war وhatte بكثرة في الكلام أيضًا: ich/er war, du warst, wir/sie waren, ihr wart؛ ich/er hatte, du hattest, wir/sie hatten, ihr hattet. احكِ عن حالة سابقة أو امتلاك/شعور: Hunger haben, Durst haben.",
+        "Gestern war ich müde. | Wo wart ihr? | Wir hatten Hunger. | Hattest du Spaß? | Die Pizza war kalt."
+      ],
+      [
+        "Wo? / Wohin? · نشاط ومكان",
+        "in den Park / ins Kino / ins Café للوجهة، im Park / im Kino / im Café للموقع: in + Akk. للاتجاه إلى مكان وin + Dat. للموقع. لا تعمم أن كل حركة = Akk.؛ ich laufe im Park حركة داخل المكان.",
+        "Wir gehen ins Kino. | Wir sind im Kino. | Ich gehe in die Stadt. | Ich bin in der Stadt. | Ich laufe im Park."
+      ],
+      [
+        "Einladung und Restaurant · Register",
+        "دعوة ودية: Liebe … / Lieber …، تاريخ ووقت ومكان، ماذا يحضر، سؤال عن القبول، Liebe Grüße. في المطعم Ich hätte gern … أو Ich nehme …، Rechnung bitte؛ getrennt مقابل zusammen. اختصر في المحادثة اليومية: Hast du schon was vor? = Hast du schon etwas vor?",
+        "Hast du Lust auf einen Film? | Leider kann ich nicht. | Ich bringe Saft mit. | Die Rechnung, bitte. | Zahlen wir zusammen oder getrennt?"
+      ],
+      [
+        "Aussprache & D-A-CH",
+        "استمع لنبر EINladen وMITbringen وANrufen؛ نبر höflich وHöflichkeit، وich/ch بعد i غير صوت ach بعد a. في النمسا Beisl، وفي سويسرا Beiz محلات بسيطة للأكل والشرب؛ أسماء إقليمية لا قواعد مطلقة أو توصية ثقافية.",
+        "Hast du schon was vor? | Kommst du mit? | Ich lade dich EIN. | Für mich bitte einen Tee."
+      ]
+    ],
+    "verbTable": [
+      [
+        "einladen",
+        "hat eingeladen",
+        "يدعو"
+      ],
+      [
+        "abholen",
+        "hat abgeholt",
+        "يذهب لإحضار شخص"
+      ],
+      [
+        "anfangen",
+        "hat angefangen",
+        "يبدأ"
+      ],
+      [
+        "aufhören",
+        "hat aufgehört",
+        "يتوقف"
+      ],
+      [
+        "mitkommen",
+        "ist mitgekommen",
+        "يأتي معك"
+      ],
+      [
+        "mitmachen",
+        "hat mitgemacht",
+        "يشارك"
+      ],
+      [
+        "mitbringen",
+        "hat mitgebracht",
+        "يحضر معه"
+      ],
+      [
+        "mitnehmen",
+        "hat mitgenommen",
+        "يأخذ معه"
+      ],
+      [
+        "einsammeln",
+        "hat eingesammelt",
+        "يجمع"
+      ],
+      [
+        "anrufen",
+        "hat angerufen",
+        "يتصل"
+      ],
+      [
+        "sich treffen",
+        "hat sich getroffen",
+        "يلتقي"
+      ],
+      [
+        "sich freuen",
+        "hat sich gefreut",
+        "يفرح"
+      ],
+      [
+        "gratulieren",
+        "hat gratuliert",
+        "يهنئ"
+      ],
+      [
+        "feiern",
+        "hat gefeiert",
+        "يحتفل"
+      ],
+      [
+        "schenken",
+        "hat geschenkt",
+        "يهدي"
+      ],
+      [
+        "bestellen",
+        "hat bestellt",
+        "يطلب"
+      ],
+      [
+        "bezahlen",
+        "hat bezahlt",
+        "يدفع"
+      ],
+      [
+        "reservieren",
+        "hat reserviert",
+        "يحجز"
+      ],
+      [
+        "bringen",
+        "hat gebracht",
+        "يحضر"
+      ],
+      [
+        "schmecken",
+        "hat geschmeckt",
+        "يطيب مذاقه"
+      ],
+      [
+        "probieren",
+        "hat probiert",
+        "يجرب"
+      ],
+      [
+        "ausgehen",
+        "ist ausgegangen",
+        "يخرج"
+      ],
+      [
+        "wandern",
+        "ist gewandert",
+        "يتنزه"
+      ],
+      [
+        "klettern",
+        "ist geklettert / hat geklettert",
+        "يتسلق"
+      ],
+      [
+        "schwimmen",
+        "ist geschwommen / hat geschwommen",
+        "يسبح"
+      ],
+      [
+        "regnen",
+        "hat geregnet",
+        "تمطر"
+      ],
+      [
+        "sein",
+        "ist gewesen",
+        "يكون"
+      ],
+      [
+        "haben",
+        "hat gehabt",
+        "يملك / لديه"
+      ],
+      [
+        "bleiben",
+        "ist geblieben",
+        "يبقى"
+      ],
+      [
+        "werden",
+        "ist geworden",
+        "يصبح"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Einladung zum Picknick",
+        "text": "Liebe Freunde, am zwölften Juni werde ich dreißig Jahre alt. Ich möchte mit euch feiern. Am Samstag, dem vierzehnten Juni, machen wir ein Picknick am See. Der Treffpunkt ist um elf Uhr an der Bushaltestelle. Ich bringe Brot, Käse und einen Kuchen mit. Bitte bringt Getränke und etwas Obst mit. Bei Regen bleiben wir nicht zu Hause: Dann gehen wir in das Café neben dem Park. Kannst du kommen? Schreib mir bis Mittwoch. Mein Bruder holt die Gäste ohne Fahrrad am Bahnhof ab. Ich freue mich auf euch! Viele Grüße, Lina.",
+        "questions": [
+          {
+            "stem": "Wann ist Linas Geburtstag?",
+            "correct": "Am zwölften Juni.",
+            "options": [
+              "Am zwölften Juni.",
+              "Am vierzehnten Juni.",
+              "Am elften Juni."
+            ],
+            "why": "12/6."
+          },
+          {
+            "stem": "Wann ist das Picknick?",
+            "correct": "Am vierzehnten Juni.",
+            "options": [
+              "Am vierzehnten Juni.",
+              "Am zwölften Juni.",
+              "Am Mittwoch."
+            ],
+            "why": "14/6."
+          },
+          {
+            "stem": "Was sollen die Freunde mitbringen?",
+            "correct": "Getränke und Obst.",
+            "options": [
+              "Getränke und Obst.",
+              "Brot und Käse.",
+              "Nur Kuchen."
+            ],
+            "why": "مشروبات وفاكهة."
+          },
+          {
+            "stem": "Was machen sie bei Regen?",
+            "correct": "Sie gehen ins Café.",
+            "options": [
+              "Sie gehen ins Café.",
+              "Sie bleiben zu Hause.",
+              "Sie gehen zum Bahnhof."
+            ],
+            "why": "خطة بديلة."
+          }
+        ]
+      },
+      {
+        "title": "Speisekarte und Wochenendbericht",
+        "text": "Im Café am See gibt es heute Tomatensuppe für vier Euro, Salat für sechs Euro und Nudeln für neun Euro. Eine Tasse Kaffee kostet zwei Euro fünfzig, ein Wasser kostet zwei Euro. Gestern waren Mila und Leon dort. Mila hatte großen Hunger und bestellte Nudeln. Leon wollte nicht viel essen. Er nahm eine Suppe und einen Kaffee. Das Essen war warm und lecker. Am Ende wollten beide zusammen bezahlen. Heute möchten sie wieder an den See fahren, aber nicht ins Café. Sie bringen ein Picknick mit.",
+        "questions": [
+          {
+            "stem": "Was kostet die Tomatensuppe?",
+            "correct": "4 Euro.",
+            "options": [
+              "4 Euro.",
+              "6 Euro.",
+              "9 Euro."
+            ],
+            "why": "السعر في القائمة."
+          },
+          {
+            "stem": "Was bestellte Mila?",
+            "correct": "Nudeln.",
+            "options": [
+              "Nudeln.",
+              "Salat.",
+              "Suppe."
+            ],
+            "why": "Nudeln."
+          },
+          {
+            "stem": "Was kosteten Leons Suppe und Kaffee?",
+            "correct": "6,50 Euro.",
+            "options": [
+              "6,50 Euro.",
+              "8,50 Euro.",
+              "9 Euro."
+            ],
+            "why": "4+2,50."
+          },
+          {
+            "stem": "Was machen sie heute?",
+            "correct": "Sie machen ein Picknick.",
+            "options": [
+              "Sie machen ein Picknick.",
+              "Sie essen wieder im Café.",
+              "Sie bleiben zu Hause."
+            ],
+            "why": "اليوم نزهة."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Wann beginnt der Film?",
+        "correct": "Um acht.",
+        "options": [
+          "Um acht.",
+          "Um sechs.",
+          "Am Samstag."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Wann treffen sie sich vor dem Kino?",
+        "correct": "Um 19:45 Uhr.",
+        "options": [
+          "Um 19:45 Uhr.",
+          "Um 20:15 Uhr.",
+          "Um 19:15 Uhr."
+        ],
+        "why": "Viertel vor acht."
+      },
+      {
+        "stem": "Was bringt Lina mit?",
+        "correct": "Bens Buch.",
+        "options": [
+          "Bens Buch.",
+          "Zwei Kinokarten.",
+          "Einen Kuchen."
+        ],
+        "why": "الكتاب."
+      },
+      {
+        "stem": "Wohin wollen sie nach dem Film?",
+        "correct": "Ins Restaurant.",
+        "options": [
+          "Ins Restaurant.",
+          "Zum Bahnhof.",
+          "Ins Museum."
+        ],
+        "why": "مطعم."
+      },
+      {
+        "stem": "Wann fährt Linas letzter Bus?",
+        "correct": "Um elf.",
+        "options": [
+          "Um elf.",
+          "Um zehn.",
+          "Um acht."
+        ],
+        "why": "23:00."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Am Geburtstag",
+        "text": "A: Hallo Sara, ich möchte Amir am Samstag überraschen. Er hat am dritten Mai Geburtstag. B: Schön! Was machen wir? A: Eine kleine Feier im Garten. Sie fängt um halb vier an. B: Kann ich meine Schwester mitbringen? A: Natürlich, ich lade euch beide ein. Wir sammeln auch Geld für ein Geschenk ein. Fünf Euro pro Person reichen. B: Gut. Ich bringe einen Salat und Apfelsaft mit. A: Super! Ruf mich bitte am Freitag an. B: Mache ich. Soll ich Amir etwas sagen? A: Nein, bitte nicht. Es ist eine Überraschung!",
+        "questions": [
+          {
+            "stem": "Wann hat Amir Geburtstag?",
+            "correct": "Am dritten Mai.",
+            "options": [
+              "Am dritten Mai.",
+              "Am fünften Mai.",
+              "Am ersten Mai."
+            ],
+            "why": "3/5."
+          },
+          {
+            "stem": "Wann fängt die Feier an?",
+            "correct": "Um 15:30 Uhr.",
+            "options": [
+              "Um 15:30 Uhr.",
+              "Um 16:30 Uhr.",
+              "Um 14 Uhr."
+            ],
+            "why": "halb vier."
+          },
+          {
+            "stem": "Wie viel Geld pro Person?",
+            "correct": "Fünf Euro.",
+            "options": [
+              "Fünf Euro.",
+              "Drei Euro.",
+              "Zehn Euro."
+            ],
+            "why": "5."
+          },
+          {
+            "stem": "Was soll Sara am Freitag machen?",
+            "correct": "Anrufen.",
+            "options": [
+              "Anrufen.",
+              "Amir informieren.",
+              "Den Garten kaufen."
+            ],
+            "why": "تتصل."
+          }
+        ]
+      },
+      {
+        "title": "Im Restaurant zahlen",
+        "text": "A: Guten Abend! Haben Sie gewählt? B: Ja, ich hätte gern einen Salat und eine Apfelsaftschorle. C: Für mich bitte Nudeln mit Gemüse und ein Wasser. A: Sehr gern. Möchten Sie noch etwas? B: Nein, danke. A: Hat es Ihnen geschmeckt? C: Ja, die Nudeln waren sehr gut. B: Der Salat war auch lecker. Wir möchten jetzt zahlen. A: Zusammen oder getrennt? B: Getrennt, bitte. A: Für Sie macht das neun Euro und für Sie zwölf Euro. C: Hier sind zwölf Euro. B: Hier sind zehn Euro, stimmt so. A: Vielen Dank, schönen Abend!",
+        "questions": [
+          {
+            "stem": "Was bestellt die erste Person zu essen?",
+            "correct": "Einen Salat.",
+            "options": [
+              "Einen Salat.",
+              "Nudeln.",
+              "Eine Suppe."
+            ],
+            "why": "سلطة."
+          },
+          {
+            "stem": "Was trinken sie?",
+            "correct": "Apfelsaftschorle und Wasser.",
+            "options": [
+              "Apfelsaftschorle und Wasser.",
+              "Kaffee und Tee.",
+              "Nur Wasser."
+            ],
+            "why": "مشروبان."
+          },
+          {
+            "stem": "Wie möchten sie bezahlen?",
+            "correct": "Getrennt.",
+            "options": [
+              "Getrennt.",
+              "Zusammen.",
+              "Morgen."
+            ],
+            "why": "منفصل."
+          },
+          {
+            "stem": "Wie viel Trinkgeld gibt die erste Person?",
+            "correct": "Ein Euro.",
+            "options": [
+              "Ein Euro.",
+              "Zwei Euro.",
+              "Drei Euro."
+            ],
+            "why": "10 bezahlt, 9 حساب."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Einladung annehmen",
+        "prompt": "رد على الدعوة: اشكر صاحبها، أكد التاريخ والوقت، أخبره بما ستحضر، واسأل عن مكان اللقاء.",
+        "model": "Lieber Ben, vielen Dank für deine Einladung. Ich komme gern am Samstag um halb sechs. Ich bringe Obst mit. Wo treffen wir uns genau? Bis Samstag! Liebe Grüße, Lina.",
+        "check": "شكر · تأكيد · mitbringen · سؤال."
+      },
+      {
+        "title": "Einladung ablehnen",
+        "prompt": "لا تستطيع حضور السبت بسبب العمل. اعتذر واقترح الأحد الساعة 14:30.",
+        "model": "Liebe Lina, danke für deine Einladung. Leider kann ich am Samstag nicht kommen. Ich muss arbeiten. Hast du am Sonntag um halb drei Zeit? Wir können zusammen Kaffee trinken. Liebe Grüße, Omar.",
+        "check": "اعتذار مهذب · Modalverb · موعد بديل."
+      },
+      {
+        "title": "Wie war das Wochenende?",
+        "prompt": "اكتب ست جمل عن نهاية أسبوع خيالية باستخدام war/waren وhatte/hatten، واذكر أين كنت وما كان جيدًا أو سيئًا.",
+        "model": "Am Samstag war ich im Park. Meine Freunde waren auch dort. Wir hatten viel Spaß. Am Abend waren wir im Café. Ich hatte großen Hunger. Das Essen war lecker!",
+        "check": "Präteritum · توافق الفاعل · im/ins."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Geburtstagsplanung",
+        "prompt": "أحدكما ينظم حفلة والآخر يسأل عن التاريخ والمكان والهدية ويقترح نشاطًا. استخدم 4 أفعال منفصلة.",
+        "model": "Wann fängt die Feier an? Am siebten Juni um vier. Ich lade meine Freunde ein. Kannst du sie abholen? Ja, und ich bringe Kuchen mit. Ich rufe dich morgen an.",
+        "check": "Ordinalzahl · Satzklammer · mit Modalverb."
+      },
+      {
+        "title": "Im Restaurant",
+        "prompt": "مثل دور ضيف ونادل. اطلب طبقًا ومشروبًا، اسأل عن السعر، ادفع بشكل منفصل وقل رأيك في الطعام.",
+        "model": "Guten Abend! Ich hätte gern eine Suppe und Wasser. Was kostet die Suppe? Sie kostet vier Euro. Danke, sie war lecker. Die Rechnung bitte, getrennt.",
+        "check": "höfliche Bitte · Preis · getrennt · war."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Hast du schon was vor? Kommst du mit? / Für mich bitte einen Tee. Ich lade dich ein.",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "feiern",
+      "form": "hat gefeiert",
+      "ar": "يحتفل",
+      "example": "Wir feiern am Samstag.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Fitnessstudio",
+      "form": "die Fitnessstudios",
+      "ar": "صالة رياضية",
+      "example": "Ich gehe ins Fitnessstudio.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Freizeitaktivität",
+      "form": "die Freizeitaktivitäten",
+      "ar": "نشاط في وقت الفراغ",
+      "example": "Lesen ist meine Lieblingsfreizeitaktivität.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "glauben",
+      "form": "hat geglaubt",
+      "ar": "يعتقد",
+      "example": "Ich glaube, du hast recht.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "klettern",
+      "form": "ist geklettert",
+      "ar": "يتسلق",
+      "example": "Wir klettern am Wochenende.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Ski",
+      "form": "die Ski / die Skier",
+      "ar": "زلاجة",
+      "example": "Die Ski stehen in der Garage.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "wandern",
+      "form": "ist gewandert",
+      "ar": "يتنزه مشيًا",
+      "example": "Wir wandern in den Bergen.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Pantomime",
+      "form": "die Pantomimen",
+      "ar": "تمثيل صامت",
+      "example": "Wir spielen Pantomime.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Ratebild",
+      "form": "die Ratebilder",
+      "ar": "صورة للتخمين",
+      "example": "Was zeigt das Ratebild?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "denn",
+      "form": "Modalpartikel / Konjunktion",
+      "ar": "يا ترى / لأن",
+      "example": "Was machst du denn?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "echt",
+      "form": "Adjektiv / Umgangssprache",
+      "ar": "حقيقي / فعلًا؟",
+      "example": "Echt? Das wusste ich nicht.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "einladen",
+      "form": "lädt ein · hat eingeladen",
+      "ar": "يدعو",
+      "example": "Ich lade dich zu meiner Party ein.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Fahrradtour",
+      "form": "die Fahrradtouren",
+      "ar": "جولة بالدراجة",
+      "example": "Am Sonntag machen wir eine Fahrradtour.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "hi",
+      "form": "Interjektion",
+      "ar": "مرحبا (غير رسمي)",
+      "example": "Hi, hast du kurz Zeit?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "klar",
+      "form": "Adjektiv / Adverb",
+      "ar": "واضح / بالتأكيد",
+      "example": "Klar, ich komme mit.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "klingen",
+      "form": "klingt · hat geklungen",
+      "ar": "يبدو من الصوت / يرن",
+      "example": "Das klingt gut.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Picknick",
+      "form": "die Picknicks",
+      "ar": "نزهة مع طعام",
+      "example": "Wir machen ein Picknick im Park.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "schenken",
+      "form": "hat geschenkt",
+      "ar": "يهدي",
+      "example": "Ich schenke ihr ein Buch.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Überraschung",
+      "form": "die Überraschungen",
+      "ar": "مفاجأة",
+      "example": "Das ist eine schöne Überraschung.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "wen",
+      "form": "Fragepronomen Akkusativ",
+      "ar": "مَن (مفعول به)",
+      "example": "Wen lädst du ein?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "werden",
+      "form": "wird · ist geworden",
+      "ar": "يصبح / يبلغ عمرًا",
+      "example": "Sie wird morgen dreißig.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "besonders",
+      "form": "Adverb",
+      "ar": "خصوصًا",
+      "example": "Ich mag besonders den Sommer.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Datum",
+      "form": "die Daten",
+      "ar": "تاريخ",
+      "example": "Welches Datum ist heute?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Ordinalzahl",
+      "form": "die Ordinalzahlen",
+      "ar": "عدد ترتيبي",
+      "example": "Der erste ist eine Ordinalzahl.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "aufstellen",
+      "form": "hat aufgestellt",
+      "ar": "يقيم / يصطف بحسب السياق",
+      "example": "Wir stellen die Stühle auf.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "abholen",
+      "form": "hat abgeholt",
+      "ar": "يستلم / يذهب لإحضار شخص",
+      "example": "Ich hole dich um acht ab.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "Achtung",
+      "form": "Interjektion",
+      "ar": "انتبه / تحذير",
+      "example": "Achtung, der Boden ist nass!",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "anfangen",
+      "form": "fängt an · hat angefangen",
+      "ar": "يبدأ",
+      "example": "Der Kurs fängt um neun an.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "anrufen",
+      "form": "hat angerufen",
+      "ar": "يتصل هاتفيًا",
+      "example": "Ruf mich bitte an.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Ausflug",
+      "form": "die Ausflüge",
+      "ar": "رحلة قصيرة",
+      "example": "Wir machen einen Ausflug.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Betreff",
+      "form": "die Betreffe",
+      "ar": "موضوع الرسالة",
+      "example": "Was steht im Betreff?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "einsammeln",
+      "form": "hat eingesammelt",
+      "ar": "يجمع من عدة أشخاص",
+      "example": "Mia sammelt das Geld ein.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Geschenk",
+      "form": "die Geschenke",
+      "ar": "هدية",
+      "example": "Das Geschenk ist für dich.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "hoffentlich",
+      "form": "Adverb",
+      "ar": "نأمل / يا رب",
+      "example": "Hoffentlich regnet es nicht.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "mitbringen",
+      "form": "hat mitgebracht",
+      "ar": "يحضر معه",
+      "example": "Bring bitte Getränke mit.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "mitkommen",
+      "form": "ist mitgekommen",
+      "ar": "يأتي مع شخص",
+      "example": "Kommst du mit?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "mitmachen",
+      "form": "hat mitgemacht",
+      "ar": "يشارك",
+      "example": "Wer möchte mitmachen?",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Regen",
+      "form": "Singular",
+      "ar": "مطر",
+      "example": "Bei Regen bleiben wir drinnen.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "schicken",
+      "form": "hat geschickt",
+      "ar": "يرسل",
+      "example": "Ich schicke dir eine Nachricht.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Treffpunkt",
+      "form": "die Treffpunkte",
+      "ar": "مكان اللقاء",
+      "example": "Unser Treffpunkt ist am Bahnhof.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Überraschungstag",
+      "form": "die Überraschungstage",
+      "ar": "يوم المفاجأة",
+      "example": "Am Überraschungstag treffen wir uns früh.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "wissen",
+      "form": "weiß · hat gewusst",
+      "ar": "يعرف معلومة",
+      "example": "Ich weiß es nicht.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "trennbar",
+      "form": "Adjektiv",
+      "ar": "قابل للانفصال",
+      "example": "Anrufen ist ein trennbares Verb.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "aufhören",
+      "form": "hat aufgehört",
+      "ar": "يتوقف",
+      "example": "Der Regen hört auf.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Fest",
+      "form": "die Feste",
+      "ar": "احتفال",
+      "example": "Das Fest ist am Freitag.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Anrede",
+      "form": "die Anreden",
+      "ar": "صيغة المخاطبة",
+      "example": "Liebe Anna ist eine Anrede.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Einladungs-Mail",
+      "form": "die Einladungs-Mails",
+      "ar": "بريد دعوة",
+      "example": "Ich schreibe eine Einladungs-Mail.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "herzlich",
+      "form": "Adjektiv / Adverb",
+      "ar": "ودي / بحرارة",
+      "example": "Herzliche Grüße aus Köln!",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Mail",
+      "form": "die Mails",
+      "ar": "رسالة بريد إلكتروني",
+      "example": "Danke für deine Mail.",
+      "category": "Freizeit und Einladung · الفراغ والدعوة",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Apfelsaftschorle",
+      "form": "die Apfelsaftschorlen",
+      "ar": "عصير تفاح ممزوج بماء غازي",
+      "example": "Ich trinke eine Apfelsaftschorle.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "bestellen",
+      "form": "hat bestellt",
+      "ar": "يطلب طعامًا / سلعة",
+      "example": "Wir bestellen zwei Suppen.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Bestellung",
+      "form": "die Bestellungen",
+      "ar": "طلب",
+      "example": "Ihre Bestellung kommt gleich.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "bringen",
+      "form": "hat gebracht",
+      "ar": "يحضر",
+      "example": "Bringen Sie mir bitte Wasser.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "dich",
+      "form": "Personalpronomen Akkusativ",
+      "ar": "إياك / أنت مفعول به",
+      "example": "Ich sehe dich morgen.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "euch",
+      "form": "Personalpronomen Akkusativ / Dativ",
+      "ar": "إياكم / لكم",
+      "example": "Ich lade euch ein.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "ihn",
+      "form": "Personalpronomen Akkusativ",
+      "ar": "إياه / هو مفعول به",
+      "example": "Ich rufe ihn an.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "mich",
+      "form": "Personalpronomen Akkusativ",
+      "ar": "إياي / أنا مفعول به",
+      "example": "Kannst du mich abholen?",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "natürlich",
+      "form": "Adverb",
+      "ar": "طبعًا",
+      "example": "Natürlich, gern.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "sie",
+      "form": "Personalpronomen Akkusativ",
+      "ar": "إياها / إياهم حسب السياق",
+      "example": "Ich kenne sie schon.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Teil",
+      "form": "die Teile",
+      "ar": "جزء",
+      "example": "Ich lese den ersten Teil.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "passieren",
+      "form": "ist passiert",
+      "ar": "يحدث",
+      "example": "Was ist passiert?",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "verboten",
+      "form": "Adjektiv",
+      "ar": "ممنوع",
+      "example": "Rauchen ist hier verboten.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Eis",
+      "form": "meist Singular (Speise)",
+      "ar": "آيس كريم / ثلج",
+      "example": "Zum Nachtisch esse ich Eis.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Pommes",
+      "form": "Plural",
+      "ar": "بطاطس مقلية",
+      "example": "Die Pommes sind heiß.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Salami",
+      "form": "die Salamis",
+      "ar": "سلامي / سجق مجفف",
+      "example": "Ich esse keine Salami.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Schnitzel",
+      "form": "die Schnitzel",
+      "ar": "شريحة لحم مقلية غالبًا",
+      "example": "Er bestellt ein Schnitzel.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Speisekarte",
+      "form": "die Speisekarten",
+      "ar": "قائمة الطعام",
+      "example": "Die Speisekarte bitte.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Tomatensuppe",
+      "form": "die Tomatensuppen",
+      "ar": "شوربة طماطم",
+      "example": "Die Tomatensuppe ist lecker.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Gabel",
+      "form": "die Gabeln",
+      "ar": "شوكة",
+      "example": "Ich brauche eine Gabel.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Löffel",
+      "form": "die Löffel",
+      "ar": "ملعقة",
+      "example": "Der Löffel liegt auf dem Tisch.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Messer",
+      "form": "die Messer",
+      "ar": "سكين",
+      "example": "Das Messer ist scharf.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Serviette",
+      "form": "die Servietten",
+      "ar": "منديل مائدة",
+      "example": "Hier ist eine Serviette.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Tasse",
+      "form": "die Tassen",
+      "ar": "فنجان / كوب بمقبض",
+      "example": "Eine Tasse Tee, bitte.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Teller",
+      "form": "die Teller",
+      "ar": "طبق",
+      "example": "Der Teller ist leer.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "bezahlen",
+      "form": "hat bezahlt",
+      "ar": "يدفع الحساب",
+      "example": "Ich bezahle mit Karte.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "getrennt",
+      "form": "Adjektiv / Adverb",
+      "ar": "منفصلًا",
+      "example": "Wir möchten getrennt zahlen.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "ordnen",
+      "form": "hat geordnet",
+      "ar": "يرتب",
+      "example": "Ordnen Sie die Wörter.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "stimmen",
+      "form": "hat gestimmt",
+      "ar": "يصح / يكون صحيحًا",
+      "example": "Stimmt so, danke.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "zahlen",
+      "form": "hat gezahlt",
+      "ar": "يدفع",
+      "example": "Wir möchten zahlen.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "geben",
+      "form": "gibt · hat gegeben",
+      "ar": "يعطي",
+      "example": "Geben Sie mir bitte die Rechnung.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Trinkgeld",
+      "form": "die Trinkgelder",
+      "ar": "بقشيش",
+      "example": "Wir geben zwei Euro Trinkgeld.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "danke schön",
+      "form": "Ausdruck",
+      "ar": "شكرًا جزيلًا",
+      "example": "Danke schön für Ihre Hilfe.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Durst",
+      "form": "Singular",
+      "ar": "عطش",
+      "example": "Ich habe Durst.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Hunger",
+      "form": "Singular",
+      "ar": "جوع",
+      "example": "Hast du Hunger?",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "wieder",
+      "form": "Adverb",
+      "ar": "مرة أخرى",
+      "example": "Wir kommen morgen wieder.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Besuch",
+      "form": "die Besuche",
+      "ar": "زيارة",
+      "example": "Vielen Dank für deinen Besuch.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "kalt",
+      "form": "Adjektiv",
+      "ar": "بارد",
+      "example": "Der Kaffee ist kalt.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Präteritum",
+      "form": "die Präterita",
+      "ar": "الماضي البسيط",
+      "example": "War ist Präteritum von sein.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "warm",
+      "form": "Adjektiv",
+      "ar": "دافئ",
+      "example": "Die Suppe ist noch warm.",
+      "category": "Im Restaurant · المطعم",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "an",
+      "form": "Wechselpräposition",
+      "ar": "عند / على (بحسب المكان)",
+      "example": "Wir sitzen am Tisch.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Bank",
+      "form": "die Bänke (Sitzbank)",
+      "ar": "مقعد",
+      "example": "Wir sitzen auf einer Bank.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Beisl",
+      "form": "die Beisln / Beisl (österr.)",
+      "ar": "حانة أو مطعم صغير في النمسا",
+      "example": "In Wien besuchen wir ein Beisl.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Beiz",
+      "form": "die Beizen (schweiz.)",
+      "ar": "حانة أو مطعم بسيط في سويسرا",
+      "example": "Wir essen in einer kleinen Beiz.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Biergarten",
+      "form": "die Biergärten",
+      "ar": "مكان جلوس خارجي تابع لمطعم",
+      "example": "Im Biergarten sitzen viele Gäste.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "Co.",
+      "form": "Abkürzung",
+      "ar": "وما شابه",
+      "example": "Cafés & Co. sind hier beliebt.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "draußen",
+      "form": "Adverb",
+      "ar": "في الخارج",
+      "example": "Wir sitzen draußen.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "geöffnet",
+      "form": "Adjektiv / Partizip",
+      "ar": "مفتوح",
+      "example": "Das Café ist bis zehn geöffnet.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Kaffeehaus",
+      "form": "die Kaffeehäuser",
+      "ar": "مقهى (خاصة في النمسا)",
+      "example": "Das Kaffeehaus liegt im Zentrum.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Kneipe",
+      "form": "die Kneipen",
+      "ar": "حانة",
+      "example": "Die Kneipe öffnet um sechs.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Lokal",
+      "form": "die Lokale",
+      "ar": "محل أكل أو شرب",
+      "example": "Das Lokal ist heute voll.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der/das Sandwich",
+      "form": "die Sandwiches / Sandwichs",
+      "ar": "ساندويتش",
+      "example": "Ich kaufe ein Sandwich.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "selbst",
+      "form": "Adverb",
+      "ar": "بنفسه",
+      "example": "Ich mache das selbst.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Selbstbedienung",
+      "form": "Singular",
+      "ar": "خدمة ذاتية",
+      "example": "Hier gibt es Selbstbedienung.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Sonne",
+      "form": "meist Singular",
+      "ar": "شمس",
+      "example": "Die Sonne scheint.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Spielplatz",
+      "form": "die Spielplätze",
+      "ar": "ملعب أطفال",
+      "example": "Die Kinder sind auf dem Spielplatz.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Strandbar",
+      "form": "die Strandbars",
+      "ar": "بار على الشاطئ",
+      "example": "Die Strandbar ist geöffnet.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "typisch",
+      "form": "Adjektiv",
+      "ar": "نموذجي / شائع",
+      "example": "Das ist typisch für die Region.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "überall",
+      "form": "Adverb",
+      "ar": "في كل مكان",
+      "example": "Überall sind Menschen.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "voll",
+      "form": "Adjektiv",
+      "ar": "ممتلئ",
+      "example": "Das Restaurant ist voll.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Wetter",
+      "form": "Singular",
+      "ar": "طقس",
+      "example": "Das Wetter ist schön.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Anmeldung",
+      "form": "die Anmeldungen",
+      "ar": "تسجيل",
+      "example": "Die Anmeldung ist kostenlos.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Anzeige",
+      "form": "die Anzeigen",
+      "ar": "إعلان",
+      "example": "Ich lese die Anzeige im Internet.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Atmosphäre",
+      "form": "die Atmosphären",
+      "ar": "أجواء",
+      "example": "Die Atmosphäre ist angenehm.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "aufpassen",
+      "form": "hat aufgepasst",
+      "ar": "ينتبه",
+      "example": "Pass bitte gut auf!",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Beginn",
+      "form": "Singular",
+      "ar": "بداية",
+      "example": "Der Beginn ist um 19 Uhr.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "beginnen",
+      "form": "hat begonnen",
+      "ar": "يبدأ",
+      "example": "Das Konzert beginnt gleich.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "besondere",
+      "form": "Adjektiv",
+      "ar": "خاص / مميز",
+      "example": "Heute ist ein besonderer Tag.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Double Feature",
+      "form": "die Double Features",
+      "ar": "عرض فيلمين متتاليين",
+      "example": "Das Kino zeigt ein Double Feature.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Eintritt",
+      "form": "die Eintritte",
+      "ar": "دخول / رسم دخول",
+      "example": "Der Eintritt kostet zehn Euro.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "extra",
+      "form": "Adjektiv / Adverb",
+      "ar": "إضافي / خصيصًا",
+      "example": "Wir kaufen extra Karten.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "fehlen",
+      "form": "hat gefehlt",
+      "ar": "ينقص / يغيب",
+      "example": "Eine Karte fehlt noch.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Franken",
+      "form": "die Franken",
+      "ar": "فرنك سويسري",
+      "example": "Das kostet zehn Franken.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "früh",
+      "form": "Adjektiv / Adverb",
+      "ar": "مبكر",
+      "example": "Wir kommen heute früh.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "genießen",
+      "form": "genießt · hat genossen",
+      "ar": "يستمتع بـ",
+      "example": "Wir genießen die Musik.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Halbmarathon",
+      "form": "die Halbmarathons",
+      "ar": "نصف ماراثون",
+      "example": "Sie läuft einen Halbmarathon.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Karte",
+      "form": "die Karten",
+      "ar": "تذكرة / بطاقة",
+      "example": "Ich kaufe eine Karte fürs Konzert.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Konzertbeginn",
+      "form": "Singular",
+      "ar": "بداية الحفل الموسيقي",
+      "example": "Der Konzertbeginn ist um 20 Uhr.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Kultur-Nacht",
+      "form": "die Kultur-Nächte",
+      "ar": "ليلة ثقافية",
+      "example": "Die Stadt plant eine Kultur-Nacht.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "laufen",
+      "form": "läuft · ist gelaufen",
+      "ar": "يجري / يمشي",
+      "example": "Er läuft jeden Morgen.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "los sein",
+      "form": "ist los gewesen",
+      "ar": "يحدث / يجري",
+      "example": "Was ist heute los?",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "der Marathon",
+      "form": "die Marathons",
+      "ar": "ماراثون",
+      "example": "Der Marathon beginnt früh.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Museumsnacht",
+      "form": "die Museumsnächte",
+      "ar": "ليلة المتاحف",
+      "example": "Wir gehen zur Museumsnacht.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Nacht",
+      "form": "die Nächte",
+      "ar": "ليلة",
+      "example": "Wir arbeiten in der Nacht.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Natur",
+      "form": "Singular",
+      "ar": "طبيعة",
+      "example": "Ich bin gern in der Natur.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Open-Air-Kino",
+      "form": "die Open-Air-Kinos",
+      "ar": "سينما في الهواء الطلق",
+      "example": "Heute gehen wir ins Open-Air-Kino.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Programm",
+      "form": "die Programme",
+      "ar": "برنامج",
+      "example": "Das Programm steht online.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Aktivität",
+      "form": "die Aktivitäten",
+      "ar": "نشاط",
+      "example": "Wir planen eine Aktivität.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Fußballspiel",
+      "form": "die Fußballspiele",
+      "ar": "مباراة كرة قدم",
+      "example": "Das Fußballspiel beginnt um vier.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Lust",
+      "form": "Singular",
+      "ar": "رغبة",
+      "example": "Ich habe Lust auf ein Eis.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "warum",
+      "form": "Fragewort",
+      "ar": "لماذا",
+      "example": "Warum kommst du nicht mit?",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "das Ereignis",
+      "form": "die Ereignisse",
+      "ar": "حدث",
+      "example": "Das war ein schönes Ereignis.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Präposition",
+      "form": "die Präpositionen",
+      "ar": "حرف جر",
+      "example": "Mit ist eine Präposition.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "enden",
+      "form": "hat geendet",
+      "ar": "ينتهي",
+      "example": "Das Konzert endet um elf.",
+      "category": "Ausgehen und Veranstaltungen · الخروج والفعاليات",
+      "source": "Glossar Netzwerk neu A1 · 26–30"
+    },
+    {
+      "de": "die Verabredung",
+      "form": "die Verabredungen",
+      "ar": "اتفاق على لقاء / موعد",
+      "example": "Ich habe heute eine Verabredung.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "zusagen",
+      "form": "hat zugesagt",
+      "ar": "يوافق على دعوة",
+      "example": "Er hat für Samstag zugesagt.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Absage",
+      "form": "die Absagen",
+      "ar": "اعتذار عن حضور / إلغاء",
+      "example": "Ich schreibe eine kurze Absage.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Rechnung",
+      "form": "die Rechnungen",
+      "ar": "فاتورة / حساب",
+      "example": "Die Rechnung bitte!",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Vorspeise",
+      "form": "die Vorspeisen",
+      "ar": "طبق مقبلات",
+      "example": "Als Vorspeise nehme ich Salat.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Hauptgericht",
+      "form": "die Hauptgerichte",
+      "ar": "طبق رئيسي",
+      "example": "Das Hauptgericht ist vegetarisch.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Nachtisch",
+      "form": "die Nachtische",
+      "ar": "تحلية",
+      "example": "Was gibt es zum Nachtisch?",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Reservierung",
+      "form": "die Reservierungen",
+      "ar": "حجز",
+      "example": "Ich habe eine Reservierung für zwei.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "reservieren",
+      "form": "hat reserviert",
+      "ar": "يحجز",
+      "example": "Ich möchte einen Tisch reservieren.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "gemeinsam",
+      "form": "Adjektiv / Adverb",
+      "ar": "معًا / مشترك",
+      "example": "Wir essen gemeinsam.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "mitnehmen",
+      "form": "hat mitgenommen",
+      "ar": "يأخذ معه",
+      "example": "Ich nehme den Kuchen mit.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Eintrittskarte",
+      "form": "die Eintrittskarten",
+      "ar": "تذكرة دخول",
+      "example": "Die Eintrittskarte kostet fünf Euro.",
+      "category": "Extra · Freizeit und Essen",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Lammfleisch",
+      "form": "Singular",
+      "ar": "لحم الضأن",
+      "example": "Er bestellt Lammfleisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Rindfleisch",
+      "form": "Singular",
+      "ar": "لحم بقري",
+      "example": "Das Gericht ist mit Rindfleisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Schweinefleisch",
+      "form": "Singular",
+      "ar": "لحم خنزير",
+      "example": "Ich esse kein Schweinefleisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Forelle",
+      "form": "die Forellen",
+      "ar": "سمك التروتة",
+      "example": "Ich nehme eine Forelle.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Tunfisch",
+      "form": "die Tunfische",
+      "ar": "تونة",
+      "example": "Die Pizza ist mit Tunfisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Lachs",
+      "form": "die Lachse",
+      "ar": "سلمون",
+      "example": "Der Lachs ist frisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Garnele",
+      "form": "die Garnelen",
+      "ar": "جمبري",
+      "example": "Die Garnelen sind lecker.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Hummer",
+      "form": "die Hummer",
+      "ar": "كركند / لوبستر",
+      "example": "Im Restaurant gibt es Hummer.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Eigelb",
+      "form": "meist Singular",
+      "ar": "صفار البيض",
+      "example": "Das Eigelb ist gelb.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Eiweiß",
+      "form": "meist Singular",
+      "ar": "بياض البيض / بروتين بحسب السياق",
+      "example": "Für den Kuchen brauche ich Eiweiß.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Quark",
+      "form": "Singular",
+      "ar": "جبن خثارة طازج",
+      "example": "Wir essen Quark mit Obst.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Sahne",
+      "form": "Singular",
+      "ar": "كريمة",
+      "example": "Möchten Sie Sahne zum Kuchen?",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Süßkartoffel",
+      "form": "die Süßkartoffeln",
+      "ar": "بطاطا حلوة",
+      "example": "Die Süßkartoffel ist sehr groß.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Lauch",
+      "form": "die Lauche (selten)",
+      "ar": "كراث",
+      "example": "Die Suppe ist mit Lauch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Radieschen",
+      "form": "die Radieschen",
+      "ar": "فجل صغير",
+      "example": "Ich esse gern Radieschen.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Frühlingszwiebel",
+      "form": "die Frühlingszwiebeln",
+      "ar": "بصل أخضر",
+      "example": "Schneide die Frühlingszwiebeln klein.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Rote Bete",
+      "form": "meist Singular",
+      "ar": "شمندر / بنجر",
+      "example": "Der Salat ist mit Roter Bete.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Kopfsalat",
+      "form": "die Kopfsalate",
+      "ar": "خس رأسي",
+      "example": "Wir kaufen einen Kopfsalat.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Eisbergsalat",
+      "form": "die Eisbergsalate",
+      "ar": "خس آيسبرغ",
+      "example": "Der Eisbergsalat ist frisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Rotkohl",
+      "form": "meist Singular",
+      "ar": "كرنب أحمر",
+      "example": "Ich nehme Rotkohl als Beilage.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Weißkohl",
+      "form": "meist Singular",
+      "ar": "كرنب أبيض",
+      "example": "Der Weißkohl kostet zwei Euro.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Blumenkohl",
+      "form": "meist Singular",
+      "ar": "قرنبيط",
+      "example": "Ich koche heute Blumenkohl.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Brokkoli",
+      "form": "meist Singular",
+      "ar": "بروكلي",
+      "example": "Der Brokkoli ist grün.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Aubergine",
+      "form": "die Auberginen",
+      "ar": "باذنجان",
+      "example": "Wir grillen Auberginen.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Okraschote",
+      "form": "die Okraschoten",
+      "ar": "قرن بامية",
+      "example": "Die Okraschoten sind frisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Chilischote",
+      "form": "die Chilischoten",
+      "ar": "قرن فلفل حار",
+      "example": "Eine Chilischote ist sehr scharf.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Mais",
+      "form": "Singular",
+      "ar": "ذرة",
+      "example": "Der Salat ist mit Mais.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "schälen",
+      "form": "hat geschält",
+      "ar": "يقشّر",
+      "example": "Ich schäle eine Kartoffel.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "roh",
+      "form": "Adjektiv",
+      "ar": "نيء",
+      "example": "Kann man das roh essen?",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "gegart",
+      "form": "Adjektiv / Partizip",
+      "ar": "مطهو",
+      "example": "Das Gemüse ist gut gegart.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Püree",
+      "form": "die Pürees",
+      "ar": "مهروس",
+      "example": "Ich nehme Kartoffelpüree.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Brombeere",
+      "form": "die Brombeeren",
+      "ar": "توت أسود",
+      "example": "Ich kaufe Brombeeren.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Himbeere",
+      "form": "die Himbeeren",
+      "ar": "توت العليق",
+      "example": "Die Himbeeren sind süß.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Heidelbeere",
+      "form": "die Heidelbeeren",
+      "ar": "توت أزرق",
+      "example": "Zum Frühstück esse ich Heidelbeeren.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Weintraube",
+      "form": "die Weintrauben",
+      "ar": "حبة عنب",
+      "example": "Wir essen Weintrauben.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Nektarine",
+      "form": "die Nektarinen",
+      "ar": "نكتارين ",
+      "example": "Die Nektarine ist reif.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Aprikose",
+      "form": "die Aprikosen",
+      "ar": "مشمش",
+      "example": "Ich mag Aprikosen.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Honigmelone",
+      "form": "die Honigmelonen",
+      "ar": "شمام عسلي",
+      "example": "Wir schneiden eine Honigmelone.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Wassermelone",
+      "form": "die Wassermelonen",
+      "ar": "بطيخ",
+      "example": "Die Wassermelone ist sehr saftig.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Limette",
+      "form": "die Limetten",
+      "ar": "ليمون أخضر",
+      "example": "Eine Limette kommt ins Getränk.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Clementine",
+      "form": "die Clementinen",
+      "ar": "كلمنتينا / يوسفي",
+      "example": "Ich esse eine Clementine.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Grapefruit",
+      "form": "die Grapefruits",
+      "ar": "جريب فروت",
+      "example": "Die Grapefruit ist sauer.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Essig",
+      "form": "meist Singular",
+      "ar": "خل",
+      "example": "Ich brauche Essig für den Salat.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Olivenöl",
+      "form": "meist Singular",
+      "ar": "زيت زيتون",
+      "example": "Wir kochen mit Olivenöl.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Pfeffermühle",
+      "form": "die Pfeffermühlen",
+      "ar": "مطحنة فلفل",
+      "example": "Die Pfeffermühle steht auf dem Tisch.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Senf",
+      "form": "meist Singular",
+      "ar": "خردل / مستردة",
+      "example": "Möchten Sie Senf dazu?",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Mayonnaise",
+      "form": "die Mayonnaisen",
+      "ar": "مايونيز",
+      "example": "Pommes mit Mayonnaise, bitte.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Sojasoße",
+      "form": "die Sojasoßen",
+      "ar": "صوص الصويا",
+      "example": "Ich nehme ein bisschen Sojasoße.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Vollkornbrot",
+      "form": "die Vollkornbrote",
+      "ar": "خبز حبوب كاملة",
+      "example": "Ich esse gern Vollkornbrot.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Fladenbrot",
+      "form": "die Fladenbrote",
+      "ar": "خبز مسطح",
+      "example": "Das Fladenbrot ist warm.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Weißbrot",
+      "form": "die Weißbrote",
+      "ar": "خبز أبيض",
+      "example": "Ich kaufe ein Weißbrot.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "die Scheibe",
+      "form": "die Scheiben",
+      "ar": "شريحة",
+      "example": "Zwei Scheiben Brot, bitte.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Kräutertee",
+      "form": "die Kräutertees",
+      "ar": "شاي أعشاب",
+      "example": "Ich trinke Kräutertee.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Teebeutel",
+      "form": "die Teebeutel",
+      "ar": "كيس شاي",
+      "example": "Hier ist ein Teebeutel.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Becher",
+      "form": "die Becher",
+      "ar": "كوب بدون مقبض",
+      "example": "Ein Becher Kaffee, bitte.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Deckel",
+      "form": "die Deckel",
+      "ar": "غطاء",
+      "example": "Der Becher hat einen Deckel.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Lieferservice",
+      "form": "die Lieferservices",
+      "ar": "خدمة توصيل",
+      "example": "Das Restaurant hat einen Lieferservice.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "liefern",
+      "form": "hat geliefert",
+      "ar": "يوصل",
+      "example": "Wir liefern das Essen nach Hause.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Eintopf",
+      "form": "die Eintöpfe",
+      "ar": "يخنة في وعاء واحد",
+      "example": "Der Eintopf ist heiß.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Stäbchen",
+      "form": "die Stäbchen",
+      "ar": "عود أكل صغير",
+      "example": "Ich esse mit Stäbchen.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Essteller",
+      "form": "die Essteller",
+      "ar": "طبق طعام",
+      "example": "Der Essteller ist sauber.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "das Wasserglas",
+      "form": "die Wassergläser",
+      "ar": "كأس ماء",
+      "example": "Mein Wasserglas ist leer.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Dessertlöffel",
+      "form": "die Dessertlöffel",
+      "ar": "ملعقة حلوى",
+      "example": "Ich brauche einen Dessertlöffel.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    },
+    {
+      "de": "der Suppenlöffel",
+      "form": "die Suppenlöffel",
+      "ar": "ملعقة شوربة",
+      "example": "Der Suppenlöffel liegt rechts.",
+      "category": "PONS · Essen und Trinken",
+      "source": "PONS Bildwörterbuch S. 48–59 · إثراء موضوعي"
+    }
+  ]
+}

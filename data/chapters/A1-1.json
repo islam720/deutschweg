@@ -1,0 +1,3362 @@
+{
+  "chapter": {
+    "id": "A1-1",
+    "num": 1,
+    "level": "A1",
+    "title": "Guten Tag!",
+    "ar": "التعارف والتحية",
+    "topics": [],
+    "rule": "الفعل المصرف في الموقع الثاني في الجملة الخبرية: Ich wohne in Kairo. وبعد أداة السؤال W-Frage: Wo wohnst du? وفي سؤال نعم/لا يبدأ الفعل: Wohnen Sie hier? فرق بين du وSie، واحفظ sein وheißen وsprechen وتصريفها. مصدر البلد aus (مع Dativ إذا وجد Artikel)، ومكان السكن in.",
+    "words": [
+      {
+        "de": "Bulgarisch",
+        "ar": "البلغارية"
+      },
+      {
+        "de": "Deutsch",
+        "ar": "الألمانية"
+      },
+      {
+        "de": "Englisch",
+        "ar": "الإنجليزية"
+      },
+      {
+        "de": "Indonesisch",
+        "ar": "الإندونيسية"
+      },
+      {
+        "de": "international",
+        "ar": "دولي"
+      },
+      {
+        "de": "Italienisch",
+        "ar": "الإيطالية"
+      },
+      {
+        "de": "Japanisch",
+        "ar": "اليابانية"
+      },
+      {
+        "de": "Russisch",
+        "ar": "الروسية"
+      },
+      {
+        "de": "Serbisch",
+        "ar": "الصربية"
+      },
+      {
+        "de": "Türkisch",
+        "ar": "التركية"
+      },
+      {
+        "de": "Ungarisch",
+        "ar": "المجرية"
+      },
+      {
+        "de": "Spanisch",
+        "ar": "الإسبانية"
+      },
+      {
+        "de": "Arabisch",
+        "ar": "العربية"
+      },
+      {
+        "de": "Französisch",
+        "ar": "الفرنسية"
+      },
+      {
+        "de": "Portugiesisch",
+        "ar": "البرتغالية"
+      },
+      {
+        "de": "Polnisch",
+        "ar": "البولندية"
+      },
+      {
+        "de": "Rätoromanisch",
+        "ar": "الرومانشية"
+      },
+      {
+        "de": "deutsch",
+        "ar": "ألماني"
+      },
+      {
+        "de": "die Sprache",
+        "ar": "لغة"
+      },
+      {
+        "de": "das Wort",
+        "ar": "كلمة"
+      },
+      {
+        "de": "das Land",
+        "ar": "بلد"
+      },
+      {
+        "de": "die Stadt",
+        "ar": "مدينة"
+      },
+      {
+        "de": "die Person",
+        "ar": "شخص"
+      },
+      {
+        "de": "der Name",
+        "ar": "اسم"
+      },
+      {
+        "de": "der Vorname",
+        "ar": "الاسم الأول"
+      },
+      {
+        "de": "der Nachname",
+        "ar": "اسم العائلة"
+      },
+      {
+        "de": "Frau",
+        "ar": "السيدة"
+      },
+      {
+        "de": "Herr",
+        "ar": "السيد"
+      },
+      {
+        "de": "der Partner",
+        "ar": "شريك / زميل تدريب"
+      },
+      {
+        "de": "die Partnerin",
+        "ar": "شريكة / زميلة تدريب"
+      },
+      {
+        "de": "der Reiseführer",
+        "ar": "مرشد سياحي"
+      },
+      {
+        "de": "die Reiseführerin",
+        "ar": "مرشدة سياحية"
+      },
+      {
+        "de": "gut",
+        "ar": "جيد"
+      },
+      {
+        "de": "Guten Tag!",
+        "ar": "نهارك سعيد"
+      },
+      {
+        "de": "Guten Morgen!",
+        "ar": "صباح الخير"
+      },
+      {
+        "de": "Guten Abend!",
+        "ar": "مساء الخير"
+      },
+      {
+        "de": "Gute Nacht!",
+        "ar": "تصبح على خير"
+      },
+      {
+        "de": "Hallo!",
+        "ar": "مرحبًا"
+      },
+      {
+        "de": "Tschüs!",
+        "ar": "مع السلامة"
+      },
+      {
+        "de": "Ciao!",
+        "ar": "باي"
+      },
+      {
+        "de": "Bis bald!",
+        "ar": "أراك قريبًا"
+      },
+      {
+        "de": "Auf Wiedersehen!",
+        "ar": "إلى اللقاء"
+      },
+      {
+        "de": "danke",
+        "ar": "شكرًا"
+      },
+      {
+        "de": "bitte",
+        "ar": "من فضلك / عفوًا"
+      },
+      {
+        "de": "die Entschuldigung",
+        "ar": "اعتذار / عفوًا"
+      },
+      {
+        "de": "ganz",
+        "ar": "تمامًا / إلى حد ما"
+      },
+      {
+        "de": "sehr",
+        "ar": "جدًا"
+      },
+      {
+        "de": "auch",
+        "ar": "أيضًا"
+      },
+      {
+        "de": "bekannt",
+        "ar": "معروف"
+      },
+      {
+        "de": "formell",
+        "ar": "رسمي"
+      },
+      {
+        "de": "informell",
+        "ar": "غير رسمي"
+      },
+      {
+        "de": "das Befinden",
+        "ar": "الحال / الصحة"
+      },
+      {
+        "de": "das Gespräch",
+        "ar": "محادثة"
+      },
+      {
+        "de": "der Dialog",
+        "ar": "حوار"
+      },
+      {
+        "de": "die Situation",
+        "ar": "موقف"
+      },
+      {
+        "de": "das Interview",
+        "ar": "مقابلة"
+      },
+      {
+        "de": "das Telefon",
+        "ar": "هاتف"
+      },
+      {
+        "de": "die Handynummer",
+        "ar": "رقم المحمول"
+      },
+      {
+        "de": "die Telefonnummer",
+        "ar": "رقم الهاتف"
+      },
+      {
+        "de": "die E-Mail-Adresse",
+        "ar": "بريد إلكتروني"
+      },
+      {
+        "de": "das Redemittel",
+        "ar": "عبارة للتواصل"
+      },
+      {
+        "de": "ich",
+        "ar": "أنا"
+      },
+      {
+        "de": "du",
+        "ar": "أنت غير رسمي"
+      },
+      {
+        "de": "er",
+        "ar": "هو"
+      },
+      {
+        "de": "sie",
+        "ar": "هي / هم بحسب الفعل"
+      },
+      {
+        "de": "es",
+        "ar": "هو/هي للمحايد"
+      },
+      {
+        "de": "Sie",
+        "ar": "حضرتك / حضراتكم"
+      },
+      {
+        "de": "dir",
+        "ar": "لك / حالك"
+      },
+      {
+        "de": "Ihnen",
+        "ar": "لحضرتك"
+      },
+      {
+        "de": "mein / meine",
+        "ar": "ملكي"
+      },
+      {
+        "de": "dein / deine",
+        "ar": "ملكك"
+      },
+      {
+        "de": "Ihr / Ihre",
+        "ar": "ملك حضرتك"
+      },
+      {
+        "de": "der",
+        "ar": "أداة المذكر"
+      },
+      {
+        "de": "die",
+        "ar": "أداة المؤنث والجمع"
+      },
+      {
+        "de": "das",
+        "ar": "أداة المحايد / هذا"
+      },
+      {
+        "de": "ein / eine",
+        "ar": "أداة النكرة"
+      },
+      {
+        "de": "den",
+        "ar": "أداة المذكر في النصب"
+      },
+      {
+        "de": "andere / anderer",
+        "ar": "آخر"
+      },
+      {
+        "de": "was",
+        "ar": "ماذا"
+      },
+      {
+        "de": "wer",
+        "ar": "من"
+      },
+      {
+        "de": "wie",
+        "ar": "كيف / مثل"
+      },
+      {
+        "de": "wo",
+        "ar": "أين"
+      },
+      {
+        "de": "woher",
+        "ar": "من أين"
+      },
+      {
+        "de": "welche / welcher",
+        "ar": "أي"
+      },
+      {
+        "de": "oder",
+        "ar": "أو"
+      },
+      {
+        "de": "und",
+        "ar": "و"
+      },
+      {
+        "de": "aus",
+        "ar": "من"
+      },
+      {
+        "de": "in",
+        "ar": "في"
+      },
+      {
+        "de": "auf",
+        "ar": "باللغة"
+      },
+      {
+        "de": "nach",
+        "ar": "عن / إلى حسب السياق"
+      },
+      {
+        "de": "über",
+        "ar": "عن"
+      },
+      {
+        "de": "zu zweit",
+        "ar": "في ثنائي"
+      },
+      {
+        "de": "das Personalpronomen",
+        "ar": "ضمير شخصي"
+      },
+      {
+        "de": "das Verb",
+        "ar": "فعل"
+      },
+      {
+        "de": "das Subjekt",
+        "ar": "فاعل"
+      },
+      {
+        "de": "der Aussagesatz",
+        "ar": "جملة خبرية"
+      },
+      {
+        "de": "die W-Frage",
+        "ar": "سؤال بأداة استفهام"
+      },
+      {
+        "de": "das W-Wort",
+        "ar": "أداة استفهام"
+      },
+      {
+        "de": "die Grammatik",
+        "ar": "قواعد اللغة"
+      },
+      {
+        "de": "der Buchstabe",
+        "ar": "حرف"
+      },
+      {
+        "de": "das Alphabet",
+        "ar": "الأبجدية"
+      },
+      {
+        "de": "die Zahl",
+        "ar": "رقم"
+      },
+      {
+        "de": "der Punkt",
+        "ar": "نقطة"
+      },
+      {
+        "de": "der Unterstrich",
+        "ar": "شرطة سفلية"
+      },
+      {
+        "de": "minus",
+        "ar": "ناقص"
+      },
+      {
+        "de": "sein",
+        "ar": "يكون"
+      },
+      {
+        "de": "heißen",
+        "ar": "يُدعى"
+      },
+      {
+        "de": "kommen",
+        "ar": "يأتي"
+      },
+      {
+        "de": "wohnen",
+        "ar": "يسكن"
+      },
+      {
+        "de": "sprechen",
+        "ar": "يتحدث"
+      },
+      {
+        "de": "gehen",
+        "ar": "يذهب / حال الشخص"
+      },
+      {
+        "de": "kennen",
+        "ar": "يعرف"
+      },
+      {
+        "de": "machen",
+        "ar": "يفعل"
+      },
+      {
+        "de": "sammeln",
+        "ar": "يجمع"
+      },
+      {
+        "de": "zuordnen",
+        "ar": "يطابق / يصنف"
+      },
+      {
+        "de": "zusammengehören",
+        "ar": "ينتمي بعضه إلى بعض"
+      },
+      {
+        "de": "hören",
+        "ar": "يسمع"
+      },
+      {
+        "de": "lesen",
+        "ar": "يقرأ"
+      },
+      {
+        "de": "spielen",
+        "ar": "يلعب"
+      },
+      {
+        "de": "variieren",
+        "ar": "يغيّر"
+      },
+      {
+        "de": "ergänzen",
+        "ar": "يكمل"
+      },
+      {
+        "de": "notieren",
+        "ar": "يدوّن"
+      },
+      {
+        "de": "raten",
+        "ar": "يخمن / ينصح"
+      },
+      {
+        "de": "vorstellen",
+        "ar": "يعرّف / يقدم"
+      },
+      {
+        "de": "mitsprechen",
+        "ar": "يردد مع الصوت"
+      },
+      {
+        "de": "mitlesen",
+        "ar": "يقرأ بالتزامن"
+      },
+      {
+        "de": "fragen",
+        "ar": "يسأل"
+      },
+      {
+        "de": "sagen",
+        "ar": "يقول"
+      },
+      {
+        "de": "schreiben",
+        "ar": "يكتب"
+      },
+      {
+        "de": "buchstabieren",
+        "ar": "يتهجّى"
+      },
+      {
+        "de": "verstehen",
+        "ar": "يفهم"
+      },
+      {
+        "de": "lernen",
+        "ar": "يتعلم"
+      },
+      {
+        "de": "grüßen",
+        "ar": "يحيّي"
+      },
+      {
+        "de": "reagieren",
+        "ar": "يستجيب"
+      },
+      {
+        "de": "verabschieden (sich)",
+        "ar": "يودع"
+      },
+      {
+        "de": "das Kursplakat",
+        "ar": "ملصق للدورة"
+      },
+      {
+        "de": "die Antwort",
+        "ar": "إجابة"
+      },
+      {
+        "de": "die Tabelle",
+        "ar": "جدول"
+      },
+      {
+        "de": "der Text",
+        "ar": "نص"
+      },
+      {
+        "de": "laut",
+        "ar": "بصوت عال"
+      },
+      {
+        "de": "langsam",
+        "ar": "ببطء"
+      },
+      {
+        "de": "ein bisschen",
+        "ar": "قليلًا"
+      },
+      {
+        "de": "nicht",
+        "ar": "لا / ليس"
+      },
+      {
+        "de": "noch einmal",
+        "ar": "مرة أخرى"
+      },
+      {
+        "de": "zuerst",
+        "ar": "أولًا"
+      },
+      {
+        "de": "dann",
+        "ar": "ثم"
+      },
+      {
+        "de": "kurz",
+        "ar": "قصير / بإيجاز"
+      },
+      {
+        "de": "darauf",
+        "ar": "على ذلك"
+      },
+      {
+        "de": "man",
+        "ar": "المرء / الناس عمومًا"
+      },
+      {
+        "de": "Deutschland",
+        "ar": "ألمانيا"
+      },
+      {
+        "de": "Algerien",
+        "ar": "الجزائر"
+      },
+      {
+        "de": "Brasilien",
+        "ar": "البرازيل"
+      },
+      {
+        "de": "Japan",
+        "ar": "اليابان"
+      },
+      {
+        "de": "Österreich",
+        "ar": "النمسا"
+      },
+      {
+        "de": "die Schweiz",
+        "ar": "سويسرا"
+      },
+      {
+        "de": "die USA",
+        "ar": "الولايات المتحدة"
+      },
+      {
+        "de": "Frankreich",
+        "ar": "فرنسا"
+      },
+      {
+        "de": "Griechenland",
+        "ar": "اليونان"
+      },
+      {
+        "de": "Italien",
+        "ar": "إيطاليا"
+      },
+      {
+        "de": "Mexiko",
+        "ar": "المكسيك"
+      },
+      {
+        "de": "Portugal",
+        "ar": "البرتغال"
+      },
+      {
+        "de": "Thailand",
+        "ar": "تايلاند"
+      },
+      {
+        "de": "Polen",
+        "ar": "بولندا"
+      },
+      {
+        "de": "Russland",
+        "ar": "روسيا"
+      },
+      {
+        "de": "Spanien",
+        "ar": "إسبانيا"
+      },
+      {
+        "de": "die Türkei",
+        "ar": "تركيا"
+      },
+      {
+        "de": "die Ukraine",
+        "ar": "أوكرانيا"
+      },
+      {
+        "de": "die Autobahn",
+        "ar": "طريق سريع"
+      },
+      {
+        "de": "das Butterbrot",
+        "ar": "خبز بالزبدة"
+      },
+      {
+        "de": "die Flasche",
+        "ar": "زجاجة"
+      },
+      {
+        "de": "das Handtuch",
+        "ar": "منشفة"
+      },
+      {
+        "de": "der Kindergarten",
+        "ar": "حضانة"
+      },
+      {
+        "de": "der Koffer",
+        "ar": "حقيبة سفر"
+      },
+      {
+        "de": "der/die Kranke",
+        "ar": "مريض / مريضة"
+      },
+      {
+        "de": "die Nudel",
+        "ar": "مكرونة"
+      },
+      {
+        "de": "das Würstchen",
+        "ar": "سجق صغير"
+      },
+      {
+        "de": "das Würstel",
+        "ar": "سجق (نمساوي)"
+      },
+      {
+        "de": "null",
+        "ar": "0"
+      },
+      {
+        "de": "eins",
+        "ar": "1"
+      },
+      {
+        "de": "zwei",
+        "ar": "2"
+      },
+      {
+        "de": "drei",
+        "ar": "3"
+      },
+      {
+        "de": "vier",
+        "ar": "4"
+      },
+      {
+        "de": "fünf",
+        "ar": "5"
+      },
+      {
+        "de": "sechs",
+        "ar": "6"
+      },
+      {
+        "de": "sieben",
+        "ar": "7"
+      },
+      {
+        "de": "acht",
+        "ar": "8"
+      },
+      {
+        "de": "neun",
+        "ar": "9"
+      },
+      {
+        "de": "zehn",
+        "ar": "10"
+      },
+      {
+        "de": "elf",
+        "ar": "11"
+      },
+      {
+        "de": "zwölf",
+        "ar": "12"
+      },
+      {
+        "de": "dreizehn",
+        "ar": "13"
+      },
+      {
+        "de": "vierzehn",
+        "ar": "14"
+      },
+      {
+        "de": "fünfzehn",
+        "ar": "15"
+      },
+      {
+        "de": "sechzehn",
+        "ar": "16"
+      },
+      {
+        "de": "siebzehn",
+        "ar": "17"
+      },
+      {
+        "de": "achtzehn",
+        "ar": "18"
+      },
+      {
+        "de": "neunzehn",
+        "ar": "19"
+      },
+      {
+        "de": "zwanzig",
+        "ar": "20"
+      },
+      {
+        "de": "Ägypten",
+        "ar": "مصر"
+      },
+      {
+        "de": "Palästina",
+        "ar": "فلسطين"
+      },
+      {
+        "de": "die Muttersprache",
+        "ar": "اللغة الأم"
+      },
+      {
+        "de": "haben",
+        "ar": "يملك"
+      },
+      {
+        "de": "Wie geht’s?",
+        "ar": "عامل إيه؟"
+      },
+      {
+        "de": "Alles klar?",
+        "ar": "كله تمام؟"
+      },
+      {
+        "de": "Keine Ahnung.",
+        "ar": "معنديش فكرة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich heiße Nour. Ich komme aus Alexandria.",
+        "ar": "اسمي نور. أنا من الإسكندرية."
+      },
+      {
+        "de": "Wie heißen Sie?",
+        "ar": "ما اسم حضرتك؟"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich ___ Deutsch.",
+        "correct": "lerne",
+        "options": [
+          "lerne",
+          "lernst",
+          "lernen"
+        ],
+        "why": "ich → -e."
+      },
+      {
+        "stem": "Woher ___ du?",
+        "correct": "kommst",
+        "options": [
+          "kommst",
+          "kommt",
+          "kommen"
+        ],
+        "why": "du → -st."
+      },
+      {
+        "stem": "Ich ___ aus Ägypten.",
+        "correct": "komme",
+        "options": [
+          "komme",
+          "kommst",
+          "kommt"
+        ],
+        "why": "ich يأخذ -e."
+      },
+      {
+        "stem": "Wie ___ Sie?",
+        "correct": "heißen",
+        "options": [
+          "heißen",
+          "heißt",
+          "heiße"
+        ],
+        "why": "Sie الرسمية تأخذ نفس صيغة المصدر هنا."
+      },
+      {
+        "stem": "Wie ___ du?",
+        "correct": "heißt",
+        "options": [
+          "heißt",
+          "heißen",
+          "heißst"
+        ],
+        "why": "بعد ß لا نضيف s أخرى: du heißt."
+      },
+      {
+        "stem": "Mona ___ in Köln.",
+        "correct": "wohnt",
+        "options": [
+          "wohnt",
+          "wohne",
+          "wohnst"
+        ],
+        "why": "Mona = sie مفرد: wohnt."
+      },
+      {
+        "stem": "Wir ___ in Bonn.",
+        "correct": "wohnen",
+        "options": [
+          "wohnen",
+          "wohnt",
+          "wohnst"
+        ],
+        "why": "wir + -en."
+      },
+      {
+        "stem": "Ihr ___ Deutsch.",
+        "correct": "lernt",
+        "options": [
+          "lernt",
+          "lernen",
+          "lernst"
+        ],
+        "why": "ihr + -t."
+      },
+      {
+        "stem": "Ahmed und Sara ___ Arabisch.",
+        "correct": "sprechen",
+        "options": [
+          "sprechen",
+          "spricht",
+          "sprichst"
+        ],
+        "why": "فاعل الجمع يأخذ sprechen."
+      },
+      {
+        "stem": "Welche Sprache ___ du?",
+        "correct": "sprichst",
+        "options": [
+          "sprichst",
+          "sprechst",
+          "spricht"
+        ],
+        "why": "sprechen: e→i مع du."
+      },
+      {
+        "stem": "Er ___ Englisch.",
+        "correct": "spricht",
+        "options": [
+          "spricht",
+          "sprechen",
+          "sprechst"
+        ],
+        "why": "مع er: spricht."
+      },
+      {
+        "stem": "Ich ___ Alex.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "bist",
+          "ist"
+        ],
+        "why": "sein: ich bin."
+      },
+      {
+        "stem": "___ du neu hier?",
+        "correct": "Bist",
+        "options": [
+          "Bist",
+          "Sind",
+          "Bin"
+        ],
+        "why": "Ja/Nein-Frage: فعل أولًا؛ du bist."
+      },
+      {
+        "stem": "Die beiden Frauen ___ aus Wien.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "ist",
+          "seid"
+        ],
+        "why": "فاعل جمع: sind."
+      },
+      {
+        "stem": "Woher kommst du?",
+        "correct": "Aus Ägypten.",
+        "options": [
+          "Aus Ägypten.",
+          "In Kairo.",
+          "Sehr gut, danke."
+        ],
+        "why": "Woher تعني من أين (المصدر)."
+      },
+      {
+        "stem": "Wo wohnen Sie?",
+        "correct": "In Hamburg.",
+        "options": [
+          "In Hamburg.",
+          "Aus Hamburg.",
+          "Deutsch."
+        ],
+        "why": "Wo تعني مكان السكن؛ in Hamburg."
+      },
+      {
+        "stem": "Nora kommt aus ___ Schweiz.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "why": "aus + Dativ، die Schweiz → der Schweiz."
+      },
+      {
+        "stem": "Tom kommt aus ___ USA.",
+        "correct": "den",
+        "options": [
+          "den",
+          "der",
+          "die"
+        ],
+        "why": "USA جمع، aus den USA."
+      },
+      {
+        "stem": "Wie geht es ___? (du)",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "du",
+          "dich"
+        ],
+        "why": "dir ضمير Dativ مع Wie geht es…?"
+      },
+      {
+        "stem": "Guten Tag, Herr Wolf! Wie geht es ___?",
+        "correct": "Ihnen",
+        "options": [
+          "Ihnen",
+          "dir",
+          "Sie"
+        ],
+        "why": "الخطاب الرسمي: Ihnen."
+      },
+      {
+        "stem": "___ Name ist Ali.",
+        "correct": "Mein",
+        "options": [
+          "Mein",
+          "Meine",
+          "Meinen"
+        ],
+        "why": "der Name في Nominativ: mein."
+      },
+      {
+        "stem": "Wie ist ___ Telefonnummer? (du)",
+        "correct": "deine",
+        "options": [
+          "deine",
+          "dein",
+          "deinen"
+        ],
+        "why": "die Telefonnummer مؤنث: deine."
+      },
+      {
+        "stem": "Wie heißt ___ Stadt?",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "das"
+        ],
+        "why": "die Stadt مؤنثة."
+      },
+      {
+        "stem": "___ Koffer ist blau.",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "why": "der Koffer مذكر."
+      },
+      {
+        "stem": "Das ist ___ Handtuch.",
+        "correct": "ein",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "why": "das Handtuch محايد في Nominativ."
+      },
+      {
+        "stem": "13 auf Deutsch?",
+        "correct": "dreizehn",
+        "options": [
+          "dreizehn",
+          "dreißig",
+          "dreizig"
+        ],
+        "why": "13 = drei + zehn. 30 = dreißig."
+      },
+      {
+        "stem": "17 auf Deutsch?",
+        "correct": "siebzehn",
+        "options": [
+          "siebzehn",
+          "siebenzehn",
+          "siebzig"
+        ],
+        "why": "17 = siebzehn بحذف -en."
+      },
+      {
+        "stem": "Du möchtest den Namen Buchstabe für Buchstabe hören.",
+        "correct": "Kannst du das buchstabieren?",
+        "options": [
+          "Kannst du das buchstabieren?",
+          "Wo wohnst du?",
+          "Wie geht es dir?"
+        ],
+        "why": "buchstabieren يعني تهجئة."
+      },
+      {
+        "stem": "Du gehst jetzt schlafen. Was sagst du?",
+        "correct": "Gute Nacht!",
+        "options": [
+          "Gute Nacht!",
+          "Guten Morgen!",
+          "Guten Tag!"
+        ],
+        "why": "Gute Nacht وداع قبل النوم."
+      },
+      {
+        "stem": "Du verstehst die Frage nicht. Was sagst du höflich?",
+        "correct": "Noch einmal, bitte.",
+        "options": [
+          "Noch einmal, bitte.",
+          "Ich bin eine Frage.",
+          "Ich komme Frage."
+        ],
+        "why": "اطلب التكرار بشكل مهذب."
+      },
+      {
+        "stem": "Welche Reihenfolge ist richtig?",
+        "correct": "Heute lerne ich Deutsch.",
+        "options": [
+          "Heute lerne ich Deutsch.",
+          "Heute ich lerne Deutsch.",
+          "Heute Deutsch ich lerne."
+        ],
+        "why": "Heute أولًا؛ الفعل المصرف ثانيًا."
+      },
+      {
+        "stem": "Was ist richtig?",
+        "correct": "Wie heißen Sie?",
+        "options": [
+          "Wie heißen Sie?",
+          "Wie Sie heißen?",
+          "Wie Sie heißt?"
+        ],
+        "why": "W-Wort ثم الفعل ثم Sie."
+      }
+    ],
+    "speaking": "عرّف نفسك في 30–45 ثانية (اسم، بلد، سكن، لغة). قلها دون قراءة، ثم اسمع تسجيلك وقارن النطق. جرّب مخاطبة صديق وموظف استقبال.",
+    "writing": "اكتب 5–7 جمل عن نفسك: Vorname, Nachname, Herkunft, Wohnort, Sprache وحالك اليوم. استخدم بيانات افتراضية إذا رغبت.",
+    "model": "Hallo, ich heiße Amir Hassan. Mein Vorname ist Amir. Ich komme aus Ägypten. Ich wohne in Kairo. Ich spreche Arabisch und ein bisschen Deutsch. Mir geht es gut. Ich lerne Deutsch.",
+    "listening": "Hallo, mein Name ist Anna. Ich komme aus Polen und wohne in Berlin. Ich spreche Polnisch und Englisch. Deutsch lerne ich jetzt. Heute bin ich im Sprachkurs. Neben mir sitzt Karim. Er kommt aus Ägypten. Karim spricht Arabisch und ein bisschen Deutsch. Unsere Lehrerin heißt Frau Sommer. Sie fragt: Wie heißen Sie? Woher kommen Sie? Ich antworte langsam. Dann fragt Karim nach meinem Namen. Wir üben einen kurzen Dialog. Das macht Spaß.",
+    "listenQ": {
+      "stem": "Wo wohnt Anna?",
+      "correct": "In Berlin.",
+      "options": [
+        "In Berlin.",
+        "In Polen.",
+        "In Hamburg."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Ich heiße Sami. Ich komme aus Jordanien. Ich wohne jetzt in Leipzig und spreche Arabisch und ein bisschen Deutsch. In meinem Deutschkurs sind zwölf Personen. Meine Partnerin heißt Eva. Sie kommt aus Polen und wohnt auch in Leipzig. Eva spricht Polnisch und Englisch. In unserem Kurs sprechen wir langsam Deutsch. Der Lehrer heißt Herr Braun. Er schreibt neue Wörter an die Tafel. Wir lesen die Wörter und sprechen sie laut. Der Kurs ist gut.",
+      "q": {
+        "stem": "Woher kommt Sami?",
+        "correct": "Aus Jordanien.",
+        "options": [
+          "Aus Jordanien.",
+          "Aus Leipzig.",
+          "Aus Österreich."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Woher kommt Sami?",
+          "correct": "Aus Jordanien.",
+          "options": [
+            "Aus Jordanien.",
+            "Aus Leipzig.",
+            "Aus Österreich."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Wo wohnt Sami jetzt?",
+          "correct": "In Leipzig.",
+          "options": [
+            "In Leipzig.",
+            "In Amman.",
+            "In Köln."
+          ],
+          "why": "السكن الحالي Leipzig."
+        },
+        {
+          "stem": "Wie viele Personen sind im Kurs?",
+          "correct": "Zwölf.",
+          "options": [
+            "Zwölf.",
+            "Zwei.",
+            "Zwanzig."
+          ],
+          "why": "zwölf = 12."
+        },
+        {
+          "stem": "Welche Sprachen spricht Eva?",
+          "correct": "Polnisch und Englisch.",
+          "options": [
+            "Polnisch und Englisch.",
+            "Arabisch und Japanisch.",
+            "Nur Deutsch."
+          ],
+          "why": "إيفا تتحدث البولندية والإنجليزية."
+        },
+        {
+          "stem": "Was macht der Lehrer?",
+          "correct": "Er schreibt neue Wörter.",
+          "options": [
+            "Er schreibt neue Wörter.",
+            "Er kocht.",
+            "Er arbeitet im Kino."
+          ],
+          "why": "Herr Braun يكتب كلمات جديدة على السبورة."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "عرّف نفسك واسأل عن الاسم والبلد والسكن واللغة. استعمل du مع الأصدقاء وSie باحترام مع شخص لا تعرفه، وتدرّب على تهجئة الاسم والمحادثة. لا تبدأ بحفظ الماضي: ركّز على Präsens ثم احفظ صيغة Perfekt للمراجعة لاحقًا.",
+    "grammarSections": [
+      [
+        "1. du oder Sie?",
+        "مع صديق أو طفل: du وتصريف -st. مع شخص غريب أو في سياق رسمي: Sie بحرف كبير وتصريف المصدر غالبًا. لا تخلطهما في نفس السؤال. Herr/Frau مع لقب العائلة عادة.",
+        "Wie heißt du? | Wie heißen Sie? | Wo wohnst du? | Wo wohnen Sie?"
+      ],
+      [
+        "2. Personalpronomen & Präsens",
+        "جذر wohnen هو wohn-. النهايات حسب الضمير: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. يوجد أفعال خاصة مثل sein.",
+        "ich wohne | du wohnst | er wohnt | wir wohnen | ihr wohnt | sie wohnen"
+      ],
+      [
+        "3. sein, heißen, sprechen",
+        "sein غير منتظم: bin, bist, ist, sind, seid, sind. heißen مع du: du heißt وليس heißst. sprechen يتغيّر e إلى i في du وer.",
+        "Ich bin hier. | Du bist im Kurs. | Sie sind Herr Weber. | Wie heißt du? | Welche Sprachen sprichst du?"
+      ],
+      [
+        "4. Satzbau & W-Fragen",
+        "في الجملة الخبرية الفعل المصرف في Position 2. في W-Frage أداة السؤال أولًا ثم الفعل ثم الفاعل. في Ja/Nein-Frage الفعل أولًا.",
+        "Ich komme aus Ägypten. | Heute wohne ich in Bonn. | Woher kommst du? | Kommen Sie aus Bonn?"
+      ],
+      [
+        "5. Herkunft, Wohnort & Sprache",
+        "Woher للسؤال عن المصدر: aus Ägypten, aus der Schweiz, aus den USA. Wo للسكن: in Kairo. أسماء اللغات تُكتب بحرف كبير: Deutsch؛ وصف الجنسية/اللغة كصفة deutsch بحرف صغير.",
+        "Ich komme aus Ägypten. | Ich wohne in Berlin. | Sie kommt aus der Türkei. | Wir sprechen Arabisch und Deutsch."
+      ],
+      [
+        "6. Possessivartikel, Artikel & Zahlen",
+        "mein/dein/Ihr للمذكر والمحايد، meine/deine/Ihre للمؤنث والجمع في Nominativ. احفظ كل اسم مع der/die/das والجمع. في رقم الهاتف اقرأ الأرقام واحدة واحدة؛ 16 sechzehn و17 siebzehn بدون s أو en الزائدة.",
+        "Mein Name ist Lara. | Meine Telefonnummer lautet … | Wie ist Ihr Vorname? | sechzehn – siebzehn – zwanzig"
+      ],
+      [
+        "7. Verständigung & Aussprache",
+        "لا تتوتر عند عدم الفهم. اطلب تكرار الكلام أو تهجئة الاسم. كيف الحال: Es geht mir gut، du→dir وSie→Ihnen. Guten Morgen/Tag/Abend تعتمد على السياق والوقت، وليس لها حدود ساعات جامدة؛ Gute Nacht عند الوداع للنوم.",
+        "Wie geht es Ihnen? | Mir geht es gut. | Noch einmal, bitte. | Können Sie das bitte buchstabieren? | Ich verstehe das nicht."
+      ]
+    ],
+    "verbTable": [
+      [
+        "sein",
+        "ist gewesen",
+        "يكون"
+      ],
+      [
+        "heißen",
+        "hat geheißen",
+        "يدعى"
+      ],
+      [
+        "kommen",
+        "ist gekommen",
+        "يأتي"
+      ],
+      [
+        "wohnen",
+        "hat gewohnt",
+        "يسكن"
+      ],
+      [
+        "sprechen",
+        "hat gesprochen",
+        "يتحدث"
+      ],
+      [
+        "gehen",
+        "ist gegangen",
+        "يذهب"
+      ],
+      [
+        "haben",
+        "hat gehabt",
+        "يملك"
+      ],
+      [
+        "kennen",
+        "hat gekannt",
+        "يعرف"
+      ],
+      [
+        "machen",
+        "hat gemacht",
+        "يفعل"
+      ],
+      [
+        "sammeln",
+        "hat gesammelt",
+        "يجمع"
+      ],
+      [
+        "zuordnen",
+        "hat zugeordnet",
+        "يطابق"
+      ],
+      [
+        "zusammengehören",
+        "hat zusammengehört",
+        "ينتمي لبعضه"
+      ],
+      [
+        "hören",
+        "hat gehört",
+        "يسمع"
+      ],
+      [
+        "lesen",
+        "hat gelesen",
+        "يقرأ"
+      ],
+      [
+        "spielen",
+        "hat gespielt",
+        "يلعب"
+      ],
+      [
+        "variieren",
+        "hat variiert",
+        "يغير"
+      ],
+      [
+        "ergänzen",
+        "hat ergänzt",
+        "يكمل"
+      ],
+      [
+        "notieren",
+        "hat notiert",
+        "يدون"
+      ],
+      [
+        "raten",
+        "hat geraten",
+        "يخمن"
+      ],
+      [
+        "vorstellen",
+        "hat vorgestellt",
+        "يقدم"
+      ],
+      [
+        "mitsprechen",
+        "hat mitgesprochen",
+        "يردد مع"
+      ],
+      [
+        "mitlesen",
+        "hat mitgelesen",
+        "يقرأ مع"
+      ],
+      [
+        "fragen",
+        "hat gefragt",
+        "يسأل"
+      ],
+      [
+        "sagen",
+        "hat gesagt",
+        "يقول"
+      ],
+      [
+        "schreiben",
+        "hat geschrieben",
+        "يكتب"
+      ],
+      [
+        "buchstabieren",
+        "hat buchstabiert",
+        "يتهجى"
+      ],
+      [
+        "verstehen",
+        "hat verstanden",
+        "يفهم"
+      ],
+      [
+        "lernen",
+        "hat gelernt",
+        "يتعلم"
+      ],
+      [
+        "grüßen",
+        "hat gegrüßt",
+        "يحيي"
+      ],
+      [
+        "reagieren",
+        "hat reagiert",
+        "يتفاعل"
+      ],
+      [
+        "sich verabschieden",
+        "hat sich verabschiedet",
+        "يودع"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Ein neuer Kurs",
+        "text": "Guten Morgen! Ich bin Mira und ich komme aus der Türkei. Jetzt wohne ich in Bremen. Heute ist mein erster Tag im Deutschkurs. In meinem Kurs ist auch ein Mann aus Spanien. Er heißt Luis. Luis spricht Spanisch und Englisch. Unsere Lehrerin heißt Frau Beck. Sie spricht langsam Deutsch. Ich verstehe viele Wörter noch nicht. Frau Beck sagt die Wörter noch einmal. Wir notieren unsere Namen und die Sprachen. Dann sprechen wir zu zweit. Ich bin froh.",
+        "questions": [
+          {
+            "stem": "Woher kommt Mira?",
+            "correct": "Aus der Türkei.",
+            "options": [
+              "Aus der Türkei.",
+              "Aus Spanien.",
+              "Aus Bremen."
+            ],
+            "why": "المصدر Türkei والسكن Bremen."
+          },
+          {
+            "stem": "Wer kommt aus Spanien?",
+            "correct": "Luis.",
+            "options": [
+              "Luis.",
+              "Mira.",
+              "Frau Beck."
+            ],
+            "why": "Luis يأتي من إسبانيا."
+          },
+          {
+            "stem": "Wie spricht die Lehrerin?",
+            "correct": "Langsam.",
+            "options": [
+              "Langsam.",
+              "Sehr schnell.",
+              "Nur Englisch."
+            ],
+            "why": "المعلمة تتحدث ببطء."
+          },
+          {
+            "stem": "Was notieren die Lernenden?",
+            "correct": "Namen und Sprachen.",
+            "options": [
+              "Namen und Sprachen.",
+              "Nur Zahlen.",
+              "Preise."
+            ],
+            "why": "يكتبون الأسماء واللغات."
+          }
+        ]
+      },
+      {
+        "title": "Eine Karte für den Kurs",
+        "text": "Sprachkurs für Anfänger\nOrt: Lernzentrum am Park, Raum 2.\nKursbeginn: Montag um neun Uhr.\nLehrerin: Frau Weber.\n\nBitte schreiben Sie Ihren Vor- und Nachnamen, Ihren Wohnort und Ihre Sprachen auf eine Karte. Bringen Sie ein Heft und einen Stift mit. Eine Telefonnummer müssen Sie auf der Karte nicht angeben. Im Kurs lernen Sie zuerst das Alphabet und die Zahlen von null bis zwanzig. Dann üben Sie mit einer anderen Person kurze Dialoge. Bitte sprechen Sie Deutsch, auch wenn Sie noch nicht alles verstehen.",
+        "questions": [
+          {
+            "stem": "Wann beginnt der Kurs?",
+            "correct": "Montag um neun Uhr.",
+            "options": [
+              "Montag um neun Uhr.",
+              "Dienstag um neun.",
+              "Montag um zwei."
+            ],
+            "why": "الموعد في الإعلان: الاثنين الساعة التاسعة."
+          },
+          {
+            "stem": "Was bringen die Teilnehmenden mit?",
+            "correct": "Ein Heft und einen Stift.",
+            "options": [
+              "Ein Heft und einen Stift.",
+              "Einen Koffer.",
+              "Ein Handtuch."
+            ],
+            "why": "الدفتر والقلم."
+          },
+          {
+            "stem": "Welche Angabe ist nicht nötig?",
+            "correct": "Die Telefonnummer.",
+            "options": [
+              "Die Telefonnummer.",
+              "Der Vorname.",
+              "Der Wohnort."
+            ],
+            "why": "النص يقول رقم الهاتف غير مطلوب."
+          },
+          {
+            "stem": "Was lernen sie zuerst?",
+            "correct": "Alphabet und Zahlen.",
+            "options": [
+              "Alphabet und Zahlen.",
+              "Berufe und Urlaub.",
+              "Perfekt und Dativ."
+            ],
+            "why": "zuerst = أولًا."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Wo wohnt Anna?",
+        "correct": "In Berlin.",
+        "options": [
+          "In Berlin.",
+          "In Polen.",
+          "In Hamburg."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Woher kommt Anna?",
+        "correct": "Aus Polen.",
+        "options": [
+          "Aus Polen.",
+          "Aus Berlin.",
+          "Aus Ägypten."
+        ],
+        "why": "Anna من بولندا."
+      },
+      {
+        "stem": "Welche Sprachen spricht Anna?",
+        "correct": "Polnisch und Englisch.",
+        "options": [
+          "Polnisch und Englisch.",
+          "Arabisch und Russisch.",
+          "Türkisch und Italienisch."
+        ],
+        "why": "Polnisch und Englisch."
+      },
+      {
+        "stem": "Wie heißt die Lehrerin?",
+        "correct": "Frau Sommer.",
+        "options": [
+          "Frau Sommer.",
+          "Frau Karim.",
+          "Frau Anna."
+        ],
+        "why": "اسم المعلمة Frau Sommer."
+      },
+      {
+        "stem": "Was üben Karim und Anna?",
+        "correct": "Einen kurzen Dialog.",
+        "options": [
+          "Einen kurzen Dialog.",
+          "Eine Rechnung.",
+          "Eine Reise."
+        ],
+        "why": "يتدربان على حوار قصير."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Anmeldung im Sprachkurs",
+        "text": "G: Guten Tag! Wie heißen Sie?\nL: Guten Tag, ich heiße Lina Martens.\nG: Wie ist Ihr Nachname? Können Sie ihn bitte buchstabieren?\nL: Ja, M A R T E N S.\nG: Danke. Woher kommen Sie?\nL: Aus Österreich, aber ich wohne jetzt in Bonn.\nG: Welche Sprachen sprechen Sie?\nL: Deutsch und ein bisschen Französisch.\nG: Sehr gut. Der Raum ist Nummer vierzehn.\nL: Entschuldigung, noch einmal bitte.\nG: Vierzehn. Eins, vier.\nL: Danke schön und auf Wiedersehen!",
+        "questions": [
+          {
+            "stem": "Wie lautet der Nachname?",
+            "correct": "Martens.",
+            "options": [
+              "Martens.",
+              "Martin.",
+              "Mertens."
+            ],
+            "why": "انتبه للحروف M A R T E N S."
+          },
+          {
+            "stem": "Woher kommt Lina?",
+            "correct": "Aus Österreich.",
+            "options": [
+              "Aus Österreich.",
+              "Aus Bonn.",
+              "Aus Frankreich."
+            ],
+            "why": "aus Österreich."
+          },
+          {
+            "stem": "Wo wohnt sie?",
+            "correct": "In Bonn.",
+            "options": [
+              "In Bonn.",
+              "In Wien.",
+              "In Paris."
+            ],
+            "why": "السكن الحالي Bonn."
+          },
+          {
+            "stem": "Welche Raumnummer hört sie?",
+            "correct": "Vierzehn.",
+            "options": [
+              "Vierzehn.",
+              "Vierzig.",
+              "Vier."
+            ],
+            "why": "vierzehn = 14، vierzig = 40."
+          }
+        ]
+      },
+      {
+        "title": "Neue Nachbarn",
+        "text": "A: Hallo! Ich heiße Noor. Wohnt ihr im Haus?\nB: Ja, wir sind neu hier. Ich bin Elena und das ist mein Bruder Alex.\nA: Woher kommt ihr?\nB: Wir kommen aus Griechenland. Jetzt wohnen wir hier in Köln.\nA: Sprecht ihr Deutsch?\nB: Ich spreche ein bisschen Deutsch. Alex spricht Englisch. Wir lernen beide Deutsch im Kurs.\nA: Ich lerne auch Deutsch. Wie geht es euch?\nB: Gut, danke. Wir schreiben unsere Namen an die Tür.\nA: Willkommen! Bis bald!\nB: Danke! Tschüs!",
+        "questions": [
+          {
+            "stem": "Wie heißen die neuen Nachbarn?",
+            "correct": "Elena und Alex.",
+            "options": [
+              "Elena und Alex.",
+              "Noor und Karim.",
+              "Mira und Luis."
+            ],
+            "why": "إيلينا وأليكس."
+          },
+          {
+            "stem": "Aus welchem Land kommen sie?",
+            "correct": "Griechenland.",
+            "options": [
+              "Griechenland.",
+              "Österreich.",
+              "Deutschland."
+            ],
+            "why": "اليونان."
+          },
+          {
+            "stem": "Welche Sprache spricht Alex?",
+            "correct": "Englisch.",
+            "options": [
+              "Englisch.",
+              "Japanisch.",
+              "Nur Arabisch."
+            ],
+            "why": "Alex spricht Englisch."
+          },
+          {
+            "stem": "Was schreiben sie an die Tür?",
+            "correct": "Ihre Namen.",
+            "options": [
+              "Ihre Namen.",
+              "Ihre Sprachen.",
+              "Eine Rechnung."
+            ],
+            "why": "الأسماء على الباب."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Neuer Kurspartner",
+        "prompt": "اكتب 4–6 جمل عن زميل خيالي: Sara, aus Tunesien, in Berlin, Arabisch und Französisch. غيّر الضمير من ich إلى sie.",
+        "model": "Das ist Sara. Sie kommt aus Tunesien. Sie wohnt in Berlin. Sie spricht Arabisch und Französisch. Sie lernt Deutsch.",
+        "check": "ضمير sie للمفرد · kommt/wohnt/spricht · aus وin."
+      },
+      {
+        "title": "Ein Formular · بيانات دورة",
+        "prompt": "اكتب بطاقة افتراضية: Vorname, Nachname, Herkunft, Wohnort, Sprachen. ثم حوّلها إلى 3 جمل كاملة.",
+        "model": "Vorname: Adam\nNachname: Fuchs\nHerkunft: Deutschland\nWohnort: Leipzig\nSprachen: Deutsch, Englisch\nIch heiße Adam Fuchs. Ich komme aus Deutschland und wohne in Leipzig. Ich spreche Deutsch und Englisch.",
+        "check": "الاسم الأول والعائلة في مكانهما · أسماء اللغات بحرف كبير · فعل مصرف."
+      },
+      {
+        "title": "Formell und informell",
+        "prompt": "اكتب سؤالين عن الاسم والبلد لصديق، ثم اكتب السؤالين نفسيهما إلى موظفة استقبال باستخدام Sie.",
+        "model": "Hallo! Wie heißt du? Woher kommst du?\nGuten Tag! Wie heißen Sie? Woher kommen Sie?",
+        "check": "du مع -st · Sie مع -en · علامة الاستفهام."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Die erste Begegnung",
+        "prompt": "تخيّل أنك في أول يوم في كورس. سلّم على زميل، اسأله عن اسمه وبلده ولغته، ثم ودّعه.",
+        "model": "Hallo! Wie heißt du? Woher kommst du? Welche Sprachen sprichst du? Ich heiße Amir und komme aus Ägypten. Tschüs, bis bald!",
+        "check": "ثلاث W-Fragen · du · تنغيم طبيعي · وداع."
+      },
+      {
+        "title": "Anmeldung bei der Rezeption",
+        "prompt": "موقف رسمي. تهجَّ اسمك، قل بلدك ومكان سكنك، واطلب من الموظف تكرار رقم الغرفة.",
+        "model": "Guten Tag. Mein Name ist Amir. A M I R. Ich komme aus Ägypten und wohne in Kairo. Entschuldigung, noch einmal bitte. Vielen Dank!",
+        "check": "Sie عند مخاطبة شخص رسمي · حروف واضحة · طلب تكرار مهذب."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Ich komme aus Ägypten. Ich wohne in Kairo. Ich spreche Arabisch und ein bisschen Deutsch.",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "Bulgarisch",
+      "form": "Sprache",
+      "ar": "البلغارية",
+      "example": "Meine Kollegin spricht Bulgarisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Deutsch",
+      "form": "Sprache",
+      "ar": "الألمانية",
+      "example": "Ich lerne Deutsch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Englisch",
+      "form": "Sprache",
+      "ar": "الإنجليزية",
+      "example": "Sprichst du Englisch?",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Indonesisch",
+      "form": "Sprache",
+      "ar": "الإندونيسية",
+      "example": "Er lernt Indonesisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "international",
+      "form": "Adjektiv",
+      "ar": "دولي",
+      "example": "Unsere Gruppe ist international.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Italienisch",
+      "form": "Sprache",
+      "ar": "الإيطالية",
+      "example": "Mia spricht Italienisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Japanisch",
+      "form": "Sprache",
+      "ar": "اليابانية",
+      "example": "Ich lerne Japanisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Russisch",
+      "form": "Sprache",
+      "ar": "الروسية",
+      "example": "Sie spricht Russisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Serbisch",
+      "form": "Sprache",
+      "ar": "الصربية",
+      "example": "Mein Freund spricht Serbisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Türkisch",
+      "form": "Sprache",
+      "ar": "التركية",
+      "example": "Er spricht Türkisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Ungarisch",
+      "form": "Sprache",
+      "ar": "المجرية",
+      "example": "Eva lernt Ungarisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Spanisch",
+      "form": "Sprache",
+      "ar": "الإسبانية",
+      "example": "Wir sprechen Spanisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Arabisch",
+      "form": "Sprache",
+      "ar": "العربية",
+      "example": "Arabisch ist meine Muttersprache.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Französisch",
+      "form": "Sprache",
+      "ar": "الفرنسية",
+      "example": "Lina spricht Französisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Portugiesisch",
+      "form": "Sprache",
+      "ar": "البرتغالية",
+      "example": "Paulo spricht Portugiesisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Polnisch",
+      "form": "Sprache",
+      "ar": "البولندية",
+      "example": "Er versteht Polnisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Rätoromanisch",
+      "form": "Sprache",
+      "ar": "الرومانشية",
+      "example": "In der Schweiz spricht man auch Rätoromanisch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "deutsch",
+      "form": "Adjektiv",
+      "ar": "ألماني",
+      "example": "Das ist ein deutsches Wort.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Sprache",
+      "form": "die Sprachen",
+      "ar": "لغة",
+      "example": "Welche Sprache sprichst du?",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Wort",
+      "form": "die Wörter",
+      "ar": "كلمة",
+      "example": "Was bedeutet dieses Wort?",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Land",
+      "form": "die Länder",
+      "ar": "بلد",
+      "example": "Deutschland ist ein Land in Europa.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Stadt",
+      "form": "die Städte",
+      "ar": "مدينة",
+      "example": "Kairo ist eine große Stadt.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Person",
+      "form": "die Personen",
+      "ar": "شخص",
+      "example": "Wer ist diese Person?",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Name",
+      "form": "die Namen",
+      "ar": "اسم",
+      "example": "Mein Name ist Karim.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Vorname",
+      "form": "die Vornamen",
+      "ar": "الاسم الأول",
+      "example": "Mein Vorname ist Sara.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Nachname",
+      "form": "die Nachnamen",
+      "ar": "اسم العائلة",
+      "example": "Wie ist Ihr Nachname?",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Frau",
+      "form": "Anrede + Nachname",
+      "ar": "السيدة",
+      "example": "Guten Tag, Frau Klein.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Herr",
+      "form": "Anrede + Nachname",
+      "ar": "السيد",
+      "example": "Guten Morgen, Herr Wolf.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Partner",
+      "form": "die Partner",
+      "ar": "شريك / زميل تدريب",
+      "example": "Mein Partner heißt Tom.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Partnerin",
+      "form": "die Partnerinnen",
+      "ar": "شريكة / زميلة تدريب",
+      "example": "Meine Partnerin kommt aus Polen.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Reiseführer",
+      "form": "die Reiseführer",
+      "ar": "مرشد سياحي",
+      "example": "Er ist Reiseführer.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Reiseführerin",
+      "form": "die Reiseführerinnen",
+      "ar": "مرشدة سياحية",
+      "example": "Die Reiseführerin spricht Deutsch.",
+      "category": "Sprache und Menschen · اللغة والأشخاص",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "gut",
+      "form": "Adjektiv",
+      "ar": "جيد",
+      "example": "Mir geht es gut.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Guten Tag!",
+      "form": "Gruß · neutral/formell",
+      "ar": "نهارك سعيد",
+      "example": "Guten Tag, wie heißen Sie?",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Guten Morgen!",
+      "form": "Gruß",
+      "ar": "صباح الخير",
+      "example": "Guten Morgen, Anna!",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Guten Abend!",
+      "form": "Gruß",
+      "ar": "مساء الخير",
+      "example": "Guten Abend, Herr Hahn.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Gute Nacht!",
+      "form": "Abschied vor dem Schlafen",
+      "ar": "تصبح على خير",
+      "example": "Ich gehe schlafen. Gute Nacht!",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Hallo!",
+      "form": "Gruß · informell",
+      "ar": "مرحبًا",
+      "example": "Hallo, ich bin Sami.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Tschüs!",
+      "form": "Abschied · informell",
+      "ar": "مع السلامة",
+      "example": "Tschüs, bis morgen!",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Ciao!",
+      "form": "Abschied · informell",
+      "ar": "باي",
+      "example": "Ciao, bis bald!",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Bis bald!",
+      "form": "Abschied",
+      "ar": "أراك قريبًا",
+      "example": "Danke und bis bald!",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Auf Wiedersehen!",
+      "form": "Abschied · höflich",
+      "ar": "إلى اللقاء",
+      "example": "Auf Wiedersehen, Frau Berg.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "danke",
+      "form": "Antwort / Dank",
+      "ar": "شكرًا",
+      "example": "Danke, mir geht es gut.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "bitte",
+      "form": "Ausdruck",
+      "ar": "من فضلك / عفوًا",
+      "example": "Noch einmal, bitte.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Entschuldigung",
+      "form": "die Entschuldigungen",
+      "ar": "اعتذار / عفوًا",
+      "example": "Entschuldigung, wie ist Ihr Name?",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "ganz",
+      "form": "Adverb",
+      "ar": "تمامًا / إلى حد ما",
+      "example": "Mir geht es ganz gut.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sehr",
+      "form": "Adverb",
+      "ar": "جدًا",
+      "example": "Das ist sehr gut.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "auch",
+      "form": "Adverb",
+      "ar": "أيضًا",
+      "example": "Ich lerne auch Deutsch.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "bekannt",
+      "form": "Adjektiv",
+      "ar": "معروف",
+      "example": "Der Name ist bekannt.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "formell",
+      "form": "Adjektiv",
+      "ar": "رسمي",
+      "example": "„Sie“ ist formell.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "informell",
+      "form": "Adjektiv",
+      "ar": "غير رسمي",
+      "example": "„du“ ist informell.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Befinden",
+      "form": "Singular",
+      "ar": "الحال / الصحة",
+      "example": "Wie ist Ihr Befinden?",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Gespräch",
+      "form": "die Gespräche",
+      "ar": "محادثة",
+      "example": "Das Gespräch ist kurz.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Dialog",
+      "form": "die Dialoge",
+      "ar": "حوار",
+      "example": "Wir lesen einen Dialog.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Situation",
+      "form": "die Situationen",
+      "ar": "موقف",
+      "example": "Die Situation ist neu.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Interview",
+      "form": "die Interviews",
+      "ar": "مقابلة",
+      "example": "Wir machen ein Interview.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Telefon",
+      "form": "die Telefone",
+      "ar": "هاتف",
+      "example": "Das Telefon ist hier.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Handynummer",
+      "form": "die Handynummern",
+      "ar": "رقم المحمول",
+      "example": "Wie ist deine Handynummer?",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Telefonnummer",
+      "form": "die Telefonnummern",
+      "ar": "رقم الهاتف",
+      "example": "Bitte notieren Sie die Telefonnummer.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die E-Mail-Adresse",
+      "form": "die E-Mail-Adressen",
+      "ar": "بريد إلكتروني",
+      "example": "Wie lautet Ihre E-Mail-Adresse?",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Redemittel",
+      "form": "die Redemittel",
+      "ar": "عبارة للتواصل",
+      "example": "„Wie geht es Ihnen?“ ist ein Redemittel.",
+      "category": "Grüßen und Kontakt · التحية والتواصل",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "ich",
+      "form": "Personalpronomen",
+      "ar": "أنا",
+      "example": "Ich bin Amal.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "du",
+      "form": "Personalpronomen",
+      "ar": "أنت غير رسمي",
+      "example": "Wo wohnst du?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "er",
+      "form": "Personalpronomen",
+      "ar": "هو",
+      "example": "Er kommt aus Wien.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sie",
+      "form": "Personalpronomen · Singular/Plural",
+      "ar": "هي / هم بحسب الفعل",
+      "example": "Sie wohnt hier. Sie wohnen dort.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "es",
+      "form": "Personalpronomen",
+      "ar": "هو/هي للمحايد",
+      "example": "Es ist neu.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Sie",
+      "form": "Personalpronomen · höflich",
+      "ar": "حضرتك / حضراتكم",
+      "example": "Woher kommen Sie?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "dir",
+      "form": "Dativ von du",
+      "ar": "لك / حالك",
+      "example": "Wie geht es dir?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Ihnen",
+      "form": "Dativ von Sie",
+      "ar": "لحضرتك",
+      "example": "Wie geht es Ihnen?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "mein / meine",
+      "form": "Possessivartikel",
+      "ar": "ملكي",
+      "example": "Mein Name ist Ali.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "dein / deine",
+      "form": "Possessivartikel",
+      "ar": "ملكك",
+      "example": "Wie ist deine Adresse?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Ihr / Ihre",
+      "form": "Possessivartikel · höflich",
+      "ar": "ملك حضرتك",
+      "example": "Wie ist Ihr Vorname?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der",
+      "form": "Artikel maskulin",
+      "ar": "أداة المذكر",
+      "example": "Der Koffer ist blau.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die",
+      "form": "Artikel feminin/Plural",
+      "ar": "أداة المؤنث والجمع",
+      "example": "Die Flasche ist leer.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das",
+      "form": "Artikel neutral / Demonstrativ",
+      "ar": "أداة المحايد / هذا",
+      "example": "Das ist das Hotel.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "ein / eine",
+      "form": "unbestimmter Artikel",
+      "ar": "أداة النكرة",
+      "example": "Das ist eine Stadt.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "den",
+      "form": "Artikel · Akkusativ maskulin",
+      "ar": "أداة المذكر في النصب",
+      "example": "Ich sehe den Mann.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "andere / anderer",
+      "form": "Adjektiv/Pronomen",
+      "ar": "آخر",
+      "example": "Das ist ein anderer Name.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "was",
+      "form": "W-Wort",
+      "ar": "ماذا",
+      "example": "Was ist das?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "wer",
+      "form": "W-Wort",
+      "ar": "من",
+      "example": "Wer ist das?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "wie",
+      "form": "W-Wort / Vergleich",
+      "ar": "كيف / مثل",
+      "example": "Wie geht es dir?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "wo",
+      "form": "W-Wort",
+      "ar": "أين",
+      "example": "Wo wohnen Sie?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "woher",
+      "form": "W-Wort",
+      "ar": "من أين",
+      "example": "Woher kommst du?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "welche / welcher",
+      "form": "Fragewort",
+      "ar": "أي",
+      "example": "Welche Sprachen sprichst du?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "oder",
+      "form": "Konjunktion",
+      "ar": "أو",
+      "example": "Deutsch oder Englisch?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "und",
+      "form": "Konjunktion",
+      "ar": "و",
+      "example": "Ich spreche Deutsch und Arabisch.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "aus",
+      "form": "+ Dativ",
+      "ar": "من",
+      "example": "Ich komme aus der Türkei.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "in",
+      "form": "+ Dativ (Ort)",
+      "ar": "في",
+      "example": "Ich wohne in Berlin.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "auf",
+      "form": "+ Sprache (hier)",
+      "ar": "باللغة",
+      "example": "Wie heißt das auf Deutsch?",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "nach",
+      "form": "+ Dativ",
+      "ar": "عن / إلى حسب السياق",
+      "example": "Er fragt nach dem Namen.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "über",
+      "form": "+ Akkusativ",
+      "ar": "عن",
+      "example": "Wir sprechen über die Stadt.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zu zweit",
+      "form": "Ausdruck",
+      "ar": "في ثنائي",
+      "example": "Wir üben zu zweit.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Personalpronomen",
+      "form": "die Personalpronomen",
+      "ar": "ضمير شخصي",
+      "example": "„Ich“ ist ein Personalpronomen.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Verb",
+      "form": "die Verben",
+      "ar": "فعل",
+      "example": "„Wohnen“ ist ein Verb.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Subjekt",
+      "form": "die Subjekte",
+      "ar": "فاعل",
+      "example": "Das Subjekt steht hier vorne.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Aussagesatz",
+      "form": "die Aussagesätze",
+      "ar": "جملة خبرية",
+      "example": "„Ich bin hier“ ist ein Aussagesatz.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die W-Frage",
+      "form": "die W-Fragen",
+      "ar": "سؤال بأداة استفهام",
+      "example": "„Wo wohnst du?“ ist eine W-Frage.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das W-Wort",
+      "form": "die W-Wörter",
+      "ar": "أداة استفهام",
+      "example": "„Wer“ ist ein W-Wort.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Grammatik",
+      "form": "Singular üblich",
+      "ar": "قواعد اللغة",
+      "example": "Wir üben Grammatik.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Buchstabe",
+      "form": "die Buchstaben",
+      "ar": "حرف",
+      "example": "A ist ein Buchstabe.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Alphabet",
+      "form": "die Alphabete",
+      "ar": "الأبجدية",
+      "example": "Wir lernen das Alphabet.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Zahl",
+      "form": "die Zahlen",
+      "ar": "رقم",
+      "example": "Sieben ist eine Zahl.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Punkt",
+      "form": "die Punkte",
+      "ar": "نقطة",
+      "example": "Am Satzende steht ein Punkt.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Unterstrich",
+      "form": "die Unterstriche",
+      "ar": "شرطة سفلية",
+      "example": "Hier steht ein Unterstrich.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "minus",
+      "form": "Zahlen/Zeichen",
+      "ar": "ناقص",
+      "example": "Zehn minus zwei ist acht.",
+      "category": "Fragen und Grammatik · السؤال والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sein",
+      "form": "ist gewesen · ich bin · du bist",
+      "ar": "يكون",
+      "example": "Wir sind im Kurs.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "heißen",
+      "form": "hat geheißen · du heißt",
+      "ar": "يُدعى",
+      "example": "Wie heißt du?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "kommen",
+      "form": "ist gekommen · du kommst",
+      "ar": "يأتي",
+      "example": "Ich komme aus Ägypten.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "wohnen",
+      "form": "hat gewohnt",
+      "ar": "يسكن",
+      "example": "Sie wohnt in Bremen.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sprechen",
+      "form": "hat gesprochen · du sprichst",
+      "ar": "يتحدث",
+      "example": "Sprichst du Arabisch?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "gehen",
+      "form": "ist gegangen",
+      "ar": "يذهب / حال الشخص",
+      "example": "Wie geht es dir?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "kennen",
+      "form": "hat gekannt",
+      "ar": "يعرف",
+      "example": "Kennst du die Stadt?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "machen",
+      "form": "hat gemacht",
+      "ar": "يفعل",
+      "example": "Wir machen eine Übung.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sammeln",
+      "form": "hat gesammelt",
+      "ar": "يجمع",
+      "example": "Wir sammeln Wörter.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zuordnen",
+      "form": "hat zugeordnet",
+      "ar": "يطابق / يصنف",
+      "example": "Ordnen Sie die Wörter zu.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zusammengehören",
+      "form": "hat zusammengehört",
+      "ar": "ينتمي بعضه إلى بعض",
+      "example": "Diese Wörter gehören zusammen.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "hören",
+      "form": "hat gehört",
+      "ar": "يسمع",
+      "example": "Wir hören den Dialog.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "lesen",
+      "form": "hat gelesen · du liest",
+      "ar": "يقرأ",
+      "example": "Ich lese einen Text.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "spielen",
+      "form": "hat gespielt",
+      "ar": "يلعب",
+      "example": "Wir spielen eine Szene.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "variieren",
+      "form": "hat variiert",
+      "ar": "يغيّر",
+      "example": "Wir variieren den Satz.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "ergänzen",
+      "form": "hat ergänzt",
+      "ar": "يكمل",
+      "example": "Ergänzen Sie das Verb.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "notieren",
+      "form": "hat notiert",
+      "ar": "يدوّن",
+      "example": "Notieren Sie den Namen.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "raten",
+      "form": "hat geraten · du rätst",
+      "ar": "يخمن / ينصح",
+      "example": "Rate mal!",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "vorstellen",
+      "form": "hat vorgestellt",
+      "ar": "يعرّف / يقدم",
+      "example": "Ich stelle mich kurz vor.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "mitsprechen",
+      "form": "hat mitgesprochen",
+      "ar": "يردد مع الصوت",
+      "example": "Sprich bitte mit.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "mitlesen",
+      "form": "hat mitgelesen",
+      "ar": "يقرأ بالتزامن",
+      "example": "Lies bitte mit.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "fragen",
+      "form": "hat gefragt",
+      "ar": "يسأل",
+      "example": "Ich frage nach der Adresse.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sagen",
+      "form": "hat gesagt",
+      "ar": "يقول",
+      "example": "Was sagt sie?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "schreiben",
+      "form": "hat geschrieben",
+      "ar": "يكتب",
+      "example": "Wir schreiben einen Satz.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "buchstabieren",
+      "form": "hat buchstabiert",
+      "ar": "يتهجّى",
+      "example": "Buchstabieren Sie bitte den Namen.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "verstehen",
+      "form": "hat verstanden",
+      "ar": "يفهم",
+      "example": "Das verstehe ich nicht.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "lernen",
+      "form": "hat gelernt",
+      "ar": "يتعلم",
+      "example": "Ich lerne Deutsch.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "grüßen",
+      "form": "hat gegrüßt",
+      "ar": "يحيّي",
+      "example": "Wir grüßen unsere Nachbarn.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "reagieren",
+      "form": "hat reagiert",
+      "ar": "يستجيب",
+      "example": "Wie reagierst du?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "verabschieden (sich)",
+      "form": "hat sich verabschiedet",
+      "ar": "يودع",
+      "example": "Wir verabschieden uns.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Kursplakat",
+      "form": "die Kursplakate",
+      "ar": "ملصق للدورة",
+      "example": "Wir machen ein Kursplakat.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Antwort",
+      "form": "die Antworten",
+      "ar": "إجابة",
+      "example": "Die Antwort ist richtig.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Tabelle",
+      "form": "die Tabellen",
+      "ar": "جدول",
+      "example": "Die Tabelle zeigt die Wörter.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Text",
+      "form": "die Texte",
+      "ar": "نص",
+      "example": "Der Text ist kurz.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "laut",
+      "form": "Adjektiv/Adverb",
+      "ar": "بصوت عال",
+      "example": "Lies bitte laut.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "langsam",
+      "form": "Adjektiv/Adverb",
+      "ar": "ببطء",
+      "example": "Sprechen Sie bitte langsam.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "ein bisschen",
+      "form": "Ausdruck",
+      "ar": "قليلًا",
+      "example": "Ich spreche ein bisschen Deutsch.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "nicht",
+      "form": "Negationspartikel",
+      "ar": "لا / ليس",
+      "example": "Ich verstehe das nicht.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "noch einmal",
+      "form": "Ausdruck",
+      "ar": "مرة أخرى",
+      "example": "Noch einmal, bitte.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zuerst",
+      "form": "Adverb",
+      "ar": "أولًا",
+      "example": "Zuerst höre ich zu.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "dann",
+      "form": "Adverb",
+      "ar": "ثم",
+      "example": "Dann spreche ich.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "kurz",
+      "form": "Adjektiv/Adverb",
+      "ar": "قصير / بإيجاز",
+      "example": "Der Dialog ist kurz.",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "darauf",
+      "form": "Pronominaladverb",
+      "ar": "على ذلك",
+      "example": "Wie antwortest du darauf?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "man",
+      "form": "indefinites Pronomen",
+      "ar": "المرء / الناس عمومًا",
+      "example": "Wie sagt man das?",
+      "category": "Verben und Lernanweisungen · أفعال وتعليمات",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Deutschland",
+      "form": "Land",
+      "ar": "ألمانيا",
+      "example": "Er kommt aus Deutschland.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Algerien",
+      "form": "Land",
+      "ar": "الجزائر",
+      "example": "Nora kommt aus Algerien.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Brasilien",
+      "form": "Land",
+      "ar": "البرازيل",
+      "example": "Sie kommt aus Brasilien.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Japan",
+      "form": "Land",
+      "ar": "اليابان",
+      "example": "Ich reise nach Japan.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Österreich",
+      "form": "Land",
+      "ar": "النمسا",
+      "example": "Er wohnt in Österreich.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Schweiz",
+      "form": "Land · aus der Schweiz",
+      "ar": "سويسرا",
+      "example": "Sie kommt aus der Schweiz.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die USA",
+      "form": "Plural · aus den USA",
+      "ar": "الولايات المتحدة",
+      "example": "Tom kommt aus den USA.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Frankreich",
+      "form": "Land",
+      "ar": "فرنسا",
+      "example": "Marie kommt aus Frankreich.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Griechenland",
+      "form": "Land",
+      "ar": "اليونان",
+      "example": "Er kommt aus Griechenland.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Italien",
+      "form": "Land",
+      "ar": "إيطاليا",
+      "example": "Luca wohnt in Italien.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Mexiko",
+      "form": "Land",
+      "ar": "المكسيك",
+      "example": "Ana kommt aus Mexiko.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Portugal",
+      "form": "Land",
+      "ar": "البرتغال",
+      "example": "Er kommt aus Portugal.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Thailand",
+      "form": "Land",
+      "ar": "تايلاند",
+      "example": "Sie wohnt in Thailand.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Polen",
+      "form": "Land",
+      "ar": "بولندا",
+      "example": "Ich komme aus Polen.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Russland",
+      "form": "Land",
+      "ar": "روسيا",
+      "example": "Er kommt aus Russland.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Spanien",
+      "form": "Land",
+      "ar": "إسبانيا",
+      "example": "Sie wohnt in Spanien.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Türkei",
+      "form": "Land · aus der Türkei",
+      "ar": "تركيا",
+      "example": "Leyla kommt aus der Türkei.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Ukraine",
+      "form": "Land · aus der Ukraine",
+      "ar": "أوكرانيا",
+      "example": "Sie kommt aus der Ukraine.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Autobahn",
+      "form": "die Autobahnen",
+      "ar": "طريق سريع",
+      "example": "Die Autobahn ist lang.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Butterbrot",
+      "form": "die Butterbrote",
+      "ar": "خبز بالزبدة",
+      "example": "Ich esse ein Butterbrot.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Flasche",
+      "form": "die Flaschen",
+      "ar": "زجاجة",
+      "example": "Die Flasche ist hier.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Handtuch",
+      "form": "die Handtücher",
+      "ar": "منشفة",
+      "example": "Das Handtuch ist weiß.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Kindergarten",
+      "form": "die Kindergärten",
+      "ar": "حضانة",
+      "example": "Der Kindergarten ist hier.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der Koffer",
+      "form": "die Koffer",
+      "ar": "حقيبة سفر",
+      "example": "Mein Koffer ist klein.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "der/die Kranke",
+      "form": "die Kranken",
+      "ar": "مريض / مريضة",
+      "example": "Die Kranke ist im Krankenhaus.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "die Nudel",
+      "form": "die Nudeln",
+      "ar": "مكرونة",
+      "example": "Ich esse gern Nudeln.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Würstchen",
+      "form": "die Würstchen",
+      "ar": "سجق صغير",
+      "example": "Das Würstchen ist warm.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "das Würstel",
+      "form": "die Würstel · österreichisch",
+      "ar": "سجق (نمساوي)",
+      "example": "In Österreich sagt man oft Würstel.",
+      "category": "Länder und Dinge · البلدان والأشياء",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "null",
+      "form": "Zahlwort",
+      "ar": "0",
+      "example": "Die Nummer ist null.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "eins",
+      "form": "Zahlwort",
+      "ar": "1",
+      "example": "Die Nummer ist eins.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zwei",
+      "form": "Zahlwort",
+      "ar": "2",
+      "example": "Die Nummer ist zwei.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "drei",
+      "form": "Zahlwort",
+      "ar": "3",
+      "example": "Die Nummer ist drei.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "vier",
+      "form": "Zahlwort",
+      "ar": "4",
+      "example": "Die Nummer ist vier.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "fünf",
+      "form": "Zahlwort",
+      "ar": "5",
+      "example": "Die Nummer ist fünf.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sechs",
+      "form": "Zahlwort",
+      "ar": "6",
+      "example": "Die Nummer ist sechs.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sieben",
+      "form": "Zahlwort",
+      "ar": "7",
+      "example": "Die Nummer ist sieben.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "acht",
+      "form": "Zahlwort",
+      "ar": "8",
+      "example": "Die Nummer ist acht.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "neun",
+      "form": "Zahlwort",
+      "ar": "9",
+      "example": "Die Nummer ist neun.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zehn",
+      "form": "Zahlwort",
+      "ar": "10",
+      "example": "Die Nummer ist zehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "elf",
+      "form": "Zahlwort",
+      "ar": "11",
+      "example": "Die Nummer ist elf.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zwölf",
+      "form": "Zahlwort",
+      "ar": "12",
+      "example": "Die Nummer ist zwölf.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "dreizehn",
+      "form": "Zahlwort",
+      "ar": "13",
+      "example": "Die Nummer ist dreizehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "vierzehn",
+      "form": "Zahlwort",
+      "ar": "14",
+      "example": "Die Nummer ist vierzehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "fünfzehn",
+      "form": "Zahlwort",
+      "ar": "15",
+      "example": "Die Nummer ist fünfzehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "sechzehn",
+      "form": "Zahlwort",
+      "ar": "16",
+      "example": "Die Nummer ist sechzehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "siebzehn",
+      "form": "Zahlwort",
+      "ar": "17",
+      "example": "Die Nummer ist siebzehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "achtzehn",
+      "form": "Zahlwort",
+      "ar": "18",
+      "example": "Die Nummer ist achtzehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "neunzehn",
+      "form": "Zahlwort",
+      "ar": "19",
+      "example": "Die Nummer ist neunzehn.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "zwanzig",
+      "form": "Zahlwort",
+      "ar": "20",
+      "example": "Die Nummer ist zwanzig.",
+      "category": "Zahlen 0–20 · الأرقام",
+      "source": "Glossar Netzwerk neu A1 · 1–6"
+    },
+    {
+      "de": "Ägypten",
+      "form": "Land",
+      "ar": "مصر",
+      "example": "Ich komme aus Ägypten.",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Palästina",
+      "form": "Land",
+      "ar": "فلسطين",
+      "example": "Meine Freundin kommt aus Palästina.",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Muttersprache",
+      "form": "die Muttersprachen",
+      "ar": "اللغة الأم",
+      "example": "Meine Muttersprache ist Arabisch.",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "haben",
+      "form": "hat gehabt · du hast",
+      "ar": "يملك",
+      "example": "Ich habe eine Frage.",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Wie geht’s?",
+      "form": "informell",
+      "ar": "عامل إيه؟",
+      "example": "Hallo Lina, wie geht’s?",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Alles klar?",
+      "form": "informell",
+      "ar": "كله تمام؟",
+      "example": "Alles klar? Ja, danke.",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Keine Ahnung.",
+      "form": "informell",
+      "ar": "معنديش فكرة",
+      "example": "Wo ist Tom? Keine Ahnung.",
+      "category": "Zusatz · إثراء من موضوع الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    }
+  ]
+}

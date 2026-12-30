@@ -1,0 +1,3944 @@
+{
+  "chapter": {
+    "id": "A1-2",
+    "num": 2,
+    "level": "A1",
+    "title": "Freunde, Kollegen und ich",
+    "ar": "الأصدقاء والزملاء والهوايات والمهن",
+    "topics": [],
+    "rule": "الفعل المنتظم في Präsens يتبع الجذر والنهاية؛ بعض الأفعال القوية تغير حرف العلة مع du وer/sie/es (lesen: liest، fahren: fährt). أفعال مثل arbeiten تحتاج e في du/er/ihr. gern تأتي غالبًا بعد الفعل. Ja/Nein-Frage تبدأ بالفعل: Spielst du gern Fußball? أيام الأسبوع مع am. der/die/das تُحفظ مع الجمع.",
+    "words": [
+      {
+        "de": "gern",
+        "ar": "بكل سرور / يحب أن"
+      },
+      {
+        "de": "die Leute",
+        "ar": "الناس"
+      },
+      {
+        "de": "fotografieren",
+        "ar": "يصور"
+      },
+      {
+        "de": "der Freund",
+        "ar": "صديق"
+      },
+      {
+        "de": "die Freundin",
+        "ar": "صديقة"
+      },
+      {
+        "de": "joggen",
+        "ar": "يجري للرياضة"
+      },
+      {
+        "de": "der Kollege",
+        "ar": "زميل"
+      },
+      {
+        "de": "die Kollegin",
+        "ar": "زميلة"
+      },
+      {
+        "de": "die Musik",
+        "ar": "الموسيقى"
+      },
+      {
+        "de": "singen",
+        "ar": "يغني"
+      },
+      {
+        "de": "tanzen",
+        "ar": "يرقص"
+      },
+      {
+        "de": "gehen",
+        "ar": "يذهب"
+      },
+      {
+        "de": "das Kino",
+        "ar": "سينما"
+      },
+      {
+        "de": "kochen",
+        "ar": "يطبخ"
+      },
+      {
+        "de": "reisen",
+        "ar": "يسافر"
+      },
+      {
+        "de": "schwimmen",
+        "ar": "يسبح"
+      },
+      {
+        "de": "das Buch",
+        "ar": "كتاب"
+      },
+      {
+        "de": "Fußball",
+        "ar": "كرة القدم"
+      },
+      {
+        "de": "lieben",
+        "ar": "يحب جدًا"
+      },
+      {
+        "de": "die Sensation",
+        "ar": "حدث مثير"
+      },
+      {
+        "de": "super",
+        "ar": "رائع"
+      },
+      {
+        "de": "toll",
+        "ar": "ممتاز"
+      },
+      {
+        "de": "das Foto",
+        "ar": "صورة"
+      },
+      {
+        "de": "der Kommentar",
+        "ar": "تعليق"
+      },
+      {
+        "de": "lustig",
+        "ar": "مضحك"
+      },
+      {
+        "de": "der Moment",
+        "ar": "لحظة"
+      },
+      {
+        "de": "die Spaghetti",
+        "ar": "سباجيتي"
+      },
+      {
+        "de": "wirklich",
+        "ar": "حقًا"
+      },
+      {
+        "de": "das Hobby",
+        "ar": "هواية"
+      },
+      {
+        "de": "das Wochenende",
+        "ar": "عطلة نهاية الأسبوع"
+      },
+      {
+        "de": "das Café",
+        "ar": "مقهى"
+      },
+      {
+        "de": "das Museum",
+        "ar": "متحف"
+      },
+      {
+        "de": "das Restaurant",
+        "ar": "مطعم"
+      },
+      {
+        "de": "das Schwimmbad",
+        "ar": "حمام سباحة"
+      },
+      {
+        "de": "das Stadion",
+        "ar": "استاد"
+      },
+      {
+        "de": "das Theater",
+        "ar": "مسرح"
+      },
+      {
+        "de": "der Termin",
+        "ar": "موعد"
+      },
+      {
+        "de": "die Verabredung",
+        "ar": "اتفاق على لقاء"
+      },
+      {
+        "de": "sich verabreden",
+        "ar": "يتواعد"
+      },
+      {
+        "de": "leider",
+        "ar": "للأسف"
+      },
+      {
+        "de": "oft",
+        "ar": "غالبًا"
+      },
+      {
+        "de": "ja",
+        "ar": "نعم"
+      },
+      {
+        "de": "nein",
+        "ar": "لا"
+      },
+      {
+        "de": "so",
+        "ar": "هكذا / بهذا القدر"
+      },
+      {
+        "de": "der Montag",
+        "ar": "الاثنين"
+      },
+      {
+        "de": "der Dienstag",
+        "ar": "الثلاثاء"
+      },
+      {
+        "de": "der Mittwoch",
+        "ar": "الأربعاء"
+      },
+      {
+        "de": "der Donnerstag",
+        "ar": "الخميس"
+      },
+      {
+        "de": "der Freitag",
+        "ar": "الجمعة"
+      },
+      {
+        "de": "der Samstag",
+        "ar": "السبت"
+      },
+      {
+        "de": "der Sonntag",
+        "ar": "الأحد"
+      },
+      {
+        "de": "der Wochentag",
+        "ar": "يوم من الأسبوع"
+      },
+      {
+        "de": "der Tag",
+        "ar": "يوم"
+      },
+      {
+        "de": "die Woche",
+        "ar": "أسبوع"
+      },
+      {
+        "de": "der Abend",
+        "ar": "مساء"
+      },
+      {
+        "de": "der Nachmittag",
+        "ar": "بعد الظهر"
+      },
+      {
+        "de": "nachts",
+        "ar": "ليلًا"
+      },
+      {
+        "de": "morgen",
+        "ar": "غدًا"
+      },
+      {
+        "de": "wann",
+        "ar": "متى"
+      },
+      {
+        "de": "die Stunde",
+        "ar": "ساعة مدة"
+      },
+      {
+        "de": "das Jahr",
+        "ar": "سنة"
+      },
+      {
+        "de": "alt",
+        "ar": "قديم / عمره"
+      },
+      {
+        "de": "der Kilometer",
+        "ar": "كيلومتر"
+      },
+      {
+        "de": "pro",
+        "ar": "لكل"
+      },
+      {
+        "de": "ab",
+        "ar": "ابتداءً من"
+      },
+      {
+        "de": "von … bis",
+        "ar": "من … إلى"
+      },
+      {
+        "de": "am",
+        "ar": "في (يوم / وقت)"
+      },
+      {
+        "de": "achtzig",
+        "ar": "80"
+      },
+      {
+        "de": "dreißig",
+        "ar": "30"
+      },
+      {
+        "de": "vierzig",
+        "ar": "40"
+      },
+      {
+        "de": "fünfzig",
+        "ar": "50"
+      },
+      {
+        "de": "sechzig",
+        "ar": "60"
+      },
+      {
+        "de": "siebzig",
+        "ar": "70"
+      },
+      {
+        "de": "neunzig",
+        "ar": "90"
+      },
+      {
+        "de": "hundert / einhundert",
+        "ar": "100"
+      },
+      {
+        "de": "tausend / eintausend",
+        "ar": "1000"
+      },
+      {
+        "de": "die Million",
+        "ar": "مليون"
+      },
+      {
+        "de": "die Milliarde",
+        "ar": "مليار"
+      },
+      {
+        "de": "der Beruf",
+        "ar": "مهنة"
+      },
+      {
+        "de": "der Arzt",
+        "ar": "طبيب"
+      },
+      {
+        "de": "die Ärztin",
+        "ar": "طبيبة"
+      },
+      {
+        "de": "der Kellner",
+        "ar": "نادل"
+      },
+      {
+        "de": "die Kellnerin",
+        "ar": "نادلة"
+      },
+      {
+        "de": "der Student",
+        "ar": "طالب جامعي"
+      },
+      {
+        "de": "die Studentin",
+        "ar": "طالبة جامعية"
+      },
+      {
+        "de": "der Taxifahrer",
+        "ar": "سائق تاكسي"
+      },
+      {
+        "de": "die Taxifahrerin",
+        "ar": "سائقة تاكسي"
+      },
+      {
+        "de": "der Krankenpfleger",
+        "ar": "ممرض"
+      },
+      {
+        "de": "die Krankenpflegerin",
+        "ar": "ممرضة"
+      },
+      {
+        "de": "der Patient",
+        "ar": "مريض"
+      },
+      {
+        "de": "die Patientin",
+        "ar": "مريضة"
+      },
+      {
+        "de": "der Architekt",
+        "ar": "مهندس معماري"
+      },
+      {
+        "de": "die Architektin",
+        "ar": "مهندسة معمارية"
+      },
+      {
+        "de": "der Friseur",
+        "ar": "حلاق"
+      },
+      {
+        "de": "die Friseurin",
+        "ar": "مصففة شعر"
+      },
+      {
+        "de": "der Informatiker",
+        "ar": "متخصص حاسوب"
+      },
+      {
+        "de": "die Informatikerin",
+        "ar": "متخصصة حاسوب"
+      },
+      {
+        "de": "der Ingenieur",
+        "ar": "مهندس"
+      },
+      {
+        "de": "die Ingenieurin",
+        "ar": "مهندسة"
+      },
+      {
+        "de": "der Lehrer",
+        "ar": "معلم"
+      },
+      {
+        "de": "die Lehrerin",
+        "ar": "معلمة"
+      },
+      {
+        "de": "der Verkäufer",
+        "ar": "بائع"
+      },
+      {
+        "de": "die Verkäuferin",
+        "ar": "بائعة"
+      },
+      {
+        "de": "der Elektriker",
+        "ar": "فني كهرباء"
+      },
+      {
+        "de": "die Elektrikerin",
+        "ar": "فنية كهرباء"
+      },
+      {
+        "de": "der Erzieher",
+        "ar": "مربٍ"
+      },
+      {
+        "de": "die Erzieherin",
+        "ar": "مربية"
+      },
+      {
+        "de": "der Handwerker",
+        "ar": "حرفي"
+      },
+      {
+        "de": "die Handwerkerin",
+        "ar": "حرفية"
+      },
+      {
+        "de": "der Journalist",
+        "ar": "صحفي"
+      },
+      {
+        "de": "die Journalistin",
+        "ar": "صحفية"
+      },
+      {
+        "de": "der Jurist",
+        "ar": "متخصص قانون"
+      },
+      {
+        "de": "die Juristin",
+        "ar": "متخصصة قانون"
+      },
+      {
+        "de": "der Koch",
+        "ar": "طاهٍ"
+      },
+      {
+        "de": "die Köchin",
+        "ar": "طاهية"
+      },
+      {
+        "de": "der Mechaniker",
+        "ar": "ميكانيكي"
+      },
+      {
+        "de": "die Mechanikerin",
+        "ar": "ميكانيكية"
+      },
+      {
+        "de": "der Polizist",
+        "ar": "شرطي"
+      },
+      {
+        "de": "die Polizistin",
+        "ar": "شرطية"
+      },
+      {
+        "de": "das Krankenhaus",
+        "ar": "مستشفى"
+      },
+      {
+        "de": "das Medikament",
+        "ar": "دواء"
+      },
+      {
+        "de": "die Spritze",
+        "ar": "حقنة / محقنة"
+      },
+      {
+        "de": "die Tablette",
+        "ar": "قرص دوائي"
+      },
+      {
+        "de": "die Universität",
+        "ar": "جامعة"
+      },
+      {
+        "de": "das Seminar",
+        "ar": "ندوة / حصة جامعية"
+      },
+      {
+        "de": "die Firma",
+        "ar": "شركة"
+      },
+      {
+        "de": "der Artikel",
+        "ar": "أداة الاسم"
+      },
+      {
+        "de": "bestimmt",
+        "ar": "معرّف / محدد"
+      },
+      {
+        "de": "maskulin",
+        "ar": "مذكر"
+      },
+      {
+        "de": "feminin",
+        "ar": "مؤنث"
+      },
+      {
+        "de": "neutrum",
+        "ar": "محايد"
+      },
+      {
+        "de": "der Plural",
+        "ar": "الجمع"
+      },
+      {
+        "de": "der Singular",
+        "ar": "المفرد"
+      },
+      {
+        "de": "die Pluralform",
+        "ar": "صيغة الجمع"
+      },
+      {
+        "de": "die Pluralendung",
+        "ar": "نهاية الجمع"
+      },
+      {
+        "de": "das Nomen",
+        "ar": "اسم"
+      },
+      {
+        "de": "die Endung",
+        "ar": "نهاية الكلمة"
+      },
+      {
+        "de": "der Infinitiv",
+        "ar": "مصدر الفعل"
+      },
+      {
+        "de": "die Form",
+        "ar": "صيغة"
+      },
+      {
+        "de": "die Ja-/Nein-Frage",
+        "ar": "سؤال نعم/لا"
+      },
+      {
+        "de": "die Satzmelodie",
+        "ar": "نغمة الجملة"
+      },
+      {
+        "de": "die Frage",
+        "ar": "سؤال"
+      },
+      {
+        "de": "das Kapitel",
+        "ar": "فصل كتاب"
+      },
+      {
+        "de": "der Kurs",
+        "ar": "دورة"
+      },
+      {
+        "de": "der Kursraum",
+        "ar": "قاعة الدرس"
+      },
+      {
+        "de": "der Lernwortschatz",
+        "ar": "مفردات التعلم"
+      },
+      {
+        "de": "die Seite",
+        "ar": "صفحة"
+      },
+      {
+        "de": "das Übungsbuch",
+        "ar": "كتاب التمارين"
+      },
+      {
+        "de": "die Lernkarte",
+        "ar": "بطاقة تعليمية"
+      },
+      {
+        "de": "das Artikelbild",
+        "ar": "صورة تربط الاسم بأداته"
+      },
+      {
+        "de": "das Beispiel",
+        "ar": "مثال"
+      },
+      {
+        "de": "das Wörterbuch",
+        "ar": "قاموس"
+      },
+      {
+        "de": "die Notiz",
+        "ar": "ملاحظة"
+      },
+      {
+        "de": "die Information",
+        "ar": "معلومة"
+      },
+      {
+        "de": "die Farbe",
+        "ar": "لون"
+      },
+      {
+        "de": "blau",
+        "ar": "أزرق"
+      },
+      {
+        "de": "grün",
+        "ar": "أخضر"
+      },
+      {
+        "de": "rot",
+        "ar": "أحمر"
+      },
+      {
+        "de": "die Zeichnung",
+        "ar": "رسم"
+      },
+      {
+        "de": "das Auto",
+        "ar": "سيارة"
+      },
+      {
+        "de": "der Computer",
+        "ar": "كمبيوتر"
+      },
+      {
+        "de": "das Geld",
+        "ar": "مال"
+      },
+      {
+        "de": "das Glas",
+        "ar": "كوب زجاجي / زجاج"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "فاتورة / حساب"
+      },
+      {
+        "de": "der Schlüssel",
+        "ar": "مفتاح"
+      },
+      {
+        "de": "der Stift",
+        "ar": "قلم"
+      },
+      {
+        "de": "die Straße",
+        "ar": "شارع"
+      },
+      {
+        "de": "das Taxi",
+        "ar": "تاكسي"
+      },
+      {
+        "de": "das Zimmer",
+        "ar": "غرفة"
+      },
+      {
+        "de": "die Möglichkeit",
+        "ar": "إمكانية / خيار"
+      },
+      {
+        "de": "die Adresse",
+        "ar": "عنوان"
+      },
+      {
+        "de": "die Angabe",
+        "ar": "بيان / معلومة"
+      },
+      {
+        "de": "der Club",
+        "ar": "نادٍ"
+      },
+      {
+        "de": "der Familienname",
+        "ar": "اسم العائلة"
+      },
+      {
+        "de": "das Geburtsdatum",
+        "ar": "تاريخ الميلاد"
+      },
+      {
+        "de": "der Geburtsort",
+        "ar": "مكان الميلاد"
+      },
+      {
+        "de": "das Formular",
+        "ar": "استمارة"
+      },
+      {
+        "de": "die Hausnummer",
+        "ar": "رقم المنزل"
+      },
+      {
+        "de": "die Postleitzahl",
+        "ar": "رمز بريدي"
+      },
+      {
+        "de": "der Wohnort",
+        "ar": "مكان السكن"
+      },
+      {
+        "de": "die E-Mail",
+        "ar": "بريد إلكتروني"
+      },
+      {
+        "de": "die Schule",
+        "ar": "مدرسة"
+      },
+      {
+        "de": "der Sportclub",
+        "ar": "ناد رياضي"
+      },
+      {
+        "de": "Basketball",
+        "ar": "كرة السلة"
+      },
+      {
+        "de": "Karate",
+        "ar": "كاراتيه"
+      },
+      {
+        "de": "Tennis",
+        "ar": "تنس"
+      },
+      {
+        "de": "Yoga",
+        "ar": "يوجا"
+      },
+      {
+        "de": "Zumba",
+        "ar": "زومبا"
+      },
+      {
+        "de": "männlich",
+        "ar": "ذكر"
+      },
+      {
+        "de": "weiblich",
+        "ar": "أنثى"
+      },
+      {
+        "de": "persönlich",
+        "ar": "شخصي"
+      },
+      {
+        "de": "neu",
+        "ar": "جديد"
+      },
+      {
+        "de": "kein / keine",
+        "ar": "لا يوجد / ليس لديه"
+      },
+      {
+        "de": "wir",
+        "ar": "نحن"
+      },
+      {
+        "de": "ihr",
+        "ar": "أنتم"
+      },
+      {
+        "de": "mit",
+        "ar": "مع / بواسطة"
+      },
+      {
+        "de": "für",
+        "ar": "لأجل"
+      },
+      {
+        "de": "durch",
+        "ar": "عبر"
+      },
+      {
+        "de": "von",
+        "ar": "من / خاص بـ"
+      },
+      {
+        "de": "bei",
+        "ar": "لدى / عند"
+      },
+      {
+        "de": "zu",
+        "ar": "إلى / يتناسب مع"
+      },
+      {
+        "de": "jede / jeder",
+        "ar": "كل واحد"
+      },
+      {
+        "de": "mehrere",
+        "ar": "عدة"
+      },
+      {
+        "de": "alle",
+        "ar": "الجميع / كل"
+      },
+      {
+        "de": "weitere / weiterer",
+        "ar": "إضافي"
+      },
+      {
+        "de": "eigene / eigener",
+        "ar": "خاص"
+      },
+      {
+        "de": "viel / viele",
+        "ar": "كثير"
+      },
+      {
+        "de": "hier",
+        "ar": "هنا"
+      },
+      {
+        "de": "meistens",
+        "ar": "غالبًا"
+      },
+      {
+        "de": "immer",
+        "ar": "دائمًا"
+      },
+      {
+        "de": "noch",
+        "ar": "ما زال / إضافيًا"
+      },
+      {
+        "de": "gegenseitig",
+        "ar": "بشكل متبادل"
+      },
+      {
+        "de": "groß",
+        "ar": "كبير"
+      },
+      {
+        "de": "zu dritt",
+        "ar": "ثلاثة معًا"
+      },
+      {
+        "de": "ankreuzen",
+        "ar": "يضع علامة اختيار"
+      },
+      {
+        "de": "antworten",
+        "ar": "يجيب"
+      },
+      {
+        "de": "arbeiten",
+        "ar": "يعمل"
+      },
+      {
+        "de": "nennen",
+        "ar": "يذكر / يسمي"
+      },
+      {
+        "de": "nachsprechen",
+        "ar": "يردد خلف شخص"
+      },
+      {
+        "de": "achten",
+        "ar": "ينتبه"
+      },
+      {
+        "de": "passen",
+        "ar": "يناسب"
+      },
+      {
+        "de": "markieren",
+        "ar": "يحدد"
+      },
+      {
+        "de": "suchen",
+        "ar": "يبحث"
+      },
+      {
+        "de": "vergleichen",
+        "ar": "يقارن"
+      },
+      {
+        "de": "fahren",
+        "ar": "يقود / يذهب بمركبة"
+      },
+      {
+        "de": "freihaben",
+        "ar": "عنده إجازة"
+      },
+      {
+        "de": "warten",
+        "ar": "ينتظر"
+      },
+      {
+        "de": "unterstreichen",
+        "ar": "يضع خطًا تحت"
+      },
+      {
+        "de": "präsentieren",
+        "ar": "يعرض"
+      },
+      {
+        "de": "tauschen",
+        "ar": "يبدل"
+      },
+      {
+        "de": "berichten",
+        "ar": "يحكي / يبلغ"
+      },
+      {
+        "de": "studieren",
+        "ar": "يدرس بالجامعة"
+      },
+      {
+        "de": "ansehen",
+        "ar": "يشاهد"
+      },
+      {
+        "de": "stehen",
+        "ar": "يقف / يوجد مكتوبًا"
+      },
+      {
+        "de": "merken (sich)",
+        "ar": "يتذكر / يحفظ"
+      },
+      {
+        "de": "zusammenpassen",
+        "ar": "يتوافق"
+      },
+      {
+        "de": "wählen",
+        "ar": "يختار"
+      },
+      {
+        "de": "Hast du Lust?",
+        "ar": "عندك رغبة / تحب؟"
+      },
+      {
+        "de": "Es geht so.",
+        "ar": "ماشي الحال"
+      },
+      {
+        "de": "Das passt.",
+        "ar": "ده مناسب"
+      },
+      {
+        "de": "Klingt gut!",
+        "ar": "فكرة كويسة"
+      },
+      {
+        "de": "Bis gleich!",
+        "ar": "أراك بعد قليل"
+      },
+      {
+        "de": "die Pflegefachkraft",
+        "ar": "ممارس/ممارسة تمريض مؤهل"
+      },
+      {
+        "de": "die Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "de": "treffen (sich)",
+        "ar": "يتقابل"
+      },
+      {
+        "de": "sich anmelden",
+        "ar": "يسجل نفسه"
+      },
+      {
+        "de": "haben",
+        "ar": "يمتلك"
+      },
+      {
+        "de": "geben",
+        "ar": "يعطي / يوجد"
+      },
+      {
+        "de": "aber",
+        "ar": "لكن"
+      },
+      {
+        "de": "auf",
+        "ar": "على / إلى"
+      },
+      {
+        "de": "der Platz",
+        "ar": "مكان / مساحة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Er fährt gern Fahrrad.",
+        "ar": "يحب ركوب الدراجة."
+      },
+      {
+        "de": "Wir spielen am Freitag Fußball.",
+        "ar": "نلعب كرة القدم يوم الجمعة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Du ___ gern Fahrrad.",
+        "correct": "fährst",
+        "options": [
+          "fährst",
+          "fahren",
+          "fahrt"
+        ],
+        "why": "fahren → du fährst."
+      },
+      {
+        "stem": "Das ist ___ Hobby.",
+        "correct": "ein",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "why": "das Hobby → ein."
+      },
+      {
+        "stem": "Ich ___ gern. (kochen)",
+        "correct": "koche",
+        "options": [
+          "koche",
+          "kochst",
+          "kocht"
+        ],
+        "why": "ich + -e."
+      },
+      {
+        "stem": "___ ihr gern Tennis?",
+        "correct": "Spielt",
+        "options": [
+          "Spielt",
+          "Spielen",
+          "Spielst"
+        ],
+        "why": "ihr spielt."
+      },
+      {
+        "stem": "Sara und Tom ___ gern. (reisen)",
+        "correct": "reisen",
+        "options": [
+          "reisen",
+          "reist",
+          "reise"
+        ],
+        "why": "فاعل جمع → -en."
+      },
+      {
+        "stem": "Du ___ im Krankenhaus. (arbeiten)",
+        "correct": "arbeitest",
+        "options": [
+          "arbeitest",
+          "arbeitst",
+          "arbeitet"
+        ],
+        "why": "arbeiten: e قبل st."
+      },
+      {
+        "stem": "Er ___ heute. (warten)",
+        "correct": "wartet",
+        "options": [
+          "wartet",
+          "wartt",
+          "warten"
+        ],
+        "why": "er wartet، e لتسهيل النطق."
+      },
+      {
+        "stem": "Du ___ ein Buch. (lesen)",
+        "correct": "liest",
+        "options": [
+          "liest",
+          "lesst",
+          "lese"
+        ],
+        "why": "lesen e→ie؛ du liest."
+      },
+      {
+        "stem": "Er ___ Deutsch. (sprechen)",
+        "correct": "spricht",
+        "options": [
+          "spricht",
+          "sprecht",
+          "sprechen"
+        ],
+        "why": "e→i مع er."
+      },
+      {
+        "stem": "Ihr ___ ein Buch. (lesen)",
+        "correct": "lest",
+        "options": [
+          "lest",
+          "liest",
+          "lesen"
+        ],
+        "why": "ihr يحافظ على الجذر les-."
+      },
+      {
+        "stem": "Sie (Singular) ___ am Freitag frei.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "haben",
+          "hast"
+        ],
+        "why": "sie مفرد: hat."
+      },
+      {
+        "stem": "Wir ___ Kollegen.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "seid",
+          "ist"
+        ],
+        "why": "sein: wir sind."
+      },
+      {
+        "stem": "Welche Form ist richtig?",
+        "correct": "Ich tanze gern.",
+        "options": [
+          "Ich tanze gern.",
+          "Ich gern tanze.",
+          "Ich tanzen gern."
+        ],
+        "why": "الفعل مصرف في المركز الثاني، gern بعده."
+      },
+      {
+        "stem": "Welche Frage ist eine Ja-/Nein-Frage?",
+        "correct": "Liest du gern?",
+        "options": [
+          "Liest du gern?",
+          "Wann liest du?",
+          "Warum liest du?"
+        ],
+        "why": "السؤال نعم/لا يبدأ بالفعل."
+      },
+      {
+        "stem": "„Gehen wir ins Kino?“ – Du hast keine Zeit.",
+        "correct": "Leider geht das nicht.",
+        "options": [
+          "Leider geht das nicht.",
+          "Ja, sehr gern!",
+          "Ich bin Kino."
+        ],
+        "why": "رفض مهذب."
+      },
+      {
+        "stem": "Am Montag ___ ich im Krankenhaus.",
+        "correct": "arbeite",
+        "options": [
+          "arbeite",
+          "ich arbeite",
+          "arbeiten"
+        ],
+        "why": "الوقت أولًا والفعل ثانيًا."
+      },
+      {
+        "stem": "Wir treffen uns ___ Sonntag.",
+        "correct": "am",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "why": "am + Wochentag."
+      },
+      {
+        "stem": "Wir treffen uns ___ 15 Uhr.",
+        "correct": "um",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "why": "um + وقت محدد."
+      },
+      {
+        "stem": "Ich arbeite ___ acht bis vier.",
+        "correct": "von",
+        "options": [
+          "von",
+          "bei",
+          "durch"
+        ],
+        "why": "von … bis للمدة."
+      },
+      {
+        "stem": "Was ist richtig?",
+        "correct": "der Arzt – die Ärzte",
+        "options": [
+          "der Arzt – die Ärzte",
+          "die Arzt – die Arzt",
+          "das Arzt – die Arzte"
+        ],
+        "why": "der Arzt وPlural die Ärzte."
+      },
+      {
+        "stem": "Was ist richtig?",
+        "correct": "das Buch – die Bücher",
+        "options": [
+          "das Buch – die Bücher",
+          "der Buch – die Buche",
+          "die Buch – die Buchs"
+        ],
+        "why": "das Buch → die Bücher."
+      },
+      {
+        "stem": "Das sind ___. (Plural)",
+        "correct": "Medikamente",
+        "options": [
+          "Medikamente",
+          "ein Medikamente",
+          "eine Medikament"
+        ],
+        "why": "لا توجد أداة نكرة للجمع."
+      },
+      {
+        "stem": "Ich habe ___ Auto.",
+        "correct": "kein",
+        "options": [
+          "kein",
+          "keine",
+          "nicht ein"
+        ],
+        "why": "das Auto: kein Auto."
+      },
+      {
+        "stem": "Das ist ___ Ärztin.",
+        "correct": "eine",
+        "options": [
+          "eine",
+          "ein",
+          "einen"
+        ],
+        "why": "die Ärztin في Nominativ: eine."
+      },
+      {
+        "stem": "Ich arbeite ___ Krankenpfleger.",
+        "correct": "als",
+        "options": [
+          "als",
+          "im",
+          "von"
+        ],
+        "why": "als مع المهنة."
+      },
+      {
+        "stem": "Was sind Sie von Beruf?",
+        "correct": "Ich bin Lehrer.",
+        "options": [
+          "Ich bin Lehrer.",
+          "Ich bin 25 Jahre alt.",
+          "Ich wohne in Bonn."
+        ],
+        "why": "السؤال عن المهنة."
+      },
+      {
+        "stem": "Wie alt bist du?",
+        "correct": "Ich bin 22 Jahre alt.",
+        "options": [
+          "Ich bin 22 Jahre alt.",
+          "Ich habe 22 Jahre alt.",
+          "Ich bin 22 Uhr."
+        ],
+        "why": "العمر مع sein."
+      },
+      {
+        "stem": "21 = ?",
+        "correct": "einundzwanzig",
+        "options": [
+          "einundzwanzig",
+          "einsundzwanzig",
+          "zwanzigundein"
+        ],
+        "why": "الآحاد قبل العشرات؛ ein لا eins."
+      },
+      {
+        "stem": "36 = ?",
+        "correct": "sechsunddreißig",
+        "options": [
+          "sechsunddreißig",
+          "dreißigundsechs",
+          "sechsunddreizig"
+        ],
+        "why": "sechs + und + dreißig."
+      },
+      {
+        "stem": "60 = ?",
+        "correct": "sechzig",
+        "options": [
+          "sechzig",
+          "sechszig",
+          "sechzehn"
+        ],
+        "why": "60 sechzig؛ 16 sechzehn."
+      },
+      {
+        "stem": "Die Person arbeitet in der Küche im Restaurant.",
+        "correct": "Der Koch.",
+        "options": [
+          "Der Koch.",
+          "Der Taxifahrer.",
+          "Der Elektriker."
+        ],
+        "why": "Koch طاهٍ."
+      },
+      {
+        "stem": "Was ist der Plural von „die Kollegin“?",
+        "correct": "die Kolleginnen",
+        "options": [
+          "die Kolleginnen",
+          "die Kollegin",
+          "die Kollegeninnen"
+        ],
+        "why": "صيغة المؤنث: Kolleginnen."
+      }
+    ],
+    "speaking": "اتكلم 45–60 ثانية عن 3 هوايات ومهنتك وجدول إجازتك. اطلب من شريكك موعدًا وبديلًا. استخدم أسئلة W وأسئلة Ja/Nein.",
+    "writing": "اكتب 6–8 جمل عن هواياتك ومهنتك وأيام العمل والإجازة، وماذا تفعل في Wochenende. لا تنسَ gern وam وvon…bis.",
+    "model": "Ich arbeite als Krankenpfleger im Krankenhaus. Ich arbeite von Sonntag bis Donnerstag. Am Freitag habe ich frei. In meiner Freizeit lese ich gern und ich koche gern. Am Samstag spiele ich Fußball mit meinen Freunden. Am Abend lernen wir Deutsch.",
+    "listening": "Sara liest gern. Ihr Bruder spielt Fußball. Am Sonntag gehen sie ins Café. Heute ist Freitag. Sara arbeitet im Krankenhaus und hat am Wochenende frei. Ihr Bruder heißt Omar. Omar ist Student und lernt am Samstag für die Universität. Sara fragt: Hast du am Sonntag Zeit? Omar antwortet: Ja, um drei Uhr. Sara möchte zuerst ins Museum, aber das Museum ist am Sonntag nur am Vormittag offen. Deshalb treffen sie sich direkt im Café am Park. Sara freut sich.",
+    "listenQ": {
+      "stem": "Was macht Sara gern?",
+      "correct": "Sie liest.",
+      "options": [
+        "Sie liest.",
+        "Sie tanzt.",
+        "Sie kocht."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Lisa liest gern Krimis. Ihr Freund spielt Basketball. Am Sonntag treffen sie sich im Park. Lisa arbeitet als Krankenschwester in einem Krankenhaus. Sie arbeitet von Montag bis Freitag. Am Samstag hat sie frei und liest am Nachmittag. Ihr Freund Ben ist Student und arbeitet am Samstag in einem Café. Am Sonntag haben beide Zeit. Sie treffen sich um zehn Uhr im Park. Ben bringt einen Ball mit, aber Lisa spielt nicht so gern Basketball. Dann gehen sie zusammen ins Café.",
+      "q": {
+        "stem": "Wann treffen sie sich?",
+        "correct": "Am Sonntag.",
+        "options": [
+          "Am Sonntag.",
+          "Am Montag.",
+          "Am Freitag."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Wann treffen sie sich?",
+          "correct": "Am Sonntag.",
+          "options": [
+            "Am Sonntag.",
+            "Am Montag.",
+            "Am Freitag."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Was liest Lisa gern?",
+          "correct": "Krimis.",
+          "options": [
+            "Krimis.",
+            "Zeitungen.",
+            "Sportbücher."
+          ],
+          "why": "Lisa تحب قراءة القصص البوليسية."
+        },
+        {
+          "stem": "Wo arbeitet Lisa?",
+          "correct": "Im Krankenhaus.",
+          "options": [
+            "Im Krankenhaus.",
+            "Im Café.",
+            "Im Kino."
+          ],
+          "why": "تعمل بالمستشفى."
+        },
+        {
+          "stem": "Was macht Ben am Samstag?",
+          "correct": "Er arbeitet im Café.",
+          "options": [
+            "Er arbeitet im Café.",
+            "Er liest Krimis.",
+            "Er fährt Taxi."
+          ],
+          "why": "يعمل بالمقهى."
+        },
+        {
+          "stem": "Wann treffen sie sich am Sonntag?",
+          "correct": "Um zehn Uhr.",
+          "options": [
+            "Um zehn Uhr.",
+            "Um acht Uhr.",
+            "Um drei Uhr."
+          ],
+          "why": "موعد الأحد 10 صباحًا."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "تحدث عن الهوايات والمهن، اتفق على موعد، اسأل بنعم/لا، اقرأ نموذج عضوية نادي، واحفظ Artikel وPlural كل اسم. الأولوية في هذا الفصل Präsens وليس حفظ Perfekt.",
+    "grammarSections": [
+      [
+        "1. Präsens: regelmäßig",
+        "النهايات -e, -st, -t, -en, -t, -en مع ich, du, er/sie/es, wir, ihr, sie/Sie. أضف e عند صعوبة النطق مثل arbeiten. ليست كل جذور m/n تحتاج e: lernen→du lernst.",
+        "ich koche | du kochst | er kocht | wir kochen | ihr kocht | sie kochen | du arbeitest | er arbeitet"
+      ],
+      [
+        "2. Starke Verben & sein/haben",
+        "بعض الأفعال يتغير حرفها مع du وer/sie/es فقط: lesen→liest، sprechen→sprichst/spricht، fahren→fährst/fährt، sehen→siehst/sieht. sein وhaben شاذان.",
+        "Ich lese ein Buch. | Du liest ein Buch. | Er fährt Taxi. | Wir fahren Taxi. | Ich habe frei. | Sie hat frei."
+      ],
+      [
+        "3. gern / nicht gern",
+        "gern تعبر عن حب ممارسة فعل: Ich lese gern. للتعبير عن هواياتك بصيغة أسماء: Meine Hobbys sind Lesen und Schwimmen. لو بتوصف هواية بفعل، استخدم Verb + gern؛ مع اسم الشيء استخدم mögen: Ich mag Fußball.",
+        "Ich tanze gern. | Ich lese sehr gern. | Ich jogge nicht so gern. | Meine Hobbys sind Lesen und Schwimmen."
+      ],
+      [
+        "4. Ja-/Nein-Frage & Verabredung",
+        "ابدأ بالفعل لسؤال نعم/لا. استخدم Wann للمواعيد. الاقتراح: Gehen wir ins Kino? قبول: Ja, gern! رفض: Leider geht das nicht. ثم اقترح بديلًا.",
+        "Spielst du gern Tennis? | Ja, sehr gern! | Gehen wir ins Kino? | Am Freitag geht es leider nicht. | Am Samstag?"
+      ],
+      [
+        "5. Zeit und Position 2",
+        "أيام الأسبوع am، وقت محدد um، مدة von … bis. إذا بدأت الجملة بالوقت يبقى الفعل ثانيًا قبل الفاعل.",
+        "Am Sonntag lese ich. | Wir treffen uns um drei Uhr. | Ich arbeite von acht bis vier."
+      ],
+      [
+        "6. Artikel und Plural",
+        "احفظ الاسم مع أداة وجمع: der Arzt → die Ärzte، das Buch→die Bücher، die Frau→die Frauen. كل الجمع في Nominativ أداة die؛ ein/eine للمفرد فقط. kein/keine ينفي اسمًا غير معرف.",
+        "Das ist ein Buch. | Das sind Bücher. | Das ist eine Ärztin. | Ich habe kein Auto. | Das sind keine Medikamente."
+      ],
+      [
+        "7. Beruf und Zahlen",
+        "Ich bin Arzt / Ich arbeite als Arzt بدون أداة عادة عند ذكر المهنة. bei + Dativ لجهة العمل، in للمكان. الأعداد 21–99 تبدأ بالآحاد ثم und ثم العشرات: einundzwanzig. 30 dreißig. العمر Ich bin … Jahre alt.",
+        "Was sind Sie von Beruf? | Ich bin Krankenpfleger. | Ich arbeite in einem Krankenhaus. | Sie ist einunddreißig Jahre alt."
+      ]
+    ],
+    "verbTable": [
+      [
+        "fotografieren",
+        "hat fotografiert",
+        "يصور"
+      ],
+      [
+        "joggen",
+        "ist/hat gejoggt",
+        "يجري للرياضة"
+      ],
+      [
+        "singen",
+        "hat gesungen",
+        "يغني"
+      ],
+      [
+        "tanzen",
+        "hat getanzt",
+        "يرقص"
+      ],
+      [
+        "gehen",
+        "ist gegangen",
+        "يذهب"
+      ],
+      [
+        "kochen",
+        "hat gekocht",
+        "يطبخ"
+      ],
+      [
+        "reisen",
+        "ist gereist",
+        "يسافر"
+      ],
+      [
+        "schwimmen",
+        "ist/hat geschwommen",
+        "يسبح"
+      ],
+      [
+        "lieben",
+        "hat geliebt",
+        "يحب جدًا"
+      ],
+      [
+        "sich verabreden",
+        "hat sich verabredet",
+        "يتواعد"
+      ],
+      [
+        "ankreuzen",
+        "hat angekreuzt",
+        "يضع علامة اختيار"
+      ],
+      [
+        "antworten",
+        "hat geantwortet",
+        "يجيب"
+      ],
+      [
+        "arbeiten",
+        "hat gearbeitet",
+        "يعمل"
+      ],
+      [
+        "nennen",
+        "hat genannt",
+        "يذكر / يسمي"
+      ],
+      [
+        "nachsprechen",
+        "hat nachgesprochen",
+        "يردد خلف شخص"
+      ],
+      [
+        "achten",
+        "hat geachtet",
+        "ينتبه"
+      ],
+      [
+        "passen",
+        "hat gepasst",
+        "يناسب"
+      ],
+      [
+        "markieren",
+        "hat markiert",
+        "يحدد"
+      ],
+      [
+        "suchen",
+        "hat gesucht",
+        "يبحث"
+      ],
+      [
+        "vergleichen",
+        "hat verglichen",
+        "يقارن"
+      ],
+      [
+        "fahren",
+        "ist gefahren",
+        "يقود / يذهب بمركبة"
+      ],
+      [
+        "freihaben",
+        "hat freigehabt",
+        "عنده إجازة"
+      ],
+      [
+        "warten",
+        "hat gewartet",
+        "ينتظر"
+      ],
+      [
+        "unterstreichen",
+        "hat unterstrichen",
+        "يضع خطًا تحت"
+      ],
+      [
+        "präsentieren",
+        "hat präsentiert",
+        "يعرض"
+      ],
+      [
+        "tauschen",
+        "hat getauscht",
+        "يبدل"
+      ],
+      [
+        "berichten",
+        "hat berichtet",
+        "يحكي / يبلغ"
+      ],
+      [
+        "studieren",
+        "hat studiert",
+        "يدرس بالجامعة"
+      ],
+      [
+        "ansehen",
+        "hat angesehen",
+        "يشاهد"
+      ],
+      [
+        "stehen",
+        "hat gestanden",
+        "يقف / يوجد مكتوبًا"
+      ],
+      [
+        "merken (sich)",
+        "hat sich gemerkt",
+        "يتذكر / يحفظ"
+      ],
+      [
+        "zusammenpassen",
+        "hat zusammengepasst",
+        "يتوافق"
+      ],
+      [
+        "wählen",
+        "hat gewählt",
+        "يختار"
+      ],
+      [
+        "treffen (sich)",
+        "hat sich getroffen",
+        "يتقابل"
+      ],
+      [
+        "sich anmelden",
+        "hat sich angemeldet",
+        "يسجل نفسه"
+      ],
+      [
+        "haben",
+        "hat gehabt",
+        "يمتلك"
+      ],
+      [
+        "geben",
+        "hat gegeben",
+        "يعطي / يوجد"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Drei Kollegen im Krankenhaus",
+        "text": "Nabil ist 26 Jahre alt. Er arbeitet als Krankenpfleger in einem Krankenhaus in Köln. Er arbeitet oft am Wochenende und hat am Dienstag und Mittwoch frei. Am Dienstag spielt er gern Fußball. Clara arbeitet auch im Krankenhaus. Sie ist Ärztin und fährt jeden Morgen mit dem Fahrrad zur Arbeit. In ihrer Freizeit hört sie gern Musik. Max ist Informatiker in der Klinik. Er arbeitet von Montag bis Freitag am Computer. Am Wochenende kocht er gern für seine Freunde. Im Kurs lernen alle drei zusammen Deutsch.",
+        "questions": [
+          {
+            "stem": "Wer arbeitet als Krankenpfleger?",
+            "correct": "Nabil.",
+            "options": [
+              "Nabil.",
+              "Clara.",
+              "Max."
+            ],
+            "why": "نبيل ممرض."
+          },
+          {
+            "stem": "Wann hat Nabil frei?",
+            "correct": "Dienstag und Mittwoch.",
+            "options": [
+              "Dienstag und Mittwoch.",
+              "Samstag und Sonntag.",
+              "Montag und Freitag."
+            ],
+            "why": "الإجازة الثلاثاء والأربعاء."
+          },
+          {
+            "stem": "Wie fährt Clara zur Arbeit?",
+            "correct": "Mit dem Fahrrad.",
+            "options": [
+              "Mit dem Fahrrad.",
+              "Mit dem Taxi.",
+              "Mit dem Zug."
+            ],
+            "why": "بالدراجة."
+          },
+          {
+            "stem": "Was macht Max gern am Wochenende?",
+            "correct": "Er kocht.",
+            "options": [
+              "Er kocht.",
+              "Er joggt.",
+              "Er tanzt."
+            ],
+            "why": "يحب الطبخ لأصدقائه."
+          }
+        ]
+      },
+      {
+        "title": "Sportclub: Willkommen!",
+        "text": "Der Sportclub am Stadtpark ist neu. Am Montag und Donnerstag spielen wir um 18 Uhr Basketball. Am Dienstag gibt es um 17 Uhr Yoga. Am Mittwoch spielen wir Tennis. Am Freitag ist das Schwimmbad von 16 bis 20 Uhr geöffnet. Interessierte Personen können von Montag bis Mittwoch zwischen neun und zwölf Uhr im Büro ein Formular ausfüllen. Schreiben Sie Ihren Namen, Ihr Geburtsdatum und Ihren Wohnort auf das Formular. Eine E-Mail-Adresse ist nützlich, aber nicht Pflicht. Bitte bringen Sie zum Sport ein Handtuch mit.",
+        "questions": [
+          {
+            "stem": "An welchen Tagen gibt es Basketball?",
+            "correct": "Montag und Donnerstag.",
+            "options": [
+              "Montag und Donnerstag.",
+              "Dienstag und Freitag.",
+              "Mittwoch und Samstag."
+            ],
+            "why": "اليومان المذكوران."
+          },
+          {
+            "stem": "Wann ist Yoga?",
+            "correct": "Dienstag um 17 Uhr.",
+            "options": [
+              "Dienstag um 17 Uhr.",
+              "Montag um 18 Uhr.",
+              "Freitag um 20 Uhr."
+            ],
+            "why": "الثلاثاء الساعة 17."
+          },
+          {
+            "stem": "Wann ist das Büro für Anmeldungen geöffnet?",
+            "correct": "Montag bis Mittwoch, neun bis zwölf.",
+            "options": [
+              "Montag bis Mittwoch, neun bis zwölf.",
+              "Donnerstag bis Freitag, 16–20.",
+              "Nur am Sonntag."
+            ],
+            "why": "الفترة المذكورة لتعبئة الاستمارة."
+          },
+          {
+            "stem": "Was muss nicht auf dem Formular stehen?",
+            "correct": "Die E-Mail-Adresse.",
+            "options": [
+              "Die E-Mail-Adresse.",
+              "Der Name.",
+              "Das Geburtsdatum."
+            ],
+            "why": "البريد مفيد لكنه غير إلزامي."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Was macht Sara gern?",
+        "correct": "Sie liest.",
+        "options": [
+          "Sie liest.",
+          "Sie tanzt.",
+          "Sie kocht."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Was macht Saras Bruder gern?",
+        "correct": "Er spielt Fußball.",
+        "options": [
+          "Er spielt Fußball.",
+          "Er singt.",
+          "Er liest Krimis."
+        ],
+        "why": "أخوها يلعب كرة القدم."
+      },
+      {
+        "stem": "Was ist Omar von Beruf?",
+        "correct": "Student.",
+        "options": [
+          "Student.",
+          "Arzt.",
+          "Verkäufer."
+        ],
+        "why": "طالب جامعي."
+      },
+      {
+        "stem": "Wann treffen sie sich?",
+        "correct": "Sonntag um drei Uhr.",
+        "options": [
+          "Sonntag um drei Uhr.",
+          "Freitag um drei.",
+          "Samstag um zehn."
+        ],
+        "why": "الأحد الساعة الثالثة."
+      },
+      {
+        "stem": "Warum gehen sie nicht ins Museum?",
+        "correct": "Es ist am Sonntag nur vormittags offen.",
+        "options": [
+          "Es ist am Sonntag nur vormittags offen.",
+          "Es ist zu teuer.",
+          "Omar arbeitet dort."
+        ],
+        "why": "المتحف مفتوح صباحًا فقط يوم الأحد."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Freitag oder Samstag?",
+        "text": "A: Hallo, Jonas! Was machst du gern am Wochenende?\nB: Ich gehe gern ins Kino. Und du?\nA: Ich auch. Gehen wir am Freitag ins Kino?\nB: Leider nicht. Am Freitag arbeite ich von acht bis sechs.\nA: Und am Samstag?\nB: Ja, Samstag geht. Wann beginnt der Film?\nA: Um sieben Uhr. Treffen wir uns um halb sieben vor dem Kino?\nB: Super! Meine Kollegin Marie hat auch Zeit.\nA: Spielt Marie nicht am Samstag Tennis?\nB: Ja, aber nur am Vormittag.\nA: Toll! Dann gehen wir zu dritt ins Kino.",
+        "questions": [
+          {
+            "stem": "Was macht Jonas gern?",
+            "correct": "Er geht ins Kino.",
+            "options": [
+              "Er geht ins Kino.",
+              "Er schwimmt.",
+              "Er spielt Basketball."
+            ],
+            "why": "يحب الذهاب للسينما."
+          },
+          {
+            "stem": "Warum geht Freitag nicht?",
+            "correct": "Jonas arbeitet.",
+            "options": [
+              "Jonas arbeitet.",
+              "Das Kino ist zu.",
+              "Marie reist."
+            ],
+            "why": "Jonas يعمل الجمعة."
+          },
+          {
+            "stem": "Wann treffen sie sich?",
+            "correct": "Samstag um halb sieben.",
+            "options": [
+              "Samstag um halb sieben.",
+              "Freitag um sieben.",
+              "Samstag um acht."
+            ],
+            "why": "halb sieben = 6:30."
+          },
+          {
+            "stem": "Wie viele Personen gehen ins Kino?",
+            "correct": "Drei.",
+            "options": [
+              "Drei.",
+              "Zwei.",
+              "Vier."
+            ],
+            "why": "zu dritt = ثلاثة معًا."
+          }
+        ]
+      },
+      {
+        "title": "Interview: Beruf und Freizeit",
+        "text": "I: Guten Tag! Was sind Sie von Beruf?\nF: Ich bin Friseurin. Ich heiße Nora Engel und arbeite von Dienstag bis Samstag in einem kleinen Salon.\nI: Haben Sie am Montag frei?\nF: Ja, am Sonntag und Montag arbeite ich nicht.\nI: Was machen Sie in Ihrer Freizeit?\nF: Ich fotografiere sehr gern. Am Montag gehe ich oft in den Park. Ich lese auch gern, aber ich schwimme nicht gern.\nI: Und wie viele Stunden arbeiten Sie pro Woche?\nF: Fünfunddreißig Stunden.\nI: Vielen Dank und auf Wiedersehen!\nF: Bitte, gern. Auf Wiedersehen!",
+        "questions": [
+          {
+            "stem": "Was ist Nora von Beruf?",
+            "correct": "Friseurin.",
+            "options": [
+              "Friseurin.",
+              "Ärztin.",
+              "Journalistin."
+            ],
+            "why": "Friseurin."
+          },
+          {
+            "stem": "Wann hat sie frei?",
+            "correct": "Sonntag und Montag.",
+            "options": [
+              "Sonntag und Montag.",
+              "Montag und Dienstag.",
+              "Freitag und Samstag."
+            ],
+            "why": "إجازتها الأحد والاثنين."
+          },
+          {
+            "stem": "Was macht sie nicht gern?",
+            "correct": "Schwimmen.",
+            "options": [
+              "Schwimmen.",
+              "Fotografieren.",
+              "Lesen."
+            ],
+            "why": "لا تحب السباحة."
+          },
+          {
+            "stem": "Wie viele Stunden arbeitet sie pro Woche?",
+            "correct": "35.",
+            "options": [
+              "35.",
+              "53.",
+              "30."
+            ],
+            "why": "fünfunddreißig = 35."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Sportclub-Anmeldung",
+        "prompt": "كوّن استمارة ذات بيانات افتراضية: Name, Geburtsdatum, Geburtsort, Wohnort, Beruf, Hobbys. اكتب بعدها جملتين عن هواية مفضلة.",
+        "model": "Name: Lina Noor\nGeburtsdatum: 04.08.2001\nGeburtsort: Kairo\nWohnort: Bonn\nBeruf: Studentin\nHobbys: Lesen, Tennis\nIch lese gern und spiele am Wochenende Tennis.",
+        "check": "لا تستخدم بيانات حقيقية · الاسم والتاريخ ومكان الميلاد مختلف عن Wohnort · صيغ الهوايات."
+      },
+      {
+        "title": "Eine Verabredung",
+        "prompt": "صديقك يعمل الجمعة. اقترح لقاء السبت الساعة الرابعة في المقهى، واسأله هل الوقت مناسب.",
+        "model": "Hallo Ben, am Freitag arbeitest du. Hast du am Samstag Zeit? Gehen wir um vier Uhr ins Café am Park? Ich habe am Samstag frei. Passt das? Liebe Grüße, Omar",
+        "check": "am + يوم · um + وقت · سؤال فعل أولًا · تحية ووداع."
+      },
+      {
+        "title": "Drei Berufe",
+        "prompt": "اختر 3 مهن حقيقية. اكتب لكل مهنة جملة الشخص يعمل فين وماذا يعمل. استخدم er/sie والتصريف الصحيح.",
+        "model": "Mona ist Ärztin. Sie arbeitet im Krankenhaus. Tom ist Koch und arbeitet im Restaurant. Ana ist Lehrerin. Sie arbeitet in einer Schule.",
+        "check": "اسم المهنة بالمؤنث/المذكر · er/sie · يعمل als أو ist بدون أداة."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Hobbys vergleichen",
+        "prompt": "اسأل صديقًا عن ثلاث هوايات، أجب عن نفسك مع gern / nicht so gern. اقترح نشاطًا مشتركًا.",
+        "model": "Liest du gern? Ich lese sehr gern. Spielst du Fußball? Ich spiele nicht so gern Fußball. Gehen wir ins Kino?",
+        "check": "فعل في أول سؤال نعم/لا · gern · اقتراح مناسب."
+      },
+      {
+        "title": "Im Vorstellungsgespräch",
+        "prompt": "تحدث بشكل رسمي عن مهنتك، مكان العمل، أيام وساعات العمل، وهواياتك.",
+        "model": "Ich arbeite als Krankenpfleger in einer Klinik. Ich arbeite von Montag bis Freitag. Am Samstag und Sonntag habe ich frei. In meiner Freizeit schwimme ich gern.",
+        "check": "als + المهنة · von…bis · am مع أيام الأسبوع · كلام مفهوم."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Was sind Sie von Beruf? Ich arbeite in einem Krankenhaus. Am Montag und Dienstag habe ich frei.",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "gern",
+      "form": "Adverb",
+      "ar": "بكل سرور / يحب أن",
+      "example": "Ich koche gern.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Leute",
+      "form": "Plural",
+      "ar": "الناس",
+      "example": "Die Leute sind nett.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "fotografieren",
+      "form": "hat fotografiert",
+      "ar": "يصور",
+      "example": "Er fotografiert die Stadt.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Freund",
+      "form": "die Freunde",
+      "ar": "صديق",
+      "example": "Mein Freund heißt Amir.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Freundin",
+      "form": "die Freundinnen",
+      "ar": "صديقة",
+      "example": "Meine Freundin wohnt hier.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "joggen",
+      "form": "ist/hat gejoggt",
+      "ar": "يجري للرياضة",
+      "example": "Ich jogge oft im Park.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Kollege",
+      "form": "die Kollegen",
+      "ar": "زميل",
+      "example": "Mein Kollege kommt heute.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Kollegin",
+      "form": "die Kolleginnen",
+      "ar": "زميلة",
+      "example": "Meine Kollegin arbeitet nachts.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Musik",
+      "form": "Singular",
+      "ar": "الموسيقى",
+      "example": "Ich höre gern Musik.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "singen",
+      "form": "hat gesungen · du singst",
+      "ar": "يغني",
+      "example": "Sie singt gern.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "tanzen",
+      "form": "hat getanzt",
+      "ar": "يرقص",
+      "example": "Wir tanzen am Samstag.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "gehen",
+      "form": "ist gegangen",
+      "ar": "يذهب",
+      "example": "Wir gehen ins Kino.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Kino",
+      "form": "die Kinos",
+      "ar": "سينما",
+      "example": "Das Kino ist im Zentrum.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "kochen",
+      "form": "hat gekocht",
+      "ar": "يطبخ",
+      "example": "Ich koche am Abend.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "reisen",
+      "form": "ist gereist",
+      "ar": "يسافر",
+      "example": "Sie reist gern.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "schwimmen",
+      "form": "ist/hat geschwommen",
+      "ar": "يسبح",
+      "example": "Wir schwimmen im Sommer.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Buch",
+      "form": "die Bücher",
+      "ar": "كتاب",
+      "example": "Ich lese ein Buch.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Fußball",
+      "form": "Singular · ohne Artikel beim Sport",
+      "ar": "كرة القدم",
+      "example": "Sie spielt Fußball.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "lieben",
+      "form": "hat geliebt",
+      "ar": "يحب جدًا",
+      "example": "Er liebt Schokolade.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Sensation",
+      "form": "die Sensationen",
+      "ar": "حدث مثير",
+      "example": "Das Spiel ist eine Sensation.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "super",
+      "form": "Adjektiv/Adverb",
+      "ar": "رائع",
+      "example": "Das ist super!",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "toll",
+      "form": "Adjektiv",
+      "ar": "ممتاز",
+      "example": "Die Idee ist toll.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Foto",
+      "form": "die Fotos",
+      "ar": "صورة",
+      "example": "Das Foto ist schön.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Kommentar",
+      "form": "die Kommentare",
+      "ar": "تعليق",
+      "example": "Sie schreibt einen Kommentar.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "lustig",
+      "form": "Adjektiv",
+      "ar": "مضحك",
+      "example": "Der Film ist lustig.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Moment",
+      "form": "die Momente",
+      "ar": "لحظة",
+      "example": "Im Moment lerne ich Deutsch.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Spaghetti",
+      "form": "Plural",
+      "ar": "سباجيتي",
+      "example": "Wir kochen Spaghetti.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "wirklich",
+      "form": "Adverb",
+      "ar": "حقًا",
+      "example": "Kommst du wirklich?",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Hobby",
+      "form": "die Hobbys",
+      "ar": "هواية",
+      "example": "Lesen ist mein Hobby.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Wochenende",
+      "form": "die Wochenenden",
+      "ar": "عطلة نهاية الأسبوع",
+      "example": "Am Wochenende habe ich frei.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Café",
+      "form": "die Cafés",
+      "ar": "مقهى",
+      "example": "Wir treffen uns im Café.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Museum",
+      "form": "die Museen",
+      "ar": "متحف",
+      "example": "Das Museum ist offen.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Restaurant",
+      "form": "die Restaurants",
+      "ar": "مطعم",
+      "example": "Wir essen im Restaurant.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Schwimmbad",
+      "form": "die Schwimmbäder",
+      "ar": "حمام سباحة",
+      "example": "Das Schwimmbad ist groß.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Stadion",
+      "form": "die Stadien",
+      "ar": "استاد",
+      "example": "Wir gehen ins Stadion.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Theater",
+      "form": "die Theater",
+      "ar": "مسرح",
+      "example": "Ich gehe gern ins Theater.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Termin",
+      "form": "die Termine",
+      "ar": "موعد",
+      "example": "Ich habe einen Termin.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Verabredung",
+      "form": "die Verabredungen",
+      "ar": "اتفاق على لقاء",
+      "example": "Wir haben eine Verabredung.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "sich verabreden",
+      "form": "hat sich verabredet",
+      "ar": "يتواعد",
+      "example": "Wir verabreden uns für Freitag.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "leider",
+      "form": "Adverb",
+      "ar": "للأسف",
+      "example": "Leider habe ich keine Zeit.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "oft",
+      "form": "Adverb",
+      "ar": "غالبًا",
+      "example": "Ich lese oft.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "ja",
+      "form": "Antwort",
+      "ar": "نعم",
+      "example": "Ja, sehr gern.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "nein",
+      "form": "Antwort",
+      "ar": "لا",
+      "example": "Nein, heute nicht.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "so",
+      "form": "Adverb",
+      "ar": "هكذا / بهذا القدر",
+      "example": "Ich tanze nicht so gern.",
+      "category": "Freizeit und Verabredung · الهوايات والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Montag",
+      "form": "die Montage",
+      "ar": "الاثنين",
+      "example": "Am Montag arbeite ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Dienstag",
+      "form": "die Dienstage",
+      "ar": "الثلاثاء",
+      "example": "Am Dienstag bin ich frei.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Mittwoch",
+      "form": "die Mittwoche",
+      "ar": "الأربعاء",
+      "example": "Am Mittwoch lerne ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Donnerstag",
+      "form": "die Donnerstage",
+      "ar": "الخميس",
+      "example": "Am Donnerstag koche ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Freitag",
+      "form": "die Freitage",
+      "ar": "الجمعة",
+      "example": "Am Freitag gehe ich ins Kino.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Samstag",
+      "form": "die Samstage",
+      "ar": "السبت",
+      "example": "Am Samstag spiele ich Fußball.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Sonntag",
+      "form": "die Sonntage",
+      "ar": "الأحد",
+      "example": "Am Sonntag lese ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Wochentag",
+      "form": "die Wochentage",
+      "ar": "يوم من الأسبوع",
+      "example": "Montag ist ein Wochentag.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Tag",
+      "form": "die Tage",
+      "ar": "يوم",
+      "example": "Der Tag ist lang.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Woche",
+      "form": "die Wochen",
+      "ar": "أسبوع",
+      "example": "Die Woche hat sieben Tage.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Abend",
+      "form": "die Abende",
+      "ar": "مساء",
+      "example": "Am Abend lese ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Nachmittag",
+      "form": "die Nachmittage",
+      "ar": "بعد الظهر",
+      "example": "Am Nachmittag arbeite ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "nachts",
+      "form": "Adverb",
+      "ar": "ليلًا",
+      "example": "Er arbeitet nachts.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "morgen",
+      "form": "Adverb",
+      "ar": "غدًا",
+      "example": "Morgen habe ich frei.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "wann",
+      "form": "W-Wort",
+      "ar": "متى",
+      "example": "Wann kommst du?",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Stunde",
+      "form": "die Stunden",
+      "ar": "ساعة مدة",
+      "example": "Der Kurs dauert eine Stunde.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Jahr",
+      "form": "die Jahre",
+      "ar": "سنة",
+      "example": "Ich bin 25 Jahre alt.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "alt",
+      "form": "Adjektiv",
+      "ar": "قديم / عمره",
+      "example": "Wie alt bist du?",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Kilometer",
+      "form": "die Kilometer",
+      "ar": "كيلومتر",
+      "example": "Der Weg ist zwei Kilometer lang.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "pro",
+      "form": "Präposition",
+      "ar": "لكل",
+      "example": "Sie arbeitet fünf Tage pro Woche.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "ab",
+      "form": "+ Dativ bei Zeitangaben",
+      "ar": "ابتداءً من",
+      "example": "Ab Montag arbeite ich.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "von … bis",
+      "form": "Zeitspanne",
+      "ar": "من … إلى",
+      "example": "Ich arbeite von acht bis vier.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "am",
+      "form": "an + dem",
+      "ar": "في (يوم / وقت)",
+      "example": "Am Dienstag treffen wir uns.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "achtzig",
+      "form": "Zahlwort",
+      "ar": "80",
+      "example": "Das kostet achtzig Euro.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "dreißig",
+      "form": "Zahlwort",
+      "ar": "30",
+      "example": "Ich bin dreißig Jahre alt.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "vierzig",
+      "form": "Zahlwort",
+      "ar": "40",
+      "example": "Das sind vierzig Euro.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "fünfzig",
+      "form": "Zahlwort",
+      "ar": "50",
+      "example": "Das Buch kostet fünfzig Euro.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "sechzig",
+      "form": "Zahlwort",
+      "ar": "60",
+      "example": "Das sind sechzig Minuten.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "siebzig",
+      "form": "Zahlwort",
+      "ar": "70",
+      "example": "Das kostet siebzig Euro.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "neunzig",
+      "form": "Zahlwort",
+      "ar": "90",
+      "example": "Der Film dauert neunzig Minuten.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "hundert / einhundert",
+      "form": "Zahlwort",
+      "ar": "100",
+      "example": "Das kostet hundert Euro.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "tausend / eintausend",
+      "form": "Zahlwort",
+      "ar": "1000",
+      "example": "Das sind tausend Euro.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Million",
+      "form": "die Millionen",
+      "ar": "مليون",
+      "example": "Eine Million ist eine große Zahl.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Milliarde",
+      "form": "die Milliarden",
+      "ar": "مليار",
+      "example": "Eine Milliarde sind tausend Millionen.",
+      "category": "Zeit und Zahlen · الوقت والأرقام",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Beruf",
+      "form": "die Berufe",
+      "ar": "مهنة",
+      "example": "Was sind Sie von Beruf?",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Arzt",
+      "form": "die Ärzte",
+      "ar": "طبيب",
+      "example": "Der Arzt arbeitet in der Klinik.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Ärztin",
+      "form": "die Ärztinnen",
+      "ar": "طبيبة",
+      "example": "Sie ist Ärztin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Kellner",
+      "form": "die Kellner",
+      "ar": "نادل",
+      "example": "Er arbeitet als Kellner.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Kellnerin",
+      "form": "die Kellnerinnen",
+      "ar": "نادلة",
+      "example": "Die Kellnerin bringt Wasser.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Student",
+      "form": "die Studenten",
+      "ar": "طالب جامعي",
+      "example": "Er ist Student.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Studentin",
+      "form": "die Studentinnen",
+      "ar": "طالبة جامعية",
+      "example": "Sie ist Studentin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Taxifahrer",
+      "form": "die Taxifahrer",
+      "ar": "سائق تاكسي",
+      "example": "Der Taxifahrer fährt viel.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Taxifahrerin",
+      "form": "die Taxifahrerinnen",
+      "ar": "سائقة تاكسي",
+      "example": "Die Taxifahrerin wartet.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Krankenpfleger",
+      "form": "die Krankenpfleger",
+      "ar": "ممرض",
+      "example": "Er arbeitet als Krankenpfleger.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Krankenpflegerin",
+      "form": "die Krankenpflegerinnen",
+      "ar": "ممرضة",
+      "example": "Sie arbeitet als Krankenpflegerin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Patient",
+      "form": "die Patienten",
+      "ar": "مريض",
+      "example": "Der Patient wartet.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Patientin",
+      "form": "die Patientinnen",
+      "ar": "مريضة",
+      "example": "Die Patientin ist hier.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Architekt",
+      "form": "die Architekten",
+      "ar": "مهندس معماري",
+      "example": "Der Architekt plant Häuser.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Architektin",
+      "form": "die Architektinnen",
+      "ar": "مهندسة معمارية",
+      "example": "Sie ist Architektin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Friseur",
+      "form": "die Friseure",
+      "ar": "حلاق",
+      "example": "Er ist Friseur.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Friseurin",
+      "form": "die Friseurinnen",
+      "ar": "مصففة شعر",
+      "example": "Die Friseurin arbeitet heute.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Informatiker",
+      "form": "die Informatiker",
+      "ar": "متخصص حاسوب",
+      "example": "Er arbeitet als Informatiker.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Informatikerin",
+      "form": "die Informatikerinnen",
+      "ar": "متخصصة حاسوب",
+      "example": "Sie ist Informatikerin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Ingenieur",
+      "form": "die Ingenieure",
+      "ar": "مهندس",
+      "example": "Er ist Ingenieur.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Ingenieurin",
+      "form": "die Ingenieurinnen",
+      "ar": "مهندسة",
+      "example": "Sie arbeitet als Ingenieurin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Lehrer",
+      "form": "die Lehrer",
+      "ar": "معلم",
+      "example": "Der Lehrer erklärt ein Wort.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Lehrerin",
+      "form": "die Lehrerinnen",
+      "ar": "معلمة",
+      "example": "Die Lehrerin spricht langsam.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Verkäufer",
+      "form": "die Verkäufer",
+      "ar": "بائع",
+      "example": "Der Verkäufer arbeitet im Laden.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Verkäuferin",
+      "form": "die Verkäuferinnen",
+      "ar": "بائعة",
+      "example": "Die Verkäuferin fragt nach.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Elektriker",
+      "form": "die Elektriker",
+      "ar": "فني كهرباء",
+      "example": "Der Elektriker kommt morgen.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Elektrikerin",
+      "form": "die Elektrikerinnen",
+      "ar": "فنية كهرباء",
+      "example": "Sie ist Elektrikerin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Erzieher",
+      "form": "die Erzieher",
+      "ar": "مربٍ",
+      "example": "Der Erzieher arbeitet mit Kindern.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Erzieherin",
+      "form": "die Erzieherinnen",
+      "ar": "مربية",
+      "example": "Sie arbeitet im Kindergarten.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Handwerker",
+      "form": "die Handwerker",
+      "ar": "حرفي",
+      "example": "Der Handwerker arbeitet im Haus.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Handwerkerin",
+      "form": "die Handwerkerinnen",
+      "ar": "حرفية",
+      "example": "Sie ist Handwerkerin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Journalist",
+      "form": "die Journalisten",
+      "ar": "صحفي",
+      "example": "Der Journalist schreibt Texte.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Journalistin",
+      "form": "die Journalistinnen",
+      "ar": "صحفية",
+      "example": "Sie macht ein Interview.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Jurist",
+      "form": "die Juristen",
+      "ar": "متخصص قانون",
+      "example": "Er ist Jurist.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Juristin",
+      "form": "die Juristinnen",
+      "ar": "متخصصة قانون",
+      "example": "Sie arbeitet als Juristin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Koch",
+      "form": "die Köche",
+      "ar": "طاهٍ",
+      "example": "Der Koch arbeitet im Hotel.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Köchin",
+      "form": "die Köchinnen",
+      "ar": "طاهية",
+      "example": "Die Köchin kocht Suppe.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Mechaniker",
+      "form": "die Mechaniker",
+      "ar": "ميكانيكي",
+      "example": "Der Mechaniker repariert Autos.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Mechanikerin",
+      "form": "die Mechanikerinnen",
+      "ar": "ميكانيكية",
+      "example": "Sie ist Mechanikerin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Polizist",
+      "form": "die Polizisten",
+      "ar": "شرطي",
+      "example": "Der Polizist fragt nach dem Namen.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Polizistin",
+      "form": "die Polizistinnen",
+      "ar": "شرطية",
+      "example": "Sie arbeitet als Polizistin.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Krankenhaus",
+      "form": "die Krankenhäuser",
+      "ar": "مستشفى",
+      "example": "Das Krankenhaus ist groß.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Medikament",
+      "form": "die Medikamente",
+      "ar": "دواء",
+      "example": "Das Medikament ist hier.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Spritze",
+      "form": "die Spritzen",
+      "ar": "حقنة / محقنة",
+      "example": "Die Spritze ist neu.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Tablette",
+      "form": "die Tabletten",
+      "ar": "قرص دوائي",
+      "example": "Das ist eine Tablette.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Universität",
+      "form": "die Universitäten",
+      "ar": "جامعة",
+      "example": "Sie studiert an der Universität.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Seminar",
+      "form": "die Seminare",
+      "ar": "ندوة / حصة جامعية",
+      "example": "Das Seminar beginnt um zehn.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Firma",
+      "form": "die Firmen",
+      "ar": "شركة",
+      "example": "Die Firma ist in Köln.",
+      "category": "Berufe · المهن",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Artikel",
+      "form": "die Artikel",
+      "ar": "أداة الاسم",
+      "example": "Der Artikel ist wichtig.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "bestimmt",
+      "form": "Adjektiv",
+      "ar": "معرّف / محدد",
+      "example": "„Der“ ist ein bestimmter Artikel.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "maskulin",
+      "form": "Grammatik",
+      "ar": "مذكر",
+      "example": "„Tisch“ ist maskulin.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "feminin",
+      "form": "Grammatik",
+      "ar": "مؤنث",
+      "example": "„Straße“ ist feminin.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "neutrum",
+      "form": "Grammatik",
+      "ar": "محايد",
+      "example": "„Auto“ ist ein Neutrum.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Plural",
+      "form": "die Plurale",
+      "ar": "الجمع",
+      "example": "„Bücher“ ist Plural.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Singular",
+      "form": "die Singulare",
+      "ar": "المفرد",
+      "example": "„Buch“ ist Singular.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Pluralform",
+      "form": "die Pluralformen",
+      "ar": "صيغة الجمع",
+      "example": "Wie ist die Pluralform?",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Pluralendung",
+      "form": "die Pluralendungen",
+      "ar": "نهاية الجمع",
+      "example": "„-en“ ist eine Pluralendung.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Nomen",
+      "form": "die Nomen",
+      "ar": "اسم",
+      "example": "„Kino“ ist ein Nomen.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Endung",
+      "form": "die Endungen",
+      "ar": "نهاية الكلمة",
+      "example": "„-st“ ist eine Endung.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Infinitiv",
+      "form": "die Infinitive",
+      "ar": "مصدر الفعل",
+      "example": "„Kochen“ ist ein Infinitiv.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Form",
+      "form": "die Formen",
+      "ar": "صيغة",
+      "example": "Wie ist die Form für du?",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Ja-/Nein-Frage",
+      "form": "die Ja-/Nein-Fragen",
+      "ar": "سؤال نعم/لا",
+      "example": "„Kommst du?“ ist eine Ja-/Nein-Frage.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Satzmelodie",
+      "form": "die Satzmelodien",
+      "ar": "نغمة الجملة",
+      "example": "Achte auf die Satzmelodie.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Frage",
+      "form": "die Fragen",
+      "ar": "سؤال",
+      "example": "Ich habe eine Frage.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Kapitel",
+      "form": "die Kapitel",
+      "ar": "فصل كتاب",
+      "example": "Wir lernen Kapitel zwei.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Kurs",
+      "form": "die Kurse",
+      "ar": "دورة",
+      "example": "Der Kurs beginnt morgen.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Kursraum",
+      "form": "die Kursräume",
+      "ar": "قاعة الدرس",
+      "example": "Der Kursraum ist hier.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Lernwortschatz",
+      "form": "die Lernwortschätze",
+      "ar": "مفردات التعلم",
+      "example": "Ich wiederhole den Lernwortschatz.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Seite",
+      "form": "die Seiten",
+      "ar": "صفحة",
+      "example": "Öffne Seite zehn.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Übungsbuch",
+      "form": "die Übungsbücher",
+      "ar": "كتاب التمارين",
+      "example": "Mein Übungsbuch liegt hier.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Lernkarte",
+      "form": "die Lernkarten",
+      "ar": "بطاقة تعليمية",
+      "example": "Ich schreibe eine Lernkarte.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Artikelbild",
+      "form": "die Artikelbilder",
+      "ar": "صورة تربط الاسم بأداته",
+      "example": "Das Artikelbild hilft mir.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Beispiel",
+      "form": "die Beispiele",
+      "ar": "مثال",
+      "example": "Das ist ein Beispiel.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Wörterbuch",
+      "form": "die Wörterbücher",
+      "ar": "قاموس",
+      "example": "Das Wort steht im Wörterbuch.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Notiz",
+      "form": "die Notizen",
+      "ar": "ملاحظة",
+      "example": "Ich mache eine Notiz.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Information",
+      "form": "die Informationen",
+      "ar": "معلومة",
+      "example": "Danke für die Information.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Farbe",
+      "form": "die Farben",
+      "ar": "لون",
+      "example": "Welche Farbe magst du?",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "blau",
+      "form": "Adjektiv",
+      "ar": "أزرق",
+      "example": "Das Auto ist blau.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "grün",
+      "form": "Adjektiv",
+      "ar": "أخضر",
+      "example": "Der Stift ist grün.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "rot",
+      "form": "Adjektiv",
+      "ar": "أحمر",
+      "example": "Die Tasche ist rot.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Zeichnung",
+      "form": "die Zeichnungen",
+      "ar": "رسم",
+      "example": "Die Zeichnung ist schön.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Auto",
+      "form": "die Autos",
+      "ar": "سيارة",
+      "example": "Das Auto ist neu.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Computer",
+      "form": "die Computer",
+      "ar": "كمبيوتر",
+      "example": "Der Computer ist hier.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Geld",
+      "form": "Singular üblich",
+      "ar": "مال",
+      "example": "Ich habe Geld.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Glas",
+      "form": "die Gläser",
+      "ar": "كوب زجاجي / زجاج",
+      "example": "Das Glas ist leer.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Rechnung",
+      "form": "die Rechnungen",
+      "ar": "فاتورة / حساب",
+      "example": "Die Rechnung, bitte.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Schlüssel",
+      "form": "die Schlüssel",
+      "ar": "مفتاح",
+      "example": "Wo ist mein Schlüssel?",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Stift",
+      "form": "die Stifte",
+      "ar": "قلم",
+      "example": "Der Stift ist rot.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Straße",
+      "form": "die Straßen",
+      "ar": "شارع",
+      "example": "Die Straße ist lang.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Taxi",
+      "form": "die Taxis",
+      "ar": "تاكسي",
+      "example": "Das Taxi wartet.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Zimmer",
+      "form": "die Zimmer",
+      "ar": "غرفة",
+      "example": "Das Zimmer ist klein.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Möglichkeit",
+      "form": "die Möglichkeiten",
+      "ar": "إمكانية / خيار",
+      "example": "Das ist eine Möglichkeit.",
+      "category": "Dinge, Lernen und Grammatik · الأشياء والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Adresse",
+      "form": "die Adressen",
+      "ar": "عنوان",
+      "example": "Wie lautet Ihre Adresse?",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Angabe",
+      "form": "die Angaben",
+      "ar": "بيان / معلومة",
+      "example": "Bitte prüfen Sie Ihre Angaben.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Club",
+      "form": "die Clubs",
+      "ar": "نادٍ",
+      "example": "Der Club ist neu.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Familienname",
+      "form": "die Familiennamen",
+      "ar": "اسم العائلة",
+      "example": "Mein Familienname ist Hasan.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Geburtsdatum",
+      "form": "die Geburtsdaten",
+      "ar": "تاريخ الميلاد",
+      "example": "Hier steht das Geburtsdatum.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Geburtsort",
+      "form": "die Geburtsorte",
+      "ar": "مكان الميلاد",
+      "example": "Mein Geburtsort ist Kairo.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "das Formular",
+      "form": "die Formulare",
+      "ar": "استمارة",
+      "example": "Ich fülle ein Formular aus.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Hausnummer",
+      "form": "die Hausnummern",
+      "ar": "رقم المنزل",
+      "example": "Die Hausnummer ist zwölf.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Postleitzahl",
+      "form": "die Postleitzahlen",
+      "ar": "رمز بريدي",
+      "example": "Wie ist die Postleitzahl?",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Wohnort",
+      "form": "die Wohnorte",
+      "ar": "مكان السكن",
+      "example": "Mein Wohnort ist Bonn.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die E-Mail",
+      "form": "die E-Mails",
+      "ar": "بريد إلكتروني",
+      "example": "Ich schreibe eine E-Mail.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "die Schule",
+      "form": "die Schulen",
+      "ar": "مدرسة",
+      "example": "Die Schule ist groß.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Sportclub",
+      "form": "die Sportclubs",
+      "ar": "ناد رياضي",
+      "example": "Wir sind im Sportclub.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Basketball",
+      "form": "Sport · ohne Artikel",
+      "ar": "كرة السلة",
+      "example": "Ich spiele Basketball.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Karate",
+      "form": "Sport · ohne Artikel",
+      "ar": "كاراتيه",
+      "example": "Er macht Karate.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Tennis",
+      "form": "Sport · ohne Artikel",
+      "ar": "تنس",
+      "example": "Sie spielt Tennis.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Yoga",
+      "form": "Sport · ohne Artikel",
+      "ar": "يوجا",
+      "example": "Ich mache Yoga.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Zumba",
+      "form": "Sport · ohne Artikel",
+      "ar": "زومبا",
+      "example": "Wir machen Zumba.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "männlich",
+      "form": "Adjektiv",
+      "ar": "ذكر",
+      "example": "Das Feld heißt „männlich“.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "weiblich",
+      "form": "Adjektiv",
+      "ar": "أنثى",
+      "example": "Das Feld heißt „weiblich“.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "persönlich",
+      "form": "Adjektiv",
+      "ar": "شخصي",
+      "example": "Das sind persönliche Angaben.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "neu",
+      "form": "Adjektiv",
+      "ar": "جديد",
+      "example": "Ich bin neu im Club.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "kein / keine",
+      "form": "Negationsartikel",
+      "ar": "لا يوجد / ليس لديه",
+      "example": "Ich habe kein Auto.",
+      "category": "Formulare und Angaben · الاستمارات والبيانات",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "wir",
+      "form": "Personalpronomen",
+      "ar": "نحن",
+      "example": "Wir lernen Deutsch.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "ihr",
+      "form": "Personalpronomen",
+      "ar": "أنتم",
+      "example": "Was macht ihr?",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "mit",
+      "form": "+ Dativ",
+      "ar": "مع / بواسطة",
+      "example": "Ich lerne mit Sara.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "für",
+      "form": "+ Akkusativ",
+      "ar": "لأجل",
+      "example": "Das ist für meinen Freund.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "durch",
+      "form": "+ Akkusativ",
+      "ar": "عبر",
+      "example": "Wir gehen durch den Park.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "von",
+      "form": "+ Dativ",
+      "ar": "من / خاص بـ",
+      "example": "Ein Buch von Nora.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "bei",
+      "form": "+ Dativ",
+      "ar": "لدى / عند",
+      "example": "Er arbeitet bei einer Firma.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "zu",
+      "form": "+ Dativ",
+      "ar": "إلى / يتناسب مع",
+      "example": "Was passt zu dem Beruf?",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "jede / jeder",
+      "form": "Pronomen",
+      "ar": "كل واحد",
+      "example": "Jeder Tag ist anders.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "mehrere",
+      "form": "Pronomen",
+      "ar": "عدة",
+      "example": "Ich habe mehrere Bücher.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "alle",
+      "form": "Pronomen",
+      "ar": "الجميع / كل",
+      "example": "Alle lernen Deutsch.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "weitere / weiterer",
+      "form": "Adjektiv",
+      "ar": "إضافي",
+      "example": "Haben Sie weitere Fragen?",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "eigene / eigener",
+      "form": "Adjektiv",
+      "ar": "خاص",
+      "example": "Ich habe ein eigenes Zimmer.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "viel / viele",
+      "form": "Mengenwort",
+      "ar": "كثير",
+      "example": "Ich habe viele Freunde.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "hier",
+      "form": "Adverb",
+      "ar": "هنا",
+      "example": "Ich arbeite hier.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "meistens",
+      "form": "Adverb",
+      "ar": "غالبًا",
+      "example": "Meistens lese ich am Abend.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "immer",
+      "form": "Adverb",
+      "ar": "دائمًا",
+      "example": "Sie kommt immer pünktlich.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "noch",
+      "form": "Adverb",
+      "ar": "ما زال / إضافيًا",
+      "example": "Haben Sie noch Fragen?",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "gegenseitig",
+      "form": "Adverb",
+      "ar": "بشكل متبادل",
+      "example": "Wir helfen uns gegenseitig.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "groß",
+      "form": "Adjektiv",
+      "ar": "كبير",
+      "example": "Das Zimmer ist groß.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "zu dritt",
+      "form": "Ausdruck",
+      "ar": "ثلاثة معًا",
+      "example": "Wir arbeiten zu dritt.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "ankreuzen",
+      "form": "hat angekreuzt",
+      "ar": "يضع علامة اختيار",
+      "example": "Kreuzen Sie die Antwort an.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "antworten",
+      "form": "hat geantwortet · du antwortest",
+      "ar": "يجيب",
+      "example": "Antwortest du bitte?",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "arbeiten",
+      "form": "hat gearbeitet · du arbeitest",
+      "ar": "يعمل",
+      "example": "Ich arbeite im Krankenhaus.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "nennen",
+      "form": "hat genannt",
+      "ar": "يذكر / يسمي",
+      "example": "Nennen Sie drei Berufe.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "nachsprechen",
+      "form": "hat nachgesprochen",
+      "ar": "يردد خلف شخص",
+      "example": "Sprich den Satz nach.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "achten",
+      "form": "hat geachtet · auf + Akkusativ",
+      "ar": "ينتبه",
+      "example": "Achte auf die Endung.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "passen",
+      "form": "hat gepasst",
+      "ar": "يناسب",
+      "example": "Das passt gut.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "markieren",
+      "form": "hat markiert",
+      "ar": "يحدد",
+      "example": "Markieren Sie die Verben.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "suchen",
+      "form": "hat gesucht",
+      "ar": "يبحث",
+      "example": "Ich suche das Buch.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "vergleichen",
+      "form": "hat verglichen",
+      "ar": "يقارن",
+      "example": "Vergleichen Sie die Wörter.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "fahren",
+      "form": "ist gefahren · du fährst",
+      "ar": "يقود / يذهب بمركبة",
+      "example": "Er fährt mit dem Taxi.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "freihaben",
+      "form": "hat freigehabt",
+      "ar": "عنده إجازة",
+      "example": "Am Freitag habe ich frei.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "warten",
+      "form": "hat gewartet · du wartest",
+      "ar": "ينتظر",
+      "example": "Ich warte hier.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "unterstreichen",
+      "form": "hat unterstrichen",
+      "ar": "يضع خطًا تحت",
+      "example": "Unterstreichen Sie das Verb.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "präsentieren",
+      "form": "hat präsentiert",
+      "ar": "يعرض",
+      "example": "Wir präsentieren ein Foto.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "tauschen",
+      "form": "hat getauscht",
+      "ar": "يبدل",
+      "example": "Wir tauschen Lernkarten.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "berichten",
+      "form": "hat berichtet",
+      "ar": "يحكي / يبلغ",
+      "example": "Sie berichtet über ihren Beruf.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "studieren",
+      "form": "hat studiert",
+      "ar": "يدرس بالجامعة",
+      "example": "Er studiert in Berlin.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "ansehen",
+      "form": "hat angesehen · du siehst an",
+      "ar": "يشاهد",
+      "example": "Sie sieht das Foto an.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "stehen",
+      "form": "hat gestanden",
+      "ar": "يقف / يوجد مكتوبًا",
+      "example": "Das Wort steht im Buch.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "merken (sich)",
+      "form": "hat sich gemerkt",
+      "ar": "يتذكر / يحفظ",
+      "example": "Ich merke mir den Artikel.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "zusammenpassen",
+      "form": "hat zusammengepasst",
+      "ar": "يتوافق",
+      "example": "Die Wörter passen zusammen.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "wählen",
+      "form": "hat gewählt",
+      "ar": "يختار",
+      "example": "Wählen Sie eine Antwort.",
+      "category": "Verben, Pronomen und Ausdrücke · صيغ وأفعال",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "Hast du Lust?",
+      "form": "informell",
+      "ar": "عندك رغبة / تحب؟",
+      "example": "Hast du Lust auf einen Kaffee?",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Es geht so.",
+      "form": "informell",
+      "ar": "ماشي الحال",
+      "example": "Singst du gern? Es geht so.",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Das passt.",
+      "form": "Ausdruck",
+      "ar": "ده مناسب",
+      "example": "Samstag um vier? Das passt.",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Klingt gut!",
+      "form": "informell",
+      "ar": "فكرة كويسة",
+      "example": "Morgen im Café? Klingt gut!",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "Bis gleich!",
+      "form": "informell",
+      "ar": "أراك بعد قليل",
+      "example": "Bis gleich im Park!",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Pflegefachkraft",
+      "form": "die Pflegefachkräfte",
+      "ar": "ممارس/ممارسة تمريض مؤهل",
+      "example": "Sie arbeitet als Pflegefachkraft.",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "Singular",
+      "ar": "وقت الفراغ",
+      "example": "In meiner Freizeit lese ich.",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "treffen (sich)",
+      "form": "hat sich getroffen · du triffst",
+      "ar": "يتقابل",
+      "example": "Wir treffen uns im Park.",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "sich anmelden",
+      "form": "hat sich angemeldet",
+      "ar": "يسجل نفسه",
+      "example": "Ich melde mich im Club an.",
+      "category": "Zusatz · عبارات عملية ومهن إضافية",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "haben",
+      "form": "hat gehabt · du hast",
+      "ar": "يمتلك",
+      "example": "Ich habe heute frei.",
+      "category": "Zusätzliche Wörter aus dem Glossar",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "geben",
+      "form": "hat gegeben · es gibt",
+      "ar": "يعطي / يوجد",
+      "example": "Es gibt hier ein Café.",
+      "category": "Zusätzliche Wörter aus dem Glossar",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "aber",
+      "form": "Konjunktion",
+      "ar": "لكن",
+      "example": "Ich arbeite, aber morgen habe ich frei.",
+      "category": "Zusätzliche Wörter aus dem Glossar",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "auf",
+      "form": "+ Akkusativ (achten auf)",
+      "ar": "على / إلى",
+      "example": "Achte auf die Artikel.",
+      "category": "Zusätzliche Wörter aus dem Glossar",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    },
+    {
+      "de": "der Platz",
+      "form": "die Plätze",
+      "ar": "مكان / مساحة",
+      "example": "Hier ist noch Platz.",
+      "category": "Zusätzliche Wörter aus dem Glossar",
+      "source": "Glossar Netzwerk neu A1 · 6–12"
+    }
+  ]
+}

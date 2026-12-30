@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "A2-10",
+    "num": 10,
+    "level": "A2.2",
+    "title": "Wohnen und Umzug",
+    "ar": "السكن والانتقال",
+    "topics": [
+      8,
+      9,
+      11
+    ],
+    "rule": "Wechselpräpositionen: Wo? موقع ثابت أو حركة ضمن مكان → Dativ. Wohin? اتجاه إلى مكان/تغيير موقع → Akkusativ. stellen/legen/hängen (نضع) مع الاتجاه؛ stehen/liegen/hängen (توجد) مع الموقع. فرق einziehen/ausziehen/umziehen.",
+    "words": [
+      {
+        "de": "die Wohnung, -en",
+        "ar": "شقة"
+      },
+      {
+        "de": "die Nebenkosten",
+        "ar": "تكاليف إضافية"
+      },
+      {
+        "de": "der Umzug, Umzüge",
+        "ar": "انتقال سكن"
+      },
+      {
+        "de": "die Miete",
+        "ar": "إيجار"
+      },
+      {
+        "de": "möbliert",
+        "ar": "مفروش"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich stelle die Pflanze auf den Tisch.",
+        "ar": "أضع النبتة على الطاولة."
+      },
+      {
+        "de": "Die Pflanze steht auf dem Tisch.",
+        "ar": "النبتة موجودة على الطاولة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Der Schlüssel liegt auf ___ Tisch.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "why": "Wo? Dativ."
+      },
+      {
+        "stem": "Ich hänge das Bild an ___ Wand.",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "why": "Wohin? Akkusativ مؤنث."
+      }
+    ],
+    "speaking": "صف شقتك الحالية وكيف تحب ترتيب الأثاث.",
+    "writing": "اكتب استفسارًا عن شقة مع سؤال حول الإيجار والتكاليف.",
+    "model": "Guten Tag, ich interessiere mich für die Wohnung. Wie hoch sind die Miete und die Nebenkosten? Ist die Wohnung möbliert?",
+    "listening": "Die Wohnung hat zwei Zimmer. Sie kostet 550 Euro kalt. Die Nebenkosten betragen 90 Euro.",
+    "listenQ": {
+      "stem": "Wie hoch sind die Nebenkosten?",
+      "correct": "90 Euro.",
+      "options": [
+        "90 Euro.",
+        "550 Euro.",
+        "640 Euro."
+      ],
+      "why": "التكاليف الإضافية 90 يورو."
+    },
+    "reading": {
+      "text": "Das WG-Zimmer ist ab April frei. Es kostet 460 Euro inklusive Nebenkosten. Haustiere sind nicht erlaubt.",
+      "q": {
+        "stem": "Sind Nebenkosten im Preis enthalten?",
+        "correct": "Ja.",
+        "options": [
+          "Ja.",
+          "Nein.",
+          "Nur im Winter."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

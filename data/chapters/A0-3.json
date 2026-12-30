@@ -1,0 +1,1306 @@
+{
+  "chapter": {
+    "id": "A0-3",
+    "num": 3,
+    "level": "A0",
+    "title": "Erste Sätze",
+    "ar": "بناء أول الجمل: الضمائر، sein و haben، تصريف الأفعال والأسئلة",
+    "topics": [],
+    "rule": "في الجملة الخبرية الألمانية يأتي الفعل المصرف دائمًا في الموضع الثاني (Position 2): Ich wohne in Kairo / Heute lerne ich Deutsch. وفي سؤال W-Frage يأتي الفعل أيضًا ثانيًا (Woher kommst du?)، أما في سؤال نعم/لا (Ja-/Nein-Frage) فيأتي الفعل أولًا (Wohnst du in Berlin?). أتقن تصريف sein و haben والنهايات القياسية (-e, -st, -t, -en, -t, -en).",
+    "words": [
+      {
+        "de": "ich",
+        "form": "1. Person Singular",
+        "ar": "أنا",
+        "example": "Ich heiße Rami und lerne Deutsch.",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "du",
+        "form": "2. Person Singular (informell)",
+        "ar": "أنتَ / أنتِ",
+        "example": "Woher kommst du?",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "er",
+        "form": "3. Person Singular (maskulin)",
+        "ar": "هو",
+        "example": "Das ist Ali. Er wohnt in Berlin.",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sie",
+        "form": "3. Person Singular (feminin) / Plural",
+        "ar": "هي / هم",
+        "example": "Das ist Mona. Sie spricht Arabisch und Deutsch.",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "es",
+        "form": "3. Person Singular (neutrum)",
+        "ar": "هو/هي (للمحايد)",
+        "example": "Das Buch ist neu. Es ist sehr gut.",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wir",
+        "form": "1. Person Plural",
+        "ar": "نحن",
+        "example": "Wir lernen zusammen im Kurs.",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "ihr",
+        "form": "2. Person Plural (informell)",
+        "ar": "أنتم",
+        "example": "Woher kommt ihr?",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Sie",
+        "form": "Höflichkeitsform (immer groß!)",
+        "ar": "حضرتك / حضراتكم",
+        "example": "Wo wohnen Sie, Frau Weber?",
+        "category": "Pronomen · الضمائر الشخصية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sein",
+        "form": "bin · bist · ist · sind · seid · sind",
+        "ar": "يكون",
+        "example": "Ich bin Krankenpfleger.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "haben",
+        "form": "habe · hast · hat · haben · habt · haben",
+        "ar": "يمتلك / لديه",
+        "example": "Ich habe Zeit und ein Deutschbuch.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "heißen",
+        "form": "heiße · heißt · heißt",
+        "ar": "يُدعى / اسمه",
+        "example": "Wie heißt du? – Ich heiße Jana.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "kommen",
+        "form": "komme · kommst · kommt (aus + Dat.)",
+        "ar": "يأتي (من)",
+        "example": "Ich komme aus Ägypten.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wohnen",
+        "form": "wohne · wohnst · wohnt (in + Dat.)",
+        "ar": "يسكن (في)",
+        "example": "Wir wohnen in Köln.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "arbeiten",
+        "form": "arbeite · arbeitest · arbeitet",
+        "ar": "يعمل",
+        "example": "Er arbeitet in einer Klinik.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "machen",
+        "form": "mache · machst · macht",
+        "ar": "يفعل / يقوم بـ",
+        "example": "Was machst du heute Abend?",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "trinken",
+        "form": "trinke · trinkst · trinkt",
+        "ar": "يشرب",
+        "example": "Ich trinke morgens gern Kaffee.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "essen",
+        "form": "esse · isst · isst",
+        "ar": "يأكل",
+        "example": "Zum Frühstück esse ich Brot mit Käse.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "gehen",
+        "form": "gehe · gehst · geht",
+        "ar": "يذهب",
+        "example": "Am Montag gehe ich zum Deutschkurs.",
+        "category": "Basisverben · الأفعال الأساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wer",
+        "form": "W-Frage (Person)",
+        "ar": "مَن (للعاقل)",
+        "example": "Wer bist du? – Ich bin Alex.",
+        "category": "W-Fragen · أدوات الاستفهام",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "was",
+        "form": "W-Frage (Sache / Tätigkeit)",
+        "ar": "ماذا",
+        "example": "Was lernst du? – Ich lerne Deutsch.",
+        "category": "W-Fragen · أدوات الاستفهام",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wo",
+        "form": "W-Frage (Ort)",
+        "ar": "أين",
+        "example": "Wo wohnst du? – In Kairo.",
+        "category": "W-Fragen · أدوات الاستفهام",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "woher",
+        "form": "W-Frage (Herkunft)",
+        "ar": "من أين",
+        "example": "Woher kommen Sie? – Aus Marokko.",
+        "category": "W-Fragen · أدوات الاستفهام",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wie",
+        "form": "W-Frage (Art / Name / Alter)",
+        "ar": "كيف / ما",
+        "example": "Wie heißen Sie? – Wie alt sind Sie?",
+        "category": "W-Fragen · أدوات الاستفهام",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "wann",
+        "form": "W-Frage (Zeit)",
+        "ar": "متى",
+        "example": "Wann beginnt der Kurs? – Um neun Uhr.",
+        "category": "W-Fragen · أدوات الاستفهام",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "ja",
+        "form": "Antwort",
+        "ar": "نعم",
+        "example": "Lernst du Deutsch? – Ja, sehr gern!",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "nein",
+        "form": "Antwort",
+        "ar": "لا",
+        "example": "Wohnst du in München? – Nein, in Hamburg.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "nicht",
+        "form": "Negation (Verben/Adjektive)",
+        "ar": "ليس / لا (لنفي الأفعال والصفات)",
+        "example": "Ich bin nicht müde.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "kein / keine",
+        "form": "Negation (Nomen ohne best. Artikel)",
+        "ar": "لا يوجد / ليس (لنفي الأسماء)",
+        "example": "Ich habe heute keine Zeit.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "und",
+        "form": "Konjunktion",
+        "ar": "و",
+        "example": "Ich spreche Arabisch und Deutsch.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "aber",
+        "form": "Konjunktion",
+        "ar": "لكن",
+        "example": "Deutsch ist neu, aber sehr interessant.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "oder",
+        "form": "Konjunktion",
+        "ar": "أو",
+        "example": "Trinkst du Kaffee oder Tee?",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "auch",
+        "form": "Adverb",
+        "ar": "أيضًا",
+        "example": "Ich wohne auch in Berlin.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "hier",
+        "form": "Adverb",
+        "ar": "هنا",
+        "example": "Ich bin neu hier.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "jetzt",
+        "form": "Adverb",
+        "ar": "الآن",
+        "example": "Jetzt üben wir die ersten Sätze.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "heute",
+        "form": "Adverb",
+        "ar": "اليوم",
+        "example": "Heute habe ich Deutschkurs.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "morgen",
+        "form": "Adverb",
+        "ar": "غدًا",
+        "example": "Morgen arbeite ich im Krankenhaus.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "aus",
+        "form": "Präposition (+ Dativ)",
+        "ar": "من (البلد / الأصل)",
+        "example": "Ich komme aus Ägypten.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "in",
+        "form": "Präposition (+ Dativ)",
+        "ar": "في (المدينة / المكان)",
+        "example": "Ich wohne in Kairo.",
+        "category": "Wichtige Wörter · كلمات ربط أساسية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Freund",
+        "form": "die Freunde",
+        "ar": "الصديق",
+        "example": "Mein Freund wohnt in Bonn.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Freundin",
+        "form": "die Freundinnen",
+        "ar": "الصديقة",
+        "example": "Meine Freundin lernt auch Deutsch.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Familie",
+        "form": "die Familien",
+        "ar": "العائلة",
+        "example": "Meine Familie wohnt in Alexandria.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Bruder",
+        "form": "die Brüder",
+        "ar": "الأخ",
+        "example": "Ich habe einen Bruder und eine Schwester.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Schwester",
+        "form": "die Schwestern",
+        "ar": "الأخت",
+        "example": "Meine Schwester ist zwanzig Jahre alt.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Arbeit",
+        "form": "Singular",
+        "ar": "العمل / الشغل",
+        "example": "Die Arbeit in der Klinik macht mir Spaß.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Zeit",
+        "form": "Singular",
+        "ar": "الوقت",
+        "example": "Hast du heute Zeit?",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Kaffee",
+        "form": "Singular",
+        "ar": "القهوة",
+        "example": "Ich trinke morgens einen Kaffee.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Tee",
+        "form": "Singular",
+        "ar": "الشاي",
+        "example": "Möchtest du Tee oder Wasser?",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Wasser",
+        "form": "Singular",
+        "ar": "الماء",
+        "example": "Ich trinke viel Wasser.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "müde",
+        "form": "Adjektiv",
+        "ar": "متعب",
+        "example": "Nach der Arbeit bin ich müde.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "neu",
+        "form": "Adjektiv",
+        "ar": "جديد",
+        "example": "Hallo, ich bin neu im Kurs.",
+        "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+        "source": "Eigener Grundkurs · A0"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich bin Alex und ich komme aus Ägypten.",
+        "ar": "أنا أليكس وأنا من مصر."
+      },
+      {
+        "de": "Ich habe einen Bruder. Er wohnt in Berlin.",
+        "ar": "لديّ أخ. هو يسكن في برلين."
+      },
+      {
+        "de": "Woher kommen Sie? – Ich komme aus Jordanien.",
+        "ar": "من أين حضرتك؟ – أنا من الأردن."
+      },
+      {
+        "de": "Lernst du Deutsch? – Ja, ich lerne jeden Tag Deutsch.",
+        "ar": "هل تتعلم الألمانية؟ – نعم، أتعلم الألمانية كل يوم."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich ___ Alex.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "bist",
+          "ist"
+        ],
+        "whyDe": "Konjugation von „sein“: ich bin, du bist, er/sie/es ist.",
+        "why": "مع الضمير ich نستخدم bin."
+      },
+      {
+        "stem": "Wir ___ neu im Deutschkurs.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "seid",
+          "bin"
+        ],
+        "whyDe": "„wir“ und „sie/Sie“ haben bei „sein“ die Form „sind“.",
+        "why": "مع الضمير wir نستخدم sind."
+      },
+      {
+        "stem": "___ du heute Zeit?",
+        "correct": "Hast",
+        "options": [
+          "Hast",
+          "Habst",
+          "Hat"
+        ],
+        "whyDe": "„haben“ hat bei „du“ eine besondere Form ohne b: du hast.",
+        "why": "تصريف haben مع du هو hast (بدون b)."
+      },
+      {
+        "stem": "Lina ___ einen Bruder und eine Schwester.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "habt",
+          "hast"
+        ],
+        "whyDe": "Lina = sie (3. Person Singular) → hat.",
+        "why": "مع المفرد الغائب (sie) نستخدم hat."
+      },
+      {
+        "stem": "Wo ___ du?",
+        "correct": "wohnst",
+        "options": [
+          "wohnst",
+          "wohne",
+          "wohnt"
+        ],
+        "whyDe": "Regelmäßige Endung für „du“ ist -st: wohn + st.",
+        "why": "النهاية القياسية مع du هي -st ← wohnst."
+      },
+      {
+        "stem": "Woher ___ Sie, Herr Nabil?",
+        "correct": "kommen",
+        "options": [
+          "kommen",
+          "kommst",
+          "kommt"
+        ],
+        "whyDe": "Die Höflichkeitsform „Sie“ verlangt immer die Endung -en: kommen.",
+        "why": "صيغة الاحترام Sie تأخذ دائمًا النهاية -en ← kommen."
+      },
+      {
+        "stem": "Mein Freund ___ in einer Klinik.",
+        "correct": "arbeitet",
+        "options": [
+          "arbeitet",
+          "arbeitt",
+          "arbeitest"
+        ],
+        "whyDe": "Nach Stamm auf -t/-d (arbeit-) fügt man ein -e- ein: er arbeitet.",
+        "why": "الأفعال التي ينتهي جذرها بـ t أو d نضيف لها e للتسهيل: arbeitet."
+      },
+      {
+        "stem": "Wie ___ du?",
+        "correct": "heißt",
+        "options": [
+          "heißt",
+          "heißst",
+          "heiße"
+        ],
+        "whyDe": "Nach -ß/-s/-z fällt das s bei „du“ weg: du heißt (nicht heißst).",
+        "why": "بعد ß لا نكرر حرف s مع du ← du heißt."
+      },
+      {
+        "stem": "Welches Fragewort passt? „___ kommst du?“ – „Aus Ägypten.“",
+        "correct": "Woher",
+        "options": [
+          "Woher",
+          "Wo",
+          "Wann"
+        ],
+        "whyDe": "„Woher“ fragt nach der Herkunft (Antwort: aus + Land/Stadt).",
+        "why": "للسؤال عن الأصل أو البلد نستخدم Woher (والإجابة بـ aus)."
+      },
+      {
+        "stem": "Welches Fragewort passt? „___ wohnst du?“ – „In Köln.“",
+        "correct": "Wo",
+        "options": [
+          "Wo",
+          "Woher",
+          "Wer"
+        ],
+        "whyDe": "„Wo“ fragt nach dem Wohnort (Antwort: in + Stadt).",
+        "why": "للسؤال عن مكان السكن نستخدم Wo (والإجابة بـ in)."
+      },
+      {
+        "stem": "Welcher Satz hat die richtige Wortstellung (Verb auf Position 2)?",
+        "correct": "Heute lerne ich Deutsch.",
+        "options": [
+          "Heute lerne ich Deutsch.",
+          "Heute ich lerne Deutsch.",
+          "Ich heute lerne Deutsch."
+        ],
+        "whyDe": "Im Aussagesatz bleibt das konjugierte Verb immer auf Position 2.",
+        "why": "في الجملة الخبرية يبقى الفعل المصرف دائمًا في الموضع الثاني."
+      },
+      {
+        "stem": "Welche Ja-/Nein-Frage ist richtig?",
+        "correct": "Sprichst du Deutsch?",
+        "options": [
+          "Sprichst du Deutsch?",
+          "Du sprichst Deutsch?",
+          "Deutsch sprichst du?"
+        ],
+        "whyDe": "In einer Ja-/Nein-Frage steht das Verb auf Position 1.",
+        "why": "في سؤال نعم/لا يبدأ السؤال بالفعل المصرف في الموضع الأول."
+      },
+      {
+        "stem": "Ich komme ___ Ägypten und wohne ___ Berlin.",
+        "correct": "aus … in",
+        "options": [
+          "aus … in",
+          "in … aus",
+          "von … auf"
+        ],
+        "whyDe": "Herkunft: aus + Land; Wohnort: in + Stadt.",
+        "why": "مع البلد (الأصل) نستخدم aus، ومع مدينة السكن نستخدم in."
+      },
+      {
+        "stem": "Ich habe heute ___ Zeit.",
+        "correct": "keine",
+        "options": [
+          "keine",
+          "nicht",
+          "kein"
+        ],
+        "whyDe": "Nomen ohne bestimmten Artikel verneint man mit „kein/keine“; „die Zeit“ ist feminin → keine.",
+        "why": "الأسماء النكرة تُنفى بـ kein/keine، و die Zeit مؤنث ← keine."
+      },
+      {
+        "stem": "Ich bin heute ___ müde.",
+        "correct": "nicht",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "whyDe": "Adjektive wie „müde“ verneint man immer mit „nicht“.",
+        "why": "الصفات مثل müde تُنفى دائمًا بـ nicht."
+      },
+      {
+        "stem": "Trinkst du Kaffee ___ Tee?",
+        "correct": "oder",
+        "options": [
+          "oder",
+          "aber",
+          "und"
+        ],
+        "whyDe": "Für eine Auswahl zwischen zwei Möglichkeiten benutzt man „oder“.",
+        "why": "للتخيير بين شيئين نستخدم oder (أو)."
+      }
+    ],
+    "speaking": "قدّم نفسك في 5–6 جمل مترابطة: الاسم، البلد، مدينة السكن، العمل أو الدراسة، اللغات التي تتحدثها، وشيء عن عائلتك.",
+    "writing": "اكتب فقرة قصيرة (40–55 كلمة) تعرّف فيها بنفسك وبصديق أو أخ لك باستخدام الضمائر ich و er/sie و wir.",
+    "model": "Hallo! Ich heiße Karim und ich komme aus Ägypten. Ich wohne jetzt in Kairo und arbeite im Krankenhaus. Ich spreche Arabisch, Englisch und lerne jetzt Deutsch. Ich habe eine Schwester. Sie heißt Sara und wohnt auch in Kairo. Am Abend lernen wir manchmal zusammen.",
+    "listening": "Jana: Hallo! Bist du neu im Deutschkurs?\nTariq: Ja, hallo! Ich bin Tariq. Und wie heißt du?\nJana: Ich heiße Jana. Woher kommst du, Tariq?\nTariq: Ich komme aus Ägypten, aber ich wohne jetzt hier in Berlin. Wo wohnst du?\nJana: Ich wohne auch in Berlin, im Zentrum. Arbeitest du hier oder studierst du?\nTariq: Ich arbeite als Krankenpfleger, und ich habe drei Tage pro Woche Deutschkurs. Hast du heute nach dem Kurs Zeit für einen Kaffee?\nJana: Ja, sehr gern! Ich trinke aber lieber Tee.",
+    "listenQ": {
+      "stem": "Wo wohnt Tariq jetzt?",
+      "correct": "In Berlin.",
+      "options": [
+        "In Berlin.",
+        "In München.",
+        "In Köln."
+      ],
+      "whyDe": "Tariq sagt: „ich wohne jetzt hier in Berlin.“",
+      "why": "يسكن طارق الآن في برلين."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Woher kommt Tariq?",
+        "correct": "Aus Ägypten.",
+        "options": [
+          "Aus Ägypten.",
+          "Aus Berlin.",
+          "Aus Österreich."
+        ],
+        "whyDe": "„Ich komme aus Ägypten.“",
+        "why": "طارق من مصر."
+      },
+      {
+        "stem": "Wo wohnt Tariq jetzt?",
+        "correct": "In Berlin.",
+        "options": [
+          "In Berlin.",
+          "In Köln.",
+          "In Hamburg."
+        ],
+        "whyDe": "„aber ich wohne jetzt hier in Berlin.“",
+        "why": "يسكن الآن في برلين."
+      },
+      {
+        "stem": "Was arbeitet Tariq?",
+        "correct": "Er arbeitet als Krankenpfleger.",
+        "options": [
+          "Er arbeitet als Krankenpfleger.",
+          "Er ist Lehrer.",
+          "Er studiert Musik."
+        ],
+        "whyDe": "„Ich arbeite als Krankenpfleger.“",
+        "why": "يعمل ممرضًا (Krankenpfleger)."
+      },
+      {
+        "stem": "Was trinkt Jana lieber?",
+        "correct": "Tee.",
+        "options": [
+          "Tee.",
+          "Kaffee.",
+          "Milch."
+        ],
+        "whyDe": "Jana sagt: „Ich trinke aber lieber Tee.“",
+        "why": "تفضل يانا شرب الشاي."
+      }
+    ],
+    "reading": {
+      "text": "Hallo! Ich heiße Lina und bin 23 Jahre alt. Ich komme aus Jordanien, aber ich wohne jetzt in Köln. Ich habe einen Bruder, er heißt Omar und wohnt in Bonn. Ich spreche Arabisch, ein bisschen Englisch und lerne jeden Tag eine Stunde Deutsch. Heute bin ich nicht müde und habe viel Zeit. Nach dem Kurs trinke ich mit meiner Freundin Anna einen Kaffee oder einen Tee und wir üben zusammen Fragen und Antworten.",
+      "questions": [
+        {
+          "stem": "Woher kommt Lina?",
+          "correct": "Aus Jordanien.",
+          "options": [
+            "Aus Jordanien.",
+            "Aus Köln.",
+            "Aus Bonn."
+          ],
+          "whyDe": "„Ich komme aus Jordanien.“",
+          "why": "لينا من الأردن."
+        },
+        {
+          "stem": "Wo wohnt Lina jetzt?",
+          "correct": "In Köln.",
+          "options": [
+            "In Köln.",
+            "In Bonn.",
+            "In Berlin."
+          ],
+          "whyDe": "„aber ich wohne jetzt in Köln.“",
+          "why": "تسكن لينا الآن في كولونيا."
+        },
+        {
+          "stem": "Wo wohnt ihr Bruder Omar?",
+          "correct": "In Bonn.",
+          "options": [
+            "In Bonn.",
+            "In Köln.",
+            "In Jordanien."
+          ],
+          "whyDe": "„er heißt Omar und wohnt in Bonn.“",
+          "why": "أخوها عمر يسكن في بون."
+        },
+        {
+          "stem": "Was macht Lina nach dem Kurs?",
+          "correct": "Sie trinkt Kaffee oder Tee mit Anna und übt Deutsch.",
+          "options": [
+            "Sie trinkt Kaffee oder Tee mit Anna und übt Deutsch.",
+            "Sie schläft sofort, weil sie müde ist.",
+            "Sie fährt nach Jordanien."
+          ],
+          "whyDe": "„trinke ich mit meiner Freundin Anna einen Kaffee oder einen Tee und wir üben zusammen.“",
+          "why": "تشرب قهوة أو شاي مع صديقتها آنا وتتدربان معًا."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "grammarSections": [
+      [
+        "Personalpronomen & „sein“ / „haben“",
+        "الفعلان sein و haben هما أهم فعلين في اللغة الألمانية وتصريفهما غير قياسي يجب حفظه فورًا: ich bin, du bist, er/sie/es ist, wir/sie/Sie sind, ihr seid | ich habe, du hast, er/sie/es hat, wir/sie/Sie haben, ihr habt.",
+        "Ich bin neu hier. | Wir sind im Kurs. | Hast du Zeit? | Sie hat einen Bruder."
+      ],
+      [
+        "Regelmäßige Verben im Präsens",
+        "للأفعال القياسية نحذف -en من المصدر ونضيف النهايات حسب الضمير: ich -e، du -st، er/sie/es -t، wir -en، ihr -t، sie/Sie -en. بعد الجذور المنتهية بـ t/d نضيف e (arbeitest/arbeitet).",
+        "wohnen: ich wohne, du wohnst, er wohnt, wir wohnen | arbeiten: du arbeitest, er arbeitet"
+      ],
+      [
+        "Satzbau: Aussagesatz, W-Frage, Ja-/Nein-Frage",
+        "قاعدة الموضع الثاني (V2): في الجملة الخبرية وسؤال W-Frage يكون الفعل المصرف في الموضع الثاني. وفي سؤال نعم/لا نبدأ بالفعل في الموضع الأول.",
+        "Ich wohne in Kairo. | Heute lerne ich Deutsch. | Woher kommst du? | Wohnst du in Berlin?"
+      ],
+      [
+        "Verneinung: „nicht“ vs. „kein/keine“",
+        "ننفي الصفات والأفعال بـ nicht (Ich bin nicht müde / Ich wohne nicht in Berlin)، وننفي الأسماء النكرة (التي بدون أداة معرفة) بـ kein/keine (Ich habe keine Zeit).",
+        "Ich bin nicht müde. | Ich spreche nicht schnell. | Ich habe keinen Bruder. | Ich habe keine Zeit."
+      ]
+    ],
+    "verbTable": [
+      [
+        "sein",
+        "ist gewesen",
+        "يكون"
+      ],
+      [
+        "haben",
+        "hat gehabt",
+        "يمتلك"
+      ],
+      [
+        "heißen",
+        "hat geheißen",
+        "يُدعى"
+      ],
+      [
+        "kommen",
+        "ist gekommen",
+        "يأتي"
+      ],
+      [
+        "wohnen",
+        "hat gewohnt",
+        "يسكن"
+      ],
+      [
+        "arbeiten",
+        "hat gearbeitet",
+        "يعمل"
+      ],
+      [
+        "lernen",
+        "hat gelernt",
+        "يتعلم"
+      ],
+      [
+        "sprechen",
+        "hat gesprochen",
+        "يتحدث"
+      ],
+      [
+        "machen",
+        "hat gemacht",
+        "يفعل"
+      ],
+      [
+        "trinken",
+        "hat getrunken",
+        "يشرب"
+      ],
+      [
+        "essen",
+        "hat gegessen",
+        "يأكل"
+      ],
+      [
+        "gehen",
+        "ist gegangen",
+        "يذهب"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Zwei neue Kursteilnehmer stellen sich vor",
+        "text": "Hallo, wir sind Rami und Salma! Wir kommen aus Ägypten und wohnen jetzt in Frankfurt. Rami ist 26 Jahre alt und arbeitet als Pflegekraft. Salma ist 24 Jahre alt und lernt intensiv Deutsch für ihr Studium. Wir haben noch nicht viele Freunde hier, aber die Menschen im Kurs sind sehr nett. Am Samstag lernen wir zusammen oder gehen in den Park.",
+        "questions": [
+          {
+            "stem": "Wo wohnen Rami und Salma jetzt?",
+            "correct": "In Frankfurt.",
+            "options": [
+              "In Frankfurt.",
+              "In Berlin.",
+              "In München."
+            ],
+            "whyDe": "„und wohnen jetzt in Frankfurt.“",
+            "why": "يسكنان الآن في فرانكفورت."
+          },
+          {
+            "stem": "Wie alt ist Salma?",
+            "correct": "24 Jahre alt.",
+            "options": [
+              "24 Jahre alt.",
+              "26 Jahre alt.",
+              "23 Jahre alt."
+            ],
+            "whyDe": "„Salma ist 24 Jahre alt.“",
+            "why": "سلمى عمرها 24 عامًا."
+          },
+          {
+            "stem": "Warum lernt Salma intensiv Deutsch?",
+            "correct": "Für ihr Studium.",
+            "options": [
+              "Für ihr Studium.",
+              "Für einen Urlaub.",
+              "Sie arbeitet als Lehrerin."
+            ],
+            "whyDe": "„lernt intensiv Deutsch für ihr Studium.“",
+            "why": "تتعلم الألمانية من أجل دراستها الجامعية."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Kleine Vorstellungsrunde im Kurs",
+        "text": "Hallo zusammen! Ich bin Mark und ich bin euer Deutschlehrer. Ich wohne in Hamburg, aber ich komme aus Österreich. Heute stellen wir uns kurz vor. Bitte sagt euren Namen, euer Land und was ihr gern macht. Ich fange an: Ich trinke gern Kaffee, lese viele Bücher und habe zwei Katzen. Jetzt seid ihr dran: Wer möchte beginnen?",
+        "questions": [
+          {
+            "stem": "Wer ist Mark?",
+            "correct": "Der Deutschlehrer.",
+            "options": [
+              "Der Deutschlehrer.",
+              "Ein neuer Teilnehmer.",
+              "Ein Arzt."
+            ],
+            "whyDe": "„ich bin euer Deutschlehrer.“",
+            "why": "مارك هو معلم اللغة الألمانية."
+          },
+          {
+            "stem": "Woher kommt Mark?",
+            "correct": "Aus Österreich.",
+            "options": [
+              "Aus Österreich.",
+              "Aus Hamburg.",
+              "Aus der Schweiz."
+            ],
+            "whyDe": "„aber ich komme aus Österreich.“",
+            "why": "مارك من النمسا (Österreich)."
+          },
+          {
+            "stem": "Was hat Mark zu Hause?",
+            "correct": "Zwei Katzen.",
+            "options": [
+              "Zwei Katzen.",
+              "Zwei Hunde.",
+              "Einen Bruder."
+            ],
+            "whyDe": "„und habe zwei Katzen.“",
+            "why": "لديه قطتان."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Fünf Fragen an einen neuen Partner",
+        "prompt": "اكتب 5 أسئلة بسيطة لتتعرف على زميل جديد في الكورس (استخدم 3 أسئلة W-Fragen وسؤالين Ja-/Nein-Fragen).",
+        "model": "1. Wie heißt du?\n2. Woher kommst du?\n3. Wo wohnst du jetzt?\n4. Lernst du gern Deutsch?\n5. Hast du heute nach dem Kurs Zeit?",
+        "check": "الفعل في الموضع الثاني مع W-Frage · الفعل في الموضع الأول مع سؤال نعم/لا · علامة استفهام."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Vorstellungsrunde (45–60 Sekunden)",
+        "prompt": "تحدث لمدة 45–60 ثانية لتقديم نفسك أمام مجموعة كورس: الاسم، العمر، البلد، السكن، العمل، وما تحب شربه أو فعله.",
+        "model": "Hallo zusammen! Ich heiße Omar und ich bin 27 Jahre alt. Ich komme aus Ägypten und wohne jetzt in Kairo. Ich arbeite im Krankenhaus und lerne jeden Tag Deutsch. Ich trinke gern Kaffee und habe eine große Familie.",
+        "check": "توظيف sein و haben وفعلين قياسيين بشكل صحيح · وضع الفعل في الموضع الثاني."
+      }
+    ],
+    "studyGoal": "تعلّم تركيب أول جملة ألمانية صحيحة (الموضع الثاني للفعل V2)، وتصريف sein و haben والأفعال الأساسية، وصياغة الأسئلة والنفي."
+  },
+  "glossary": [
+    {
+      "de": "ich",
+      "form": "1. Person Singular",
+      "ar": "أنا",
+      "example": "Ich heiße Rami und lerne Deutsch.",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "du",
+      "form": "2. Person Singular (informell)",
+      "ar": "أنتَ / أنتِ",
+      "example": "Woher kommst du?",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "er",
+      "form": "3. Person Singular (maskulin)",
+      "ar": "هو",
+      "example": "Das ist Ali. Er wohnt in Berlin.",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sie",
+      "form": "3. Person Singular (feminin) / Plural",
+      "ar": "هي / هم",
+      "example": "Das ist Mona. Sie spricht Arabisch und Deutsch.",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "es",
+      "form": "3. Person Singular (neutrum)",
+      "ar": "هو/هي (للمحايد)",
+      "example": "Das Buch ist neu. Es ist sehr gut.",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wir",
+      "form": "1. Person Plural",
+      "ar": "نحن",
+      "example": "Wir lernen zusammen im Kurs.",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "ihr",
+      "form": "2. Person Plural (informell)",
+      "ar": "أنتم",
+      "example": "Woher kommt ihr?",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Sie",
+      "form": "Höflichkeitsform (immer groß!)",
+      "ar": "حضرتك / حضراتكم",
+      "example": "Wo wohnen Sie, Frau Weber?",
+      "category": "Pronomen · الضمائر الشخصية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sein",
+      "form": "bin · bist · ist · sind · seid · sind",
+      "ar": "يكون",
+      "example": "Ich bin Krankenpfleger.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "haben",
+      "form": "habe · hast · hat · haben · habt · haben",
+      "ar": "يمتلك / لديه",
+      "example": "Ich habe Zeit und ein Deutschbuch.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "heißen",
+      "form": "heiße · heißt · heißt",
+      "ar": "يُدعى / اسمه",
+      "example": "Wie heißt du? – Ich heiße Jana.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "kommen",
+      "form": "komme · kommst · kommt (aus + Dat.)",
+      "ar": "يأتي (من)",
+      "example": "Ich komme aus Ägypten.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wohnen",
+      "form": "wohne · wohnst · wohnt (in + Dat.)",
+      "ar": "يسكن (في)",
+      "example": "Wir wohnen in Köln.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "arbeiten",
+      "form": "arbeite · arbeitest · arbeitet",
+      "ar": "يعمل",
+      "example": "Er arbeitet in einer Klinik.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "machen",
+      "form": "mache · machst · macht",
+      "ar": "يفعل / يقوم بـ",
+      "example": "Was machst du heute Abend?",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "trinken",
+      "form": "trinke · trinkst · trinkt",
+      "ar": "يشرب",
+      "example": "Ich trinke morgens gern Kaffee.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "essen",
+      "form": "esse · isst · isst",
+      "ar": "يأكل",
+      "example": "Zum Frühstück esse ich Brot mit Käse.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "gehen",
+      "form": "gehe · gehst · geht",
+      "ar": "يذهب",
+      "example": "Am Montag gehe ich zum Deutschkurs.",
+      "category": "Basisverben · الأفعال الأساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wer",
+      "form": "W-Frage (Person)",
+      "ar": "مَن (للعاقل)",
+      "example": "Wer bist du? – Ich bin Alex.",
+      "category": "W-Fragen · أدوات الاستفهام",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "was",
+      "form": "W-Frage (Sache / Tätigkeit)",
+      "ar": "ماذا",
+      "example": "Was lernst du? – Ich lerne Deutsch.",
+      "category": "W-Fragen · أدوات الاستفهام",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wo",
+      "form": "W-Frage (Ort)",
+      "ar": "أين",
+      "example": "Wo wohnst du? – In Kairo.",
+      "category": "W-Fragen · أدوات الاستفهام",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "woher",
+      "form": "W-Frage (Herkunft)",
+      "ar": "من أين",
+      "example": "Woher kommen Sie? – Aus Marokko.",
+      "category": "W-Fragen · أدوات الاستفهام",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wie",
+      "form": "W-Frage (Art / Name / Alter)",
+      "ar": "كيف / ما",
+      "example": "Wie heißen Sie? – Wie alt sind Sie?",
+      "category": "W-Fragen · أدوات الاستفهام",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "wann",
+      "form": "W-Frage (Zeit)",
+      "ar": "متى",
+      "example": "Wann beginnt der Kurs? – Um neun Uhr.",
+      "category": "W-Fragen · أدوات الاستفهام",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "ja",
+      "form": "Antwort",
+      "ar": "نعم",
+      "example": "Lernst du Deutsch? – Ja, sehr gern!",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "nein",
+      "form": "Antwort",
+      "ar": "لا",
+      "example": "Wohnst du in München? – Nein, in Hamburg.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "nicht",
+      "form": "Negation (Verben/Adjektive)",
+      "ar": "ليس / لا (لنفي الأفعال والصفات)",
+      "example": "Ich bin nicht müde.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "kein / keine",
+      "form": "Negation (Nomen ohne best. Artikel)",
+      "ar": "لا يوجد / ليس (لنفي الأسماء)",
+      "example": "Ich habe heute keine Zeit.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "und",
+      "form": "Konjunktion",
+      "ar": "و",
+      "example": "Ich spreche Arabisch und Deutsch.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "aber",
+      "form": "Konjunktion",
+      "ar": "لكن",
+      "example": "Deutsch ist neu, aber sehr interessant.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "oder",
+      "form": "Konjunktion",
+      "ar": "أو",
+      "example": "Trinkst du Kaffee oder Tee?",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "auch",
+      "form": "Adverb",
+      "ar": "أيضًا",
+      "example": "Ich wohne auch in Berlin.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "hier",
+      "form": "Adverb",
+      "ar": "هنا",
+      "example": "Ich bin neu hier.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "jetzt",
+      "form": "Adverb",
+      "ar": "الآن",
+      "example": "Jetzt üben wir die ersten Sätze.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "heute",
+      "form": "Adverb",
+      "ar": "اليوم",
+      "example": "Heute habe ich Deutschkurs.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "morgen",
+      "form": "Adverb",
+      "ar": "غدًا",
+      "example": "Morgen arbeite ich im Krankenhaus.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "aus",
+      "form": "Präposition (+ Dativ)",
+      "ar": "من (البلد / الأصل)",
+      "example": "Ich komme aus Ägypten.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "in",
+      "form": "Präposition (+ Dativ)",
+      "ar": "في (المدينة / المكان)",
+      "example": "Ich wohne in Kairo.",
+      "category": "Wichtige Wörter · كلمات ربط أساسية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Freund",
+      "form": "die Freunde",
+      "ar": "الصديق",
+      "example": "Mein Freund wohnt in Bonn.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Freundin",
+      "form": "die Freundinnen",
+      "ar": "الصديقة",
+      "example": "Meine Freundin lernt auch Deutsch.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Familie",
+      "form": "die Familien",
+      "ar": "العائلة",
+      "example": "Meine Familie wohnt in Alexandria.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Bruder",
+      "form": "die Brüder",
+      "ar": "الأخ",
+      "example": "Ich habe einen Bruder und eine Schwester.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Schwester",
+      "form": "die Schwestern",
+      "ar": "الأخت",
+      "example": "Meine Schwester ist zwanzig Jahre alt.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Arbeit",
+      "form": "Singular",
+      "ar": "العمل / الشغل",
+      "example": "Die Arbeit in der Klinik macht mir Spaß.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Zeit",
+      "form": "Singular",
+      "ar": "الوقت",
+      "example": "Hast du heute Zeit?",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Kaffee",
+      "form": "Singular",
+      "ar": "القهوة",
+      "example": "Ich trinke morgens einen Kaffee.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Tee",
+      "form": "Singular",
+      "ar": "الشاي",
+      "example": "Möchtest du Tee oder Wasser?",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Wasser",
+      "form": "Singular",
+      "ar": "الماء",
+      "example": "Ich trinke viel Wasser.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "müde",
+      "form": "Adjektiv",
+      "ar": "متعب",
+      "example": "Nach der Arbeit bin ich müde.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "neu",
+      "form": "Adjektiv",
+      "ar": "جديد",
+      "example": "Hallo, ich bin neu im Kurs.",
+      "category": "Personen & Alltag · الأشخاص والحياة اليومية",
+      "source": "Eigener Grundkurs · A0"
+    }
+  ]
+}

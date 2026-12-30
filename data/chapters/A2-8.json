@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "A2-8",
+    "num": 8,
+    "level": "A2.2",
+    "title": "Lernen und Freizeit",
+    "ar": "التعلم والهوايات",
+    "topics": [
+      4,
+      17,
+      32
+    ],
+    "rule": "Was für ein يسأل عن النوع، بينما welcher يسأل عن اختيار محدد. تتغير أداة النكرة حسب الحالة: was für einen Film (Akk. maskulin)، mit was für einem Gerät (Dat. neutrum). احكِ عن مهارة تتعلمها وكيف تتدرب بانتظام.",
+    "words": [
+      {
+        "de": "der Fortschritt, -e",
+        "ar": "تقدم"
+      },
+      {
+        "de": "die Anleitung, -en",
+        "ar": "تعليمات"
+      },
+      {
+        "de": "üben",
+        "ar": "يتدرب"
+      },
+      {
+        "de": "die Fähigkeit, -en",
+        "ar": "مهارة"
+      },
+      {
+        "de": "sich konzentrieren",
+        "ar": "يركّز"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Was für einen Kurs besuchst du?",
+        "ar": "ما نوع الدورة التي تحضرها؟"
+      },
+      {
+        "de": "Mit was für einem Gerät lernst du?",
+        "ar": "بأي نوع جهاز تتعلم؟"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Was für ___ Film siehst du?",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "ein",
+          "einem"
+        ],
+        "why": "Film مذكر ومفعول به: einen."
+      },
+      {
+        "stem": "Mit was für ___ Buch lernst du?",
+        "correct": "einem",
+        "options": [
+          "einem",
+          "ein",
+          "einen"
+        ],
+        "why": "mit + Dativ؛ das Buch → einem."
+      }
+    ],
+    "speaking": "اشرح طريقة تعلمك الألمانية وماذا يساعدك على الاستمرار.",
+    "writing": "اكتب خطة تعلم قصيرة للأسبوع.",
+    "model": "Ich möchte jeden Tag Deutsch üben. Am Montag wiederhole ich Grammatik. Am Dienstag höre ich einen Dialog.",
+    "listening": "Paul lernt fotografieren. Er sieht Videos und übt jeden Samstag im Park. So macht er Fortschritte.",
+    "listenQ": {
+      "stem": "Wann übt Paul?",
+      "correct": "Jeden Samstag.",
+      "options": [
+        "Jeden Samstag.",
+        "Jeden Montag.",
+        "Nur am Sonntag."
+      ],
+      "why": "كل سبت."
+    },
+    "reading": {
+      "text": "Mina möchte Gitarre lernen. Sie übt jeden Abend zehn Minuten und besucht einmal pro Woche einen Kurs. Kleine Ziele helfen ihr, motiviert zu bleiben.",
+      "q": {
+        "stem": "Was hilft Mina bei der Motivation?",
+        "correct": "Kleine Ziele.",
+        "options": [
+          "Kleine Ziele.",
+          "Gar nicht üben.",
+          "Nur neue Instrumente kaufen."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

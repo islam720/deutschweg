@@ -1,0 +1,98 @@
+{
+  "chapter": {
+    "id": "A2-11",
+    "num": 11,
+    "level": "A2.2",
+    "title": "Zeit und Wünsche",
+    "ar": "تنظيم الوقت والرغبات",
+    "topics": [
+      23,
+      33,
+      34,
+      26
+    ],
+    "rule": "Konjunktiv II للتمني والطلب المهذب: hätte, wäre، würde + Infinitiv، könnte. تعلم الفعل مع حرف الجر والحالة، wie warten auf + Akk.، sich beschäftigen mit + Dat. في الاستفهام عن شيء wo(r)+Präposition، وفي الإشارة da(r)+Präposition.",
+    "words": [
+      {
+        "de": "die Zeitplanung",
+        "ar": "تنظيم الوقت"
+      },
+      {
+        "de": "der Feierabend",
+        "ar": "نهاية الدوام"
+      },
+      {
+        "de": "zeitaufwendig",
+        "ar": "يستهلك وقتًا"
+      },
+      {
+        "de": "sich konzentrieren auf + Akk.",
+        "ar": "يركز على"
+      },
+      {
+        "de": "warten auf + Akk.",
+        "ar": "ينتظر"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich hätte gern einen freien Tag.",
+        "ar": "أتمنى يوم إجازة."
+      },
+      {
+        "de": "Worauf wartest du? – Auf den Bus.",
+        "ar": "ماذا تنتظر؟ الحافلة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich ___ gern mehr Freizeit.",
+        "correct": "hätte",
+        "options": [
+          "hätte",
+          "habe gehabt",
+          "hattest"
+        ],
+        "why": "hätte تعبر عن رغبة."
+      },
+      {
+        "stem": "Ich warte ___ den Bus.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "mit",
+          "bei"
+        ],
+        "why": "warten auf + Akk."
+      }
+    ],
+    "speaking": "اشرح ماذا ستفعل لو عندك يوم إجازة إضافي.",
+    "writing": "اكتب طلبًا مهذبًا لتغيير موعد.",
+    "model": "Guten Tag, ich hätte gern einen neuen Termin. Könnten wir uns am Donnerstag treffen?",
+    "listening": "Frau Weber arbeitet bis fünf. Danach würde sie gern spazieren gehen, aber sie wartet noch auf einen Anruf.",
+    "listenQ": {
+      "stem": "Worauf wartet Frau Weber?",
+      "correct": "Auf einen Anruf.",
+      "options": [
+        "Auf einen Anruf.",
+        "Auf einen Zug.",
+        "Auf einen Kaffee."
+      ],
+      "why": "تنتظر اتصالًا."
+    },
+    "reading": {
+      "text": "Morgen habe ich zwei Termine und muss danach arbeiten. Könnten wir das Treffen auf Freitag verschieben? Dann hätte ich mehr Zeit.",
+      "q": {
+        "stem": "Warum möchte die Person verschieben?",
+        "correct": "Morgen ist sie zu beschäftigt.",
+        "options": [
+          "Morgen ist sie zu beschäftigt.",
+          "Freitag ist sie im Urlaub.",
+          "Sie kennt den Treffpunkt nicht."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

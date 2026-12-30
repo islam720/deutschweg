@@ -1,0 +1,98 @@
+{
+  "chapter": {
+    "id": "A2-5",
+    "num": 5,
+    "level": "A2.1",
+    "title": "Stadt, Land und Alltag",
+    "ar": "المدينة والريف والحياة اليومية",
+    "topics": [
+      4,
+      9,
+      14,
+      23
+    ],
+    "rule": "mit + Dativ (mit dem Bus)، ohne + Akkusativ (ohne einen Termin). قارن باستخدام als. للطلب المهذب: Könnten Sie …? وتحدث عن المزايا والعيوب (Vorteile/Nachteile).",
+    "words": [
+      {
+        "de": "das Formular, -e",
+        "ar": "استمارة"
+      },
+      {
+        "de": "die Arbeitszeit, -en",
+        "ar": "ساعات العمل"
+      },
+      {
+        "de": "der Vorteil, -e",
+        "ar": "ميزة"
+      },
+      {
+        "de": "der Nachteil, -e",
+        "ar": "عيب"
+      },
+      {
+        "de": "das Vorstellungsgespräch",
+        "ar": "مقابلة عمل"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich fahre mit dem Fahrrad zur Arbeit.",
+        "ar": "أذهب للعمل بالدراجة."
+      },
+      {
+        "de": "Ohne meine Karte kann ich nicht bezahlen.",
+        "ar": "لا أستطيع الدفع دون بطاقتي."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich fahre mit ___ Bus.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "why": "mit + Dativ؛ der Bus → dem."
+      },
+      {
+        "stem": "Ich komme ohne ___ Termin.",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "einem",
+          "ein"
+        ],
+        "why": "ohne + Akkusativ؛ der Termin → einen."
+      }
+    ],
+    "speaking": "أيهما تفضل المدينة أم الريف؟ اذكر ميزتين وعيبًا.",
+    "writing": "اكتب رسالة لطلب موعد في مكتب.",
+    "model": "Guten Tag, ich möchte einen Termin vereinbaren. Könnten Sie mir bitte einen Termin am Montag geben?",
+    "listening": "Sara wohnt auf dem Land und arbeitet in der Stadt. Jeden Morgen fährt sie mit dem Bus.",
+    "listenQ": {
+      "stem": "Wie fährt Sara zur Arbeit?",
+      "correct": "Mit dem Bus.",
+      "options": [
+        "Mit dem Bus.",
+        "Ohne Verkehrsmittel.",
+        "Mit dem Zug."
+      ],
+      "why": "تذهب بالحافلة."
+    },
+    "reading": {
+      "text": "Ich wohne gern auf dem Land, denn die Umgebung ist ruhig. Für einen Arzttermin muss ich allerdings oft mit dem Bus in die Stadt fahren.",
+      "q": {
+        "stem": "Was ist der genannte Nachteil?",
+        "correct": "Manche Wege sind länger.",
+        "options": [
+          "Manche Wege sind länger.",
+          "Es ist zu laut.",
+          "Die Person hat keinen Arzt."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

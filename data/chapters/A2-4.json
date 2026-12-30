@@ -1,0 +1,96 @@
+{
+  "chapter": {
+    "id": "A2-4",
+    "num": 4,
+    "level": "A2.1",
+    "title": "Glück und besondere Momente",
+    "ar": "السعادة والمواقف الخاصة",
+    "topics": [
+      12,
+      20
+    ],
+    "rule": "Wenn يستخدم للشروط والأحداث المتكررة: Wenn … Verb am Ende, Verb … . أفعال انعكاسية: ich freue mich, du freust dich, er freut sich. sich freuen auf لشيء مستقبلي، über لشيء حدث أو موجود.",
+    "words": [
+      {
+        "de": "die Überraschung, -en",
+        "ar": "مفاجأة"
+      },
+      {
+        "de": "die Hochzeit, -en",
+        "ar": "زفاف"
+      },
+      {
+        "de": "stolz auf + Akk.",
+        "ar": "فخور بـ"
+      },
+      {
+        "de": "sich freuen auf/über",
+        "ar": "يتطلع / يفرح بـ"
+      },
+      {
+        "de": "die gute Laune",
+        "ar": "مزاج جيد"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Wenn ich frei habe, treffe ich meine Freunde.",
+        "ar": "عندما أكون متفرغًا أقابل أصدقائي."
+      },
+      {
+        "de": "Ich freue mich auf den Urlaub.",
+        "ar": "أتطلع إلى الإجازة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wenn ich Zeit habe, ___ ich Sport.",
+        "correct": "mache",
+        "options": [
+          "mache",
+          "ich mache",
+          "machen"
+        ],
+        "why": "عند بدء الجملة بـ wenn يأتي فعل الرئيسية مباشرة بعد الفاصلة."
+      },
+      {
+        "stem": "Ich freue ___ auf die Reise.",
+        "correct": "mich",
+        "options": [
+          "mich",
+          "mir",
+          "sich"
+        ],
+        "why": "مع ich: mich."
+      }
+    ],
+    "speaking": "احكِ عن موقف أسعدك، وماذا تفعل عندما تكون حزينًا.",
+    "writing": "اكتب دعوة قصيرة لصديق إلى مناسبة.",
+    "model": "Hallo! Am Freitag feiere ich meinen Geburtstag. Ich freue mich, wenn du kommst.",
+    "listening": "Omar hat am Samstag frei. Wenn das Wetter schön ist, trifft er seine Freunde im Park.",
+    "listenQ": {
+      "stem": "Wann trifft Omar seine Freunde?",
+      "correct": "Wenn das Wetter schön ist.",
+      "options": [
+        "Wenn das Wetter schön ist.",
+        "Wenn er arbeiten muss.",
+        "Wenn es schneit."
+      ],
+      "why": "عندما يكون الجو جميلًا."
+    },
+    "reading": {
+      "text": "Morgen feiern wir einen Geburtstag. Wenn das Wetter schön ist, sitzen wir im Garten. Bei Regen treffen wir uns in der Küche.",
+      "q": {
+        "stem": "Wo findet die Feier bei Regen statt?",
+        "correct": "In der Küche.",
+        "options": [
+          "In der Küche.",
+          "Im Garten.",
+          "Im Restaurant."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

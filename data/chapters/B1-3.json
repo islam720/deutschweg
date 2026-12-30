@@ -1,0 +1,93 @@
+{
+  "chapter": {
+    "id": "B1-3",
+    "num": 3,
+    "level": "B1",
+    "title": "Veränderungen früher und heute",
+    "ar": "التغيرات بين الماضي والحاضر",
+    "topics": [],
+    "rule": "Präteritum في السرد المكتوب: arbeitete, ging, nahm؛ haben/sein → hatte/war. الزمن: seit + Dativ مستمر، vor + Dativ نقطة في الماضي، während غالبًا Genitiv في اللغة المعيارية.",
+    "words": [
+      {
+        "de": "die Entwicklung",
+        "ar": "تطور"
+      },
+      {
+        "de": "die Behandlung",
+        "ar": "علاج"
+      },
+      {
+        "de": "die Ausrüstung",
+        "ar": "معدات"
+      },
+      {
+        "de": "das Handwerk",
+        "ar": "حرفة"
+      },
+      {
+        "de": "die Veränderung",
+        "ar": "تغيير"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Früher behandelte man viele Patienten ohne moderne Geräte.",
+        "ar": "في الماضي كانت تعالج أمراض كثيرة دون أجهزة حديثة."
+      },
+      {
+        "de": "Seit zwei Jahren arbeitet sie in der Klinik.",
+        "ar": "تعمل في العيادة منذ عامين."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Früher ___ die Arbeit schwieriger.",
+        "correct": "war",
+        "options": [
+          "war",
+          "ist gewesen sein",
+          "waren"
+        ],
+        "why": "die Arbeit مفرد في الماضي: war."
+      },
+      {
+        "stem": "___ zwei Jahren lerne ich Deutsch.",
+        "correct": "Seit",
+        "options": [
+          "Seit",
+          "Vor",
+          "Bis"
+        ],
+        "why": "استمرار إلى الحاضر: seit."
+      }
+    ],
+    "speaking": "قارن العمل التمريضي في الماضي والحاضر بلغة عامة.",
+    "writing": "اكتب فقرة عن تغير في حياتك المهنية.",
+    "model": "Früher arbeitete ich in einer kleineren Abteilung. Heute arbeite ich mit neuen Geräten. Das hat meine tägliche Arbeit verändert.",
+    "listening": "Früher wurden Termine auf Papier notiert. Heute werden sie digital gespeichert. Das spart Zeit, aber das Team muss die neue Software lernen.",
+    "listenQ": {
+      "stem": "Was muss das Team lernen?",
+      "correct": "Die neue Software.",
+      "options": [
+        "Die neue Software.",
+        "Handschriftliche Notizen.",
+        "Ein neues Krankenhaus."
+      ],
+      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+    },
+    "reading": {
+      "text": "In einigen Kliniken erleichtern digitale Systeme die Dokumentation. Gleichzeitig müssen Mitarbeitende lernen, mit neuen Programmen umzugehen und Datenschutz zu beachten.",
+      "q": {
+        "stem": "Welche Herausforderung wird genannt?",
+        "correct": "Der Umgang mit Software und Datenschutz.",
+        "options": [
+          "Der Umgang mit Software und Datenschutz.",
+          "Weniger medizinische Geräte.",
+          "Die Abschaffung der Dokumentation."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

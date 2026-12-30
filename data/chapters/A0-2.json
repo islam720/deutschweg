@@ -1,0 +1,1296 @@
+{
+  "chapter": {
+    "id": "A0-2",
+    "num": 2,
+    "level": "A0",
+    "title": "Zahlen & Begrüßung",
+    "ar": "الأرقام (0–100) والتحيات والوداع والسؤال عن الحال والعمر",
+    "topics": [],
+    "rule": "ابدأ بالأرقام من 0 إلى 20 ثم العشرات حتى 100. انتبه للاستثناءات الإملائية المهمة: sechzehn/sechzig (بدون s)، siebzehn/siebzig (بدون en)، dreißig (بـ ßig). وفي الأرقام المركبة فوق 20 تُقرأ الآحاد قبل العشرات مع und: 21 = einundzwanzig. فرّق في التحية والوداع بين الرسمي (Guten Tag, Auf Wiedersehen, Wie geht es Ihnen?) والودي (Hallo, Tschüs, Wie geht es dir?).",
+    "words": [
+      {
+        "de": "null",
+        "form": "0",
+        "ar": "صفر",
+        "example": "Meine Nummer beginnt mit null, eins, sieben.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "eins",
+        "form": "1",
+        "ar": "واحد",
+        "example": "Übung eins ist ganz leicht.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "zwei",
+        "form": "2",
+        "ar": "اثنان",
+        "example": "Ich lerne zwei Stunden Deutsch.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "drei",
+        "form": "3",
+        "ar": "ثلاثة",
+        "example": "Wir sind drei Personen in der Gruppe.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "vier",
+        "form": "4",
+        "ar": "أربعة",
+        "example": "Der Kurs ist in Raum vier.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "fünf",
+        "form": "5",
+        "ar": "خمسة",
+        "example": "Ich komme in fünf Minuten.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sechs",
+        "form": "6",
+        "ar": "ستة",
+        "example": "Um sechs Uhr stehe ich auf.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sieben",
+        "form": "7",
+        "ar": "سبعة",
+        "example": "Eine Woche hat sieben Tage.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "acht",
+        "form": "8",
+        "ar": "ثمانية",
+        "example": "Der Unterricht beginnt um acht Uhr.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "neun",
+        "form": "9",
+        "ar": "تسعة",
+        "example": "Meine Hausnummer ist neun.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "zehn",
+        "form": "10",
+        "ar": "عشرة",
+        "example": "Wir machen zehn Minuten Pause.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "elf",
+        "form": "11",
+        "ar": "أحد عشر",
+        "example": "Es ist jetzt elf Uhr.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "zwölf",
+        "form": "12",
+        "ar": "اثنا عشر",
+        "example": "Ein Jahr hat zwölf Monate.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "dreizehn",
+        "form": "13",
+        "ar": "ثلاثة عشر",
+        "example": "Mein Bruder ist dreizehn Jahre alt.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "vierzehn",
+        "form": "14",
+        "ar": "أربعة عشر",
+        "example": "Wir treffen uns um vierzehn Uhr.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "fünfzehn",
+        "form": "15",
+        "ar": "خمسة عشر",
+        "example": "Die Pause dauert fünfzehn Minuten.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sechzehn",
+        "form": "16 (ohne -s!)",
+        "ar": "ستة عشر",
+        "example": "Meine Schwester ist sechzehn Jahre alt.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "siebzehn",
+        "form": "17 (ohne -en!)",
+        "ar": "سبعة عشر",
+        "example": "Hausnummer siebzehn ist gleich links.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "achtzehn",
+        "form": "18",
+        "ar": "ثمانية عشر",
+        "example": "Leo ist achtzehn Jahre alt.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "neunzehn",
+        "form": "19",
+        "ar": "تسعة عشر",
+        "example": "In der Klasse sind neunzehn Personen.",
+        "category": "Zahlen 0–20 · الأرقام 0–20",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "zwanzig",
+        "form": "20",
+        "ar": "عشرون",
+        "example": "Ich bin zwanzig Jahre alt.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "dreißig",
+        "form": "30 (mit -ßig!)",
+        "ar": "ثلاثون",
+        "example": "Dreißig Minuten sind eine halbe Stunde.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "vierzig",
+        "form": "40",
+        "ar": "أربعون",
+        "example": "Die Fahrt dauert vierzig Minuten.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "fünfzig",
+        "form": "50",
+        "ar": "خمسون",
+        "example": "Das Wörterbuch kostet fünfzig Euro.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "sechzig",
+        "form": "60 (ohne -s!)",
+        "ar": "ستون",
+        "example": "Eine Stunde hat sechzig Minuten.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "siebzig",
+        "form": "70 (ohne -en!)",
+        "ar": "سبعون",
+        "example": "Mein Großvater ist siebzig Jahre alt.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "achtzig",
+        "form": "80",
+        "ar": "ثمانون",
+        "example": "Die Wohnung ist achtzig Quadratmeter groß.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "neunzig",
+        "form": "90",
+        "ar": "تسعون",
+        "example": "Ein Fußballspiel dauert neunzig Minuten.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "hundert",
+        "form": "100",
+        "ar": "مائة",
+        "example": "Ich kenne schon hundert deutsche Wörter.",
+        "category": "Zahlen 20–100 · الأرقام 20–100",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Hallo",
+        "form": "informell",
+        "ar": "مرحبًا (بين الأصدقاء)",
+        "example": "Hallo Sara, wie geht es dir?",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Guten Morgen",
+        "form": "bis ca. 11 Uhr",
+        "ar": "صباح الخير",
+        "example": "Guten Morgen, Frau Klein!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Guten Tag",
+        "form": "tagsüber (formell)",
+        "ar": "نهارك سعيد (رسمي)",
+        "example": "Guten Tag, mein Name ist Rami.",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Guten Abend",
+        "form": "ab ca. 18 Uhr",
+        "ar": "مساء الخير",
+        "example": "Guten Abend! Willkommen im Kurs.",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Gute Nacht",
+        "form": "vor dem Schlafen",
+        "ar": "تصبح على خير",
+        "example": "Gute Nacht und schlaf gut!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Tschüs",
+        "form": "informell",
+        "ar": "وداعًا / باي (غير رسمي)",
+        "example": "Tschüs, bis morgen!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Auf Wiedersehen",
+        "form": "formell",
+        "ar": "إلى اللقاء (رسمي)",
+        "example": "Vielen Dank und auf Wiedersehen!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Auf Wiederhören",
+        "form": "am Telefon (formell)",
+        "ar": "إلى حديث قادم (على الهاتف)",
+        "example": "Danke für den Anruf, auf Wiederhören!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Bis bald",
+        "form": "Abschied",
+        "ar": "إلى اللقاء قريبًا",
+        "example": "Tschüs, bis bald!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Bis morgen",
+        "form": "Abschied",
+        "ar": "أراك غدًا",
+        "example": "Bis morgen um neun Uhr!",
+        "category": "Begrüßung & Abschied · التحية والوداع",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Danke",
+        "form": "Danke schön / Vielen Dank",
+        "ar": "شكرًا",
+        "example": "Vielen Dank für Ihre Hilfe!",
+        "category": "Höflichkeit · عبارات اللباقة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Bitte",
+        "form": "Bitte schön / Gern geschehen",
+        "ar": "من فضلك / عفوًا",
+        "example": "Bitte sehr! – Danke schön!",
+        "category": "Höflichkeit · عبارات اللباقة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "Entschuldigung",
+        "form": "höflich",
+        "ar": "عذرًا / لو سمحت",
+        "example": "Entschuldigung, wie spät ist es?",
+        "category": "Höflichkeit · عبارات اللباقة",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Zahl",
+        "form": "die Zahlen",
+        "ar": "العدد / الرقم",
+        "example": "Schreibe bitte die Zahl zwölf.",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Nummer",
+        "form": "die Nummern (Telefonnummer)",
+        "ar": "رقم (هاتف/منزل)",
+        "example": "Wie ist Ihre Telefonnummer?",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Alter",
+        "form": "Singular",
+        "ar": "العمر / السن",
+        "example": "Mein Alter ist 26 Jahre.",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "das Jahr",
+        "form": "die Jahre",
+        "ar": "السنة / العام",
+        "example": "Ich bin fünfundzwanzig Jahre alt.",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "die Uhr",
+        "form": "die Uhren (um neun Uhr)",
+        "ar": "الساعة",
+        "example": "Der Kurs beginnt um neun Uhr.",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Morgen",
+        "form": "die Morgen (morgens)",
+        "ar": "الصباح",
+        "example": "Am Morgen trinke ich Kaffee.",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "der Abend",
+        "form": "die Abende (abends)",
+        "ar": "المساء",
+        "example": "Am Abend lerne ich neue Zahlen.",
+        "category": "Alter & Kontakt · العمر والتواصل",
+        "source": "Eigener Grundkurs · A0"
+      },
+      {
+        "de": "gut",
+        "form": "sehr gut / nicht so gut",
+        "ar": "جيد / بخير",
+        "example": "Wie geht es dir? – Danke, sehr gut!",
+        "category": "Höflichkeit · عبارات اللباقة",
+        "source": "Eigener Grundkurs · A0"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Guten Morgen! Wie geht es Ihnen? – Danke, sehr gut!",
+        "ar": "صباح الخير! كيف حال حضرتك؟ – شكرًا، بخير جدًا!"
+      },
+      {
+        "de": "Hallo Mona, wie geht’s? – Gut, danke, und dir?",
+        "ar": "مرحبًا منى، كيف الحال؟ – بخير شكرًا، وأنتِ؟"
+      },
+      {
+        "de": "Ich bin vierundzwanzig Jahre alt.",
+        "ar": "عمري أربعة وعشرون عامًا."
+      },
+      {
+        "de": "Meine Telefonnummer ist null – eins – sieben – zwei – acht.",
+        "ar": "رقم هاتفي هو 0 – 1 – 7 – 2 – 8."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wie heißt die Zahl 12 auf Deutsch?",
+        "correct": "zwölf",
+        "options": [
+          "zwölf",
+          "zwei",
+          "zwanzig"
+        ],
+        "whyDe": "12 = zwölf (2 = zwei, 20 = zwanzig).",
+        "why": "الرقم 12 بالألمانية هو zwölf."
+      },
+      {
+        "stem": "Welche Schreibweise für 16 ist richtig?",
+        "correct": "sechzehn",
+        "options": [
+          "sechzehn",
+          "sechszehn",
+          "sechzen"
+        ],
+        "whyDe": "Bei 16 (sechzehn) und 60 (sechzig) fällt das „s“ von „sechs“ weg.",
+        "why": "في 16 (sechzehn) و 60 (sechzig) يُحذف حرف s من sechs."
+      },
+      {
+        "stem": "Welche Schreibweise für 17 ist richtig?",
+        "correct": "siebzehn",
+        "options": [
+          "siebzehn",
+          "siebenzehn",
+          "siebzen"
+        ],
+        "whyDe": "Bei 17 (siebzehn) und 70 (siebzig) fällt das „-en“ von „sieben“ weg.",
+        "why": "في 17 (siebzehn) و 70 (siebzig) يُحذف المقطع en من sieben."
+      },
+      {
+        "stem": "Welche Schreibweise für 30 ist richtig?",
+        "correct": "dreißig",
+        "options": [
+          "dreißig",
+          "dreizig",
+          "dreisig"
+        ],
+        "whyDe": "30 ist die einzige Zehnerzahl mit „-ßig“: dreißig.",
+        "why": "الرقم 30 هو الوحيد بين العشرات الذي يُكتب بـ ßig: dreißig."
+      },
+      {
+        "stem": "Wie heißt 25 auf Deutsch?",
+        "correct": "fünfundzwanzig",
+        "options": [
+          "fünfundzwanzig",
+          "zwanzigundfünf",
+          "fünfzwanzig"
+        ],
+        "whyDe": "Ab 21 nennt man zuerst die Einer, dann „und“, dann die Zehner: fünf-und-zwanzig.",
+        "why": "من 21 فصاعدًا تُقال الآحاد أولًا ثم und ثم العشرات: fünfundzwanzig."
+      },
+      {
+        "stem": "Wie heißt 47 auf Deutsch?",
+        "correct": "siebenundvierzig",
+        "options": [
+          "siebenundvierzig",
+          "vierzigundsieben",
+          "siebundvierzig"
+        ],
+        "whyDe": "47 = sieben + und + vierzig (hier bleibt „sieben“ vollständig!).",
+        "why": "47 هي siebenundvierzig (هنا تبقى sieben كاملة)."
+      },
+      {
+        "stem": "Wie sagt man 81 auf Deutsch?",
+        "correct": "einundachtzig",
+        "options": [
+          "einundachtzig",
+          "einsundachtzig",
+          "achtzigundeins"
+        ],
+        "whyDe": "In zusammengesetzten Zahlen verliert „eins“ das „s“: einundachtzig.",
+        "why": "في الأرقام المركبة تفقد eins حرف s فتصبح einundachtzig."
+      },
+      {
+        "stem": "Wie begrüßt man morgens um 9 Uhr höflich eine Lehrerin?",
+        "correct": "Guten Morgen!",
+        "options": [
+          "Guten Morgen!",
+          "Gute Nacht!",
+          "Tschüs!"
+        ],
+        "whyDe": "Am Vormittag sagt man höflich „Guten Morgen!“.",
+        "why": "في الصباح نقول بشكل رسمي مهذب: Guten Morgen!"
+      },
+      {
+        "stem": "Was sagt man vor dem Schlafengehen?",
+        "correct": "Gute Nacht!",
+        "options": [
+          "Gute Nacht!",
+          "Guten Abend!",
+          "Guten Tag!"
+        ],
+        "whyDe": "„Gute Nacht!“ sagt man nur als Abschied zum Schlafen.",
+        "why": "عبارة Gute Nacht تُقال فقط عند الوداع قبل النوم."
+      },
+      {
+        "stem": "Welcher Abschied ist formell am Telefon?",
+        "correct": "Auf Wiederhören!",
+        "options": [
+          "Auf Wiederhören!",
+          "Tschüs!",
+          "Guten Morgen!"
+        ],
+        "whyDe": "Am Telefon verabschiedet man sich formell mit „Auf Wiederhören!“.",
+        "why": "الوداع الرسمي على الهاتف هو Auf Wiederhören!"
+      },
+      {
+        "stem": "Welcher Abschied passt unter Freunden?",
+        "correct": "Tschüs, bis morgen!",
+        "options": [
+          "Tschüs, bis morgen!",
+          "Auf Wiederhören!",
+          "Guten Tag!"
+        ],
+        "whyDe": "„Tschüs“ ist die übliche informelle Verabschiedung.",
+        "why": "تُستخدم Tschüs بين الأصدقاء."
+      },
+      {
+        "stem": "Wie fragt man eine Person höflich (Sie) nach dem Befinden?",
+        "correct": "Wie geht es Ihnen?",
+        "options": [
+          "Wie geht es Ihnen?",
+          "Wie geht es dir?",
+          "Wie alt bist du?"
+        ],
+        "whyDe": "In der Sie-Form lautet die Frage „Wie geht es Ihnen?“.",
+        "why": "في الصيغة الرسمية (Sie) نسأل: Wie geht es Ihnen?"
+      },
+      {
+        "stem": "Wie nennt man sein Alter korrekt auf Deutsch?",
+        "correct": "Ich bin 24 Jahre alt.",
+        "options": [
+          "Ich bin 24 Jahre alt.",
+          "Ich habe 24 Jahre.",
+          "Ich heiße 24 Jahre."
+        ],
+        "whyDe": "Für das Alter benutzt man im Deutschen immer das Verb „sein“, nicht „haben“.",
+        "why": "للتعبير عن العمر في الألمانية نستخدم فعل sein (Ich bin … Jahre alt) وليس haben."
+      },
+      {
+        "stem": "Wie antwortet man höflich auf „Vielen Dank!“?",
+        "correct": "Bitte sehr! / Gern geschehen!",
+        "options": [
+          "Bitte sehr! / Gern geschehen!",
+          "Gute Nacht!",
+          "Entschuldigung!"
+        ],
+        "whyDe": "Auf „Danke“ antwortet man mit „Bitte (sehr)“ oder „Gern geschehen“.",
+        "why": "الرد المهذب على الشكر هو Bitte sehr أو Gern geschehen."
+      },
+      {
+        "stem": "Welche Zahl ist „achtundsechzig“?",
+        "correct": "68",
+        "options": [
+          "68",
+          "86",
+          "60"
+        ],
+        "whyDe": "acht (8) + sechzig (60) = 68.",
+        "why": "acht (8) + sechzig (60) = 68."
+      },
+      {
+        "stem": "Um wie viel Uhr beginnt der Kurs? – „___ neun Uhr.“",
+        "correct": "Um",
+        "options": [
+          "Um",
+          "Am",
+          "In"
+        ],
+        "whyDe": "Bei Uhrzeiten steht immer die Präposition „um“ (um neun Uhr).",
+        "why": "مع الساعات نستخدم دائمًا حرف الجر um."
+      }
+    ],
+    "speaking": "تدرّب على العدّ من 0 إلى 20 بصوت مسموع، ثم قل تحية مناسبة للوقت الحالي، واسمك، وعمرك، ورقم هاتف تخيلي بالألمانية.",
+    "writing": "اكتب حوارًا قصيرًا من 4–5 سطور بين شخصين يتقابلان لأول مرة: تحية، سؤال عن الحال، الاسم، العمر، ووداع مناسب.",
+    "model": "A: Guten Tag! Ich heiße Omar. Wie geht es Ihnen?\nB: Guten Tag, Herr Omar! Danke, mir geht es gut, und Ihnen?\nA: Auch sehr gut, danke. Ich bin 26 Jahre alt und lerne Deutsch.\nB: Wunderbar! Bis morgen um neun Uhr. Auf Wiedersehen!",
+    "listening": "Rezeption: Guten Morgen! Arztpraxis Dr. Weber, wie kann ich Ihnen helfen?\nPatientin: Guten Morgen! Ich heiße Lina Haddad. Ich brauche bitte einen Termin.\nRezeption: Gern, Frau Haddad. Wie alt sind Sie bitte?\nPatientin: Ich bin siebenundzwanzig Jahre alt.\nRezeption: Und wie ist Ihre Telefonnummer?\nPatientin: Null – eins – sieben – sechs – vier – zwei – neun – null.\nRezeption: Perfekt! Passt morgen um elf Uhr?\nPatientin: Ja, elf Uhr ist super. Vielen Dank und auf Wiederhören!\nRezeption: Bitte sehr, auf Wiederhören!",
+    "listenQ": {
+      "stem": "Wie alt ist Frau Haddad?",
+      "correct": "27 Jahre alt.",
+      "options": [
+        "27 Jahre alt.",
+        "72 Jahre alt.",
+        "17 Jahre alt."
+      ],
+      "whyDe": "Sie sagt: „Ich bin siebenundzwanzig Jahre alt.“",
+      "why": "ذكرت أن عمرها siebenundzwanzig (27 عامًا)."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Wie alt ist Frau Haddad?",
+        "correct": "27 Jahre alt.",
+        "options": [
+          "27 Jahre alt.",
+          "72 Jahre alt.",
+          "17 Jahre alt."
+        ],
+        "whyDe": "siebenundzwanzig = 27.",
+        "why": "عمرها 27 عامًا."
+      },
+      {
+        "stem": "Um wie viel Uhr ist der Termin morgen?",
+        "correct": "Um elf Uhr.",
+        "options": [
+          "Um elf Uhr.",
+          "Um zehn Uhr.",
+          "Um zwölf Uhr."
+        ],
+        "whyDe": "„Passt morgen um elf Uhr? – Ja, elf Uhr ist super.“",
+        "why": "الموعد غدًا الساعة 11 (um elf Uhr)."
+      },
+      {
+        "stem": "Mit welchen drei Ziffern beginnt die Telefonnummer?",
+        "correct": "0 – 1 – 7",
+        "options": [
+          "0 – 1 – 7",
+          "0 – 7 – 1",
+          "1 – 7 – 6"
+        ],
+        "whyDe": "„Null – eins – sieben – sechs…“",
+        "why": "يبدأ الرقم بـ 0 – 1 – 7."
+      },
+      {
+        "stem": "Wie verabschieden sie sich am Telefon?",
+        "correct": "Mit „Auf Wiederhören!“",
+        "options": [
+          "Mit „Auf Wiederhören!“",
+          "Mit „Tschüs!“",
+          "Mit „Gute Nacht!“"
+        ],
+        "whyDe": "Am Telefon nutzt man formell „Auf Wiederhören!“.",
+        "why": "ودّعوا بعضهم بعبارة Auf Wiederhören!"
+      }
+    ],
+    "reading": {
+      "text": "Hallo! Ich bin Leo und ich bin achtzehn Jahre alt. Ich wohne in Hamburg und besuche einen Deutschkurs für Anfänger. In unserer Gruppe sind vierzehn Teilnehmerinnen und Teilnehmer. Der Unterricht beginnt morgens um neun Uhr und endet um zwölf Uhr dreißig. Um zehn Uhr dreißig machen wir fünfzehn Minuten Pause. Alle sind sehr freundlich: Morgens sagen wir „Guten Morgen!“ oder „Hallo, wie geht’s?“, und nach dem Kurs rufen wir „Tschüs, bis morgen!“.",
+      "questions": [
+        {
+          "stem": "Wie alt ist Leo?",
+          "correct": "18 Jahre alt.",
+          "options": [
+            "18 Jahre alt.",
+            "80 Jahre alt.",
+            "14 Jahre alt."
+          ],
+          "whyDe": "„ich bin achtzehn Jahre alt.“",
+          "why": "عمر ليو 18 عامًا."
+        },
+        {
+          "stem": "Wie viele Personen sind in der Kursgruppe?",
+          "correct": "14 Personen.",
+          "options": [
+            "14 Personen.",
+            "18 Personen.",
+            "15 Personen."
+          ],
+          "whyDe": "„In unserer Gruppe sind vierzehn Teilnehmerinnen und Teilnehmer.“",
+          "why": "في المجموعة 14 شخصًا."
+        },
+        {
+          "stem": "Wann beginnt der Unterricht?",
+          "correct": "Um neun Uhr.",
+          "options": [
+            "Um neun Uhr.",
+            "Um zehn Uhr dreißig.",
+            "Um zwölf Uhr dreißig."
+          ],
+          "whyDe": "„Der Unterricht beginnt morgens um neun Uhr.“",
+          "why": "يبدأ الدرس الساعة التاسعة صباحًا."
+        },
+        {
+          "stem": "Wie lange dauert die Pause?",
+          "correct": "15 Minuten.",
+          "options": [
+            "15 Minuten.",
+            "30 Minuten.",
+            "10 Minuten."
+          ],
+          "whyDe": "„machen wir fünfzehn Minuten Pause.“",
+          "why": "تستمر الاستراحة 15 دقيقة."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "grammarSections": [
+      [
+        "Zahlen 0–20 & besondere Formen",
+        "احفظ الأرقام 0–12 كما هي، ومن 13–19 نضيف -zehn. انتبه للاستثناءين: sechzehn (بدون s) و siebzehn (بدون en).",
+        "0 null · 1 eins · 11 elf · 12 zwölf | 16 sechzehn · 17 siebzehn · 20 zwanzig"
+      ],
+      [
+        "Zahlen 21–100: Einer vor Zehner",
+        "في الألمانية تُقرأ الآحاد قبل العشرات مع كلمة und بدون مسافات. ومع العشرات: 30 = dreißig (بـ ßig)، 60 = sechzig، 70 = siebzig، و 1 تصبح ein- في المركبات.",
+        "21 einundzwanzig · 35 fünfunddreißig · 68 achtundsechzig · 99 neunundneunzig"
+      ],
+      [
+        "Begrüßung & Abschied: formell (Sie) vs. informell (du)",
+        "التحية الرسمية تعتمد على وقت اليوم (Guten Morgen / Tag / Abend) والوداع Auf Wiedersehen (وعلى الهاتف Auf Wiederhören). أما بين الأصدقاء فنستخدم Hallo و Tschüs و Bis bald.",
+        "Formell: Guten Tag! Wie geht es Ihnen? – Auf Wiedersehen! | Informell: Hallo! Wie geht’s dir? – Tschüs!"
+      ],
+      [
+        "Alter und Uhrzeit richtig nennen",
+        "للعمر نستخدم دائمًا فعل sein: Ich bin 25 Jahre alt. وللساعة نستخدم حرف الجر um: Der Kurs beginnt um neun Uhr.",
+        "Wie alt bist du? – Ich bin zwanzig Jahre alt. | Wann beginnt der Kurs? – Um acht Uhr."
+      ]
+    ],
+    "verbTable": [
+      [
+        "sein",
+        "ist gewesen",
+        "يكون"
+      ],
+      [
+        "heißen",
+        "hat geheißen",
+        "يُدعى"
+      ],
+      [
+        "zählen",
+        "hat gezählt",
+        "يعُدّ"
+      ],
+      [
+        "beginnen",
+        "hat begonnen",
+        "يبدأ"
+      ],
+      [
+        "enden",
+        "hat geendet",
+        "ينتهي"
+      ],
+      [
+        "dauert / dauern",
+        "hat gedauert",
+        "يستغرق"
+      ],
+      [
+        "helfen",
+        "hat geholfen",
+        "يساعد"
+      ],
+      [
+        "brauchen",
+        "hat gebraucht",
+        "يحتاج"
+      ],
+      [
+        "passen",
+        "hat gepasst",
+        "يناسب"
+      ],
+      [
+        "treffen",
+        "hat getroffen",
+        "يقابل"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Eine kurze Chatnachricht im Kurs",
+        "text": "Mona: Hallo Sami! Wie geht es dir?\nSami: Hi Mona! Danke, gut, und dir?\nMona: Auch gut! Sag mal, um wie viel Uhr beginnt morgen unser Kurs – um acht oder um neun?\nSami: Um neun Uhr in Raum zwölf. Und vergiss dein Heft nicht!\nMona: Super, vielen Dank! Ich bin um acht Uhr fünfundvierzig da.\nSami: Perfekt, bis morgen! Tschüs!",
+        "questions": [
+          {
+            "stem": "Wann beginnt der Kurs morgen?",
+            "correct": "Um neun Uhr.",
+            "options": [
+              "Um neun Uhr.",
+              "Um acht Uhr.",
+              "Um zwölf Uhr."
+            ],
+            "whyDe": "Sami schreibt: „Um neun Uhr in Raum zwölf.“",
+            "why": "يبدأ الكورس الساعة التاسعة."
+          },
+          {
+            "stem": "In welchem Raum ist der Kurs?",
+            "correct": "In Raum 12.",
+            "options": [
+              "In Raum 12.",
+              "In Raum 9.",
+              "In Raum 45."
+            ],
+            "whyDe": "„in Raum zwölf“.",
+            "why": "في القاعة رقم 12."
+          },
+          {
+            "stem": "Wann will Mona da sein?",
+            "correct": "Um 8:45 Uhr.",
+            "options": [
+              "Um 8:45 Uhr.",
+              "Um 9:15 Uhr.",
+              "Um 8:00 Uhr."
+            ],
+            "whyDe": "„um acht Uhr fünfundvierzig“ = 8:45 Uhr.",
+            "why": "ستصل الساعة 8:45."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Zahlen im Alltag: Bus, Zimmer und Preis",
+        "text": "Hallo, ich bin Jonas! Heute brauche ich viele Zahlen. Mein Bus hat die Nummer zweiunddreißig und fährt um sieben Uhr dreißig ab. In der Sprachschule bin ich in Zimmer sechzehn. In der Pause kaufe ich einen Kaffee für zwei Euro fünfzig und ein Brötchen für einen Euro zwanzig. Um dreizehn Uhr fahre ich zurück nach Hause. Mein Haus hat die Nummer achtundvierzig.",
+        "questions": [
+          {
+            "stem": "Welche Nummer hat Jonas’ Bus?",
+            "correct": "32",
+            "options": [
+              "32",
+              "23",
+              "16"
+            ],
+            "whyDe": "zweiunddreißig = 32.",
+            "why": "رقم الحافلة 32 (zweiunddreißig)."
+          },
+          {
+            "stem": "In welchem Zimmer ist Jonas in der Sprachschule?",
+            "correct": "In Zimmer 16.",
+            "options": [
+              "In Zimmer 16.",
+              "In Zimmer 60.",
+              "In Zimmer 13."
+            ],
+            "whyDe": "„in Zimmer sechzehn“.",
+            "why": "في الغرفة 16."
+          },
+          {
+            "stem": "Welche Hausnummer hat Jonas?",
+            "correct": "48",
+            "options": [
+              "48",
+              "84",
+              "38"
+            ],
+            "whyDe": "achtundvierzig = 48.",
+            "why": "رقم المنزل 48 (achtundvierzig)."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Nachricht an eine Mitschülerin",
+        "prompt": "اكتب رسالة قصيرة (30–45 كلمة) لزميلتك في الكورس: حيّها، اسألها عن حالها، أخبرها بموعد الكورس غدًا ورقم القاعة، واختم بوداع ودي.",
+        "model": "Hallo Sara, wie geht es dir? Unser Deutschkurs beginnt morgen um neun Uhr in Raum sechzehn. Ich komme um acht Uhr fünfzig. Bis morgen! Tschüs, Karim",
+        "check": "تحية ودية · سؤال عن الحال · ساعة صحيحة مع um ورقم قاعة · وداع ودي."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Zwei Begrüßungen üben (formell & informell)",
+        "prompt": "تدرّب بصوت عالٍ على تحيتين: الأولى مع صديق (Hallo, wie geht’s? ... Tschüs!) والثانية مع طبيب أو معلمة (Guten Tag, wie geht es Ihnen? ... Auf Wiedersehen!).",
+        "model": "1) Hallo Ali, wie geht’s dir? – Gut, danke! Bis morgen, tschüs!\n2) Guten Tag, Frau Müller! Wie geht es Ihnen? – Danke, sehr gut. Auf Wiedersehen!",
+        "check": "تمييز واضح بين dir/Ihnen و Tschüs/Auf Wiedersehen."
+      }
+    ],
+    "studyGoal": "أتقن الأرقام من 0 إلى 100 وعبّر عن العمر والساعة والتحيات والوداع بالصيغتين الرسمية والودية."
+  },
+  "glossary": [
+    {
+      "de": "null",
+      "form": "0",
+      "ar": "صفر",
+      "example": "Meine Nummer beginnt mit null, eins, sieben.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "eins",
+      "form": "1",
+      "ar": "واحد",
+      "example": "Übung eins ist ganz leicht.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "zwei",
+      "form": "2",
+      "ar": "اثنان",
+      "example": "Ich lerne zwei Stunden Deutsch.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "drei",
+      "form": "3",
+      "ar": "ثلاثة",
+      "example": "Wir sind drei Personen in der Gruppe.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "vier",
+      "form": "4",
+      "ar": "أربعة",
+      "example": "Der Kurs ist in Raum vier.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "fünf",
+      "form": "5",
+      "ar": "خمسة",
+      "example": "Ich komme in fünf Minuten.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sechs",
+      "form": "6",
+      "ar": "ستة",
+      "example": "Um sechs Uhr stehe ich auf.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sieben",
+      "form": "7",
+      "ar": "سبعة",
+      "example": "Eine Woche hat sieben Tage.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "acht",
+      "form": "8",
+      "ar": "ثمانية",
+      "example": "Der Unterricht beginnt um acht Uhr.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "neun",
+      "form": "9",
+      "ar": "تسعة",
+      "example": "Meine Hausnummer ist neun.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "zehn",
+      "form": "10",
+      "ar": "عشرة",
+      "example": "Wir machen zehn Minuten Pause.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "elf",
+      "form": "11",
+      "ar": "أحد عشر",
+      "example": "Es ist jetzt elf Uhr.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "zwölf",
+      "form": "12",
+      "ar": "اثنا عشر",
+      "example": "Ein Jahr hat zwölf Monate.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "dreizehn",
+      "form": "13",
+      "ar": "ثلاثة عشر",
+      "example": "Mein Bruder ist dreizehn Jahre alt.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "vierzehn",
+      "form": "14",
+      "ar": "أربعة عشر",
+      "example": "Wir treffen uns um vierzehn Uhr.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "fünfzehn",
+      "form": "15",
+      "ar": "خمسة عشر",
+      "example": "Die Pause dauert fünfzehn Minuten.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sechzehn",
+      "form": "16 (ohne -s!)",
+      "ar": "ستة عشر",
+      "example": "Meine Schwester ist sechzehn Jahre alt.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "siebzehn",
+      "form": "17 (ohne -en!)",
+      "ar": "سبعة عشر",
+      "example": "Hausnummer siebzehn ist gleich links.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "achtzehn",
+      "form": "18",
+      "ar": "ثمانية عشر",
+      "example": "Leo ist achtzehn Jahre alt.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "neunzehn",
+      "form": "19",
+      "ar": "تسعة عشر",
+      "example": "In der Klasse sind neunzehn Personen.",
+      "category": "Zahlen 0–20 · الأرقام 0–20",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "zwanzig",
+      "form": "20",
+      "ar": "عشرون",
+      "example": "Ich bin zwanzig Jahre alt.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "dreißig",
+      "form": "30 (mit -ßig!)",
+      "ar": "ثلاثون",
+      "example": "Dreißig Minuten sind eine halbe Stunde.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "vierzig",
+      "form": "40",
+      "ar": "أربعون",
+      "example": "Die Fahrt dauert vierzig Minuten.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "fünfzig",
+      "form": "50",
+      "ar": "خمسون",
+      "example": "Das Wörterbuch kostet fünfzig Euro.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "sechzig",
+      "form": "60 (ohne -s!)",
+      "ar": "ستون",
+      "example": "Eine Stunde hat sechzig Minuten.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "siebzig",
+      "form": "70 (ohne -en!)",
+      "ar": "سبعون",
+      "example": "Mein Großvater ist siebzig Jahre alt.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "achtzig",
+      "form": "80",
+      "ar": "ثمانون",
+      "example": "Die Wohnung ist achtzig Quadratmeter groß.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "neunzig",
+      "form": "90",
+      "ar": "تسعون",
+      "example": "Ein Fußballspiel dauert neunzig Minuten.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "hundert",
+      "form": "100",
+      "ar": "مائة",
+      "example": "Ich kenne schon hundert deutsche Wörter.",
+      "category": "Zahlen 20–100 · الأرقام 20–100",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Hallo",
+      "form": "informell",
+      "ar": "مرحبًا (بين الأصدقاء)",
+      "example": "Hallo Sara, wie geht es dir?",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Guten Morgen",
+      "form": "bis ca. 11 Uhr",
+      "ar": "صباح الخير",
+      "example": "Guten Morgen, Frau Klein!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Guten Tag",
+      "form": "tagsüber (formell)",
+      "ar": "نهارك سعيد (رسمي)",
+      "example": "Guten Tag, mein Name ist Rami.",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Guten Abend",
+      "form": "ab ca. 18 Uhr",
+      "ar": "مساء الخير",
+      "example": "Guten Abend! Willkommen im Kurs.",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Gute Nacht",
+      "form": "vor dem Schlafen",
+      "ar": "تصبح على خير",
+      "example": "Gute Nacht und schlaf gut!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Tschüs",
+      "form": "informell",
+      "ar": "وداعًا / باي (غير رسمي)",
+      "example": "Tschüs, bis morgen!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Auf Wiedersehen",
+      "form": "formell",
+      "ar": "إلى اللقاء (رسمي)",
+      "example": "Vielen Dank und auf Wiedersehen!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Auf Wiederhören",
+      "form": "am Telefon (formell)",
+      "ar": "إلى حديث قادم (على الهاتف)",
+      "example": "Danke für den Anruf, auf Wiederhören!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Bis bald",
+      "form": "Abschied",
+      "ar": "إلى اللقاء قريبًا",
+      "example": "Tschüs, bis bald!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Bis morgen",
+      "form": "Abschied",
+      "ar": "أراك غدًا",
+      "example": "Bis morgen um neun Uhr!",
+      "category": "Begrüßung & Abschied · التحية والوداع",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Danke",
+      "form": "Danke schön / Vielen Dank",
+      "ar": "شكرًا",
+      "example": "Vielen Dank für Ihre Hilfe!",
+      "category": "Höflichkeit · عبارات اللباقة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Bitte",
+      "form": "Bitte schön / Gern geschehen",
+      "ar": "من فضلك / عفوًا",
+      "example": "Bitte sehr! – Danke schön!",
+      "category": "Höflichkeit · عبارات اللباقة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "Entschuldigung",
+      "form": "höflich",
+      "ar": "عذرًا / لو سمحت",
+      "example": "Entschuldigung, wie spät ist es?",
+      "category": "Höflichkeit · عبارات اللباقة",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Zahl",
+      "form": "die Zahlen",
+      "ar": "العدد / الرقم",
+      "example": "Schreibe bitte die Zahl zwölf.",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Nummer",
+      "form": "die Nummern (Telefonnummer)",
+      "ar": "رقم (هاتف/منزل)",
+      "example": "Wie ist Ihre Telefonnummer?",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Alter",
+      "form": "Singular",
+      "ar": "العمر / السن",
+      "example": "Mein Alter ist 26 Jahre.",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "das Jahr",
+      "form": "die Jahre",
+      "ar": "السنة / العام",
+      "example": "Ich bin fünfundzwanzig Jahre alt.",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "die Uhr",
+      "form": "die Uhren (um neun Uhr)",
+      "ar": "الساعة",
+      "example": "Der Kurs beginnt um neun Uhr.",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Morgen",
+      "form": "die Morgen (morgens)",
+      "ar": "الصباح",
+      "example": "Am Morgen trinke ich Kaffee.",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "der Abend",
+      "form": "die Abende (abends)",
+      "ar": "المساء",
+      "example": "Am Abend lerne ich neue Zahlen.",
+      "category": "Alter & Kontakt · العمر والتواصل",
+      "source": "Eigener Grundkurs · A0"
+    },
+    {
+      "de": "gut",
+      "form": "sehr gut / nicht so gut",
+      "ar": "جيد / بخير",
+      "example": "Wie geht es dir? – Danke, sehr gut!",
+      "category": "Höflichkeit · عبارات اللباقة",
+      "source": "Eigener Grundkurs · A0"
+    }
+  ]
+}

@@ -1,0 +1,3557 @@
+{
+  "chapter": {
+    "id": "A1-8",
+    "num": 8,
+    "level": "A1",
+    "title": "Fit und gesund",
+    "ar": "الصحة واللياقة والتواصل الطبي",
+    "topics": [],
+    "rule": "Imperativ: mach!/macht!/machen Sie! وhilf!/helft!/helfen Sie! مع الفعل المنفصل: Mach das Fenster auf! Modalverb مصرف + Infinitiv في الآخر. Mir ist schlecht، Mein Kopf tut weh، Meine Füße tun weh.",
+    "words": [
+      {
+        "de": "leben",
+        "ar": "يعيش"
+      },
+      {
+        "de": "die Chips",
+        "ar": "رقائق بطاطس"
+      },
+      {
+        "de": "das Experiment",
+        "ar": "تجربة"
+      },
+      {
+        "de": "wegräumen",
+        "ar": "يرتب بإبعاد الأشياء"
+      },
+      {
+        "de": "das Bett",
+        "ar": "سرير"
+      },
+      {
+        "de": "egal",
+        "ar": "لا فرق / سيان"
+      },
+      {
+        "de": "der/die Erste",
+        "ar": "الأول / الأولى"
+      },
+      {
+        "de": "faul",
+        "ar": "كسول"
+      },
+      {
+        "de": "fit",
+        "ar": "لائق بدنيًا"
+      },
+      {
+        "de": "die Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "de": "hungrig",
+        "ar": "جائع"
+      },
+      {
+        "de": "hurra",
+        "ar": "يا للفرحة"
+      },
+      {
+        "de": "losgehen",
+        "ar": "ينطلق / يبدأ"
+      },
+      {
+        "de": "müde",
+        "ar": "متعب"
+      },
+      {
+        "de": "regelmäßig",
+        "ar": "بانتظام"
+      },
+      {
+        "de": "richtig",
+        "ar": "صحيح / جدًا"
+      },
+      {
+        "de": "schaffen",
+        "ar": "ينجز / يتمكن"
+      },
+      {
+        "de": "sicher",
+        "ar": "آمن / بالتأكيد"
+      },
+      {
+        "de": "die Süßigkeit",
+        "ar": "حلوى"
+      },
+      {
+        "de": "täglich",
+        "ar": "يوميًا"
+      },
+      {
+        "de": "gefährlich",
+        "ar": "خطير"
+      },
+      {
+        "de": "gerade",
+        "ar": "الآن / للتو"
+      },
+      {
+        "de": "die Sprachnachricht",
+        "ar": "رسالة صوتية"
+      },
+      {
+        "de": "vergessen",
+        "ar": "ينسى"
+      },
+      {
+        "de": "vermissen",
+        "ar": "يفتقد / يشتاق"
+      },
+      {
+        "de": "aktiv",
+        "ar": "نشيط"
+      },
+      {
+        "de": "anziehen",
+        "ar": "يرتدي"
+      },
+      {
+        "de": "der Comic",
+        "ar": "قصة مصورة"
+      },
+      {
+        "de": "die Fitness-App",
+        "ar": "تطبيق لياقة"
+      },
+      {
+        "de": "geben",
+        "ar": "يعطي"
+      },
+      {
+        "de": "holen",
+        "ar": "يحضر"
+      },
+      {
+        "de": "mindestens",
+        "ar": "على الأقل"
+      },
+      {
+        "de": "rausgehen",
+        "ar": "يخرج"
+      },
+      {
+        "de": "sportlich",
+        "ar": "رياضي"
+      },
+      {
+        "de": "der Sportschuh",
+        "ar": "حذاء رياضي"
+      },
+      {
+        "de": "weitermachen",
+        "ar": "يواصل"
+      },
+      {
+        "de": "die Aufforderung",
+        "ar": "طلب / أمر"
+      },
+      {
+        "de": "die App",
+        "ar": "تطبيق"
+      },
+      {
+        "de": "ruhig",
+        "ar": "هادئ"
+      },
+      {
+        "de": "aufmachen",
+        "ar": "يفتح"
+      },
+      {
+        "de": "aufschreiben",
+        "ar": "يدوّن"
+      },
+      {
+        "de": "das Fenster",
+        "ar": "نافذة"
+      },
+      {
+        "de": "leise",
+        "ar": "هادئ الصوت"
+      },
+      {
+        "de": "die Tafel",
+        "ar": "سبورة"
+      },
+      {
+        "de": "vorlesen",
+        "ar": "يقرأ بصوت مسموع"
+      },
+      {
+        "de": "wiederholen",
+        "ar": "يكرر"
+      },
+      {
+        "de": "wiegen",
+        "ar": "يزن"
+      },
+      {
+        "de": "das Alter",
+        "ar": "العمر"
+      },
+      {
+        "de": "das Gewicht",
+        "ar": "الوزن"
+      },
+      {
+        "de": "die Größe",
+        "ar": "حجم / طول"
+      },
+      {
+        "de": "schwer",
+        "ar": "ثقيل / صعب"
+      },
+      {
+        "de": "der Bauch",
+        "ar": "البطن"
+      },
+      {
+        "de": "das Bein",
+        "ar": "الساق"
+      },
+      {
+        "de": "der Finger",
+        "ar": "إصبع اليد"
+      },
+      {
+        "de": "der Fuß",
+        "ar": "القدم"
+      },
+      {
+        "de": "der Hals",
+        "ar": "الحلق / الرقبة"
+      },
+      {
+        "de": "die Hand",
+        "ar": "اليد"
+      },
+      {
+        "de": "das Knie",
+        "ar": "الركبة"
+      },
+      {
+        "de": "der Kopf",
+        "ar": "الرأس"
+      },
+      {
+        "de": "der Körper",
+        "ar": "الجسم"
+      },
+      {
+        "de": "der Rücken",
+        "ar": "الظهر"
+      },
+      {
+        "de": "der Körperteil",
+        "ar": "جزء من الجسم"
+      },
+      {
+        "de": "abwechseln",
+        "ar": "يتناوب"
+      },
+      {
+        "de": "das Auge",
+        "ar": "عين"
+      },
+      {
+        "de": "das Gesicht",
+        "ar": "وجه"
+      },
+      {
+        "de": "das Haar",
+        "ar": "شعرة / شعر"
+      },
+      {
+        "de": "der Mund",
+        "ar": "فم"
+      },
+      {
+        "de": "die Nase",
+        "ar": "أنف"
+      },
+      {
+        "de": "das Ohr",
+        "ar": "أذن"
+      },
+      {
+        "de": "der Zahn",
+        "ar": "سن"
+      },
+      {
+        "de": "riechen",
+        "ar": "يشم / تفوح رائحته"
+      },
+      {
+        "de": "bekommen",
+        "ar": "يحصل على"
+      },
+      {
+        "de": "der Doktor",
+        "ar": "دكتور / طبيب"
+      },
+      {
+        "de": "die Doktorin",
+        "ar": "دكتورة"
+      },
+      {
+        "de": "das Rezept",
+        "ar": "وصفة / روشتة"
+      },
+      {
+        "de": "die Salbe",
+        "ar": "مرهم"
+      },
+      {
+        "de": "der Unfall",
+        "ar": "حادث"
+      },
+      {
+        "de": "der Verband",
+        "ar": "ضمادة"
+      },
+      {
+        "de": "verletzt",
+        "ar": "مصاب"
+      },
+      {
+        "de": "die Apotheke",
+        "ar": "صيدلية"
+      },
+      {
+        "de": "bewegen",
+        "ar": "يحرك"
+      },
+      {
+        "de": "Gute Besserung!",
+        "ar": "ألف سلامة"
+      },
+      {
+        "de": "sich hinlegen",
+        "ar": "يستلقي"
+      },
+      {
+        "de": "die Kontrolle",
+        "ar": "فحص / متابعة"
+      },
+      {
+        "de": "kontrollieren",
+        "ar": "يفحص / يراجع"
+      },
+      {
+        "de": "sauber machen",
+        "ar": "ينظف"
+      },
+      {
+        "de": "sich",
+        "ar": "نفسه / نفسها"
+      },
+      {
+        "de": "wehtun",
+        "ar": "يؤلم"
+      },
+      {
+        "de": "die Wunde",
+        "ar": "جرح"
+      },
+      {
+        "de": "der Arztbesuch",
+        "ar": "زيارة الطبيب"
+      },
+      {
+        "de": "sofort",
+        "ar": "فورًا"
+      },
+      {
+        "de": "sollen",
+        "ar": "ينبغي حسب توجيه"
+      },
+      {
+        "de": "die Bauchschmerzen",
+        "ar": "آلام بطن"
+      },
+      {
+        "de": "erkältet",
+        "ar": "مصاب بالبرد"
+      },
+      {
+        "de": "das Fieber",
+        "ar": "حمى"
+      },
+      {
+        "de": "husten",
+        "ar": "يسعل"
+      },
+      {
+        "de": "schlecht",
+        "ar": "سيئ / أشعر بسوء"
+      },
+      {
+        "de": "total",
+        "ar": "تمامًا / جدًا"
+      },
+      {
+        "de": "baden",
+        "ar": "يستحم / يسبح"
+      },
+      {
+        "de": "dürfen",
+        "ar": "مسموح له"
+      },
+      {
+        "de": "erlaubt sein",
+        "ar": "مسموح"
+      },
+      {
+        "de": "gegen",
+        "ar": "ضد"
+      },
+      {
+        "de": "der Hustensaft",
+        "ar": "شراب للسعال"
+      },
+      {
+        "de": "nehmen",
+        "ar": "يأخذ"
+      },
+      {
+        "de": "rauchen",
+        "ar": "يدخن"
+      },
+      {
+        "de": "der Schmerz",
+        "ar": "ألم"
+      },
+      {
+        "de": "zweimal",
+        "ar": "مرتين"
+      },
+      {
+        "de": "die Anweisung",
+        "ar": "تعليمات"
+      },
+      {
+        "de": "die Halsschmerzen",
+        "ar": "ألم الحلق"
+      },
+      {
+        "de": "die Kopfschmerzen",
+        "ar": "صداع"
+      },
+      {
+        "de": "die Rückenschmerzen",
+        "ar": "آلام الظهر"
+      },
+      {
+        "de": "die Rolle",
+        "ar": "دور"
+      },
+      {
+        "de": "das Pflaster",
+        "ar": "لاصق طبي"
+      },
+      {
+        "de": "der Saft",
+        "ar": "عصير / شراب"
+      },
+      {
+        "de": "der Tropfen",
+        "ar": "قطرة"
+      },
+      {
+        "de": "der Honig",
+        "ar": "عسل"
+      },
+      {
+        "de": "die Hühnersuppe",
+        "ar": "شوربة دجاج"
+      },
+      {
+        "de": "die Nelke",
+        "ar": "قرنفل"
+      },
+      {
+        "de": "der Schnupfen",
+        "ar": "زكام / رشح"
+      },
+      {
+        "de": "vermuten",
+        "ar": "يفترض / يتوقع"
+      },
+      {
+        "de": "die Zahnschmerzen",
+        "ar": "ألم الأسنان"
+      },
+      {
+        "de": "die Bitte",
+        "ar": "طلب / رجاء"
+      },
+      {
+        "de": "einschlafen",
+        "ar": "يغفو"
+      },
+      {
+        "de": "der Forumsbeitrag",
+        "ar": "مشاركة في منتدى"
+      },
+      {
+        "de": "das Hausmittel",
+        "ar": "علاج منزلي"
+      },
+      {
+        "de": "inhalieren",
+        "ar": "يستنشق"
+      },
+      {
+        "de": "jemand",
+        "ar": "شخص ما"
+      },
+      {
+        "de": "perfekt",
+        "ar": "ممتاز"
+      },
+      {
+        "de": "die Schlaftablette",
+        "ar": "قرص منوم"
+      },
+      {
+        "de": "das Suppenhuhn",
+        "ar": "دجاجة للشوربة"
+      },
+      {
+        "de": "der Tipp",
+        "ar": "نصيحة"
+      },
+      {
+        "de": "versuchen",
+        "ar": "يحاول"
+      },
+      {
+        "de": "aufhängen",
+        "ar": "يعلّق"
+      },
+      {
+        "de": "der Zettel",
+        "ar": "ورقة صغيرة"
+      },
+      {
+        "de": "anstrengend",
+        "ar": "مرهق"
+      },
+      {
+        "de": "das Blut",
+        "ar": "دم"
+      },
+      {
+        "de": "das Ergebnis",
+        "ar": "نتيجة"
+      },
+      {
+        "de": "glücklich",
+        "ar": "سعيد"
+      },
+      {
+        "de": "das Labor",
+        "ar": "معمل"
+      },
+      {
+        "de": "der Laborant",
+        "ar": "فني معمل"
+      },
+      {
+        "de": "die Laborantin",
+        "ar": "فنية معمل"
+      },
+      {
+        "de": "der Notarzt",
+        "ar": "طبيب طوارئ"
+      },
+      {
+        "de": "die Notärztin",
+        "ar": "طبيبة طوارئ"
+      },
+      {
+        "de": "der Physiotherapeut",
+        "ar": "أخصائي علاج طبيعي"
+      },
+      {
+        "de": "die Physiotherapeutin",
+        "ar": "أخصائية علاج طبيعي"
+      },
+      {
+        "de": "die Physiotherapie",
+        "ar": "علاج طبيعي"
+      },
+      {
+        "de": "der Sportler",
+        "ar": "رياضي"
+      },
+      {
+        "de": "die Sportlerin",
+        "ar": "رياضية"
+      },
+      {
+        "de": "die Strategie",
+        "ar": "استراتيجية"
+      },
+      {
+        "de": "die Übung",
+        "ar": "تمرين"
+      },
+      {
+        "de": "untersuchen",
+        "ar": "يفحص"
+      },
+      {
+        "de": "dazugehören",
+        "ar": "ينتمي إلى / جزء من"
+      },
+      {
+        "de": "das Deutsche",
+        "ar": "اللغة الألمانية"
+      },
+      {
+        "de": "erschließen",
+        "ar": "يستنتج المعنى"
+      },
+      {
+        "de": "die Hilfe",
+        "ar": "مساعدة"
+      },
+      {
+        "de": "das Kompositum",
+        "ar": "كلمة مركبة"
+      },
+      {
+        "de": "der Kontext",
+        "ar": "سياق"
+      },
+      {
+        "de": "der Therapeut",
+        "ar": "معالج"
+      },
+      {
+        "de": "die Therapeutin",
+        "ar": "معالجة"
+      },
+      {
+        "de": "der/die Verletzte",
+        "ar": "مصاب / مصابة"
+      },
+      {
+        "de": "zerlegen",
+        "ar": "يفكك"
+      },
+      {
+        "de": "der Ausdruck",
+        "ar": "تعبير"
+      },
+      {
+        "de": "ausdrücken",
+        "ar": "يعبر عن"
+      },
+      {
+        "de": "die Erlaubnis",
+        "ar": "إذن"
+      },
+      {
+        "de": "das Gebot",
+        "ar": "أمر / واجب"
+      },
+      {
+        "de": "das Verbot",
+        "ar": "حظر"
+      },
+      {
+        "de": "wiedergeben",
+        "ar": "ينقل / يعيد صياغة"
+      },
+      {
+        "de": "der Arm",
+        "ar": "ذراع"
+      },
+      {
+        "de": "der Oberschenkel",
+        "ar": "فخذ"
+      },
+      {
+        "de": "die Leiste",
+        "ar": "منطقة الأربية"
+      },
+      {
+        "de": "die Hüfte",
+        "ar": "ورك"
+      },
+      {
+        "de": "das Schienbein",
+        "ar": "قصبة الساق"
+      },
+      {
+        "de": "der Brustkorb",
+        "ar": "قفص صدري"
+      },
+      {
+        "de": "die Schulter",
+        "ar": "كتف"
+      },
+      {
+        "de": "die Brust",
+        "ar": "صدر / ثدي"
+      },
+      {
+        "de": "der Nacken",
+        "ar": "مؤخرة الرقبة"
+      },
+      {
+        "de": "das Gesäß",
+        "ar": "أليتان / مؤخرة"
+      },
+      {
+        "de": "die Taille",
+        "ar": "خصر"
+      },
+      {
+        "de": "das Schulterblatt",
+        "ar": "لوح الكتف"
+      },
+      {
+        "de": "die Kniekehle",
+        "ar": "خلف الركبة"
+      },
+      {
+        "de": "die Ferse",
+        "ar": "كعب القدم"
+      },
+      {
+        "de": "der Knöchel",
+        "ar": "كاحل / عقلة"
+      },
+      {
+        "de": "die Wade",
+        "ar": "ربلة الساق"
+      },
+      {
+        "de": "das Handgelenk",
+        "ar": "رسغ"
+      },
+      {
+        "de": "der Ellbogen",
+        "ar": "مرفق"
+      },
+      {
+        "de": "der Mittelfinger",
+        "ar": "إصبع وسطى"
+      },
+      {
+        "de": "der Ringfinger",
+        "ar": "بنصر"
+      },
+      {
+        "de": "der Zeigefinger",
+        "ar": "سبابة"
+      },
+      {
+        "de": "der Daumen",
+        "ar": "إبهام"
+      },
+      {
+        "de": "der Fingernagel",
+        "ar": "ظفر الإصبع"
+      },
+      {
+        "de": "der Zeh",
+        "ar": "إصبع القدم"
+      },
+      {
+        "de": "das Krankenhaus",
+        "ar": "مستشفى"
+      },
+      {
+        "de": "die Pflegekraft",
+        "ar": "ممرض / مقدم رعاية"
+      },
+      {
+        "de": "der Krankenpfleger",
+        "ar": "ممرض"
+      },
+      {
+        "de": "die Krankenschwester",
+        "ar": "ممرضة"
+      },
+      {
+        "de": "der Patient",
+        "ar": "مريض"
+      },
+      {
+        "de": "die Patientin",
+        "ar": "مريضة"
+      },
+      {
+        "de": "der Arzt",
+        "ar": "طبيب"
+      },
+      {
+        "de": "die Ärztin",
+        "ar": "طبيبة"
+      },
+      {
+        "de": "die Notaufnahme",
+        "ar": "قسم الطوارئ"
+      },
+      {
+        "de": "das Wartezimmer",
+        "ar": "غرفة الانتظار"
+      },
+      {
+        "de": "die Untersuchung",
+        "ar": "فحص"
+      },
+      {
+        "de": "die Beschwerde",
+        "ar": "شكوى / عرض"
+      },
+      {
+        "de": "die Behandlung",
+        "ar": "علاج"
+      },
+      {
+        "de": "die Spritze",
+        "ar": "حقنة"
+      },
+      {
+        "de": "die Tablette",
+        "ar": "قرص دواء"
+      },
+      {
+        "de": "die Operation",
+        "ar": "عملية جراحية"
+      },
+      {
+        "de": "das Krankenzimmer",
+        "ar": "غرفة مريض"
+      },
+      {
+        "de": "das Medikament",
+        "ar": "دواء"
+      },
+      {
+        "de": "das Fitnessstudio",
+        "ar": "صالة رياضية"
+      },
+      {
+        "de": "Sport treiben",
+        "ar": "يمارس الرياضة"
+      },
+      {
+        "de": "joggen",
+        "ar": "يمارس الجري"
+      },
+      {
+        "de": "abnehmen",
+        "ar": "ينقص وزنه / يأخذ شيئًا"
+      },
+      {
+        "de": "zunehmen",
+        "ar": "يزيد وزنه / يزداد"
+      },
+      {
+        "de": "sich ausruhen",
+        "ar": "يستريح"
+      },
+      {
+        "de": "das Handtuch",
+        "ar": "منشفة"
+      },
+      {
+        "de": "die Überweisung",
+        "ar": "إحالة طبية / تحويل بنكي"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich habe seit gestern Halsschmerzen.",
+        "ar": "عندي ألم في الحلق منذ أمس."
+      },
+      {
+        "de": "Sie sollen sich ausruhen.",
+        "ar": "يُفترض أن ترتاح."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Mein Kopf ___ weh.",
+        "correct": "tut",
+        "options": [
+          "tut",
+          "tun",
+          "tue"
+        ],
+        "why": "Kopf مفرد: tut."
+      },
+      {
+        "stem": "Sie sollen viel Wasser ___.",
+        "correct": "trinken",
+        "options": [
+          "trinken",
+          "trinkt",
+          "getrunken"
+        ],
+        "why": "sollen + Infinitiv."
+      },
+      {
+        "stem": "Sie sprechen mit einem Patienten. ___ bitte den Mund.",
+        "correct": "Öffnen Sie",
+        "options": [
+          "Öffnen Sie",
+          "Öffne",
+          "Öffnet ihr"
+        ],
+        "why": "Sie-Imperativ."
+      },
+      {
+        "stem": "Du sprichst mit einem Freund. ___ bitte das Wort!",
+        "correct": "Lies",
+        "options": [
+          "Lies",
+          "Liest",
+          "Lest Sie"
+        ],
+        "why": "lesen → Lies."
+      },
+      {
+        "stem": "Ihr seid im Kurs. ___ bitte leise!",
+        "correct": "Seid",
+        "options": [
+          "Seid",
+          "Seien Sie",
+          "Sei"
+        ],
+        "why": "ihr → seid."
+      },
+      {
+        "stem": "___ mir bitte! (du, helfen)",
+        "correct": "Hilf",
+        "options": [
+          "Hilf",
+          "Helfst",
+          "Helfen"
+        ],
+        "why": "helfen → hilf!"
+      },
+      {
+        "stem": "___ bitte langsam! (du, fahren)",
+        "correct": "Fahr",
+        "options": [
+          "Fahr",
+          "Fähr",
+          "Fährst"
+        ],
+        "why": "الأمر لا يحافظ على ä هنا."
+      },
+      {
+        "stem": "___ bitte Platz. (Sie, nehmen)",
+        "correct": "Nehmen Sie",
+        "options": [
+          "Nehmen Sie",
+          "Nimm Sie",
+          "Nimmt"
+        ],
+        "why": "فعل + Sie."
+      },
+      {
+        "stem": "___ euch kurz hin. (ihr)",
+        "correct": "Legt",
+        "options": [
+          "Legt",
+          "Leg",
+          "Legen Sie"
+        ],
+        "why": "ihr → legt."
+      },
+      {
+        "stem": "___ den Satz ___. (du, aufschreiben)",
+        "correct": "Schreib / auf",
+        "options": [
+          "Schreib / auf",
+          "Aufschreib / –",
+          "Schreibt / vor"
+        ],
+        "why": "مقطع auf في النهاية."
+      },
+      {
+        "stem": "Macht bitte das Fenster ___.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "ein",
+          "mit"
+        ],
+        "why": "aufmachen يفتح."
+      },
+      {
+        "stem": "Ich ___ heute einen Termin machen. (müssen)",
+        "correct": "muss",
+        "options": [
+          "muss",
+          "müssen",
+          "musst"
+        ],
+        "why": "ich muss."
+      },
+      {
+        "stem": "___ ich hier sitzen? (dürfen)",
+        "correct": "Darf",
+        "options": [
+          "Darf",
+          "Dürfe",
+          "Dürfen"
+        ],
+        "why": "ich darf."
+      },
+      {
+        "stem": "Der Arzt sagt, du ___ morgen wiederkommen.",
+        "correct": "sollst",
+        "options": [
+          "sollst",
+          "darf",
+          "wollen"
+        ],
+        "why": "توجيه: sollen."
+      },
+      {
+        "stem": "Hier ___ man nicht rauchen.",
+        "correct": "darf",
+        "options": [
+          "darf",
+          "muss",
+          "mag"
+        ],
+        "why": "nicht dürfen ممنوع."
+      },
+      {
+        "stem": "Ich muss heute nicht arbeiten =",
+        "correct": "Ich habe heute keine Arbeitspflicht.",
+        "options": [
+          "Ich habe heute keine Arbeitspflicht.",
+          "Arbeiten ist verboten.",
+          "Ich arbeite jetzt."
+        ],
+        "why": "nicht müssen لا ضرورة."
+      },
+      {
+        "stem": "Sie soll das Wort ___.",
+        "correct": "wiederholen",
+        "options": [
+          "wiederholen",
+          "wiederholt",
+          "zu wiederholen"
+        ],
+        "why": "مصدر بلا zu."
+      },
+      {
+        "stem": "Mein Bein ___ weh.",
+        "correct": "tut",
+        "options": [
+          "tut",
+          "tun",
+          "tue"
+        ],
+        "why": "مفرد."
+      },
+      {
+        "stem": "Meine Hände ___ weh.",
+        "correct": "tun",
+        "options": [
+          "tun",
+          "tut",
+          "tue"
+        ],
+        "why": "جمع."
+      },
+      {
+        "stem": "___ ist schlecht. (ich)",
+        "correct": "Mir",
+        "options": [
+          "Mir",
+          "Mich",
+          "Mein"
+        ],
+        "why": "Dativ mir."
+      },
+      {
+        "stem": "Ich ___ Kopfschmerzen.",
+        "correct": "habe",
+        "options": [
+          "habe",
+          "bin",
+          "tue"
+        ],
+        "why": "haben + اسم العرض."
+      },
+      {
+        "stem": "Ich ___ erkältet.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "habe",
+          "tut"
+        ],
+        "why": "sein + صفة."
+      },
+      {
+        "stem": "Ich habe ___ zwei Tagen Fieber.",
+        "correct": "seit",
+        "options": [
+          "seit",
+          "vor",
+          "für"
+        ],
+        "why": "مدة بدأت ومستمرّة."
+      },
+      {
+        "stem": "___ zwei Tagen war ich beim Arzt.",
+        "correct": "Vor",
+        "options": [
+          "Vor",
+          "Seit",
+          "Um"
+        ],
+        "why": "حدث سابق."
+      },
+      {
+        "stem": "Wie ___ haben Sie die Schmerzen schon?",
+        "correct": "lange",
+        "options": [
+          "lange",
+          "viel",
+          "schwer"
+        ],
+        "why": "Wie lange? مدة."
+      },
+      {
+        "stem": "Plural von Fuß?",
+        "correct": "Füße",
+        "options": [
+          "Füße",
+          "Füßen",
+          "Fußs"
+        ],
+        "why": "der Fuß → die Füße."
+      },
+      {
+        "stem": "Plural von Hand?",
+        "correct": "Hände",
+        "options": [
+          "Hände",
+          "Hande",
+          "Hands"
+        ],
+        "why": "Umlaut."
+      },
+      {
+        "stem": "Kranken + Haus →",
+        "correct": "das Krankenhaus",
+        "options": [
+          "das Krankenhaus",
+          "der Krankenhaus",
+          "die Krankenhaus"
+        ],
+        "why": "Haus محايد."
+      },
+      {
+        "stem": "Hand + Gelenk →",
+        "correct": "das Handgelenk",
+        "options": [
+          "das Handgelenk",
+          "die Handgelenk",
+          "der Handgelenk"
+        ],
+        "why": "Gelenk محايد."
+      },
+      {
+        "stem": "Wo bekommt man Medikamente?",
+        "correct": "In der Apotheke.",
+        "options": [
+          "In der Apotheke.",
+          "Beim Bäcker.",
+          "Im Kino."
+        ],
+        "why": "الصيدلية."
+      },
+      {
+        "stem": "„Gute Besserung!“ bedeutet …",
+        "correct": "ألف سلامة",
+        "options": [
+          "ألف سلامة",
+          "يوم عمل سعيد",
+          "إلى الغد"
+        ],
+        "why": "تمني الشفاء."
+      },
+      {
+        "stem": "Ich ___ gestern eingeschlafen.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "habe",
+          "war"
+        ],
+        "why": "einschlafen + sein."
+      },
+      {
+        "stem": "Er ___ seine Sportschuhe angezogen.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "ist",
+          "wird"
+        ],
+        "why": "anziehen + haben."
+      },
+      {
+        "stem": "„Ich bin total müde“ ist …",
+        "correct": "Ich bin sehr müde.",
+        "options": [
+          "Ich bin sehr müde.",
+          "Ich bin gar nicht müde.",
+          "Ich bin im Krankenhaus."
+        ],
+        "why": "total عامية للتأكيد."
+      },
+      {
+        "stem": "ما الجملة المهذبة لطلب إعادة الكلام؟",
+        "correct": "Können Sie das bitte wiederholen?",
+        "options": [
+          "Können Sie das bitte wiederholen?",
+          "Wiederhole das sofort!",
+          "Du musst reden."
+        ],
+        "why": "Können Sie … bitte."
+      },
+      {
+        "stem": "Ich interessiere mich ___ Sport.",
+        "correct": "für",
+        "options": [
+          "für",
+          "mit",
+          "bei"
+        ],
+        "why": "sich interessieren für + Akk."
+      }
+    ],
+    "speaking": "مثل حوارًا تخيليًا في عيادة: ما المشكلة، منذ متى، أين الألم، هل لديك موعد؟ بدون تشخيص أو تعليمات طبية.",
+    "writing": "اكتب رسالة قصيرة تعتذر فيها عن درس ألماني بسبب تعب، اذكر منذ متى، واطلب المهمة والموعد التالي دون اقتراح علاج.",
+    "model": "Guten Tag, ich bin seit gestern krank und kann heute nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgabe schicken? Wann ist der nächste Kurs? Vielen Dank und viele Grüße, Salma.",
+    "listening": "Ali fühlt sich müde. Er hat seit gestern Halsschmerzen und ruft die Arztpraxis an. Eine Mitarbeiterin fragt: Haben Sie heute Zeit? Ali sagt: Ich arbeite bis zehn, danach habe ich Zeit. Die Mitarbeiterin bietet ihm einen Termin um halb zwölf an. Ali sagt Danke und schreibt den Termin auf. Danach ruft er seinen Kollegen an. Er erklärt, dass er heute nicht zur Arbeit zurückkommen kann. Der Kollege sagt: Alles klar, ich informiere die Chefin. Ali geht zur Praxis und wartet im Wartezimmer. Er möchte die Ärztin auch nach einer Bescheinigung fragen.",
+    "listenQ": {
+      "stem": "Seit wann hat Ali Halsschmerzen?",
+      "correct": "Seit gestern.",
+      "options": [
+        "Seit gestern.",
+        "Seit Montagabend.",
+        "Seit zwei Wochen."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Die Praxis ist am Mittwoch von 8 bis 12 Uhr geöffnet. Am Donnerstag gibt es Termine nur am Nachmittag. Lina liest die Information auf der Webseite. Sie hat seit gestern Rückenschmerzen und möchte einen Termin. Am Mittwoch arbeitet sie bis neun Uhr. Deshalb ruft sie in der Praxis an. Die Mitarbeiterin bietet ihr einen Termin um elf Uhr an. Lina nimmt den Termin gern an. Sie schreibt die Uhrzeit auf einen Zettel. Die Praxis liegt neben einer Apotheke. Lina fährt mit dem Bus dorthin. Sie möchte der Ärztin ihre Beschwerden genau beschreiben.",
+      "q": {
+        "stem": "Wann ist die Praxis am Mittwoch geöffnet?",
+        "correct": "Von 8 bis 12 Uhr.",
+        "options": [
+          "Von 8 bis 12 Uhr.",
+          "Am Nachmittag.",
+          "Den ganzen Tag."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Wann ist die Praxis am Mittwoch geöffnet?",
+          "correct": "Von 8 bis 12 Uhr.",
+          "options": [
+            "Von 8 bis 12 Uhr.",
+            "Am Nachmittag.",
+            "Den ganzen Tag."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Welche Beschwerden hat Lina?",
+          "correct": "Rückenschmerzen.",
+          "options": [
+            "Rückenschmerzen.",
+            "Zahnschmerzen.",
+            "Halsschmerzen."
+          ],
+          "why": "Rückenschmerzen."
+        },
+        {
+          "stem": "Wann ist der Termin?",
+          "correct": "Um elf Uhr.",
+          "options": [
+            "Um elf Uhr.",
+            "Um neun Uhr.",
+            "Um zwölf Uhr."
+          ],
+          "why": "11 Uhr."
+        },
+        {
+          "stem": "Wohin schreibt sie die Uhrzeit?",
+          "correct": "Auf einen Zettel.",
+          "options": [
+            "Auf einen Zettel.",
+            "In ein Buch.",
+            "An die Tafel."
+          ],
+          "why": "ورقة."
+        },
+        {
+          "stem": "Wo liegt die Praxis?",
+          "correct": "Neben einer Apotheke.",
+          "options": [
+            "Neben einer Apotheke.",
+            "Im Fitnessstudio.",
+            "Am Flughafen."
+          ],
+          "why": "بجانب الصيدلية."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "صف الجسم والأعراض والمدة، ميّز الأمر المهذب du/ihr/Sie، استعمل sollen/müssen/dürfen مع المصدر، افهم التعليمات واللافتات، وكون جملًا عن الرياضة وزيارة الطبيب. التدريبات لغوية وليست توصيات علاجية.",
+    "grammarSections": [
+      [
+        "Imperativ Sie",
+        "الفعل أولًا ثم Sie الرسمي. bitte تجعل الطلب مهذبًا. sein استثناء: Seien Sie bitte …",
+        "Öffnen Sie bitte das Fenster. | Kommen Sie bitte herein. | Seien Sie vorsichtig!"
+      ],
+      [
+        "Imperativ ihr",
+        "صيغة ihr في Präsens دون الضمير ihr في الأمر. sein: seid.",
+        "Ihr macht die App auf → Macht die App auf! | Lest den Text! | Seid leise!"
+      ],
+      [
+        "Imperativ du",
+        "الجذر غالبًا دون du أو -st، أحيانًا -e ضرورية أو اختيارية. e→i/ie عند بعض الأفعال: hilf, nimm, lies, gib. عادة لا تبقى Umlaut من a→ä: fahr, schlaf.",
+        "Trink Wasser! | Hilf mir! | Lies den Satz! | Fahr langsam!"
+      ],
+      [
+        "Trennbare Verben",
+        "في الأمر الجزء المنفصل في الآخر، وفي المصدر بعد Modalverb يبقى متصلًا.",
+        "Zieh die Schuhe an! | Schreibt das Wort auf! | Ich muss die Datei aufmachen."
+      ],
+      [
+        "Modalverben",
+        "müssen ضرورة، sollen توجيه من شخص أو جهة، dürfen سماح. ich/er muss, soll, darf؛ du musst, sollst, darfst؛ ihr müsst, sollt, dürft.",
+        "Ich muss arbeiten. | Der Arzt sagt: Ich soll morgen kommen. | Darf ich hier warten?"
+      ],
+      [
+        "Negation und Satzklammer",
+        "nicht dürfen = ممنوع؛ nicht müssen = لا يلزم. الفعل الأساسي مصدر بلا zu في النهاية.",
+        "Hier darf man nicht rauchen. | Ich muss morgen nicht arbeiten. | Du sollst den Termin bestätigen."
+      ],
+      [
+        "Schmerzen ausdrücken",
+        "Ich habe + اسم: Kopfschmerzen/Fieber/Husten. مع wehtun: الجزء المؤلم فاعل، والشخص في Dativ. Mir ist schlecht = أشعر بالغثيان أو السوء.",
+        "Mein Bauch tut mir weh. | Meine Beine tun mir weh. | Mir ist schlecht."
+      ],
+      [
+        "Seit wann? Wie lange?",
+        "seit + Dat. يصف حالة مستمرة إلى الآن وغالبًا Präsens. vor + Dat. حدث قبل مدة انتهت.",
+        "Seit zwei Tagen habe ich Husten. | Vor zwei Tagen war ich beim Arzt. | Wie lange haben Sie die Beschwerden schon?"
+      ],
+      [
+        "Komposita und Wortfamilien",
+        "آخر اسم مركب يحدد الجنس: das Haus → das Krankenhaus، der Arzt → der Zahnarzt. اهتم بـ Fugen-s/-n مثل Arbeit+s+alltag وkrank+en+Haus.",
+        "die Hand + das Gelenk = das Handgelenk | der Kopf + der Schmerz = der Kopfschmerz"
+      ],
+      [
+        "Aussprache · ch, sch, Vokale",
+        "ich/leicht/ch بعد الأصوات الأمامية [ç]؛ Bauch/auch بعد au غالبًا [x]؛ sch = [ʃ]. انتبه لطول الحركات في Fuß/Füße وفرق ü/u: müde – Mut؛ ركّز على تقريب الشفتين مع وضع اللسان الأمامي في ü. اسمع KB 2.15/2.18، وكرر الشكوى والتنغيم دون اعتبار النص علاجًا.",
+        "ich – mich – leicht | Bauch – auch | Schmerz – Schule | Fuß – Füße"
+      ]
+    ],
+    "verbTable": [
+      [
+        "leben",
+        "hat gelebt",
+        "يعيش"
+      ],
+      [
+        "wegräumen",
+        "hat weggeräumt",
+        "يرتب بإبعاد"
+      ],
+      [
+        "losgehen",
+        "ist losgegangen",
+        "ينطلق"
+      ],
+      [
+        "schaffen",
+        "hat geschafft",
+        "ينجز"
+      ],
+      [
+        "vergessen",
+        "hat vergessen",
+        "ينسى"
+      ],
+      [
+        "vermissen",
+        "hat vermisst",
+        "يفتقد"
+      ],
+      [
+        "anziehen",
+        "hat angezogen",
+        "يرتدي"
+      ],
+      [
+        "geben",
+        "hat gegeben",
+        "يعطي"
+      ],
+      [
+        "holen",
+        "hat geholt",
+        "يحضر"
+      ],
+      [
+        "rausgehen",
+        "ist rausgegangen",
+        "يخرج"
+      ],
+      [
+        "weitermachen",
+        "hat weitergemacht",
+        "يواصل"
+      ],
+      [
+        "aufmachen",
+        "hat aufgemacht",
+        "يفتح"
+      ],
+      [
+        "aufschreiben",
+        "hat aufgeschrieben",
+        "يدون"
+      ],
+      [
+        "vorlesen",
+        "hat vorgelesen",
+        "يقرأ جهرًا"
+      ],
+      [
+        "wiederholen",
+        "hat wiederholt",
+        "يكرر"
+      ],
+      [
+        "wiegen",
+        "hat gewogen",
+        "يزن"
+      ],
+      [
+        "riechen",
+        "hat gerochen",
+        "يشم"
+      ],
+      [
+        "bekommen",
+        "hat bekommen",
+        "يحصل"
+      ],
+      [
+        "bewegen",
+        "hat bewegt",
+        "يحرك"
+      ],
+      [
+        "sich hinlegen",
+        "hat sich hingelegt",
+        "يستلقي"
+      ],
+      [
+        "kontrollieren",
+        "hat kontrolliert",
+        "يفحص"
+      ],
+      [
+        "wehtun",
+        "hat wehgetan",
+        "يؤلم"
+      ],
+      [
+        "husten",
+        "hat gehustet",
+        "يسعل"
+      ],
+      [
+        "baden",
+        "hat gebadet",
+        "يستحم"
+      ],
+      [
+        "nehmen",
+        "hat genommen",
+        "يأخذ"
+      ],
+      [
+        "rauchen",
+        "hat geraucht",
+        "يدخن"
+      ],
+      [
+        "einschlafen",
+        "ist eingeschlafen",
+        "يغفو"
+      ],
+      [
+        "versuchen",
+        "hat versucht",
+        "يحاول"
+      ],
+      [
+        "untersuchen",
+        "hat untersucht",
+        "يفحص"
+      ],
+      [
+        "ausdrücken",
+        "hat ausgedrückt",
+        "يعبر"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Eine Woche mit Bewegung",
+        "text": "Marek sitzt bei seiner Arbeit oft am Computer. In seiner Freizeit möchte er sich mehr bewegen. Am Montag schreibt er einen Plan in sein Notizbuch. Am Dienstag geht er mit einem Freund im Park spazieren. Am Mittwoch hat er einen Termin im Fitnessstudio. Dort zeigt ihm die Trainerin drei Übungen. Marek fragt nach den Geräten und schreibt die Namen auf. Am Donnerstag ist er müde und bleibt zu Hause. Am Samstag fährt er mit seiner Schwester Fahrrad. Am Sonntag hat er frei. Er ist zufrieden mit seiner Woche.",
+        "questions": [
+          {
+            "stem": "Wo arbeitet Marek oft?",
+            "correct": "Am Computer.",
+            "options": [
+              "Am Computer.",
+              "Im Stadion.",
+              "In einer Apotheke."
+            ],
+            "why": "Computer."
+          },
+          {
+            "stem": "Was macht er am Dienstag?",
+            "correct": "Er geht spazieren.",
+            "options": [
+              "Er geht spazieren.",
+              "Er fährt Fahrrad.",
+              "Er schreibt einen Bericht."
+            ],
+            "why": "يمشي."
+          },
+          {
+            "stem": "Wer zeigt ihm Übungen?",
+            "correct": "Die Trainerin.",
+            "options": [
+              "Die Trainerin.",
+              "Seine Schwester.",
+              "Ein Arzt."
+            ],
+            "why": "المدربة."
+          },
+          {
+            "stem": "Warum bleibt er am Donnerstag zu Hause?",
+            "correct": "Er ist müde.",
+            "options": [
+              "Er ist müde.",
+              "Er hat einen Termin.",
+              "Das Studio ist geschlossen."
+            ],
+            "why": "متعب."
+          }
+        ]
+      },
+      {
+        "title": "Die neue Mitarbeiterin im Krankenhaus",
+        "text": "Mina hat heute ihren ersten Tag im Krankenhaus. Um sieben Uhr begrüßt sie ihre Kollegin Eva am Eingang. Eva zeigt Mina das Wartezimmer, das Labor und die Krankenzimmer im ersten Stock. Mina schreibt die Namen der Räume auf. Ein Patient fragt nach dem Weg zum Aufzug. Mina sagt freundlich: Gehen Sie geradeaus und dann nach links. Im Labor arbeitet ein Laborant. Die Physiotherapeutin hat einen Termin mit einer Patientin. Um zwölf machen Mina und Eva Mittagspause. Mina findet die Arbeit interessant. Sie möchte jeden Tag neue Wörter lernen.",
+        "questions": [
+          {
+            "stem": "Wann beginnt Minas Tag?",
+            "correct": "Um sieben.",
+            "options": [
+              "Um sieben.",
+              "Um zwölf.",
+              "Um neun."
+            ],
+            "why": "7 Uhr."
+          },
+          {
+            "stem": "Was schreibt Mina auf?",
+            "correct": "Die Namen der Räume.",
+            "options": [
+              "Die Namen der Räume.",
+              "Die Namen der Patienten.",
+              "Die Rezepte."
+            ],
+            "why": "أسماء الغرف."
+          },
+          {
+            "stem": "Wer fragt nach dem Aufzug?",
+            "correct": "Ein Patient.",
+            "options": [
+              "Ein Patient.",
+              "Eva.",
+              "Der Laborant."
+            ],
+            "why": "مريض."
+          },
+          {
+            "stem": "Was möchte Mina jeden Tag lernen?",
+            "correct": "Neue Wörter.",
+            "options": [
+              "Neue Wörter.",
+              "Neue Rezepte.",
+              "Neue Sportarten."
+            ],
+            "why": "كلمات جديدة."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Seit wann hat Ali Halsschmerzen?",
+        "correct": "Seit gestern.",
+        "options": [
+          "Seit gestern.",
+          "Seit Montagabend.",
+          "Seit zwei Wochen."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Bis wann arbeitet Ali?",
+        "correct": "Bis zehn.",
+        "options": [
+          "Bis zehn.",
+          "Bis elf.",
+          "Bis zwölf."
+        ],
+        "why": "bis zehn."
+      },
+      {
+        "stem": "Wann ist der Termin?",
+        "correct": "Um 11:30 Uhr.",
+        "options": [
+          "Um 11:30 Uhr.",
+          "Um 12:30 Uhr.",
+          "Um 10:30 Uhr."
+        ],
+        "why": "halb zwölf."
+      },
+      {
+        "stem": "Wer informiert die Chefin?",
+        "correct": "Sein Kollege.",
+        "options": [
+          "Sein Kollege.",
+          "Ali sofort.",
+          "Die Ärztin."
+        ],
+        "why": "الزميل."
+      },
+      {
+        "stem": "Wonach möchte Ali die Ärztin fragen?",
+        "correct": "Nach einer Bescheinigung.",
+        "options": [
+          "Nach einer Bescheinigung.",
+          "Nach einem Sportkurs.",
+          "Nach einem Paket."
+        ],
+        "why": "شهادة."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Beim Arzt · Beschwerden beschreiben",
+        "text": "Ärztin: Guten Tag, Herr Weber. Was fehlt Ihnen? Herr Weber: Mein rechter Fuß tut weh. Ärztin: Seit wann haben Sie die Schmerzen? Herr Weber: Seit gestern Abend. Ich war im Park und bin beim Fußball gefallen. Ärztin: Haben Sie auch Schmerzen im Knie? Herr Weber: Nein, nur am Fuß. Ärztin: Können Sie den Fuß bewegen? Herr Weber: Ein bisschen. Ärztin: Bitte setzen Sie sich hier hin. Ich untersuche Sie jetzt. Herr Weber: Muss ich danach noch warten? Ärztin: Das besprechen wir nach der Untersuchung. Herr Weber: Vielen Dank.",
+        "questions": [
+          {
+            "stem": "Welcher Körperteil tut weh?",
+            "correct": "Der rechte Fuß.",
+            "options": [
+              "Der rechte Fuß.",
+              "Das linke Knie.",
+              "Der Rücken."
+            ],
+            "why": "القدم اليمنى."
+          },
+          {
+            "stem": "Seit wann?",
+            "correct": "Seit gestern Abend.",
+            "options": [
+              "Seit gestern Abend.",
+              "Seit Montagmorgen.",
+              "Seit einer Woche."
+            ],
+            "why": "من أمس مساءً."
+          },
+          {
+            "stem": "Wo ist er gefallen?",
+            "correct": "Im Park beim Fußball.",
+            "options": [
+              "Im Park beim Fußball.",
+              "Im Büro.",
+              "Auf der Treppe zu Hause."
+            ],
+            "why": "في الحديقة."
+          },
+          {
+            "stem": "Was macht die Ärztin jetzt?",
+            "correct": "Sie untersucht ihn.",
+            "options": [
+              "Sie untersucht ihn.",
+              "Sie ruft die Firma an.",
+              "Sie schreibt einen Brief."
+            ],
+            "why": "الفحص."
+          }
+        ]
+      },
+      {
+        "title": "Im Fitnessstudio · Eine Einführung",
+        "text": "Trainerin: Hallo, ich bin Mia. Bist du heute zum ersten Mal hier? Ben: Ja, ich möchte die Geräte kennenlernen. Trainerin: Gut. Zieh bitte deine Sportschuhe an. Dann gehen wir zum Raum neben dem Eingang. Ben: Soll ich ein Handtuch mitnehmen? Trainerin: Ja, bitte. Hier ist ein Schrank für deine Sachen. Ben: Wie lange dauert die Einführung? Trainerin: Etwa zwanzig Minuten. Ben: Darf ich Fragen stellen? Trainerin: Natürlich! Schreib dir die Namen der Geräte auf, wenn du möchtest. Wir machen nach einer kurzen Pause weiter. Ben: Prima, danke.",
+        "questions": [
+          {
+            "stem": "Warum ist Ben da?",
+            "correct": "Er möchte die Geräte kennenlernen.",
+            "options": [
+              "Er möchte die Geräte kennenlernen.",
+              "Er sucht einen Arzt.",
+              "Er arbeitet im Studio."
+            ],
+            "why": "يتعرف على الأجهزة."
+          },
+          {
+            "stem": "Was soll er mitnehmen?",
+            "correct": "Ein Handtuch.",
+            "options": [
+              "Ein Handtuch.",
+              "Einen Bericht.",
+              "Einen Verband."
+            ],
+            "why": "منشفة."
+          },
+          {
+            "stem": "Wie lange dauert die Einführung?",
+            "correct": "Etwa zwanzig Minuten.",
+            "options": [
+              "Etwa zwanzig Minuten.",
+              "Zwei Stunden.",
+              "Fünf Minuten."
+            ],
+            "why": "20 دقيقة."
+          },
+          {
+            "stem": "Was darf Ben tun?",
+            "correct": "Fragen stellen.",
+            "options": [
+              "Fragen stellen.",
+              "Im Studio rauchen.",
+              "Die Tür abschließen."
+            ],
+            "why": "الأسئلة مسموحة."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Termin vereinbaren",
+        "prompt": "اكتب طلب موعد في عيادة: اذكر العرض والمدة ووقتين مناسبين، واسأل عن موعد.",
+        "model": "Sehr geehrte Damen und Herren, ich habe seit zwei Tagen Zahnschmerzen. Kann ich am Mittwochvormittag oder am Donnerstagnachmittag einen Termin bekommen? Vielen Dank. Mit freundlichen Grüßen, Hadi.",
+        "check": "seit + Dat · höfliche Bitte · zwei Optionen"
+      },
+      {
+        "title": "Mein Bewegungsalltag",
+        "prompt": "صف 6 جمل عن النشاط والراحة، اذكر أيام الأسبوع وماذا فعلت أمس.",
+        "model": "Montags gehe ich spazieren. Am Dienstag fahre ich Fahrrad. Gestern war ich müde und habe zu Hause gelesen. Heute gehe ich ins Fitnessstudio. Am Abend ruhe ich mich aus. Am Sonntag treffe ich Freunde.",
+        "check": "Zeitangaben · Perfekt · sich ausruhen"
+      },
+      {
+        "title": "Informationen im Krankenhaus",
+        "prompt": "اكتب رسالة تعريف بزميل جديد: أين الاستقبال والمعمل وغرفة الانتظار، استخدم صيغة أمر مهذبة.",
+        "model": "Willkommen im Team! Die Rezeption ist im Erdgeschoss. Das Labor ist im zweiten Stock. Bitte gehen Sie zum Aufzug. Das Wartezimmer ist links neben der Rezeption. Fragen Sie mich gern, wenn Sie Hilfe brauchen.",
+        "check": "Ort · Imperativ Sie · höfliche Sprache"
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Körperteile erklären",
+        "prompt": "اختر خمسة أجزاء جسم وأشر إليها وقل جملًا مثل „Mein … tut weh“ أو „Meine … tun weh“، واسأل منذ متى.",
+        "model": "Mein Arm tut weh. Meine Füße tun weh. Seit wann? Seit gestern. Wo genau? Am rechten Fuß.",
+        "check": "Singular/Plural · tut/tun · seit"
+      },
+      {
+        "title": "Imperativ · Rollenwechsel",
+        "prompt": "أعطِ تعليمات لغوية في فصل أو استقبال إلى du ثم ihr ثم Sie، استعمل schreiben/lesen/öffnen.",
+        "model": "Schreib den Satz auf! Schreibt den Satz auf! Schreiben Sie den Satz bitte auf. Lies vor! Lest vor! Lesen Sie bitte vor.",
+        "check": "du/ihr/Sie · Abtrennung · bitte"
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Wie alt sind Sie? Wie groß sind Sie? Was fehlt Ihnen? Mein Knie tut weh.",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ],
+    "vocabularyExpanded": true
+  },
+  "glossary": [
+    {
+      "de": "leben",
+      "form": "hat gelebt",
+      "ar": "يعيش",
+      "example": "Ich lebe in Köln.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Chips",
+      "form": "Plural",
+      "ar": "رقائق بطاطس",
+      "example": "Die Chips stehen auf dem Tisch.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Experiment",
+      "form": "die Experimente",
+      "ar": "تجربة",
+      "example": "Wir machen ein Experiment.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "wegräumen",
+      "form": "hat weggeräumt · trennbar",
+      "ar": "يرتب بإبعاد الأشياء",
+      "example": "Ich räume die Sachen weg.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Bett",
+      "form": "die Betten",
+      "ar": "سرير",
+      "example": "Das Bett steht am Fenster.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "egal",
+      "form": "Adjektiv",
+      "ar": "لا فرق / سيان",
+      "example": "Der Tag ist mir egal.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der/die Erste",
+      "form": "die Ersten",
+      "ar": "الأول / الأولى",
+      "example": "Sie ist heute die Erste im Büro.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "faul",
+      "form": "Adjektiv",
+      "ar": "كسول",
+      "example": "Heute bin ich ein bisschen faul.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "fit",
+      "form": "Adjektiv",
+      "ar": "لائق بدنيًا",
+      "example": "Ich fühle mich fit.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "Singular",
+      "ar": "وقت الفراغ",
+      "example": "In meiner Freizeit jogge ich.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "hungrig",
+      "form": "Adjektiv",
+      "ar": "جائع",
+      "example": "Nach dem Sport bin ich hungrig.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "hurra",
+      "form": "Interjektion",
+      "ar": "يا للفرحة",
+      "example": "Hurra, wir sind fertig!",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "losgehen",
+      "form": "geht los · ist losgegangen",
+      "ar": "ينطلق / يبدأ",
+      "example": "Wir gehen um acht los.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "müde",
+      "form": "Adjektiv",
+      "ar": "متعب",
+      "example": "Nach der Arbeit bin ich müde.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "regelmäßig",
+      "form": "Adverb / Adjektiv",
+      "ar": "بانتظام",
+      "example": "Ich gehe regelmäßig spazieren.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "richtig",
+      "form": "Adverb / Adjektiv",
+      "ar": "صحيح / جدًا",
+      "example": "Ich bin richtig müde.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "schaffen",
+      "form": "hat geschafft",
+      "ar": "ينجز / يتمكن",
+      "example": "Du schaffst das!",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sicher",
+      "form": "Adjektiv / Adverb",
+      "ar": "آمن / بالتأكيد",
+      "example": "Ich bin sicher, er kommt.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Süßigkeit",
+      "form": "die Süßigkeiten",
+      "ar": "حلوى",
+      "example": "Die Kinder kaufen Süßigkeiten.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "täglich",
+      "form": "Adverb / Adjektiv",
+      "ar": "يوميًا",
+      "example": "Ich übe täglich Deutsch.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "gefährlich",
+      "form": "Adjektiv",
+      "ar": "خطير",
+      "example": "Die Straße ist gefährlich.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "gerade",
+      "form": "Adverb",
+      "ar": "الآن / للتو",
+      "example": "Ich bin gerade im Fitnessstudio.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Sprachnachricht",
+      "form": "die Sprachnachrichten",
+      "ar": "رسالة صوتية",
+      "example": "Ich schicke dir eine Sprachnachricht.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "vergessen",
+      "form": "vergisst · hat vergessen",
+      "ar": "ينسى",
+      "example": "Ich habe den Termin vergessen.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "vermissen",
+      "form": "hat vermisst",
+      "ar": "يفتقد / يشتاق",
+      "example": "Ich vermisse meine Familie.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "aktiv",
+      "form": "Adjektiv",
+      "ar": "نشيط",
+      "example": "Meine Schwester ist aktiv.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "anziehen",
+      "form": "zieht an · hat angezogen",
+      "ar": "يرتدي",
+      "example": "Ich ziehe meine Schuhe an.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Comic",
+      "form": "die Comics",
+      "ar": "قصة مصورة",
+      "example": "Er liest einen Comic.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Fitness-App",
+      "form": "die Fitness-Apps",
+      "ar": "تطبيق لياقة",
+      "example": "Die Fitness-App zeigt die Schritte.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "geben",
+      "form": "gibt · hat gegeben",
+      "ar": "يعطي",
+      "example": "Gib mir bitte das Handtuch.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "holen",
+      "form": "hat geholt",
+      "ar": "يحضر",
+      "example": "Ich hole ein Glas Wasser.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "mindestens",
+      "form": "Adverb",
+      "ar": "على الأقل",
+      "example": "Der Kurs dauert mindestens eine Stunde.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "rausgehen",
+      "form": "geht raus · ist rausgegangen · informell",
+      "ar": "يخرج",
+      "example": "Ich gehe kurz raus.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sportlich",
+      "form": "Adjektiv",
+      "ar": "رياضي",
+      "example": "Lina ist sportlich.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Sportschuh",
+      "form": "die Sportschuhe",
+      "ar": "حذاء رياضي",
+      "example": "Meine Sportschuhe sind bequem.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "weitermachen",
+      "form": "hat weitergemacht · trennbar",
+      "ar": "يواصل",
+      "example": "Wir machen nach der Pause weiter.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Aufforderung",
+      "form": "die Aufforderungen",
+      "ar": "طلب / أمر",
+      "example": "Der Satz ist eine Aufforderung.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die App",
+      "form": "die Apps",
+      "ar": "تطبيق",
+      "example": "Ich öffne die App.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "ruhig",
+      "form": "Adjektiv",
+      "ar": "هادئ",
+      "example": "Sei bitte ruhig.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "aufmachen",
+      "form": "hat aufgemacht · trennbar",
+      "ar": "يفتح",
+      "example": "Mach bitte das Fenster auf.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "aufschreiben",
+      "form": "schreibt auf · hat aufgeschrieben",
+      "ar": "يدوّن",
+      "example": "Schreib die Nummer auf.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Fenster",
+      "form": "die Fenster",
+      "ar": "نافذة",
+      "example": "Das Fenster ist offen.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "leise",
+      "form": "Adjektiv / Adverb",
+      "ar": "هادئ الصوت",
+      "example": "Sprich bitte leise.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Tafel",
+      "form": "die Tafeln",
+      "ar": "سبورة",
+      "example": "Die Aufgabe steht an der Tafel.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "vorlesen",
+      "form": "liest vor · hat vorgelesen",
+      "ar": "يقرأ بصوت مسموع",
+      "example": "Lies den Satz bitte vor.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "wiederholen",
+      "form": "hat wiederholt",
+      "ar": "يكرر",
+      "example": "Wiederholen Sie das Wort.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "wiegen",
+      "form": "wiegt · hat gewogen",
+      "ar": "يزن",
+      "example": "Wie viel wiegt die Tasche?",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Alter",
+      "form": "Singular",
+      "ar": "العمر",
+      "example": "Wie alt sind Sie?",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Gewicht",
+      "form": "die Gewichte",
+      "ar": "الوزن",
+      "example": "Das Gewicht steht auf dem Formular.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Größe",
+      "form": "die Größen",
+      "ar": "حجم / طول",
+      "example": "Welche Größe haben Sie?",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "schwer",
+      "form": "Adjektiv",
+      "ar": "ثقيل / صعب",
+      "example": "Der Koffer ist schwer.",
+      "category": "Gesund leben und Sport · الصحة والرياضة",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Bauch",
+      "form": "die Bäuche",
+      "ar": "البطن",
+      "example": "Mein Bauch tut weh.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Bein",
+      "form": "die Beine",
+      "ar": "الساق",
+      "example": "Ich bewege beide Beine.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Finger",
+      "form": "die Finger",
+      "ar": "إصبع اليد",
+      "example": "Der Finger ist kalt.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Fuß",
+      "form": "die Füße",
+      "ar": "القدم",
+      "example": "Mein rechter Fuß tut weh.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Hals",
+      "form": "die Hälse",
+      "ar": "الحلق / الرقبة",
+      "example": "Mein Hals ist rot.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Hand",
+      "form": "die Hände",
+      "ar": "اليد",
+      "example": "Heben Sie bitte die Hand.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Knie",
+      "form": "die Knie",
+      "ar": "الركبة",
+      "example": "Ich habe Schmerzen im Knie.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Kopf",
+      "form": "die Köpfe",
+      "ar": "الرأس",
+      "example": "Mein Kopf tut weh.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Körper",
+      "form": "die Körper",
+      "ar": "الجسم",
+      "example": "Der Körper braucht Ruhe.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Rücken",
+      "form": "die Rücken",
+      "ar": "الظهر",
+      "example": "Mein Rücken tut weh.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Körperteil",
+      "form": "die Körperteile",
+      "ar": "جزء من الجسم",
+      "example": "Das Knie ist ein Körperteil.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "abwechseln",
+      "form": "hat abgewechselt",
+      "ar": "يتناوب",
+      "example": "Wir wechseln uns bei der Übung ab.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Auge",
+      "form": "die Augen",
+      "ar": "عين",
+      "example": "Schließen Sie die Augen.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Gesicht",
+      "form": "die Gesichter",
+      "ar": "وجه",
+      "example": "Ich wasche mein Gesicht.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Haar",
+      "form": "die Haare",
+      "ar": "شعرة / شعر",
+      "example": "Sie hat dunkle Haare.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Mund",
+      "form": "die Münder",
+      "ar": "فم",
+      "example": "Öffnen Sie bitte den Mund.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Nase",
+      "form": "die Nasen",
+      "ar": "أنف",
+      "example": "Meine Nase ist kalt.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Ohr",
+      "form": "die Ohren",
+      "ar": "أذن",
+      "example": "Das Kind hat Ohrenschmerzen.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Zahn",
+      "form": "die Zähne",
+      "ar": "سن",
+      "example": "Mein Zahn tut weh.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "riechen",
+      "form": "riecht · hat gerochen",
+      "ar": "يشم / تفوح رائحته",
+      "example": "Die Suppe riecht gut.",
+      "category": "Körperteile · أجزاء الجسم",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "bekommen",
+      "form": "bekommt · hat bekommen",
+      "ar": "يحصل على",
+      "example": "Ich bekomme einen Termin.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Doktor",
+      "form": "die Doktoren",
+      "ar": "دكتور / طبيب",
+      "example": "Guten Tag, Herr Doktor.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Doktorin",
+      "form": "die Doktorinnen",
+      "ar": "دكتورة",
+      "example": "Die Doktorin ist heute da.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Rezept",
+      "form": "die Rezepte",
+      "ar": "وصفة / روشتة",
+      "example": "Ich hole das Rezept ab.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Salbe",
+      "form": "die Salben",
+      "ar": "مرهم",
+      "example": "Die Salbe ist in der Apotheke.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Unfall",
+      "form": "die Unfälle",
+      "ar": "حادث",
+      "example": "Er hatte einen Unfall.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Verband",
+      "form": "die Verbände",
+      "ar": "ضمادة",
+      "example": "Die Pflegekraft kontrolliert den Verband.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "verletzt",
+      "form": "Adjektiv / Partizip",
+      "ar": "مصاب",
+      "example": "Der Mann ist am Arm verletzt.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Apotheke",
+      "form": "die Apotheken",
+      "ar": "صيدلية",
+      "example": "Die Apotheke ist am Bahnhof.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "bewegen",
+      "form": "hat bewegt",
+      "ar": "يحرك",
+      "example": "Ich kann den Arm bewegen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "Gute Besserung!",
+      "form": "Wunsch",
+      "ar": "ألف سلامة",
+      "example": "Gute Besserung, Lina!",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sich hinlegen",
+      "form": "hat sich hingelegt",
+      "ar": "يستلقي",
+      "example": "Ich lege mich kurz hin.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Kontrolle",
+      "form": "die Kontrollen",
+      "ar": "فحص / متابعة",
+      "example": "Die Kontrolle dauert zehn Minuten.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "kontrollieren",
+      "form": "hat kontrolliert",
+      "ar": "يفحص / يراجع",
+      "example": "Sie kontrolliert den Termin.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sauber machen",
+      "form": "hat sauber gemacht",
+      "ar": "ينظف",
+      "example": "Ich mache den Tisch sauber.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sich",
+      "form": "Reflexivpronomen",
+      "ar": "نفسه / نفسها",
+      "example": "Sie wäscht sich.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "wehtun",
+      "form": "tut weh · hat wehgetan",
+      "ar": "يؤلم",
+      "example": "Meine Füße tun weh.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Wunde",
+      "form": "die Wunden",
+      "ar": "جرح",
+      "example": "Der Arzt sieht die Wunde.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Arztbesuch",
+      "form": "die Arztbesuche",
+      "ar": "زيارة الطبيب",
+      "example": "Der Arztbesuch ist morgen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sofort",
+      "form": "Adverb",
+      "ar": "فورًا",
+      "example": "Ich rufe sofort an.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "sollen",
+      "form": "soll · hat gesollt",
+      "ar": "ينبغي حسب توجيه",
+      "example": "Ich soll morgen anrufen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Bauchschmerzen",
+      "form": "Plural",
+      "ar": "آلام بطن",
+      "example": "Ich habe Bauchschmerzen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "erkältet",
+      "form": "Adjektiv",
+      "ar": "مصاب بالبرد",
+      "example": "Ich bin erkältet.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Fieber",
+      "form": "Singular",
+      "ar": "حمى",
+      "example": "Sie hat Fieber.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "husten",
+      "form": "hat gehustet",
+      "ar": "يسعل",
+      "example": "Der Patient hustet.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "schlecht",
+      "form": "Adjektiv / Adverb",
+      "ar": "سيئ / أشعر بسوء",
+      "example": "Mir ist schlecht.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "total",
+      "form": "Adverb · informell",
+      "ar": "تمامًا / جدًا",
+      "example": "Ich bin total müde.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "baden",
+      "form": "hat gebadet",
+      "ar": "يستحم / يسبح",
+      "example": "Wir baden im See.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "dürfen",
+      "form": "darf · hat gedurft",
+      "ar": "مسموح له",
+      "example": "Darf ich hier warten?",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "erlaubt sein",
+      "form": "Ausdruck",
+      "ar": "مسموح",
+      "example": "Fotografieren ist hier erlaubt.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "gegen",
+      "form": "+ Akkusativ",
+      "ar": "ضد",
+      "example": "Die Tabletten sind gegen die Schmerzen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Hustensaft",
+      "form": "die Hustensäfte",
+      "ar": "شراب للسعال",
+      "example": "Ich frage in der Apotheke nach Hustensaft.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "nehmen",
+      "form": "nimmt · hat genommen",
+      "ar": "يأخذ",
+      "example": "Ich nehme die Tasche.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "rauchen",
+      "form": "hat geraucht",
+      "ar": "يدخن",
+      "example": "Hier darf man nicht rauchen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Schmerz",
+      "form": "die Schmerzen",
+      "ar": "ألم",
+      "example": "Wo haben Sie Schmerzen?",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "zweimal",
+      "form": "Adverb",
+      "ar": "مرتين",
+      "example": "Ich übe den Satz zweimal.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Anweisung",
+      "form": "die Anweisungen",
+      "ar": "تعليمات",
+      "example": "Ich lese die Anweisung.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Halsschmerzen",
+      "form": "Plural",
+      "ar": "ألم الحلق",
+      "example": "Sie hat seit gestern Halsschmerzen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Kopfschmerzen",
+      "form": "Plural",
+      "ar": "صداع",
+      "example": "Ich habe Kopfschmerzen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Rückenschmerzen",
+      "form": "Plural",
+      "ar": "آلام الظهر",
+      "example": "Er hat Rückenschmerzen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Rolle",
+      "form": "die Rollen",
+      "ar": "دور",
+      "example": "Wir tauschen die Rollen.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Pflaster",
+      "form": "die Pflaster",
+      "ar": "لاصق طبي",
+      "example": "Das Pflaster liegt in der Tasche.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Saft",
+      "form": "die Säfte",
+      "ar": "عصير / شراب",
+      "example": "Ich trinke Apfelsaft.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Tropfen",
+      "form": "die Tropfen",
+      "ar": "قطرة",
+      "example": "Ein Tropfen Wasser ist auf dem Tisch.",
+      "category": "Unfall und Arzt · الحادث والطبيب",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Honig",
+      "form": "Singular",
+      "ar": "عسل",
+      "example": "Ich esse Brot mit Honig.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Hühnersuppe",
+      "form": "die Hühnersuppen",
+      "ar": "شوربة دجاج",
+      "example": "Heute koche ich Hühnersuppe.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Nelke",
+      "form": "die Nelken",
+      "ar": "قرنفل",
+      "example": "Die Nelken sind in der Küche.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Schnupfen",
+      "form": "Singular",
+      "ar": "زكام / رشح",
+      "example": "Ich habe Schnupfen.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "vermuten",
+      "form": "hat vermutet",
+      "ar": "يفترض / يتوقع",
+      "example": "Ich vermute, er kommt später.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Zahnschmerzen",
+      "form": "Plural",
+      "ar": "ألم الأسنان",
+      "example": "Sie hat Zahnschmerzen.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Bitte",
+      "form": "die Bitten",
+      "ar": "طلب / رجاء",
+      "example": "Ich habe eine Bitte.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "einschlafen",
+      "form": "schläft ein · ist eingeschlafen",
+      "ar": "يغفو",
+      "example": "Das Kind schläft schnell ein.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Forumsbeitrag",
+      "form": "die Forumsbeiträge",
+      "ar": "مشاركة في منتدى",
+      "example": "Ich lese einen Forumsbeitrag.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Hausmittel",
+      "form": "die Hausmittel",
+      "ar": "علاج منزلي",
+      "example": "Im Forum geht es um Hausmittel.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "inhalieren",
+      "form": "hat inhaliert",
+      "ar": "يستنشق",
+      "example": "Das Wort „inhalieren“ steht im Text.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "jemand",
+      "form": "Indefinitpronomen",
+      "ar": "شخص ما",
+      "example": "Jemand ruft an.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "perfekt",
+      "form": "Adjektiv",
+      "ar": "ممتاز",
+      "example": "Der Termin ist perfekt.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Schlaftablette",
+      "form": "die Schlaftabletten",
+      "ar": "قرص منوم",
+      "example": "Sie fragt die Ärztin nach der Schlaftablette.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Suppenhuhn",
+      "form": "die Suppenhühner",
+      "ar": "دجاجة للشوربة",
+      "example": "Das Suppenhuhn ist im Kühlschrank.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Tipp",
+      "form": "die Tipps",
+      "ar": "نصيحة",
+      "example": "Danke für deinen Tipp.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "versuchen",
+      "form": "hat versucht",
+      "ar": "يحاول",
+      "example": "Ich versuche, früher zu kommen.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "aufhängen",
+      "form": "hat aufgehängt · trennbar",
+      "ar": "يعلّق",
+      "example": "Ich hänge das Bild auf.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Zettel",
+      "form": "die Zettel",
+      "ar": "ورقة صغيرة",
+      "example": "Die Nummer steht auf einem Zettel.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "anstrengend",
+      "form": "Adjektiv",
+      "ar": "مرهق",
+      "example": "Die Arbeit war anstrengend.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Blut",
+      "form": "Singular",
+      "ar": "دم",
+      "example": "Im Labor untersucht man Blut.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Ergebnis",
+      "form": "die Ergebnisse",
+      "ar": "نتيجة",
+      "example": "Das Ergebnis kommt morgen.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "glücklich",
+      "form": "Adjektiv",
+      "ar": "سعيد",
+      "example": "Sie ist glücklich.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Labor",
+      "form": "die Labore",
+      "ar": "معمل",
+      "example": "Er arbeitet im Labor.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Laborant",
+      "form": "die Laboranten",
+      "ar": "فني معمل",
+      "example": "Der Laborant prüft die Probe.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Laborantin",
+      "form": "die Laborantinnen",
+      "ar": "فنية معمل",
+      "example": "Die Laborantin hat Frühdienst.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Notarzt",
+      "form": "die Notärzte",
+      "ar": "طبيب طوارئ",
+      "example": "Der Notarzt ist vor Ort.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Notärztin",
+      "form": "die Notärztinnen",
+      "ar": "طبيبة طوارئ",
+      "example": "Die Notärztin spricht mit dem Team.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Physiotherapeut",
+      "form": "die Physiotherapeuten",
+      "ar": "أخصائي علاج طبيعي",
+      "example": "Der Physiotherapeut zeigt eine Übung.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Physiotherapeutin",
+      "form": "die Physiotherapeutinnen",
+      "ar": "أخصائية علاج طبيعي",
+      "example": "Die Physiotherapeutin erklärt die Bewegung.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Physiotherapie",
+      "form": "die Physiotherapien",
+      "ar": "علاج طبيعي",
+      "example": "Sie hat einen Termin zur Physiotherapie.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Sportler",
+      "form": "die Sportler",
+      "ar": "رياضي",
+      "example": "Der Sportler trainiert oft.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Sportlerin",
+      "form": "die Sportlerinnen",
+      "ar": "رياضية",
+      "example": "Die Sportlerin ist fit.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Strategie",
+      "form": "die Strategien",
+      "ar": "استراتيجية",
+      "example": "Ich habe eine Lernstrategie.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Übung",
+      "form": "die Übungen",
+      "ar": "تمرين",
+      "example": "Die Übung ist leicht.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "untersuchen",
+      "form": "hat untersucht",
+      "ar": "يفحص",
+      "example": "Die Ärztin untersucht den Patienten.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "dazugehören",
+      "form": "hat dazugehört · trennbar",
+      "ar": "ينتمي إلى / جزء من",
+      "example": "Die Pause gehört dazu.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Deutsche",
+      "form": "Singular",
+      "ar": "اللغة الألمانية",
+      "example": "Was ist das im Deutschen?",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "erschließen",
+      "form": "erschließt · hat erschlossen",
+      "ar": "يستنتج المعنى",
+      "example": "Ich erschließe das Wort aus dem Kontext.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Hilfe",
+      "form": "die Hilfen",
+      "ar": "مساعدة",
+      "example": "Danke für Ihre Hilfe.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Kompositum",
+      "form": "die Komposita",
+      "ar": "كلمة مركبة",
+      "example": "Krankenhaus ist ein Kompositum.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Kontext",
+      "form": "die Kontexte",
+      "ar": "سياق",
+      "example": "Lies das Wort im Kontext.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Therapeut",
+      "form": "die Therapeuten",
+      "ar": "معالج",
+      "example": "Der Therapeut erklärt die Aufgabe.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Therapeutin",
+      "form": "die Therapeutinnen",
+      "ar": "معالجة",
+      "example": "Die Therapeutin arbeitet hier.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der/die Verletzte",
+      "form": "die Verletzten",
+      "ar": "مصاب / مصابة",
+      "example": "Der Verletzte wartet auf Hilfe.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "zerlegen",
+      "form": "hat zerlegt",
+      "ar": "يفكك",
+      "example": "Wir zerlegen das Wort in Teile.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Ausdruck",
+      "form": "die Ausdrücke",
+      "ar": "تعبير",
+      "example": "Der Ausdruck ist neu.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "ausdrücken",
+      "form": "hat ausgedrückt · trennbar",
+      "ar": "يعبر عن",
+      "example": "Wie drückst du das auf Deutsch aus?",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "die Erlaubnis",
+      "form": "die Erlaubnisse",
+      "ar": "إذن",
+      "example": "Ich brauche eine Erlaubnis.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Gebot",
+      "form": "die Gebote",
+      "ar": "أمر / واجب",
+      "example": "Das ist ein Gebot.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "das Verbot",
+      "form": "die Verbote",
+      "ar": "حظر",
+      "example": "Hier gilt ein Verbot.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "wiedergeben",
+      "form": "gibt wieder · hat wiedergegeben",
+      "ar": "ينقل / يعيد صياغة",
+      "example": "Gib die Nachricht kurz wieder.",
+      "category": "Hausmittel und Berufe · المنزل والمستشفى",
+      "source": "Glossar Netzwerk neu A1 · 34–38"
+    },
+    {
+      "de": "der Arm",
+      "form": "die Arme",
+      "ar": "ذراع",
+      "example": "Mein linker Arm tut weh.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Oberschenkel",
+      "form": "die Oberschenkel",
+      "ar": "فخذ",
+      "example": "Er zeigt auf den Oberschenkel.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Leiste",
+      "form": "die Leisten",
+      "ar": "منطقة الأربية",
+      "example": "Die Leiste ist ein Körperbereich.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Hüfte",
+      "form": "die Hüften",
+      "ar": "ورك",
+      "example": "Sie zeigt auf die Hüfte.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "das Schienbein",
+      "form": "die Schienbeine",
+      "ar": "قصبة الساق",
+      "example": "Das Schienbein ist vorne am Bein.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Brustkorb",
+      "form": "die Brustkörbe",
+      "ar": "قفص صدري",
+      "example": "Der Brustkorb liegt über dem Bauch.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Schulter",
+      "form": "die Schultern",
+      "ar": "كتف",
+      "example": "Meine Schulter ist verspannt.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Brust",
+      "form": "die Brüste",
+      "ar": "صدر / ثدي",
+      "example": "Er zeigt auf die Brust.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Nacken",
+      "form": "die Nacken",
+      "ar": "مؤخرة الرقبة",
+      "example": "Ich habe Schmerzen im Nacken.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "das Gesäß",
+      "form": "die Gesäße",
+      "ar": "أليتان / مؤخرة",
+      "example": "Das Gesäß ist ein Körperteil.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Taille",
+      "form": "die Taillen",
+      "ar": "خصر",
+      "example": "Die Hose sitzt an der Taille.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "das Schulterblatt",
+      "form": "die Schulterblätter",
+      "ar": "لوح الكتف",
+      "example": "Das Schulterblatt liegt am Rücken.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Kniekehle",
+      "form": "die Kniekehlen",
+      "ar": "خلف الركبة",
+      "example": "Die Kniekehle ist hinten am Knie.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Ferse",
+      "form": "die Fersen",
+      "ar": "كعب القدم",
+      "example": "Die Ferse ist hinten am Fuß.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Knöchel",
+      "form": "die Knöchel",
+      "ar": "كاحل / عقلة",
+      "example": "Mein Knöchel tut weh.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "die Wade",
+      "form": "die Waden",
+      "ar": "ربلة الساق",
+      "example": "Die Wade liegt hinten am Unterschenkel.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "das Handgelenk",
+      "form": "die Handgelenke",
+      "ar": "رسغ",
+      "example": "Ich kann mein Handgelenk bewegen.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Ellbogen",
+      "form": "die Ellbogen",
+      "ar": "مرفق",
+      "example": "Mein Ellbogen tut weh.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Mittelfinger",
+      "form": "die Mittelfinger",
+      "ar": "إصبع وسطى",
+      "example": "Das ist mein Mittelfinger.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Ringfinger",
+      "form": "die Ringfinger",
+      "ar": "بنصر",
+      "example": "Der Ring sitzt am Ringfinger.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Zeigefinger",
+      "form": "die Zeigefinger",
+      "ar": "سبابة",
+      "example": "Zeigen Sie auf den Zeigefinger.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Daumen",
+      "form": "die Daumen",
+      "ar": "إبهام",
+      "example": "Mein Daumen ist kurz.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Fingernagel",
+      "form": "die Fingernägel",
+      "ar": "ظفر الإصبع",
+      "example": "Der Fingernagel ist lang.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "der Zeh",
+      "form": "die Zehen",
+      "ar": "إصبع القدم",
+      "example": "Mein großer Zeh tut weh.",
+      "category": "PONS · Der Körper",
+      "source": "PONS Bildwörterbuch S. 64–68 · إثراء موضوعي"
+    },
+    {
+      "de": "das Krankenhaus",
+      "form": "die Krankenhäuser",
+      "ar": "مستشفى",
+      "example": "Sie arbeitet im Krankenhaus.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Pflegekraft",
+      "form": "die Pflegekräfte",
+      "ar": "ممرض / مقدم رعاية",
+      "example": "Die Pflegekraft spricht mit dem Patienten.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "der Krankenpfleger",
+      "form": "die Krankenpfleger",
+      "ar": "ممرض",
+      "example": "Der Krankenpfleger hat Frühdienst.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Krankenschwester",
+      "form": "die Krankenschwestern",
+      "ar": "ممرضة",
+      "example": "Die Krankenschwester hilft der Patientin.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "der Patient",
+      "form": "die Patienten",
+      "ar": "مريض",
+      "example": "Der Patient wartet.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Patientin",
+      "form": "die Patientinnen",
+      "ar": "مريضة",
+      "example": "Die Patientin hat einen Termin.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "der Arzt",
+      "form": "die Ärzte",
+      "ar": "طبيب",
+      "example": "Der Arzt nimmt sich Zeit.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Ärztin",
+      "form": "die Ärztinnen",
+      "ar": "طبيبة",
+      "example": "Die Ärztin kommt gleich.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Notaufnahme",
+      "form": "die Notaufnahmen",
+      "ar": "قسم الطوارئ",
+      "example": "Die Notaufnahme ist im Erdgeschoss.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "das Wartezimmer",
+      "form": "die Wartezimmer",
+      "ar": "غرفة الانتظار",
+      "example": "Bitte warten Sie im Wartezimmer.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Untersuchung",
+      "form": "die Untersuchungen",
+      "ar": "فحص",
+      "example": "Die Untersuchung beginnt um zehn.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Beschwerde",
+      "form": "die Beschwerden",
+      "ar": "شكوى / عرض",
+      "example": "Welche Beschwerden haben Sie?",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Behandlung",
+      "form": "die Behandlungen",
+      "ar": "علاج",
+      "example": "Die Behandlung bespricht die Ärztin.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Spritze",
+      "form": "die Spritzen",
+      "ar": "حقنة",
+      "example": "Die Spritze bleibt steril.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Tablette",
+      "form": "die Tabletten",
+      "ar": "قرص دواء",
+      "example": "Auf der Packung steht „Tabletten“.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Operation",
+      "form": "die Operationen",
+      "ar": "عملية جراحية",
+      "example": "Die Operation ist am Dienstag.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "das Krankenzimmer",
+      "form": "die Krankenzimmer",
+      "ar": "غرفة مريض",
+      "example": "Das Krankenzimmer ist im ersten Stock.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "das Medikament",
+      "form": "die Medikamente",
+      "ar": "دواء",
+      "example": "Ich frage nach meinem Medikament.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "das Fitnessstudio",
+      "form": "die Fitnessstudios",
+      "ar": "صالة رياضية",
+      "example": "Wir treffen uns im Fitnessstudio.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "Sport treiben",
+      "form": "hat Sport getrieben",
+      "ar": "يمارس الرياضة",
+      "example": "Ich treibe am Wochenende Sport.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "joggen",
+      "form": "ist gejoggt",
+      "ar": "يمارس الجري",
+      "example": "Wir joggen im Park.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "abnehmen",
+      "form": "nimmt ab · hat abgenommen",
+      "ar": "ينقص وزنه / يأخذ شيئًا",
+      "example": "Das Gewicht hat abgenommen.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "zunehmen",
+      "form": "nimmt zu · hat zugenommen",
+      "ar": "يزيد وزنه / يزداد",
+      "example": "Das Gewicht hat zugenommen.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "sich ausruhen",
+      "form": "hat sich ausgeruht",
+      "ar": "يستريح",
+      "example": "Ich ruhe mich nach der Arbeit aus.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "das Handtuch",
+      "form": "die Handtücher",
+      "ar": "منشفة",
+      "example": "Ich nehme ein Handtuch mit.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    },
+    {
+      "de": "die Überweisung",
+      "form": "die Überweisungen",
+      "ar": "إحالة طبية / تحويل بنكي",
+      "example": "Ich habe eine Überweisung zum Facharzt.",
+      "category": "Im Krankenhaus und im Alltag",
+      "source": "مذكرات Kapitel 8 · مفردات إضافية"
+    }
+  ]
+}

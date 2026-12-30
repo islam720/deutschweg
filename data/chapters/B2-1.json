@@ -1,0 +1,93 @@
+{
+  "chapter": {
+    "id": "B2-1",
+    "num": 1,
+    "level": "B2",
+    "title": "Heimat und Migration",
+    "ar": "الوطن والهجرة والتأقلم",
+    "topics": [],
+    "rule": "Zweiteilige Konnektoren: sowohl … als auch (إضافة)، weder … noch (نفي الاثنين)، einerseits … andererseits (موازنة). احفظ تعبيرات Nomen-Verb مثل eine Entscheidung treffen.",
+    "words": [
+      {
+        "de": "die Lebensqualität",
+        "ar": "جودة الحياة"
+      },
+      {
+        "de": "sich einleben",
+        "ar": "يتأقلم"
+      },
+      {
+        "de": "die Zugehörigkeit",
+        "ar": "الانتماء"
+      },
+      {
+        "de": "die Herausforderung",
+        "ar": "تحدٍ"
+      },
+      {
+        "de": "eine Entscheidung treffen",
+        "ar": "يتخذ قرارًا"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Einerseits bietet der Umzug neue Chancen, andererseits muss man vieles neu lernen.",
+        "ar": "من جهة يوفر الانتقال فرصًا جديدة ومن جهة أخرى يستلزم تعلم أشياء كثيرة."
+      },
+      {
+        "de": "Sie hat sowohl berufliche als auch persönliche Gründe.",
+        "ar": "لديها أسباب مهنية وشخصية."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Er spricht ___ Deutsch noch Französisch.",
+        "correct": "weder",
+        "options": [
+          "weder",
+          "sowohl",
+          "einerseits"
+        ],
+        "why": "weder … noch للنفي المزدوج."
+      },
+      {
+        "stem": "Sie hat eine Entscheidung ___.",
+        "correct": "getroffen",
+        "options": [
+          "getroffen",
+          "gemacht",
+          "gebracht"
+        ],
+        "why": "تعبير ثابت: eine Entscheidung treffen."
+      }
+    ],
+    "speaking": "ناقش مفهوم Heimat مع حجتين ومثال ونتيجة.",
+    "writing": "اكتب رأيًا متوازنًا عن العمل بالخارج (100–140 كلمة).",
+    "model": "Einerseits eröffnet ein Auslandsaufenthalt neue berufliche Perspektiven. Andererseits kann die Eingewöhnung schwierig sein. Für mich sind gute Sprachkenntnisse und ein unterstützendes Umfeld besonders wichtig.",
+    "listening": "Viele Menschen ziehen wegen beruflicher Chancen ins Ausland. Einige fühlen sich schnell zugehörig, andere vermissen vertraute Gewohnheiten. Sprachkenntnisse helfen, ersetzen aber nicht persönliche Kontakte.",
+    "listenQ": {
+      "stem": "Welche Aussage fasst den Text am besten zusammen?",
+      "correct": "Integration hängt auch von sozialen Kontakten ab.",
+      "options": [
+        "Integration hängt auch von sozialen Kontakten ab.",
+        "Alle Menschen gewöhnen sich sofort ein.",
+        "Sprache spielt keine Rolle."
+      ],
+      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+    },
+    "reading": {
+      "text": "Migration kann neue Perspektiven eröffnen. Ob sich Menschen in einer neuen Umgebung tatsächlich heimisch fühlen, hängt jedoch von vielen Faktoren ab, darunter soziale Beziehungen und Erfahrungen mit der Aufnahmegesellschaft.",
+      "q": {
+        "stem": "Was betont der Text?",
+        "correct": "Heimatgefühl hängt von mehreren Faktoren ab.",
+        "options": [
+          "Heimatgefühl hängt von mehreren Faktoren ab.",
+          "Die Herkunft allein bestimmt das Heimatgefühl.",
+          "Migration hat ausschließlich Vorteile."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

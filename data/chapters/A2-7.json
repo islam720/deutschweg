@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "A2-7",
+    "num": 7,
+    "level": "A2.2",
+    "title": "Verkehr und Orientierung",
+    "ar": "المواصلات والاتجاهات",
+    "topics": [
+      9,
+      22,
+      26
+    ],
+    "rule": "الاستفهام غير المباشر: W-Frage تحتفظ بكلمة الاستفهام (Können Sie mir sagen, wo … ist?), سؤال نعم/لا يبدأ ob. الفعل المصرف في آخر الجزء التابع. للاتجاهات: durch + Akk., bis zu + Dat., an … vorbei + Dat.",
+    "words": [
+      {
+        "de": "der Treffpunkt, -e",
+        "ar": "نقطة اللقاء"
+      },
+      {
+        "de": "die Umleitung, -en",
+        "ar": "تحويل الطريق"
+      },
+      {
+        "de": "abbiegen",
+        "ar": "ينعطف"
+      },
+      {
+        "de": "der Stau, -s",
+        "ar": "ازدحام"
+      },
+      {
+        "de": "pendeln",
+        "ar": "يتنقل يوميًا"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Wissen Sie, ob der Bus hier hält?",
+        "ar": "هل تعرف إن كانت الحافلة تقف هنا؟"
+      },
+      {
+        "de": "Gehen Sie an der Apotheke vorbei.",
+        "ar": "امشِ بجوار الصيدلية متجاوزًا إياها."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Können Sie mir sagen, wo die Haltestelle ___?",
+        "correct": "ist",
+        "options": [
+          "ist",
+          "sein",
+          "sind"
+        ],
+        "why": "الاستفهام غير المباشر يجعل الفعل آخرًا."
+      },
+      {
+        "stem": "Ich möchte wissen, ___ der Zug pünktlich ist.",
+        "correct": "ob",
+        "options": [
+          "ob",
+          "wo",
+          "wann"
+        ],
+        "why": "سؤال نعم/لا غير مباشر يستخدم ob."
+      }
+    ],
+    "speaking": "اسأل عن طريق المستشفى مستخدمًا سؤالين غير مباشرين.",
+    "writing": "اكتب تعليمات لصديق للوصول إلى مكان اللقاء.",
+    "model": "Geh bis zur Bank, dann bieg rechts ab. Die Haltestelle ist gegenüber vom Café.",
+    "listening": "Der Bus fährt heute nicht durch die Innenstadt. Fahr zuerst mit der U-Bahn bis zum Bahnhof. Dort kannst du umsteigen.",
+    "listenQ": {
+      "stem": "Wo kann man umsteigen?",
+      "correct": "Am Bahnhof.",
+      "options": [
+        "Am Bahnhof.",
+        "Im Café.",
+        "Am Flughafen."
+      ],
+      "why": "في المحطة."
+    },
+    "reading": {
+      "text": "Wegen Bauarbeiten hält der Bus diese Woche nicht am Rathaus. Die Ersatzhaltestelle ist gegenüber von der Bibliothek.",
+      "q": {
+        "stem": "Wo ist die Ersatzhaltestelle?",
+        "correct": "Gegenüber von der Bibliothek.",
+        "options": [
+          "Gegenüber von der Bibliothek.",
+          "Vor dem Rathaus.",
+          "Neben dem Flughafen."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

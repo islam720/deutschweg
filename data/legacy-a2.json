@@ -1,0 +1,2111 @@
+[
+  {
+    "id": 1,
+    "level": "A2.1",
+    "title": "Perfekt",
+    "ar": "الماضي القريب",
+    "rule": "نستخدم haben أو sein في الموقع الثاني، وPartizip II في نهاية الجملة. sein مع أفعال الحركة أو تغيّر الحالة غالبًا؛ haben مع معظم الأفعال.",
+    "examples": [
+      {
+        "de": "Ich habe gestern gelernt.",
+        "ar": "ذاكرت أمس."
+      },
+      {
+        "de": "Wir sind nach Berlin gefahren.",
+        "ar": "ذهبنا إلى برلين."
+      }
+    ],
+    "words": [
+      {
+        "de": "lernen",
+        "ar": "يتعلّم"
+      },
+      {
+        "de": "fahren",
+        "ar": "يسافر بوسيلة"
+      },
+      {
+        "de": "gestern",
+        "ar": "أمس"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich ___ gestern gearbeitet.",
+        "options": [
+          "habe",
+          "bin",
+          "hat"
+        ],
+        "correct": "habe",
+        "why": "arbeiten يأخذ haben."
+      },
+      {
+        "stem": "Wir ___ nach Hause gegangen.",
+        "options": [
+          "sind",
+          "haben",
+          "ist"
+        ],
+        "correct": "sind",
+        "why": "gehen يأخذ sein."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 2,
+    "level": "A2.1",
+    "title": "Präteritum: sein & haben",
+    "ar": "الماضي البسيط",
+    "rule": "في الحديث نستخدم war وhatte كثيرًا بدل صيغ Perfekt. أفعال الماضي تصرف حسب الفاعل.",
+    "examples": [
+      {
+        "de": "Ich war müde.",
+        "ar": "كنت متعبًا."
+      },
+      {
+        "de": "Er hatte einen Termin.",
+        "ar": "كان لديه موعد."
+      }
+    ],
+    "words": [
+      {
+        "de": "war",
+        "ar": "كان"
+      },
+      {
+        "de": "hatte",
+        "ar": "كان لديه"
+      },
+      {
+        "de": "früher",
+        "ar": "سابقًا"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Du ___ gestern krank.",
+        "options": [
+          "warst",
+          "war",
+          "waren"
+        ],
+        "correct": "warst",
+        "why": "du يأخذ warst."
+      },
+      {
+        "stem": "Wir ___ keine Zeit.",
+        "options": [
+          "hatten",
+          "hatte",
+          "hattet"
+        ],
+        "correct": "hatten",
+        "why": "wir يأخذ hatten."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 3,
+    "level": "A2.1",
+    "title": "Modalverben im Präteritum",
+    "ar": "الأفعال الناقصة في الماضي",
+    "rule": "الأفعال konnte، musste، wollte، durfte تُصرّف في الماضي. المصدر الآخر يبقى في نهاية الجملة.",
+    "examples": [
+      {
+        "de": "Ich musste arbeiten.",
+        "ar": "كان عليّ العمل."
+      },
+      {
+        "de": "Sie konnte gut schwimmen.",
+        "ar": "كانت تستطيع السباحة جيدًا."
+      }
+    ],
+    "words": [
+      {
+        "de": "musste",
+        "ar": "كان مضطرًا"
+      },
+      {
+        "de": "konnte",
+        "ar": "كان يستطيع"
+      },
+      {
+        "de": "durfte",
+        "ar": "كان مسموحًا له"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich ___ gestern länger bleiben, weil die Chefin es verlangte.",
+        "options": [
+          "musste",
+          "durfte",
+          "konnte"
+        ],
+        "correct": "musste",
+        "why": "وجوب البقاء يدل على musste."
+      },
+      {
+        "stem": "Wir ___ nicht parken, es war verboten.",
+        "options": [
+          "durften",
+          "mussten",
+          "wollten"
+        ],
+        "correct": "durften",
+        "why": "المنع يعني durften nicht."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 4,
+    "level": "A2.1",
+    "title": "Dativ",
+    "ar": "حالة الداتيف",
+    "rule": "تظهر بعد mit، nach، bei، von، zu، aus، seit، ومع المفعول غير المباشر وبعض الأفعال مثل helfen. der→dem، die→der، das→dem، die جمع→den.",
+    "examples": [
+      {
+        "de": "Ich helfe dem Patienten.",
+        "ar": "أساعد المريض."
+      },
+      {
+        "de": "Sie fährt mit der Bahn.",
+        "ar": "تسافر بالقطار."
+      }
+    ],
+    "words": [
+      {
+        "de": "der Patient",
+        "ar": "المريض"
+      },
+      {
+        "de": "die Bahn",
+        "ar": "القطار"
+      },
+      {
+        "de": "helfen",
+        "ar": "يساعد"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich fahre mit ___ Bus.",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "correct": "dem",
+        "why": "mit + Dativ والمذكر dem."
+      },
+      {
+        "stem": "Er hilft ___ Frau.",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "correct": "der",
+        "why": "helfen + Dativ والمؤنث der."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 5,
+    "level": "A2.1",
+    "title": "Dativpronomen",
+    "ar": "ضمائر الداتيف",
+    "rule": "mir، dir، ihm، ihr، uns، euch، ihnen/Ihnen. الضمير يحل محل الاسم في الداتيف.",
+    "examples": [
+      {
+        "de": "Kannst du mir helfen?",
+        "ar": "هل يمكنك مساعدتي؟"
+      },
+      {
+        "de": "Ich danke Ihnen.",
+        "ar": "أشكركم (رسميًا)."
+      }
+    ],
+    "words": [
+      {
+        "de": "mir",
+        "ar": "لي"
+      },
+      {
+        "de": "dir",
+        "ar": "لك"
+      },
+      {
+        "de": "ihr",
+        "ar": "لها"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich helfe Anna. Ich helfe ___.",
+        "options": [
+          "ihr",
+          "sie",
+          "ihm"
+        ],
+        "correct": "ihr",
+        "why": "Anna مؤنث، والداتيف ihr."
+      },
+      {
+        "stem": "Wir danken euch, ihr habt ___ geholfen.",
+        "options": [
+          "uns",
+          "wir",
+          "unser"
+        ],
+        "correct": "uns",
+        "why": "helfen يتطلب Dativ، لنا uns."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 6,
+    "level": "A2.1",
+    "title": "Zwei Objekte",
+    "ar": "مفعولان في جملة",
+    "rule": "عند وجود اسمين يأتي Dativ غالبًا قبل Akkusativ. عند وجود ضميرين يأتي Akkusativ قبل Dativ.",
+    "examples": [
+      {
+        "de": "Ich gebe dem Kind das Buch.",
+        "ar": "أعطي الطفل الكتاب."
+      },
+      {
+        "de": "Ich gebe es ihm.",
+        "ar": "أعطيه إياه."
+      }
+    ],
+    "words": [
+      {
+        "de": "geben",
+        "ar": "يعطي"
+      },
+      {
+        "de": "zeigen",
+        "ar": "يري"
+      },
+      {
+        "de": "bringen",
+        "ar": "يحضر"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich gebe ___ ___. (das Buch, dem Kind)",
+        "options": [
+          "es ihm",
+          "ihm es",
+          "er ihn"
+        ],
+        "correct": "es ihm",
+        "why": "الضميران: Akk قبل Dat."
+      },
+      {
+        "stem": "Sie zeigt ___ den Plan.",
+        "options": [
+          "dem Arzt",
+          "den Arzt",
+          "der Arzt"
+        ],
+        "correct": "dem Arzt",
+        "why": "متلقي الشيء Dativ."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 7,
+    "level": "A2.1",
+    "title": "Possessivartikel im Dativ",
+    "ar": "الملكية في الداتيف",
+    "rule": "في Dativ تتغير نهاية mein إلى meinem للمذكر والمحايد، meiner للمؤنث، meinen للجمع.",
+    "examples": [
+      {
+        "de": "Mit meinem Bruder.",
+        "ar": "مع أخي."
+      },
+      {
+        "de": "Ich telefoniere mit meiner Mutter.",
+        "ar": "أتصل بأمي."
+      }
+    ],
+    "words": [
+      {
+        "de": "der Bruder",
+        "ar": "الأخ"
+      },
+      {
+        "de": "die Mutter",
+        "ar": "الأم"
+      },
+      {
+        "de": "telefonieren",
+        "ar": "يتصل"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich fahre mit ___ Vater.",
+        "options": [
+          "meinem",
+          "meinen",
+          "meiner"
+        ],
+        "correct": "meinem",
+        "why": "Vater مذكر وmit داتيف."
+      },
+      {
+        "stem": "Ich wohne bei ___ Eltern.",
+        "options": [
+          "meinen",
+          "meinem",
+          "meine"
+        ],
+        "correct": "meinen",
+        "why": "Eltern جمع، Dativ meinen."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 8,
+    "level": "A2.1",
+    "title": "Wechselpräpositionen",
+    "ar": "حروف الجر المتغيرة",
+    "rule": "in، an، auf، über، unter، vor، hinter، neben، zwischen: أين؟ Wo = Dativ. إلى أين؟ Wohin = Akkusativ.",
+    "examples": [
+      {
+        "de": "Das Buch liegt auf dem Tisch.",
+        "ar": "الكتاب على الطاولة."
+      },
+      {
+        "de": "Ich lege das Buch auf den Tisch.",
+        "ar": "أضع الكتاب على الطاولة."
+      }
+    ],
+    "words": [
+      {
+        "de": "liegen",
+        "ar": "يقع"
+      },
+      {
+        "de": "legen",
+        "ar": "يضع"
+      },
+      {
+        "de": "der Tisch",
+        "ar": "الطاولة"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Bild hängt an ___ Wand.",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "correct": "der",
+        "why": "Wo? Dativ للمؤنث."
+      },
+      {
+        "stem": "Ich hänge das Bild an ___ Wand.",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "correct": "die",
+        "why": "Wohin? Akkusativ."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 9,
+    "level": "A2.1",
+    "title": "Lokale Präpositionen",
+    "ar": "حروف المكان والاتجاه",
+    "rule": "nach مع المدن والبلدان بلا أداة، zu إلى شخص/جهة، bei عند شخص/جهة، aus من داخل مكان.",
+    "examples": [
+      {
+        "de": "Ich fahre nach München.",
+        "ar": "أسافر إلى ميونخ."
+      },
+      {
+        "de": "Ich gehe zum Arzt.",
+        "ar": "أذهب إلى الطبيب."
+      }
+    ],
+    "words": [
+      {
+        "de": "nach",
+        "ar": "إلى"
+      },
+      {
+        "de": "zum",
+        "ar": "إلى الـ"
+      },
+      {
+        "de": "bei",
+        "ar": "عند"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich gehe ___ meiner Oma.",
+        "options": [
+          "zu",
+          "nach",
+          "aus"
+        ],
+        "correct": "zu",
+        "why": "zu + شخص."
+      },
+      {
+        "stem": "Ich komme ___ Ägypten.",
+        "options": [
+          "aus",
+          "bei",
+          "zu"
+        ],
+        "correct": "aus",
+        "why": "aus تعبّر عن الأصل."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 10,
+    "level": "A2.1",
+    "title": "Temporale Präpositionen",
+    "ar": "حروف الزمن",
+    "rule": "am مع الأيام، um مع الساعة، im مع الشهور والفصول، seit لبداية مستمرة، vor لمدة مضت.",
+    "examples": [
+      {
+        "de": "Am Montag arbeite ich.",
+        "ar": "أعمل يوم الاثنين."
+      },
+      {
+        "de": "Seit zwei Jahren lerne ich Deutsch.",
+        "ar": "أتعلم الألمانية منذ سنتين."
+      }
+    ],
+    "words": [
+      {
+        "de": "seit",
+        "ar": "منذ"
+      },
+      {
+        "de": "vor",
+        "ar": "قبل"
+      },
+      {
+        "de": "um",
+        "ar": "عند/في الساعة"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Der Kurs beginnt ___ acht Uhr.",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "correct": "um",
+        "why": "الساعة um."
+      },
+      {
+        "stem": "___ Sommer ist es warm.",
+        "options": [
+          "Im",
+          "Am",
+          "Um"
+        ],
+        "correct": "Im",
+        "why": "الفصل im."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 11,
+    "level": "A2.1",
+    "title": "Trennbare Verben",
+    "ar": "الأفعال القابلة للانفصال",
+    "rule": "في Hauptsatz ينفصل المقطع ويلحق في نهاية الجملة. في Perfekt كثيرًا ما يأتي ge بين المقطع والجذر.",
+    "examples": [
+      {
+        "de": "Ich stehe früh auf.",
+        "ar": "أستيقظ مبكرًا."
+      },
+      {
+        "de": "Er hat die Tür aufgemacht.",
+        "ar": "فتح الباب."
+      }
+    ],
+    "words": [
+      {
+        "de": "aufstehen",
+        "ar": "ينهض"
+      },
+      {
+        "de": "anrufen",
+        "ar": "يتصل"
+      },
+      {
+        "de": "aufmachen",
+        "ar": "يفتح"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich rufe dich später ___.",
+        "options": [
+          "an",
+          "auf",
+          "ein"
+        ],
+        "correct": "an",
+        "why": "anrufen ينفصل an."
+      },
+      {
+        "stem": "Sie hat im Supermarkt ___.",
+        "options": [
+          "eingekauft",
+          "geeinkauft",
+          "einkaufen"
+        ],
+        "correct": "eingekauft",
+        "why": "einkaufen → eingekauft."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 12,
+    "level": "A2.1",
+    "title": "Reflexive Verben",
+    "ar": "الأفعال الانعكاسية",
+    "rule": "مع بعض الأفعال يكون الفاعل والمفعول نفس الشخص؛ mich، dich، sich، uns، euch، sich. مع مفعول آخر قد نستخدم Dativ.",
+    "examples": [
+      {
+        "de": "Ich freue mich auf den Urlaub.",
+        "ar": "أتطلع للإجازة."
+      },
+      {
+        "de": "Du wäschst dir die Hände.",
+        "ar": "تغسل يديك."
+      }
+    ],
+    "words": [
+      {
+        "de": "sich freuen",
+        "ar": "يفرح"
+      },
+      {
+        "de": "sich erinnern",
+        "ar": "يتذكر"
+      },
+      {
+        "de": "sich waschen",
+        "ar": "يغتسل"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Er interessiert ___ für Musik.",
+        "options": [
+          "sich",
+          "ihn",
+          "ihm"
+        ],
+        "correct": "sich",
+        "why": "sich interessieren فعل انعكاسي."
+      },
+      {
+        "stem": "Ich wasche ___ die Hände.",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "correct": "mir",
+        "why": "لأن die Hände مفعول Akk فضمير الشخص Dat."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 13,
+    "level": "A2.1",
+    "title": "Imperativ",
+    "ar": "الأمر والطلب",
+    "rule": "أمر du غالبًا من جذر الفعل، ihr من تصريف ihr دون الضمير، Sie من الفعل + Sie.",
+    "examples": [
+      {
+        "de": "Warte bitte!",
+        "ar": "انتظر من فضلك!"
+      },
+      {
+        "de": "Öffnen Sie das Fenster!",
+        "ar": "افتحوا النافذة!"
+      }
+    ],
+    "words": [
+      {
+        "de": "warten",
+        "ar": "ينتظر"
+      },
+      {
+        "de": "öffnen",
+        "ar": "يفتح"
+      },
+      {
+        "de": "bitte",
+        "ar": "من فضلك"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ bitte leise, Kinder!",
+        "options": [
+          "Seid",
+          "Sei",
+          "Sind"
+        ],
+        "correct": "Seid",
+        "why": "أمر ihr من sein: seid."
+      },
+      {
+        "stem": "___ Sie bitte hier!",
+        "options": [
+          "Warten",
+          "Wartet",
+          "Warte"
+        ],
+        "correct": "Warten",
+        "why": "الأمر الرسمي فعل + Sie."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 14,
+    "level": "A2.1",
+    "title": "Komparativ",
+    "ar": "المقارنة",
+    "rule": "الصفة في المقارنة تضيف er، وبعضها يغير حرف العلة. نستخدم als للمقارنة المختلفة وso ... wie للتساوي.",
+    "examples": [
+      {
+        "de": "Mein Zimmer ist größer als deins.",
+        "ar": "غرفتي أكبر من غرفتك."
+      },
+      {
+        "de": "Er ist so alt wie ich.",
+        "ar": "هو في مثل عمري."
+      }
+    ],
+    "words": [
+      {
+        "de": "größer",
+        "ar": "أكبر"
+      },
+      {
+        "de": "besser",
+        "ar": "أفضل"
+      },
+      {
+        "de": "schneller",
+        "ar": "أسرع"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Auto ist schneller ___ das Fahrrad.",
+        "options": [
+          "als",
+          "wie",
+          "denn"
+        ],
+        "correct": "als",
+        "why": "مع المقارنة المختلفة als."
+      },
+      {
+        "stem": "Sie ist so groß ___ ihr Bruder.",
+        "options": [
+          "wie",
+          "als",
+          "ob"
+        ],
+        "correct": "wie",
+        "why": "التساوي so...wie."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 15,
+    "level": "A2.1",
+    "title": "Superlativ",
+    "ar": "صيغة التفضيل",
+    "rule": "am + الجذر + sten أو esten في وصف الفعل/الخبر. قبل الاسم نستخدم أداة وتعريف الصفة المصرفة.",
+    "examples": [
+      {
+        "de": "Er läuft am schnellsten.",
+        "ar": "يجري بأسرع شكل."
+      },
+      {
+        "de": "Das ist der beste Film.",
+        "ar": "هذا أفضل فيلم."
+      }
+    ],
+    "words": [
+      {
+        "de": "am besten",
+        "ar": "الأفضل"
+      },
+      {
+        "de": "am längsten",
+        "ar": "الأطول"
+      },
+      {
+        "de": "der beste",
+        "ar": "الأفضل"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wer singt am ___?",
+        "options": [
+          "besten",
+          "besser",
+          "gut"
+        ],
+        "correct": "besten",
+        "why": "gut → besser → am besten."
+      },
+      {
+        "stem": "Das ist der ___ Tag.",
+        "options": [
+          "schönste",
+          "schöner",
+          "schön"
+        ],
+        "correct": "schönste",
+        "why": "تفضيل قبل الاسم der schönste."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 16,
+    "level": "A2.1",
+    "title": "Adjektiv nach bestimmtem Artikel",
+    "ar": "الصفة بعد أداة التعريف",
+    "rule": "بعد der/die/das: النهاية e في Nominativ المفرد وAkk مؤنث ومحايد. النهاية en في المذكر Akk وفي Dativ والجمع.",
+    "examples": [
+      {
+        "de": "Der neue Kollege ist nett.",
+        "ar": "الزميل الجديد لطيف."
+      },
+      {
+        "de": "Ich sehe den neuen Kollegen.",
+        "ar": "أرى الزميل الجديد."
+      }
+    ],
+    "words": [
+      {
+        "de": "neu",
+        "ar": "جديد"
+      },
+      {
+        "de": "nett",
+        "ar": "لطيف"
+      },
+      {
+        "de": "alt",
+        "ar": "قديم"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Die ___ Tasche ist schön.",
+        "options": [
+          "rote",
+          "roten",
+          "roter"
+        ],
+        "correct": "rote",
+        "why": "مؤنث Nominativ: e."
+      },
+      {
+        "stem": "Mit dem ___ Auto.",
+        "options": [
+          "neuen",
+          "neue",
+          "neuer"
+        ],
+        "correct": "neuen",
+        "why": "Dativ بعد التعريف en."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 17,
+    "level": "A2.1",
+    "title": "Adjektiv nach unbestimmtem Artikel",
+    "ar": "الصفة بعد أداة نكرة",
+    "rule": "ein/eine لا تظهر دائمًا الجنس، فتأخذ الصفة علامة er/e/es في Nominativ، وen في Akk المذكر وDativ.",
+    "examples": [
+      {
+        "de": "Ein kleiner Hund.",
+        "ar": "كلب صغير."
+      },
+      {
+        "de": "Ich kaufe ein neues Handy.",
+        "ar": "أشتري هاتفًا جديدًا."
+      }
+    ],
+    "words": [
+      {
+        "de": "klein",
+        "ar": "صغير"
+      },
+      {
+        "de": "das Handy",
+        "ar": "الهاتف"
+      },
+      {
+        "de": "günstig",
+        "ar": "رخيص"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das ist ein ___ Haus.",
+        "options": [
+          "schönes",
+          "schöne",
+          "schöner"
+        ],
+        "correct": "schönes",
+        "why": "محايد Nominativ: es."
+      },
+      {
+        "stem": "Ich sehe einen ___ Hund.",
+        "options": [
+          "kleinen",
+          "kleiner",
+          "kleines"
+        ],
+        "correct": "kleinen",
+        "why": "Akk مذكر: en."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 18,
+    "level": "A2.1",
+    "title": "Weil & denn",
+    "ar": "التعليل",
+    "rule": "weil يبدأ جملة فرعية والفعل المصرف في النهاية؛ denn يربط جملتين رئيسيتين ويبقى الفعل في الموقع الثاني.",
+    "examples": [
+      {
+        "de": "Ich gehe früh, weil ich müde bin.",
+        "ar": "أذهب مبكرًا لأنني متعب."
+      },
+      {
+        "de": "Ich bleibe, denn ich habe Zeit.",
+        "ar": "أبقى لأن لدي وقتًا."
+      }
+    ],
+    "words": [
+      {
+        "de": "weil",
+        "ar": "لأن"
+      },
+      {
+        "de": "denn",
+        "ar": "لأن"
+      },
+      {
+        "de": "müde",
+        "ar": "متعب"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich lerne, weil Deutsch wichtig ___.",
+        "options": [
+          "ist",
+          "bin",
+          "sind"
+        ],
+        "correct": "ist",
+        "why": "فعل weil في النهاية."
+      },
+      {
+        "stem": "Ich bleibe, denn ich ___ frei.",
+        "options": [
+          "bin",
+          "frei bin",
+          "sein"
+        ],
+        "correct": "bin",
+        "why": "denn لا يغير ترتيب Hauptsatz."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 19,
+    "level": "A2.1",
+    "title": "Dass-Sätze",
+    "ar": "جمل dass",
+    "rule": "dass تعني أن، وغالبًا بعد glauben، denken، sagen. الفعل المصرف في نهاية الجملة الفرعية.",
+    "examples": [
+      {
+        "de": "Ich denke, dass der Kurs gut ist.",
+        "ar": "أعتقد أن الدورة جيدة."
+      },
+      {
+        "de": "Er sagt, dass er morgen kommt.",
+        "ar": "يقول إنه سيأتي غدًا."
+      }
+    ],
+    "words": [
+      {
+        "de": "denken",
+        "ar": "يعتقد"
+      },
+      {
+        "de": "sagen",
+        "ar": "يقول"
+      },
+      {
+        "de": "glauben",
+        "ar": "يعتقد"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich weiß, dass du Deutsch ___.",
+        "options": [
+          "lernst",
+          "lerne",
+          "lernt"
+        ],
+        "correct": "lernst",
+        "why": "du + lernst في النهاية."
+      },
+      {
+        "stem": "Sie sagt, dass sie keine Zeit ___.",
+        "options": [
+          "hat",
+          "haben",
+          "hast"
+        ],
+        "correct": "hat",
+        "why": "فاعل sie مفرد → hat."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 20,
+    "level": "A2.2",
+    "title": "Wenn-Sätze",
+    "ar": "الشرط والوقت",
+    "rule": "wenn تستعمل للشرط وللأحداث المتكررة أو المستقبلية. إذا بدأت الجملة بها يأتي فعل الجملة الرئيسية بعد الفاصلة مباشرة.",
+    "examples": [
+      {
+        "de": "Wenn ich Zeit habe, lerne ich.",
+        "ar": "إذا كان لدي وقت أذاكر."
+      },
+      {
+        "de": "Ich rufe dich an, wenn ich fertig bin.",
+        "ar": "سأتصل بك عندما أنتهي."
+      }
+    ],
+    "words": [
+      {
+        "de": "wenn",
+        "ar": "إذا/عندما"
+      },
+      {
+        "de": "fertig",
+        "ar": "منته"
+      },
+      {
+        "de": "Zeit",
+        "ar": "وقت"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wenn es regnet, ___ ich zu Hause.",
+        "options": [
+          "bleibe",
+          "ich bleibe",
+          "bleibst"
+        ],
+        "correct": "bleibe",
+        "why": "الفعل مباشرة بعد الجملة الفرعية."
+      },
+      {
+        "stem": "Ich komme, wenn ich Zeit ___.",
+        "options": [
+          "habe",
+          "hat",
+          "haben"
+        ],
+        "correct": "habe",
+        "why": "الفعل في نهاية جملة wenn."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 21,
+    "level": "A2.2",
+    "title": "Als & wenn",
+    "ar": "عندما في الماضي",
+    "rule": "als لحدث واحد في الماضي، wenn للحدث المتكرر أو الحاضر/المستقبل.",
+    "examples": [
+      {
+        "de": "Als ich ein Kind war, spielte ich viel.",
+        "ar": "عندما كنت طفلًا لعبت كثيرًا."
+      },
+      {
+        "de": "Wenn ich frei habe, gehe ich spazieren.",
+        "ar": "عندما أكون متفرغًا أتمشى."
+      }
+    ],
+    "words": [
+      {
+        "de": "als",
+        "ar": "عندما (مرة في الماضي)"
+      },
+      {
+        "de": "damals",
+        "ar": "حينها"
+      },
+      {
+        "de": "jedes Mal",
+        "ar": "كل مرة"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ ich gestern ankam, war es spät.",
+        "options": [
+          "Als",
+          "Wenn",
+          "Weil"
+        ],
+        "correct": "Als",
+        "why": "حدث ماض مرة واحدة."
+      },
+      {
+        "stem": "___ ich morgen frei habe, komme ich.",
+        "options": [
+          "Wenn",
+          "Als",
+          "Denn"
+        ],
+        "correct": "Wenn",
+        "why": "المستقبل wenn."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 22,
+    "level": "A2.2",
+    "title": "Ob & indirekte Fragen",
+    "ar": "الاستفهام غير المباشر",
+    "rule": "ob لسؤال نعم/لا غير مباشر، وأداة السؤال لسؤال المعلومات. الفعل في نهاية الجملة الفرعية.",
+    "examples": [
+      {
+        "de": "Ich weiß nicht, ob er kommt.",
+        "ar": "لا أعرف هل سيأتي."
+      },
+      {
+        "de": "Wissen Sie, wann der Zug fährt?",
+        "ar": "هل تعرف متى يتحرك القطار؟"
+      }
+    ],
+    "words": [
+      {
+        "de": "ob",
+        "ar": "هل"
+      },
+      {
+        "de": "wann",
+        "ar": "متى"
+      },
+      {
+        "de": "wissen",
+        "ar": "يعرف"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich frage, ___ du Zeit hast.",
+        "options": [
+          "ob",
+          "was",
+          "dass"
+        ],
+        "correct": "ob",
+        "why": "السؤال نعم/لا ob."
+      },
+      {
+        "stem": "Weißt du, wo er ___?",
+        "options": [
+          "wohnt",
+          "wohnen",
+          "wohnst"
+        ],
+        "correct": "wohnt",
+        "why": "فعل الجملة الفرعية في النهاية."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 23,
+    "level": "A2.2",
+    "title": "Konjunktiv II: höfliche Bitten",
+    "ar": "الطلبات المهذبة",
+    "rule": "könnte، würde، hätte تُستخدم لطلب مهذب أو رغبة. يأتي الفعل الآخر في نهاية الجملة.",
+    "examples": [
+      {
+        "de": "Könnten Sie mir helfen?",
+        "ar": "هل يمكن أن تساعدني؟"
+      },
+      {
+        "de": "Ich hätte gern Wasser.",
+        "ar": "أود ماءً."
+      }
+    ],
+    "words": [
+      {
+        "de": "könnten",
+        "ar": "هل يمكن"
+      },
+      {
+        "de": "hätte gern",
+        "ar": "أود"
+      },
+      {
+        "de": "würde",
+        "ar": "سوف/أود"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ Sie bitte langsamer sprechen?",
+        "options": [
+          "Könnten",
+          "Könnt",
+          "Kannst"
+        ],
+        "correct": "Könnten",
+        "why": "Sie الرسمي جمع التصريف."
+      },
+      {
+        "stem": "Ich ___ gern einen Kaffee.",
+        "options": [
+          "hätte",
+          "hast",
+          "hat"
+        ],
+        "correct": "hätte",
+        "why": "صيغة الرغبة ich hätte."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 24,
+    "level": "A2.2",
+    "title": "Futur mit werden",
+    "ar": "المستقبل",
+    "rule": "werden المصرف + مصدر في آخر الجملة. كثيرًا ما يُستخدم الحاضر مع وقت مستقبلي واضح.",
+    "examples": [
+      {
+        "de": "Ich werde morgen lernen.",
+        "ar": "سأذاكر غدًا."
+      },
+      {
+        "de": "Wir werden bald umziehen.",
+        "ar": "سننتقل قريبًا."
+      }
+    ],
+    "words": [
+      {
+        "de": "werden",
+        "ar": "سوف"
+      },
+      {
+        "de": "umziehen",
+        "ar": "ينتقل"
+      },
+      {
+        "de": "morgen",
+        "ar": "غدًا"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wir ___ bald reisen.",
+        "options": [
+          "werden",
+          "wird",
+          "werdet"
+        ],
+        "correct": "werden",
+        "why": "wir werden."
+      },
+      {
+        "stem": "Er wird morgen ___.",
+        "options": [
+          "arbeiten",
+          "arbeitet",
+          "gearbeitet"
+        ],
+        "correct": "arbeiten",
+        "why": "بعد werden مصدر."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 25,
+    "level": "A2.2",
+    "title": "Lassen",
+    "ar": "الفعل lassen",
+    "rule": "lassen + Infinitiv يعني يسمح أو يجعل شخصًا يقوم بشيء. في المضارع يتغير مع du وer/sie: lässt.",
+    "examples": [
+      {
+        "de": "Ich lasse mein Fahrrad reparieren.",
+        "ar": "أجعل شخصًا يصلح دراجتي."
+      },
+      {
+        "de": "Sie lässt ihn schlafen.",
+        "ar": "تتركه ينام."
+      }
+    ],
+    "words": [
+      {
+        "de": "reparieren",
+        "ar": "يصلح"
+      },
+      {
+        "de": "lassen",
+        "ar": "يترك/يجعل"
+      },
+      {
+        "de": "schlafen",
+        "ar": "ينام"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Er ___ sein Auto waschen.",
+        "options": [
+          "lässt",
+          "lasse",
+          "lassen"
+        ],
+        "correct": "lässt",
+        "why": "er lässt."
+      },
+      {
+        "stem": "Ich lasse dich ___.",
+        "options": [
+          "gehen",
+          "gehst",
+          "gegangen"
+        ],
+        "correct": "gehen",
+        "why": "بعد lassen مصدر بلا zu."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 26,
+    "level": "A2.2",
+    "title": "Zu + Infinitiv",
+    "ar": "المصدر مع zu",
+    "rule": "مع versuchen، vergessen، vorhaben غالبًا zu + مصدر. في الأفعال القابلة للانفصال تأتي zu داخل الفعل.",
+    "examples": [
+      {
+        "de": "Ich versuche, Deutsch zu lernen.",
+        "ar": "أحاول تعلم الألمانية."
+      },
+      {
+        "de": "Ich habe vergessen, anzurufen.",
+        "ar": "نسيت الاتصال."
+      }
+    ],
+    "words": [
+      {
+        "de": "versuchen",
+        "ar": "يحاول"
+      },
+      {
+        "de": "vergessen",
+        "ar": "ينسى"
+      },
+      {
+        "de": "vorhaben",
+        "ar": "ينوي"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich versuche, pünktlich ___ kommen.",
+        "options": [
+          "zu",
+          "um",
+          "für"
+        ],
+        "correct": "zu",
+        "why": "versuchen + zu."
+      },
+      {
+        "stem": "Sie versucht, früh ___.",
+        "options": [
+          "aufzustehen",
+          "zu aufstehen",
+          "aufsteht"
+        ],
+        "correct": "aufzustehen",
+        "why": "zu بين المقطع والجذر."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 27,
+    "level": "A2.2",
+    "title": "Um ... zu",
+    "ar": "الهدف",
+    "rule": "um ... zu يعبّر عن الهدف عندما الفاعل في الجملتين واحد. مع اختلاف الفاعل يمكن استخدام damit.",
+    "examples": [
+      {
+        "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "ar": "أتعلم الألمانية كي أعمل في ألمانيا."
+      },
+      {
+        "de": "Er spart, um ein Auto zu kaufen.",
+        "ar": "يدخر لشراء سيارة."
+      }
+    ],
+    "words": [
+      {
+        "de": "sparen",
+        "ar": "يدخر"
+      },
+      {
+        "de": "damit",
+        "ar": "لكي"
+      },
+      {
+        "de": "um...zu",
+        "ar": "من أجل"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich gehe früh ins Bett, ___ fit zu sein.",
+        "options": [
+          "um",
+          "weil",
+          "dass"
+        ],
+        "correct": "um",
+        "why": "هدف الفاعل نفسه: um...zu."
+      },
+      {
+        "stem": "Sie erklärt es, damit wir es ___.",
+        "options": [
+          "verstehen",
+          "versteht",
+          "zu verstehen"
+        ],
+        "correct": "verstehen",
+        "why": "damit جملة فرعية مع فعل مصرف."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 28,
+    "level": "A2.2",
+    "title": "Deshalb & trotzdem",
+    "ar": "النتيجة والتناقض",
+    "rule": "deshalb تعني لذلك، trotzdem تعني رغم ذلك؛ إذا بدأت بهما الجملة، يأتي الفعل بعدها مباشرة.",
+    "examples": [
+      {
+        "de": "Es regnet, deshalb bleibe ich hier.",
+        "ar": "تمطر لذلك أبقى هنا."
+      },
+      {
+        "de": "Es regnet, trotzdem gehe ich raus.",
+        "ar": "تمطر ورغم ذلك أخرج."
+      }
+    ],
+    "words": [
+      {
+        "de": "deshalb",
+        "ar": "لذلك"
+      },
+      {
+        "de": "trotzdem",
+        "ar": "رغم ذلك"
+      },
+      {
+        "de": "raus",
+        "ar": "إلى الخارج"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich bin krank, deshalb ___ ich zu Hause.",
+        "options": [
+          "bleibe",
+          "ich bleibe",
+          "bleiben"
+        ],
+        "correct": "bleibe",
+        "why": "فعل الموقع الثاني."
+      },
+      {
+        "stem": "Es ist kalt, ___ gehe ich spazieren.",
+        "options": [
+          "trotzdem",
+          "weil",
+          "denn"
+        ],
+        "correct": "trotzdem",
+        "why": "النتيجة مخالفة للتوقع."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 29,
+    "level": "A2.2",
+    "title": "Relativsätze Nominativ",
+    "ar": "جمل الوصل",
+    "rule": "تصف اسمًا باستخدام der/die/das/die، ويتبعها فعل في النهاية. الجنس من الاسم، والحالة من دور الضمير في الجملة الفرعية.",
+    "examples": [
+      {
+        "de": "Der Mann, der dort steht, ist Arzt.",
+        "ar": "الرجل الذي يقف هناك طبيب."
+      },
+      {
+        "de": "Das Kind, das lacht, ist glücklich.",
+        "ar": "الطفل الذي يضحك سعيد."
+      }
+    ],
+    "words": [
+      {
+        "de": "der Mann",
+        "ar": "الرجل"
+      },
+      {
+        "de": "das Kind",
+        "ar": "الطفل"
+      },
+      {
+        "de": "dort",
+        "ar": "هناك"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Die Frau, ___ hier wohnt, ist nett.",
+        "options": [
+          "die",
+          "der",
+          "das"
+        ],
+        "correct": "die",
+        "why": "فاعل مؤنث Nominativ die."
+      },
+      {
+        "stem": "Das Buch, ___ auf dem Tisch liegt.",
+        "options": [
+          "das",
+          "der",
+          "die"
+        ],
+        "correct": "das",
+        "why": "محايد Nominativ das."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 30,
+    "level": "A2.2",
+    "title": "Relativsätze Akkusativ",
+    "ar": "الوصل في الأكوزاتيف",
+    "rule": "إذا كان الضمير الموصول مفعولًا مباشرًا، يصبح der → den. بقية الأشكال die/das/die تبقى.",
+    "examples": [
+      {
+        "de": "Der Film, den ich sehe, ist gut.",
+        "ar": "الفيلم الذي أشاهده جيد."
+      },
+      {
+        "de": "Die Tasche, die du kaufst, ist rot.",
+        "ar": "الحقيبة التي تشتريها حمراء."
+      }
+    ],
+    "words": [
+      {
+        "de": "sehen",
+        "ar": "يشاهد"
+      },
+      {
+        "de": "kaufen",
+        "ar": "يشتري"
+      },
+      {
+        "de": "der Film",
+        "ar": "الفيلم"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Der Arzt, ___ ich kenne, arbeitet hier.",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "correct": "den",
+        "why": "مفعول مباشر مذكر den."
+      },
+      {
+        "stem": "Das Essen, ___ wir bestellen, schmeckt gut.",
+        "options": [
+          "das",
+          "dem",
+          "den"
+        ],
+        "correct": "das",
+        "why": "محايد Akk das."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 31,
+    "level": "A2.2",
+    "title": "Indefinitpronomen",
+    "ar": "الضمائر غير المحددة",
+    "rule": "jemand = شخص ما، niemand = لا أحد، etwas = شيء ما، nichts = لا شيء، man = الناس بصورة عامة.",
+    "examples": [
+      {
+        "de": "Jemand klingelt.",
+        "ar": "شخص ما يقرع الجرس."
+      },
+      {
+        "de": "Ich habe nichts gehört.",
+        "ar": "لم أسمع شيئًا."
+      }
+    ],
+    "words": [
+      {
+        "de": "jemand",
+        "ar": "شخص"
+      },
+      {
+        "de": "niemand",
+        "ar": "لا أحد"
+      },
+      {
+        "de": "etwas",
+        "ar": "شيء"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ hat angerufen, ich kenne ihn nicht.",
+        "options": [
+          "Jemand",
+          "Nichts",
+          "Etwas"
+        ],
+        "correct": "Jemand",
+        "why": "المتصل شخص."
+      },
+      {
+        "stem": "Ich habe Hunger, aber ___ zu essen.",
+        "options": [
+          "nichts",
+          "niemand",
+          "jemand"
+        ],
+        "correct": "nichts",
+        "why": "لا شيء للأكل nichts."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 32,
+    "level": "A2.2",
+    "title": "Welcher & was für ein",
+    "ar": "السؤال عن الاختيار والنوع",
+    "rule": "welcher يطلب اختيارًا من مجموعة معروفة، was für ein يسأل النوع أو الصفة. التصريف حسب الجنس والحالة.",
+    "examples": [
+      {
+        "de": "Welchen Bus nimmst du?",
+        "ar": "أي حافلة تأخذ؟"
+      },
+      {
+        "de": "Was für ein Buch liest du?",
+        "ar": "أي نوع من الكتب تقرأ؟"
+      }
+    ],
+    "words": [
+      {
+        "de": "welcher",
+        "ar": "أي"
+      },
+      {
+        "de": "was für ein",
+        "ar": "ما نوع"
+      },
+      {
+        "de": "nehmen",
+        "ar": "يأخذ"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ Bus nimmst du, Nummer 5 oder 8?",
+        "options": [
+          "Welchen",
+          "Welcher",
+          "Welches"
+        ],
+        "correct": "Welchen",
+        "why": "اختيار ومذكر Akk."
+      },
+      {
+        "stem": "___ ein Auto hast du?",
+        "options": [
+          "Was für",
+          "Welches",
+          "Wo"
+        ],
+        "correct": "Was für",
+        "why": "السؤال عن النوع was für ein."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 33,
+    "level": "A2.2",
+    "title": "Verben mit Präpositionen",
+    "ar": "الأفعال وحروف الجر",
+    "rule": "احفظ الفعل مع حرف الجر وحالته، مثل warten auf + Akk، sprechen mit + Dat، denken an + Akk.",
+    "examples": [
+      {
+        "de": "Ich warte auf den Zug.",
+        "ar": "أنتظر القطار."
+      },
+      {
+        "de": "Ich spreche mit meiner Kollegin.",
+        "ar": "أتحدث مع زميلتي."
+      }
+    ],
+    "words": [
+      {
+        "de": "warten auf",
+        "ar": "ينتظر"
+      },
+      {
+        "de": "sprechen mit",
+        "ar": "يتحدث مع"
+      },
+      {
+        "de": "denken an",
+        "ar": "يفكر في"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich warte ___ den Arzt.",
+        "options": [
+          "auf",
+          "mit",
+          "bei"
+        ],
+        "correct": "auf",
+        "why": "warten auf + Akk."
+      },
+      {
+        "stem": "Wir sprechen ___ dem Chef.",
+        "options": [
+          "mit",
+          "auf",
+          "an"
+        ],
+        "correct": "mit",
+        "why": "sprechen mit + Dat."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 34,
+    "level": "A2.2",
+    "title": "Wo(r) & da(r)",
+    "ar": "ضمائر حروف الجر",
+    "rule": "مع الأشياء اسأل wo(r)+حرف الجر، وأجب da(r)+حرف الجر. عند الأشخاص استخدم حرف الجر + wer/wen/wem.",
+    "examples": [
+      {
+        "de": "Worauf wartest du? – Darauf.",
+        "ar": "ماذا تنتظر؟ – ذلك."
+      },
+      {
+        "de": "Mit wem sprichst du?",
+        "ar": "مع من تتحدث؟"
+      }
+    ],
+    "words": [
+      {
+        "de": "worauf",
+        "ar": "على ماذا"
+      },
+      {
+        "de": "darauf",
+        "ar": "على ذلك"
+      },
+      {
+        "de": "womit",
+        "ar": "بماذا"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ denkst du? (an den Urlaub)",
+        "options": [
+          "Woran",
+          "An wen",
+          "Womit"
+        ],
+        "correct": "Woran",
+        "why": "شيء مع an → woran."
+      },
+      {
+        "stem": "Ich warte auf das Paket. Ich warte ___.",
+        "options": [
+          "darauf",
+          "damit",
+          "daran"
+        ],
+        "correct": "darauf",
+        "why": "auf → darauf."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 35,
+    "level": "A2.2",
+    "title": "Passiv Präsens",
+    "ar": "المبني للمجهول",
+    "rule": "werden + Partizip II. مهم عندما الإجراء أهم من الفاعل. المفعول Akk في الجملة الفاعلة يصبح فاعلًا في المبني للمجهول.",
+    "examples": [
+      {
+        "de": "Das Zimmer wird gereinigt.",
+        "ar": "يتم تنظيف الغرفة."
+      },
+      {
+        "de": "Die Briefe werden geschrieben.",
+        "ar": "تُكتب الرسائل."
+      }
+    ],
+    "words": [
+      {
+        "de": "reinigen",
+        "ar": "ينظف"
+      },
+      {
+        "de": "schreiben",
+        "ar": "يكتب"
+      },
+      {
+        "de": "werden",
+        "ar": "يتم"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Essen ___ gekocht.",
+        "options": [
+          "wird",
+          "werden",
+          "ist"
+        ],
+        "correct": "wird",
+        "why": "فاعل مفرد + wird؛ Passiv Vorgang."
+      },
+      {
+        "stem": "Die Türen werden ___.",
+        "options": [
+          "geöffnet",
+          "öffnen",
+          "öffnet"
+        ],
+        "correct": "geöffnet",
+        "why": "بعد werden في المبني للمجهول Partizip II."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 36,
+    "level": "A2.2",
+    "title": "Genitiv & von",
+    "ar": "الملكية",
+    "rule": "Genitiv يعبر عن الملكية، des مع المذكر والمحايد وغالبًا s/es للاسم، der للمؤنث والجمع. von + Dativ بديل شائع في الكلام.",
+    "examples": [
+      {
+        "de": "Das Auto des Mannes.",
+        "ar": "سيارة الرجل."
+      },
+      {
+        "de": "Das ist das Handy von meiner Schwester.",
+        "ar": "هذا هاتف أختي."
+      }
+    ],
+    "words": [
+      {
+        "de": "das Auto",
+        "ar": "السيارة"
+      },
+      {
+        "de": "die Schwester",
+        "ar": "الأخت"
+      },
+      {
+        "de": "besitzen",
+        "ar": "يمتلك"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Zimmer ___ Kindes.",
+        "options": [
+          "des",
+          "der",
+          "dem"
+        ],
+        "correct": "des",
+        "why": "Kind محايد Genitiv des + es."
+      },
+      {
+        "stem": "Das Buch von ___ Freundin.",
+        "options": [
+          "meiner",
+          "meine",
+          "meinen"
+        ],
+        "correct": "meiner",
+        "why": "von + Dativ المؤنث."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  },
+  {
+    "id": 37,
+    "level": "A2.2",
+    "title": "N-Deklination",
+    "ar": "تصريف أسماء المذكر الضعيفة",
+    "rule": "بعض الأسماء المذكرة، مثل Patient وKollege، تأخذ n/en في الحالات غير Nominativ المفرد.",
+    "examples": [
+      {
+        "de": "Ich sehe den Patienten.",
+        "ar": "أرى المريض."
+      },
+      {
+        "de": "Ich spreche mit dem Kollegen.",
+        "ar": "أتحدث مع الزميل."
+      }
+    ],
+    "words": [
+      {
+        "de": "der Patient",
+        "ar": "المريض"
+      },
+      {
+        "de": "der Kollege",
+        "ar": "الزميل"
+      },
+      {
+        "de": "der Student",
+        "ar": "الطالب"
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich helfe dem ___.",
+        "options": [
+          "Studenten",
+          "Student",
+          "Students"
+        ],
+        "correct": "Studenten",
+        "why": "Student اسم ضعيف يأخذ en."
+      },
+      {
+        "stem": "Der ___ kommt.",
+        "options": [
+          "Kollege",
+          "Kollegen",
+          "Kolleges"
+        ],
+        "correct": "Kollege",
+        "why": "Nominativ دون n."
+      }
+    ],
+    "source": {
+      "title": "ABC German – A2 curriculum reference; original explanation and examples",
+      "url": "https://abcgerman.de/levels/a2"
+    }
+  }
+]

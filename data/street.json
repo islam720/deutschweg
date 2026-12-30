@@ -1,0 +1,84 @@
+{
+  "source": "https://www.youtube.com/watch?v=qMX7DudcSXI",
+  "summary": "الحلقة الثانية من سلسلة تحليل ألماني الشارع تتناول موقفًا عند الحلاق، وتستخرج عبارات لطلب خدمة عند شخص (bei dir/Ihnen)، الوصول، النداء، الاختصار في النطق، والأوامر أثناء الخلاف. التفريغ الآلي مترجم إلى الإنجليزية؛ الجمل الألمانية التالية صيغ تعليمية صحيحة من تأليفي مبنية على المعنى، لا نقل حرفي عن الفيديو. لا نستخدم الأسلوب العدواني في العمل أو مع المرضى.",
+  "cards": [
+    [
+      "Ich bin da!",
+      "Ich bin angekommen.",
+      "أنا وصلت / موجود",
+      "dar = da في هذا السياق تعني الوصول؛ لا حاجة للتعبير الرسمي.",
+      "220"
+    ],
+    [
+      "Kann ich bei dir einen Termin bekommen?",
+      "Könnte ich bei Ihnen einen Termin vereinbaren?",
+      "هل أستطيع حجز موعد عندك؟",
+      "بين معارف dir، مع مقدم خدمة رسميًا Ihnen.",
+      "413"
+    ],
+    [
+      "Ist mir egal.",
+      "Das ist für mich nicht so wichtig.",
+      "مش فارقة معايا",
+      "دارج وقد يبدو جافًا؛ الثانية ألطف في مكان العمل.",
+      "538"
+    ],
+    [
+      "Schau mal!",
+      "Schauen Sie bitte hier.",
+      "بص كده!",
+      "Imperativ مع du، والصيغة الأخرى مع Sie.",
+      "552"
+    ],
+    [
+      "Lass mich kurz erklären.",
+      "Lassen Sie mich bitte kurz erklären.",
+      "خليني أشرح بسرعة",
+      "مناسبة حسب نبرة الصوت والعلاقة.",
+      "819"
+    ],
+    [
+      "Nicht so laut, bitte.",
+      "Könnten Sie bitte etwas leiser sprechen?",
+      "ممكن تتكلم بصوت أهدأ؟",
+      "أفضل من الأمر الحاد في التمريض.",
+      "486"
+    ],
+    [
+      "Es reicht!",
+      "Ich möchte das Gespräch jetzt beenden.",
+      "كفاية!",
+      "حازمة وقد تبدو حادة؛ تجنبها عند محاولة تهدئة مريض أو زميل.",
+      "588"
+    ],
+    [
+      "Wie groß bist du?",
+      "Wie groß sind Sie?",
+      "كم طولك؟",
+      "اختيار المخاطب حسب العلاقة والاحترام.",
+      "609"
+    ]
+  ],
+  "quiz": [
+    {
+      "stem": "Welche Form ist in einer Praxis angemessen?",
+      "correct": "Könnten Sie bitte leiser sprechen?",
+      "options": [
+        "Könnten Sie bitte leiser sprechen?",
+        "Schrei nicht, Bruder!",
+        "Raus hier!"
+      ],
+      "why": "في العمل الأفضل صيغة محترمة وواضحة."
+    },
+    {
+      "stem": "Du bist bei Freunden angekommen. Was kannst du sagen?",
+      "correct": "Ich bin da!",
+      "options": [
+        "Ich bin da!",
+        "Ich bin draußen gewesen.",
+        "Ich bin die Ankunft."
+      ],
+      "why": "Ich bin da! تعني وصلت/أنا موجود."
+    }
+  ]
+}

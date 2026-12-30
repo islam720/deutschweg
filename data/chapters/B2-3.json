@@ -1,0 +1,93 @@
+{
+  "chapter": {
+    "id": "B2-3",
+    "num": 3,
+    "level": "B2",
+    "title": "Ausbildung und Beruf",
+    "ar": "المهن والتطور المهني",
+    "topics": [],
+    "rule": "um … zu يعبر عن هدف، ohne … zu عن غياب فعل ملازم، statt … zu البديل؛ عندما يختلف الفاعل في جملة الهدف استخدم damit. اكتب طلبًا مهنيًا واضحًا مع خبرات ودافع.",
+    "words": [
+      {
+        "de": "die Weiterbildung",
+        "ar": "تدريب مستمر"
+      },
+      {
+        "de": "die Bewerbung",
+        "ar": "طلب توظيف"
+      },
+      {
+        "de": "abwechslungsreich",
+        "ar": "متنوع"
+      },
+      {
+        "de": "die Belastung",
+        "ar": "العبء"
+      },
+      {
+        "de": "die Voraussetzung",
+        "ar": "متطلب"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich besuche eine Weiterbildung, um meine Fachkenntnisse zu vertiefen.",
+        "ar": "أحضر تدريبًا لتطوير معرفتي المتخصصة."
+      },
+      {
+        "de": "Statt lange zu warten, frage ich nach dem Stand meiner Bewerbung.",
+        "ar": "بدل الانتظار طويلًا أستفسر عن حالة طلب التوظيف."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich lerne Deutsch, ___ ich im Ausland arbeiten kann.",
+        "correct": "damit",
+        "options": [
+          "damit",
+          "ohne",
+          "statt"
+        ],
+        "why": "damit + جملة بنتيجة هدف وفعل آخرًا."
+      },
+      {
+        "stem": "Sie ging, ohne sich ___.",
+        "correct": "zu verabschieden",
+        "options": [
+          "zu verabschieden",
+          "verabschiedet",
+          "verabschieden zu"
+        ],
+        "why": "ohne … zu + Infinitiv."
+      }
+    ],
+    "speaking": "اعرض مسارك المهني وخطة التطوير ومخاطرها بطريقة مترابطة.",
+    "writing": "اكتب فقرة دافع للتقديم على تدريب مهني (100 كلمة).",
+    "model": "Durch meine Berufserfahrung habe ich gelernt, Verantwortung zu übernehmen. Um meine Kenntnisse weiterzuentwickeln, möchte ich an Ihrer Weiterbildung teilnehmen. Besonders wichtig ist mir der Austausch mit erfahrenen Fachkräften.",
+    "listening": "Der Beruf kann abwechslungsreich sein, bringt aber neue Anforderungen mit sich. Wer sich kontinuierlich weiterbildet, kann besser auf Veränderungen reagieren. Nicht jede Weiterbildung passt jedoch zu jedem beruflichen Ziel.",
+    "listenQ": {
+      "stem": "Was ist die zentrale Aussage?",
+      "correct": "Weiterbildung sollte zu den beruflichen Zielen passen.",
+      "options": [
+        "Weiterbildung sollte zu den beruflichen Zielen passen.",
+        "Alle Weiterbildungen sind gleich nützlich.",
+        "Berufliche Veränderungen sind immer negativ."
+      ],
+      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+    },
+    "reading": {
+      "text": "Weiterbildungen sind besonders dann sinnvoll, wenn sie an die tatsächlichen Anforderungen eines Berufs anknüpfen. Statt möglichst viele Zertifikate zu sammeln, sollte man gezielt Kompetenzen ausbauen, die für die weitere Entwicklung relevant sind.",
+      "q": {
+        "stem": "Was ist die Empfehlung?",
+        "correct": "Passende Kompetenzen gezielt ausbauen.",
+        "options": [
+          "Passende Kompetenzen gezielt ausbauen.",
+          "Möglichst viele Zertifikate sammeln.",
+          "Weiterbildung ausschließlich vermeiden."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

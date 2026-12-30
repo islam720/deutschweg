@@ -1,0 +1,2662 @@
+{
+  "chapter": {
+    "id": "A2-2",
+    "num": 2,
+    "level": "A2.1",
+    "title": "Schule, Ausbildung und Beruf",
+    "ar": "المدرسة والتدريب المهني والامتحانات والأفعال الناقصة في الماضي",
+    "topics": [
+      3,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "rule": "للحديث عن المدرسة والدراسة والتدريب في الماضي نستخدم Modalverben في Präteritum: konnte, musste, durfte, wollte, sollte, mochte (بدون نقط Umlaut!) مع بقاء المصدر Infinitiv في نهاية الجملة. ونعبّر عن الآراء بـ dass، وعن مرحلة واحدة بالماضي بـ als (مقابل wenn للتكرار والشرط)، ونقارن بين المهن وطرق التعلم باستخدام Komparativ + als و so … wie.",
+    "words": [
+      {
+        "de": "das Lieblingsfach",
+        "form": "die Lieblingsfächer",
+        "ar": "المادة الدراسية المفضلة",
+        "example": "In der Schule war Biologie immer mein Lieblingsfach.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Schulfach",
+        "form": "die Schulfächer",
+        "ar": "المادة الدراسية",
+        "example": "Welche Schulfächer fandest du am interessantesten?",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Grundschule",
+        "form": "die Grundschulen",
+        "ar": "المدرسة الابتدائية",
+        "example": "In Deutschland dauert die Grundschule meistens vier Jahre.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Gymnasium",
+        "form": "die Gymnasien",
+        "ar": "المدرسة الثانوية الأكاديمية",
+        "example": "Nach dem Gymnasium machen viele Schülerinnen das Abitur.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Abitur",
+        "form": "Singular",
+        "ar": "شهادة الثانوية العامة الألمانية",
+        "example": "Mit dem Abitur darf man an jeder Universität studieren.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Abschluss",
+        "form": "die Abschlüsse",
+        "ar": "الشهادة الدراسية / التخرج",
+        "example": "Nach drei Jahren Ausbildung bekommt man einen staatlichen Abschluss.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Zeugnis",
+        "form": "die Zeugnisse",
+        "ar": "الشهادة (درجات / خبرة عمل)",
+        "example": "Für die Bewerbung braucht man Kopien von allen Zeugnissen.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Note",
+        "form": "die Noten",
+        "ar": "الدرجة / التقدير",
+        "example": "In Deutschland ist die Note 1 („sehr gut“) die beste Note.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Hausaufgabe",
+        "form": "die Hausaufgaben",
+        "ar": "الواجب المنزلي",
+        "example": "Früher musste ich nachmittags zuerst meine Hausaufgaben machen.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Unterricht",
+        "form": "Singular",
+        "ar": "الحصة / التدريس",
+        "example": "Der praktische Unterricht im Labor hat mir besonders gefallen.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Stundenplan",
+        "form": "die Stundenpläne",
+        "ar": "الجدول الدراسي",
+        "example": "Am Montag stehen Mathe, Biologie und Englisch auf dem Stundenplan.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Klassenfahrt",
+        "form": "die Klassenfahrten",
+        "ar": "الرحلة المدرسية",
+        "example": "An unsere Klassenfahrt ans Meer erinnere ich mich noch gern.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Studium",
+        "form": "die Studien",
+        "ar": "الدراسة الجامعية",
+        "example": "Während des Studiums habe ich mehrere Praktika gemacht.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Universität",
+        "form": "die Universitäten (Uni)",
+        "ar": "الجامعة",
+        "example": "An der Universität lernt man sehr selbstständig.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Vorlesung",
+        "form": "die Vorlesungen",
+        "ar": "المحاضرة الجامعية",
+        "example": "Die Vorlesung in Anatomie beginnt jeden Dienstag um acht Uhr.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Semester",
+        "form": "die Semester",
+        "ar": "الفصل الدراسي الجامعي",
+        "example": "Im dritten Semester hatte ich meine erste klinische Prüfung.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Stipendium",
+        "form": "die Stipendien",
+        "ar": "المنحة الدراسية",
+        "example": "Sie hat ein Stipendium für ihr Masterstudium bekommen.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Bibliothek",
+        "form": "die Bibliotheken",
+        "ar": "المكتبة",
+        "example": "Vor den Prüfungen lerne ich am liebsten in der ruhigen Bibliothek.",
+        "category": "Schule & Studium · المدرسة والدراسة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Ausbildung",
+        "form": "die Ausbildungen",
+        "ar": "التدريب المهني المزدوج",
+        "example": "Eine duale Ausbildung verbindet Berufsschule und Praxis im Betrieb.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Berufsschule",
+        "form": "die Berufsschulen",
+        "ar": "المدرسة المهنية",
+        "example": "Die Auszubildenden gehen zwei Tage pro Woche in die Berufsschule.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Auszubildende",
+        "form": "die Auszubildenden (Azubi)",
+        "ar": "المتدرّب المهني",
+        "example": "Als Auszubildender lernt man den Beruf direkt in der Praxis.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Praktikum",
+        "form": "die Praktika",
+        "ar": "التدريب العملي المؤقت",
+        "example": "Vor der Ausbildung habe ich ein Praktikum im Krankenhaus gemacht.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Anerkennung",
+        "form": "die Anerkennungen",
+        "ar": "معادلة الشهادة المهنية",
+        "example": "Für die Anerkennung meines Pflegeabschlusses brauche ich B2-Deutsch.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Berufswunsch",
+        "form": "die Berufswünsche",
+        "ar": "المهنة المرغوبة / حلم الوظيفة",
+        "example": "Als Kind war mein Berufswunsch Pilot oder Arzt.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Traumberuf",
+        "form": "die Traumberufe",
+        "ar": "وظيفة الأحلام",
+        "example": "Krankenpfleger ist ein anspruchsvoller Beruf, aber für viele ein Traumberuf.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Pflegefachkraft",
+        "form": "die Pflegefachkräfte",
+        "ar": "أخصائي/أخصائية تمريض",
+        "example": "Pflegefachkräfte werden in vielen Kliniken dringend gesucht.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Mechaniker",
+        "form": "die Mechaniker / die Mechanikerin",
+        "ar": "الميكانيكي",
+        "example": "Mein Bruder macht eine Ausbildung als Kfz-Mechaniker.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Informatiker",
+        "form": "die Informatiker / die Informatikerin",
+        "ar": "متخصص المعلوماتية / البرمجة",
+        "example": "Als Informatikerin programmiert sie medizinische Software.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Erzieher",
+        "form": "die Erzieher / die Erzieherin",
+        "ar": "مربي الأطفال (في الروضة)",
+        "example": "Erzieherinnen arbeiten meist in Kindergärten und Schulen.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Apotheker",
+        "form": "die Apotheker / die Apothekerin",
+        "ar": "الصيدلي",
+        "example": "Die Apothekerin berät Kunden zu Medikamenten.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Betrieb",
+        "form": "die Betriebe",
+        "ar": "المؤسسة / مكان التدريب العملي",
+        "example": "Im Betrieb übernehmen die Azubis immer mehr eigene Aufgaben.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Praxis",
+        "form": "die Praxen (auch: praktische Erfahrung)",
+        "ar": "العيادة / وأيضًا التطبيق العملي",
+        "example": "Theorie und Praxis gehören in der Ausbildung zusammen.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Theorie",
+        "form": "die Theorien",
+        "ar": "الجانب النظري",
+        "example": "In der Theorie klingt manches einfacher als in der Praxis.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Karriere",
+        "form": "die Karrieren",
+        "ar": "المسيرة المهنية",
+        "example": "Sprachkenntnisse eröffnen neue Wege für die Karriere.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Vertrag",
+        "form": "die Verträge (Ausbildungsvertrag)",
+        "ar": "العقد (عقد التدريب/العمل)",
+        "example": "Nach dem Gespräch haben beide Seiten den Ausbildungsvertrag unterschrieben.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Prüfung",
+        "form": "die Prüfungen",
+        "ar": "الامتحان",
+        "example": "Ich bereite mich intensiv auf die schriftliche und mündliche Prüfung vor.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Prüfung bestehen",
+        "form": "bestand · hat bestanden",
+        "ar": "ينجح في الامتحان",
+        "example": "Alle aus unserer Lerngruppe haben die A2-Prüfung bestanden!",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "durchfallen",
+        "form": "fiel durch · ist durchgefallen (bei + Dat.)",
+        "ar": "يرسب في الامتحان",
+        "example": "Wer bei der Prüfung durchfällt, darf sie wiederholen.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Zertifikat",
+        "form": "die Zertifikate",
+        "ar": "الشهادة المعتمدة (مثل Goethe/telc)",
+        "example": "Nach dem Kurs erhalten Sie ein offizielles Zertifikat.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Qualifikation",
+        "form": "die Qualifikationen",
+        "ar": "المؤهل / الكفاءة",
+        "example": "Zusätzliche Qualifikationen verbessern die Chancen auf dem Arbeitsmarkt.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Kenntnisse",
+        "form": "Plural (Sprachkenntnisse)",
+        "ar": "المعارف / المهارات (مثل مهارات اللغة)",
+        "example": "Gute Sprachkenntnisse sind im Gespräch mit Patienten unverzichtbar.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Fähigkeit",
+        "form": "die Fähigkeiten",
+        "ar": "القدرة / المهارة",
+        "example": "Teamfähigkeit und Geduld sind wichtige Fähigkeiten.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Stärke",
+        "form": "die Stärken",
+        "ar": "نقطة القوة",
+        "example": "Eine meiner Stärken ist, dass ich auch unter Zeitdruck ruhig bleibe.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Schwäche",
+        "form": "die Schwächen",
+        "ar": "نقطة الضعف",
+        "example": "Wir arbeiten gezielt an unseren Schwächen beim Hören.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Vorbereitung",
+        "form": "die Vorbereitungen",
+        "ar": "التحضير / الاستعداد",
+        "example": "Eine gute Vorbereitung reduziert die Nervosität vor dem Test.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Präsentation",
+        "form": "die Präsentationen",
+        "ar": "العرض التقديمي",
+        "example": "Morgen halte ich eine kurze Präsentation über meinen Beruf.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Disziplin",
+        "form": "Singular",
+        "ar": "الانضباط / الالتزام",
+        "example": "Regelmäßiges Lernen braucht ein bisschen Disziplin.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Konzentration",
+        "form": "Singular",
+        "ar": "التركيز",
+        "example": "Nach einer kurzen Pause ist meine Konzentration wieder besser.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Fehler",
+        "form": "die Fehler",
+        "ar": "الخطأ",
+        "example": "Aus Fehlern lernt man am meisten – hab keine Angst vor Fehlern!",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Fortschritt",
+        "form": "die Fortschritte",
+        "ar": "التقدم",
+        "example": "Nach vier Wochen sieht man schon einen deutlichen Fortschritt.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "können (Prät.)",
+        "form": "konnte · hat gekonnt",
+        "ar": "استطاع / كان يستطيع",
+        "example": "Früher konnte ich noch keine langen Texte auf Deutsch lesen.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "müssen (Prät.)",
+        "form": "musste · hat gemusst",
+        "ar": "اضطر / كان يجب أن",
+        "example": "Vor der Prüfung musste ich auch am Wochenende lernen.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "dürfen (Prät.)",
+        "form": "durfte · hat gedurft",
+        "ar": "سُمِح له",
+        "example": "In der Schule durften wir im Unterricht keine Handys benutzen.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "wollen (Prät.)",
+        "form": "wollte · hat gewollt",
+        "ar": "أراد",
+        "example": "Als Kind wollte ich immer Tierärztin werden.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "sollen (Prät.)",
+        "form": "sollte · hat gesollt",
+        "ar": "كان ينبغي عليه",
+        "example": "Wir sollten für heute einen kurzen Aufsatz schreiben.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "mögen (Prät.)",
+        "form": "mochte · hat gemocht",
+        "ar": "أحبّ (شيئًا/مادة)",
+        "example": "Ich mochte Biologie viel lieber als Physik.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "sich vorbereiten",
+        "form": "bereitete sich vor · hat sich vorbereitet (auf + Akk.)",
+        "ar": "يستعد لـ",
+        "example": "Ich bereite mich gezielt auf die Fachsprachprüfung vor.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "sich bewerben",
+        "form": "bewarb sich · hat sich beworben (um + Akk.)",
+        "ar": "يتقدم لوظيفة",
+        "example": "Nach dem Abschluss bewirbt er sich um eine Stelle in der Klinik.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "sich erinnern",
+        "form": "erinnerte sich · hat sich erinnert (an + Akk.)",
+        "ar": "يتذكر",
+        "example": "Erinnerst du dich noch an deinen ersten Schultag?",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "bestehen",
+        "form": "bestand · hat bestanden",
+        "ar": "ينجح في (امتحان)",
+        "example": "Mit guter Vorbereitung wirst du die Prüfung sicher bestehen.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "wiederholen",
+        "form": "wiederholte · hat wiederholt",
+        "ar": "يعيد / يراجع",
+        "example": "Vor dem Test wiederholen wir die Modalverben im Präteritum.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "erklären",
+        "form": "erklärte · hat erklärt",
+        "ar": "يشرح",
+        "example": "Unser Lehrer konnte schwierige Regeln sehr einfach erklären.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "verbessern",
+        "form": "verbesserte · hat verbessert",
+        "ar": "يحسّن",
+        "example": "Durch tägliches Lesen verbessere ich meinen Wortschatz.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "schaffen",
+        "form": "schaffte · hat geschafft",
+        "ar": "ينجز / ينجح في تجاوز",
+        "example": "Du schaffst das – mach einfach jeden Tag weiter!",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "empfehlen",
+        "form": "empfahl · hat empfohlen (empfiehlt)",
+        "ar": "ينصح بـ / يوصي بـ",
+        "example": "Welche Lernmethode kannst du mir empfehlen?",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "entscheiden",
+        "form": "entschied · hat entschieden",
+        "ar": "يقرر",
+        "example": "Nach der Schule musste ich entscheiden: Studium oder Ausbildung?",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "übernehmen",
+        "form": "übernahm · hat übernommen",
+        "ar": "يتولى (مسؤولية / مهمة)",
+        "example": "Im zweiten Ausbildungsjahr übernimmt man mehr Verantwortung.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "aufpassen",
+        "form": "passte auf · hat aufgepasst",
+        "ar": "ينتبه / يركز",
+        "example": "Im Unterricht musste man gut aufpassen.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "mitschreiben",
+        "form": "schrieb mit · hat mitgeschrieben",
+        "ar": "يدوّن الملاحظات أثناء الشرح",
+        "example": "In der Vorlesung schreibe ich die wichtigsten Punkte mit.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "auswendig lernen",
+        "form": "lernte auswendig · hat auswendig gelernt",
+        "ar": "يحفظ عن ظهر قلب",
+        "example": "Statt nur Regeln auswendig zu lernen, übe ich ganze Sätze.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "versuchen",
+        "form": "versuchte · hat versucht",
+        "ar": "يحاول",
+        "example": "Ich versuche, jeden Tag zehn Minuten laut auf Deutsch zu sprechen.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "träumen",
+        "form": "träumte · hat geträumt (von + Dat.)",
+        "ar": "يحلم بـ",
+        "example": "Als Jugendlicher träumte er von einem Studium im Ausland.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "beenden",
+        "form": "beendete · hat beendet",
+        "ar": "يُنهي",
+        "example": "Im Juni beendet sie ihren Sprachkurs.",
+        "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "dass",
+        "form": "Nebensatz (Verb am Ende)",
+        "ar": "أنّ (تربط رأيًا أو معلومة)",
+        "example": "Ich finde, dass eine praktische Ausbildung sehr nützlich ist.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "als",
+        "form": "Nebensatz (einmalig in der Vergangenheit)",
+        "ar": "عندما (لمرة واحدة أو مرحلة بالماضي)",
+        "example": "Als ich zehn Jahre alt war, wollte ich Arzt werden.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "wenn",
+        "form": "Nebensatz (Bedingung / wiederholt)",
+        "ar": "إذا / كلما",
+        "example": "Wenn man regelmäßig übt, sieht man schnell Erfolge.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "ob",
+        "form": "indirekte Ja-/Nein-Frage (Verb am Ende)",
+        "ar": "ما إذا كان / هل (في السؤال غير المباشر)",
+        "example": "Ich frage mich, ob ich morgen genug Zeit zum Lernen habe.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "als (Vergleich)",
+        "form": "Komparativ + als",
+        "ar": "مِن (في المقارنة عند الاختلاف)",
+        "example": "Die praktische Arbeit ist interessanter als die reine Theorie.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "so … wie",
+        "form": "Positiv (Gleichheit)",
+        "ar": "مثل / بنفس قدر",
+        "example": "Mündliches Üben ist genauso wichtig wie Grammatik.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "lieber / am liebsten",
+        "form": "Steigerung von „gern“",
+        "ar": "بشكل مفضّل أكثر / الأكثر تفضيلًا",
+        "example": "Ich lerne lieber mit Beispielen als mit trockenen Listen.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "besser / am besten",
+        "form": "Steigerung von „gut“",
+        "ar": "أفضل / الأفضل",
+        "example": "Morgens kann ich mich am besten konzentrieren.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "streng",
+        "form": "Adjektiv",
+        "ar": "صارم / حازم",
+        "example": "Unser Mathelehrer war streng, aber immer fair.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "fair",
+        "form": "Adjektiv",
+        "ar": "عادل / منصف",
+        "example": "Die Bewertung in der Prüfung war sehr fair.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "praktisch",
+        "form": "Adjektiv",
+        "ar": "عملي",
+        "example": "Die praktischen Übungen helfen mir am meisten.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "theoretisch",
+        "form": "Adjektiv",
+        "ar": "نظري",
+        "example": "Der Kurs hat einen theoretischen und einen praktischen Teil.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "schriftlich",
+        "form": "Adjektiv",
+        "ar": "تحريري / كتابي",
+        "example": "Am Montag ist die schriftliche Prüfung.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "mündlich",
+        "form": "Adjektiv",
+        "ar": "شفهي",
+        "example": "Für die mündliche Prüfung übe ich Dialoge mit einer Partnerin.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "staatlich",
+        "form": "Adjektiv",
+        "ar": "حكومي / معتمد من الدولة",
+        "example": "Sie hat eine staatliche Anerkennung als Pflegefachkraft.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "anspruchsvoll",
+        "form": "Adjektiv",
+        "ar": "متطلب / يحتاج مجهودًا عاليًا",
+        "example": "Die Arbeit auf der Intensivstation ist anspruchsvoll, aber sinnvoll.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "sinnvoll",
+        "form": "Adjektiv",
+        "ar": "ذو معنى / مفيد",
+        "example": "Ich möchte einen sinnvollen Beruf ausüben, in dem ich Menschen helfe.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "nützlich",
+        "form": "Adjektiv",
+        "ar": "نافع / مفيد عمليًا",
+        "example": "Diese Redemittel sind im Berufsalltag sehr nützlich.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "erforderlich",
+        "form": "Adjektiv",
+        "ar": "مطلوب / ضروري",
+        "example": "Für diese Stelle sind gute Deutschkenntnisse erforderlich.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "sicher",
+        "form": "Adjektiv",
+        "ar": "واثق / آمن",
+        "example": "Nach vielen Übungen fühle ich mich beim Sprechen sicherer.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "unsicher",
+        "form": "Adjektiv",
+        "ar": "غير واثق / متردد",
+        "example": "Bei neuen Grammatikregeln bin ich am Anfang manchmal unsicher.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "fleißig",
+        "form": "Adjektiv",
+        "ar": "مجتهد",
+        "example": "Wer fleißig übt, besteht auch schwierige Prüfungen.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "kreativ",
+        "form": "Adjektiv",
+        "ar": "مبدع",
+        "example": "Sie hat immer kreative Ideen für den Unterricht.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "zuverlässig",
+        "form": "Adjektiv",
+        "ar": "موثوق / يُعتمد عليه",
+        "example": "Arbeitgeber schätzen zuverlässige Mitarbeiterinnen sehr.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "pünktlich",
+        "form": "Adjektiv",
+        "ar": "منضبط بالمواعيد",
+        "example": "Im Praktikum war ich jeden Morgen pünktlich um sieben da.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "dringend",
+        "form": "Adjektiv / Adverb",
+        "ar": "بشكل عاجل / ماسّ",
+        "example": "Gut ausgebildete Fachkräfte werden dringend gesucht.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "unbedingt",
+        "form": "Adverb",
+        "ar": "حتماً / لا بد",
+        "example": "Ich möchte unbedingt bald das B1-Zertifikat machen.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "schließlich",
+        "form": "Adverb",
+        "ar": "في النهاية / أخيرًا",
+        "example": "Nach langem Überlegen habe ich mich schließlich für die Pflege entschieden.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "damals",
+        "form": "Adverb",
+        "ar": "آنذاك / في ذلك الوقت",
+        "example": "Damals wollte ich eigentlich Architektur studieren.",
+        "category": "Vergleich & Sätze · المقارنة والروابط",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "der Arbeitsmarkt",
+        "form": "Singular",
+        "ar": "سوق العمل",
+        "example": "Auf dem Arbeitsmarkt sind gute Sprachkenntnisse ein großer Vorteil.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Fachsprache",
+        "form": "die Fachsprachen",
+        "ar": "اللغة التخصصية / المهنية",
+        "example": "Nach B2 beginnt das Training für die medizinische Fachsprache.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Lerntechnik",
+        "form": "die Lerntechniken",
+        "ar": "أسلوب / تقنية المذاكرة",
+        "example": "Wiederholung in Abständen ist eine sehr wirksame Lerntechnik.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Teamfähigkeit",
+        "form": "Singular",
+        "ar": "القدرة على العمل ضمن فريق",
+        "example": "Im Krankenhaus ist Teamfähigkeit genauso wichtig wie Fachwissen.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Berufserfahrung",
+        "form": "die Berufserfahrungen",
+        "ar": "الخبرة المهنية",
+        "example": "Ich bringe vier Jahre Berufserfahrung aus der Chirurgie mit.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Fortbildung",
+        "form": "die Fortbildungen",
+        "ar": "الدورة التدريبية التخصصية",
+        "example": "Nächsten Monat besuche ich eine Fortbildung zum Thema Hygiene.",
+        "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "das Fachwissen",
+        "form": "Singular",
+        "ar": "المعرفة التخصصية",
+        "example": "Sie verbindet starkes Fachwissen mit viel Empathie.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      },
+      {
+        "de": "die Prüfungsangst",
+        "form": "Singular",
+        "ar": "قلق / رهبة الامتحان",
+        "example": "Probeklausuren helfen sehr gegen Prüfungsangst.",
+        "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+        "source": "Spektrum/A2-Themen · Kapitel 2"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Als ich noch zur Schule ging, musste ich jeden Nachmittag Hausaufgaben machen.",
+        "ar": "عندما كنت ما زلت في المدرسة، كان عليّ عمل الواجبات كل بعد ظهر."
+      },
+      {
+        "de": "Früher durften wir im Unterricht keine Handys benutzen.",
+        "ar": "في السابق لم يكن مسموحًا لنا باستخدام الهواتف في الحصة."
+      },
+      {
+        "de": "Ich finde, dass praktische Erfahrung genauso wichtig ist wie die Theorie.",
+        "ar": "أرى أن الخبرة العملية مهمة تمامًا مثل الجانب النظري."
+      },
+      {
+        "de": "Morgens kann ich mich besser konzentrieren als spät am Abend.",
+        "ar": "في الصباح أستطيع التركيز بشكل أفضل من المساء المتأخر."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Früher ___ ich noch nicht gut auf Deutsch schreiben. (können)",
+        "correct": "konnte",
+        "options": [
+          "konnte",
+          "könnte",
+          "kann"
+        ],
+        "whyDe": "Präteritum von „können“ verliert den Umlaut: ich konnte.",
+        "why": "الماضي البسيط من können بدون Umlaut هو konnte."
+      },
+      {
+        "stem": "Vor der Prüfung ___ wir jeden Abend lange lernen. (müssen)",
+        "correct": "mussten",
+        "options": [
+          "mussten",
+          "müssten",
+          "müssen"
+        ],
+        "whyDe": "Präteritum von „müssen“ ohne Umlaut: wir mussten.",
+        "why": "Präteritum من müssen هو mussten (بدون ü)."
+      },
+      {
+        "stem": "In der Schule ___ wir im Unterricht nicht telefonieren. (dürfen)",
+        "correct": "durften",
+        "options": [
+          "durften",
+          "dürften",
+          "darfen"
+        ],
+        "whyDe": "Präteritum von „dürfen“ ohne Umlaut: wir durften.",
+        "why": "Präteritum من dürfen هو durften (بدون ü)."
+      },
+      {
+        "stem": "Als Kind ___ Ben unbedingt Lehrer werden. (wollen)",
+        "correct": "wollte",
+        "options": [
+          "wollte",
+          "willte",
+          "wollten"
+        ],
+        "whyDe": "Präteritum von „wollen“ (3. Person Singular): er wollte.",
+        "why": "الماضي من wollen مع المفرد هو wollte."
+      },
+      {
+        "stem": "Wir mussten gestern drei Stunden für den Test ___.",
+        "correct": "lernen",
+        "options": [
+          "lernen",
+          "gelernt",
+          "lernten"
+        ],
+        "whyDe": "Bei Modalverben im Präteritum steht das Vollverb im Infinitiv am Satzende.",
+        "why": "مع الفعل الناقص في الماضي يبقى الفعل الأساسي في المصدر (Infinitiv) في النهاية."
+      },
+      {
+        "stem": "Als Kind ___ ich Biologie lieber als Mathematik. (mögen)",
+        "correct": "mochte",
+        "options": [
+          "mochte",
+          "möchte",
+          "magte"
+        ],
+        "whyDe": "Präteritum von „mögen“ lautet „mochte“ (ich mochte Biologie).",
+        "why": "الماضي البسيط من mögen هو mochte."
+      },
+      {
+        "stem": "___ ich sechzehn Jahre alt war, machte ich mein erstes Praktikum.",
+        "correct": "Als",
+        "options": [
+          "Als",
+          "Wenn",
+          "Ob"
+        ],
+        "whyDe": "Für eine einmalige Zeitspanne in der Vergangenheit nutzt man „als“.",
+        "why": "لحدث أو مرحلة واحدة في الماضي نستخدم als وليس wenn."
+      },
+      {
+        "stem": "___ man jeden Tag übt, besteht man die Prüfung viel leichter.",
+        "correct": "Wenn",
+        "options": [
+          "Wenn",
+          "Als",
+          "Ob"
+        ],
+        "whyDe": "Für Bedingungen und allgemeine Regeln in der Gegenwart steht „wenn“.",
+        "why": "للشرط أو القاعدة العامة في الحاضر نستخدم wenn."
+      },
+      {
+        "stem": "Ich finde, ___ eine duale Ausbildung sehr praktisch ist.",
+        "correct": "dass",
+        "options": [
+          "dass",
+          "ob",
+          "weil"
+        ],
+        "whyDe": "Nach Meinungsverben wie „ich finde / ich glaube / ich denke“ steht ein dass-Satz.",
+        "why": "بعد أفعال الرأي (ich finde) نستخدم dass مع الفعل في آخر الجملة."
+      },
+      {
+        "stem": "Ich weiß noch nicht, ___ ich nächstes Jahr ein Studium beginne.",
+        "correct": "ob",
+        "options": [
+          "ob",
+          "dass",
+          "wenn"
+        ],
+        "whyDe": "Für indirekte Ja-/Nein-Fragen (Unsicherheit) benutzt man „ob“.",
+        "why": "للسؤال غير المباشر بمعنى «ما إذا / هل» نستخدم ob."
+      },
+      {
+        "stem": "Die Praxis im Krankenhaus ist spannender ___ die reine Theorie.",
+        "correct": "als",
+        "options": [
+          "als",
+          "wie",
+          "dann"
+        ],
+        "whyDe": "Nach dem Komparativ (spannender) steht immer „als“.",
+        "why": "بعد صيغة المقارنة (Komparativ) نستخدم دائمًا als."
+      },
+      {
+        "stem": "Sprechen ist genauso wichtig ___ Grammatik.",
+        "correct": "wie",
+        "options": [
+          "wie",
+          "als",
+          "über"
+        ],
+        "whyDe": "Bei Gleichheit (so / genauso + Adjektiv) steht immer „wie“.",
+        "why": "عند التساوي (genauso … wie) نستخدم دائمًا wie."
+      },
+      {
+        "stem": "Morgens kann ich mich ___ konzentrieren als abends. (gut)",
+        "correct": "besser",
+        "options": [
+          "besser",
+          "guter",
+          "mehr gut"
+        ],
+        "whyDe": "Unregelmäßiger Komparativ von „gut“ ist „besser“ (am besten).",
+        "why": "صيغة المقارنة الشاذة من gut هي besser."
+      },
+      {
+        "stem": "Ich lerne ___ mit Dialogen als mit langen Tabellen. (gern)",
+        "correct": "lieber",
+        "options": [
+          "lieber",
+          "gerner",
+          "am besten"
+        ],
+        "whyDe": "Unregelmäßiger Komparativ von „gern“ ist „lieber“ (am liebsten).",
+        "why": "صيغة المقارنة الشاذة من gern هي lieber."
+      },
+      {
+        "stem": "Sie arbeitet ___ Pflegefachkraft in einer Klinik.",
+        "correct": "als",
+        "options": [
+          "als",
+          "wie",
+          "für"
+        ],
+        "whyDe": "Für Berufe benutzt man „arbeiten als + Beruf“ (ohne Artikel).",
+        "why": "قبل المهنة مع arbeiten نستخدم als بدون أداة (arbeiten als Pflegefachkraft)."
+      },
+      {
+        "stem": "Er bereitet sich intensiv ___ die mündliche Prüfung vor.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "für",
+          "über"
+        ],
+        "whyDe": "Feste Verbindung: „sich vorbereiten auf + Akkusativ“.",
+        "why": "الفعل sich vorbereiten يأخذ دائمًا حرف الجر auf + Akk."
+      },
+      {
+        "stem": "Nach dem Kurs bewirbt sie sich ___ eine Ausbildungsstelle.",
+        "correct": "um",
+        "options": [
+          "um",
+          "auf",
+          "an"
+        ],
+        "whyDe": "Feste Verbindung: „sich bewerben um + Akkusativ“.",
+        "why": "الفعل sich bewerben يأخذ دائمًا حرف الجر um + Akk."
+      },
+      {
+        "stem": "Erinnerst du dich noch ___ unsere alte Klassenfahrt?",
+        "correct": "an",
+        "options": [
+          "an",
+          "über",
+          "auf"
+        ],
+        "whyDe": "Feste Verbindung: „sich erinnern an + Akkusativ“.",
+        "why": "الفعل sich erinnern يأخذ دائمًا حرف الجر an + Akk."
+      },
+      {
+        "stem": "Alle Teilnehmer haben die Prüfung erfolgreich ___.",
+        "correct": "bestanden",
+        "options": [
+          "bestanden",
+          "gebestanden",
+          "bestehen"
+        ],
+        "whyDe": "Untrennbares Verb „bestehen“ → Partizip II ohne ge-: bestanden.",
+        "why": "التصريف الثالث من bestehen هو bestanden بدون ge-."
+      },
+      {
+        "stem": "Leider ist er beim ersten Versuch ___, aber er darf den Test wiederholen.",
+        "correct": "durchgefallen",
+        "options": [
+          "durchgefallen",
+          "gedurchfallen",
+          "durchgefällt"
+        ],
+        "whyDe": "Trennbares Verb „durchfallen“ mit „sein“ → ist durchgefallen.",
+        "why": "الفعل durchfallen منفصل ويأخذ sein ← ist durchgefallen."
+      },
+      {
+        "stem": "Unser Lehrer ___ uns die Grammatik immer klar erklären. (können)",
+        "correct": "konnte",
+        "options": [
+          "konnte",
+          "konnten",
+          "konntest"
+        ],
+        "whyDe": "3. Person Singular (er/sie/es) im Präteritum hat keine Endung -t: konnte.",
+        "why": "في Präteritum يتطابق المفرد الغائب مع ich بدون -t ← konnte."
+      },
+      {
+        "stem": "Für die Anerkennung meines Abschlusses ___ ich ein B2-Zertifikat.",
+        "correct": "brauche",
+        "options": [
+          "brauche",
+          "darf",
+          "werde"
+        ],
+        "whyDe": "„brauchen + Akkusativ“ bedeutet „etwas nötig haben“.",
+        "why": "الفعل brauchen يعبر عن الحاجة لشيء (شهادة B2)."
+      },
+      {
+        "stem": "Was verbindet eine „duale Ausbildung“ in Deutschland?",
+        "correct": "Berufsschule und Praxis im Betrieb",
+        "options": [
+          "Berufsschule und Praxis im Betrieb",
+          "Nur Theorie ohne Praxis",
+          "Nur Urlaub und Sport"
+        ],
+        "whyDe": "Dual = zwei Lernorte: theoretischer Unterricht in der Berufsschule und Praxis im Betrieb.",
+        "why": "التدريب المهني المزدوج يجمع بين المدرسة المهنية والتطبيق العملي في المؤسسة."
+      },
+      {
+        "stem": "Welche Note ist im deutschen Schulsystem die BESTE Note?",
+        "correct": "1 (sehr gut)",
+        "options": [
+          "1 (sehr gut)",
+          "6 (ungenügend)",
+          "100"
+        ],
+        "whyDe": "In Deutschland reicht die Schulnotenskala von 1 (sehr gut) bis 6 (ungenügend).",
+        "why": "في نظام الدرجات الألماني، الدرجة 1 هي الأعلى (ممتاز) و 6 هي الأضعف."
+      },
+      {
+        "stem": "In der Vorlesung ___ ich die wichtigsten Fachbegriffe ___.",
+        "correct": "schreibe … mit",
+        "options": [
+          "schreibe … mit",
+          "mitschreibe … —",
+          "schreibe … durch"
+        ],
+        "whyDe": "„mitschreiben“ ist ein trennbares Verb: ich schreibe … mit.",
+        "why": "الفعل mitschreiben منفصل ← schreibe في الموضع الثاني و mit في النهاية."
+      },
+      {
+        "stem": "Als Kind träumte er ___ einem eigenen Restaurant.",
+        "correct": "von",
+        "options": [
+          "von",
+          "auf",
+          "an"
+        ],
+        "whyDe": "Feste Verbindung: „träumen von + Dativ“.",
+        "why": "الفعل träumen يرتبط بحرف الجر von + Dativ."
+      },
+      {
+        "stem": "Können Sie mir sagen, ___ die Prüfung stattfindet?",
+        "correct": "wann",
+        "options": [
+          "wann",
+          "ob wann",
+          "dass"
+        ],
+        "whyDe": "Indirekte W-Frage behält das W-Fragewort (wann) und setzt das Verb ans Ende.",
+        "why": "السؤال غير المباشر بأداة استفهام يحتفظ بـ wann ويضع الفعل في النهاية."
+      },
+      {
+        "stem": "Mein Bruder ___ für morgen eine Präsentation vorbereiten. (sollen)",
+        "correct": "sollte",
+        "options": [
+          "sollte",
+          "sollten",
+          "sollt"
+        ],
+        "whyDe": "Präteritum von „sollen“ für 3. Person Singular: sollte.",
+        "why": "الماضي من sollen مع المفرد هو sollte."
+      }
+    ],
+    "speaking": "قارن خلال 90 ثانية بين دراستك في المدرسة/الجامعة وبين تعلمك أو عملك اليوم: استخدم `als ich … war` وفعلين ناقصين في الماضي (`musste`, `durfte`, `wollte`, `konnte`) وجملة مقارنة بـ `als` أو `so … wie`.",
+    "writing": "اكتب فقرة (75–100 كلمة) عن مسارك التعليمي وحلمك المهني: ما كانت مادتك المفضلة؟ ماذا أردت أن تصبح في طفولتك؟ وكيف تستعد اليوم لامتحان أو وظيفة؟ (استخدم `konnte/musste/wollte`, `als`, `dass`, `Komparativ`).",
+    "model": "Als ich noch zur Schule ging, war Biologie mein Lieblingsfach, weil ich den menschlichen Körper sehr spannend fand. Früher musste ich oft am Wochenende für Tests lernen, und im Unterricht durften wir keine Handys benutzen. Als Kind wollte ich eigentlich Ärztin werden, aber nach einem Praktikum im Krankenhaus habe ich gemerkt, dass mir die Pflegearbeit noch besser gefällt. Heute bereite ich mich auf meine Anerkennung vor und finde, dass praktische Übungen genauso wichtig sind wie die Theorie.",
+    "listening": "Interviewer: Hallo Ben! Du arbeitest heute als Krankenpfleger, aber war das schon immer dein Traumberuf?\nBen: Nein, gar nicht! Als ich zwölf Jahre alt war, wollte ich unbedingt Sportlehrer werden. In der Schule mochte ich Sport und Biologie am liebsten, aber Mathe musste ich wirklich hart üben.\nInterviewer: Wann hast du deine Meinung geändert?\nBen: Nach dem Abitur durfte ich ein dreimonatiges Praktikum in einer kleinen Klinik machen. Dort konnte ich jeden Tag direkt mit Menschen arbeiten und viel von den Pflegefachkräften lernen. Da habe ich gemerkt, dass dieser Beruf für mich viel sinnvoller ist als ein Bürojob.\nInterviewer: Und wie lief deine Ausbildung?\nBen: Die duale Ausbildung dauerte drei Jahre. Die Theorie in der Berufsschule war anspruchsvoll, besonders vor der Abschlussprüfung hatte ich etwas Prüfungsangst. Zum Glück habe ich eine Lerngruppe gegründet – und am Ende haben wir alle mit guten Noten bestanden!",
+    "listenQ": {
+      "stem": "Was wollte Ben mit zwölf Jahren werden?",
+      "correct": "Sportlehrer.",
+      "options": [
+        "Sportlehrer.",
+        "Krankenpfleger.",
+        "Mathelehrer."
+      ],
+      "whyDe": "Ben sagt: „Als ich zwölf Jahre alt war, wollte ich unbedingt Sportlehrer werden.“",
+      "why": "أراد أن يصبح مدرس تربية رياضية."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Was wollte Ben mit zwölf Jahren werden?",
+        "correct": "Sportlehrer.",
+        "options": [
+          "Sportlehrer.",
+          "Krankenpfleger.",
+          "Mathelehrer."
+        ],
+        "whyDe": "„wollte ich unbedingt Sportlehrer werden.“",
+        "why": "كان يريد أن يصبح معلم رياضة."
+      },
+      {
+        "stem": "Welches Fach fand Ben in der Schule schwierig?",
+        "correct": "Mathematik.",
+        "options": [
+          "Mathematik.",
+          "Sport.",
+          "Biologie."
+        ],
+        "whyDe": "„aber Mathe musste ich wirklich hart üben.“",
+        "why": "الرياضيات كانت تحتاج منه مجهودًا كبيرًا."
+      },
+      {
+        "stem": "Wie lange dauerte Bens Praktikum nach dem Abitur?",
+        "correct": "Drei Monate.",
+        "options": [
+          "Drei Monate.",
+          "Drei Jahre.",
+          "Drei Wochen."
+        ],
+        "whyDe": "„ein dreimonatiges Praktikum in einer kleinen Klinik“.",
+        "why": "استمر تدريبه العملي ثلاثة أشهر."
+      },
+      {
+        "stem": "Wie lange dauerte seine duale Ausbildung?",
+        "correct": "Drei Jahre.",
+        "options": [
+          "Drei Jahre.",
+          "Ein Jahr.",
+          "Sechs Monate."
+        ],
+        "whyDe": "„Die duale Ausbildung dauerte drei Jahre.“",
+        "why": "استمر تدريبه المهني المزدوج ثلاث سنوات."
+      },
+      {
+        "stem": "Was hat Ben gegen seine Prüfungsangst geholfen?",
+        "correct": "Er hat eine Lerngruppe gegründet.",
+        "options": [
+          "Er hat eine Lerngruppe gegründet.",
+          "Er hat die Prüfung verschoben.",
+          "Er hat allein auswendig gelernt."
+        ],
+        "whyDe": "„Zum Glück habe ich eine Lerngruppe gegründet – und am Ende haben wir alle … bestanden!“",
+        "why": "أسس مجموعة مذاكرة ونجحوا جميعًا."
+      }
+    ],
+    "reading": {
+      "text": "In Deutschland gibt es nach der Schule zwei beliebte Wege in den Beruf: ein Studium an der Universität oder eine duale Ausbildung. Viele junge Menschen entscheiden sich für eine duale Ausbildung, weil sie Theorie und Praxis direkt miteinander verbindet. Zwei Tage pro Woche lernen die Auszubildenden in der Berufsschule, und an den anderen Tagen arbeiten sie im Betrieb und verdienen bereits ihr eigenes Geld. Mira (22) macht gerade ihre Ausbildung zur Pflegefachkraft. „Als ich in der Schule war, konnte ich mir nicht vorstellen, den ganzen Tag am Schreibtisch zu sitzen“, erzählt sie. „Im Krankenhaus ist jeder Tag abwechslungsreicher als im Büro. Natürlich musste ich für die Zwischenprüfung viel Fachwissen lernen, aber mein Team unterstützt mich großartig.“ Nach dem Abschluss möchte Mira eine Fortbildung in der Notfallpflege machen.",
+      "questions": [
+        {
+          "stem": "Welche zwei Hauptwege nach der Schule nennt der Text?",
+          "correct": "Ein Studium oder eine duale Ausbildung.",
+          "options": [
+            "Ein Studium oder eine duale Ausbildung.",
+            "Nur ein Auslandsjahr.",
+            "Sofortige Rente oder Urlaub."
+          ],
+          "whyDe": "„ein Studium an der Universität oder eine duale Ausbildung.“",
+          "why": "الدراسة الجامعية أو التدريب المهني المزدوج."
+        },
+        {
+          "stem": "Was ist ein Vorteil der dualen Ausbildung laut Text?",
+          "correct": "Sie verbindet Theorie und Praxis, und man verdient bereits Geld.",
+          "options": [
+            "Sie verbindet Theorie und Praxis, und man verdient bereits Geld.",
+            "Man muss keine Prüfungen schreiben.",
+            "Man hat gar keinen Unterricht in der Schule."
+          ],
+          "whyDe": "„verbindet Theorie und Praxis … und verdienen bereits ihr eigenes Geld.“",
+          "why": "تجمع بين النظري والعملي مع تقاضي راتب أثناء التدريب."
+        },
+        {
+          "stem": "Welche Ausbildung macht Mira gerade?",
+          "correct": "Zur Pflegefachkraft.",
+          "options": [
+            "Zur Pflegefachkraft.",
+            "Zur Informatikerin.",
+            "Zur Apothekerin."
+          ],
+          "whyDe": "„macht gerade ihre Ausbildung zur Pflegefachkraft.“",
+          "why": "تدريب مهني لتصبح أخصائية تمريض."
+        },
+        {
+          "stem": "Warum wollte Mira keinen Bürojob?",
+          "correct": "Sie wollte nicht den ganzen Tag am Schreibtisch sitzen.",
+          "options": [
+            "Sie wollte nicht den ganzen Tag am Schreibtisch sitzen.",
+            "Sie konnte keinen Computer bedienen.",
+            "Es gab keine Büros in ihrer Stadt."
+          ],
+          "whyDe": "„konnte ich mir nicht vorstellen, den ganzen Tag am Schreibtisch zu sitzen.“",
+          "why": "لم تتخيل نفسها تجلس طوال اليوم على مكتب."
+        },
+        {
+          "stem": "Was möchte Mira nach ihrem Abschluss machen?",
+          "correct": "Eine Fortbildung in der Notfallpflege.",
+          "options": [
+            "Eine Fortbildung in der Notfallpflege.",
+            "Eine zweite Ausbildung als Mechanikerin.",
+            "Ein Jahr Pause ohne Arbeit."
+          ],
+          "whyDe": "„möchte Mira eine Fortbildung in der Notfallpflege machen.“",
+          "why": "تريد دورة تخصصية في تمريض الطوارئ."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "grammarSections": [
+      [
+        "Modalverben im Präteritum (ohne Umlaut!)",
+        "للحديث عن الماضي مع الأفعال الناقصة نستخدم Präteritum بدل Perfekt، وتفقد جميعها نقط الـ Umlaut: können → konnte، müssen → musste، dürfen → durfte، wollen → wollte، sollen → sollte، mögen → mochte. وتذكر أن صيغتي ich و er/sie/es متطابقتان بدون -t.",
+        "ich konnte / er konnte | wir mussten | ihr durftet | sie wollten | ich sollte | ich mochte"
+      ],
+      [
+        "Satzklammer bei Modalverben im Präteritum",
+        "يأتي الفعل الناقص في Präteritum في الموضع الثاني، ويبقى الفعل الأساسي في صيغة المصدر (Infinitiv) في نهاية الجملة تمامًا (لا نستخدم Partizip II هنا).",
+        "Früher musste ich jeden Tag früh aufstehen. | Im Unterricht durften wir keine Handys benutzen."
+      ],
+      [
+        "Nebensätze mit „dass“ (Meinung & Wissen)",
+        "بعد أفعال الرأي والمعرفة (ich finde, ich denke, ich glaube, ich weiß, ich hoffe) نربط الجملة بـ dass، ويذهب الفعل المصرف إلى آخر الجملة الفرعية.",
+        "Ich finde, dass praktische Erfahrung sehr wichtig ist. | Ich hoffe, dass ich die Prüfung bestehe."
+      ],
+      [
+        "„als“ vs. „wenn“ (Vergangenheit & Bedingung)",
+        "نستخدم als للحدث أو المرحلة الواحدة في الماضي فقط (Als ich Kind war, …). ونستخدم wenn للشرط أو الحاضر أو الأحداث المتكررة في الماضي (Immer wenn ich eine Prüfung hatte, …).",
+        "Als ich zehn war, wollte ich Arzt werden. | Wenn man regelmäßig übt, lernt man schneller."
+      ],
+      [
+        "Indirekte Fragen mit „ob“ und W-Fragewort",
+        "في السؤال غير المباشر المهذب نضع الفعل في النهاية: مع سؤال نعم/لا نستخدم ob، ومع أسئلة الاستفهام نحتفظ بأداة الاستفهام (wann, wo, wie).",
+        "Ich weiß nicht, ob ich morgen Zeit habe. | Können Sie mir sagen, wann die Prüfung beginnt?"
+      ],
+      [
+        "Komparativ & Vergleiche: „als“ vs. „so … wie“",
+        "للمقارنة عند الاختلاف نستخدم Komparativ (صفة + -er) + als (بعضها يأخذ Umlaut أو شاذ: gut → besser، gern → lieber، viel → mehr). وعند التساوي نستخدم (genau)so + صفة عادية + wie.",
+        "Die Praxis ist interessanter als die Theorie. | Ich lerne lieber morgens. | Hören ist genauso wichtig wie Lesen."
+      ],
+      [
+        "Berufsbezeichnungen & „arbeiten als“",
+        "عند ذكر المهنة مع sein أو arbeiten als لا نضع أداة نكرة (ein/eine) في الألمانية! وللتأنيث نضيف عادةً -in (و -innen للجمع).",
+        "Ich arbeite als Pflegefachkraft. | Mein Bruder ist Informatiker, meine Schwester ist Apothekerin."
+      ]
+    ],
+    "verbTable": [
+      [
+        "können",
+        "konnte · hat gekonnt",
+        "يستطيع"
+      ],
+      [
+        "müssen",
+        "musste · hat gemusst",
+        "يجب / يضطر"
+      ],
+      [
+        "dürfen",
+        "durfte · hat gedurft",
+        "يُسمح له"
+      ],
+      [
+        "wollen",
+        "wollte · hat gewollt",
+        "يريد"
+      ],
+      [
+        "sollen",
+        "sollte · hat gesollt",
+        "ينبغي"
+      ],
+      [
+        "mögen",
+        "mochte · hat gemocht",
+        "يحب"
+      ],
+      [
+        "bestehen",
+        "bestand · hat bestanden",
+        "ينجح في امتحان"
+      ],
+      [
+        "durchfallen",
+        "fiel durch · ist durchgefallen",
+        "يرسب في امتحان"
+      ],
+      [
+        "sich vorbereiten",
+        "bereitete sich vor · hat sich vorbereitet",
+        "يستعد لـ"
+      ],
+      [
+        "sich bewerben",
+        "bewarb sich · hat sich beworben",
+        "يتقدم لوظيفة"
+      ],
+      [
+        "sich erinnern",
+        "erinnerte sich · hat sich erinnert",
+        "يتذكر"
+      ],
+      [
+        "wiederholen",
+        "wiederholte · hat wiederholt",
+        "يكرر / يراجع"
+      ],
+      [
+        "erklären",
+        "erklärte · hat erklärt",
+        "يشرح"
+      ],
+      [
+        "verbessern",
+        "verbesserte · hat verbessert",
+        "يحسّن"
+      ],
+      [
+        "schaffen",
+        "schaffte · hat geschafft",
+        "ينجز / ينجح في"
+      ],
+      [
+        "empfehlen",
+        "empfahl · hat empfohlen",
+        "ينصح / يوصي"
+      ],
+      [
+        "entscheiden",
+        "entschied · hat entschieden",
+        "يقرر"
+      ],
+      [
+        "übernehmen",
+        "übernahm · hat übernommen",
+        "يتولى مسؤولية"
+      ],
+      [
+        "aufpassen",
+        "passte auf · hat aufgepasst",
+        "ينتبه"
+      ],
+      [
+        "mitschreiben",
+        "schrieb mit · hat mitgeschrieben",
+        "يدوّن أثناء الشرح"
+      ],
+      [
+        "auswendig lernen",
+        "lernte auswendig · hat auswendig gelernt",
+        "يحفظ عن ظهر قلب"
+      ],
+      [
+        "versuchen",
+        "versuchte · hat versucht",
+        "يحاول"
+      ],
+      [
+        "träumen",
+        "träumte · hat geträumt",
+        "يحلم بـ"
+      ],
+      [
+        "beenden",
+        "beendete · hat beendet",
+        "يُنهي"
+      ],
+      [
+        "studieren",
+        "studierte · hat studiert",
+        "يدرس بالجامعة"
+      ],
+      [
+        "unterrichten",
+        "unterrichtete · hat unterrichtet",
+        "يُدرّس"
+      ],
+      [
+        "verdienen",
+        "verdiente · hat verdient",
+        "يكسب مالًا"
+      ],
+      [
+        "ausbilden",
+        "bildete aus · hat ausgebildet",
+        "يدرّب مهنيًا"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Tipps gegen Prüfungsangst: Drei Lernstrategien",
+        "text": "Viele Erwachsene werden vor einer Sprach- oder Fachprüfung sehr nervös. Dabei zeigen Erfahrungen aus Sprachkursen, dass richtige Vorbereitung viel wirksamer ist als stundenlanges Pauken am letzten Abend.\nErstens: Plane kurze, tägliche Lerneinheiten. Dreißig Minuten konzentriertes Üben bringen mehr als vier Stunden kurz vor dem Test.\nZweitens: Übe aktiv statt passiv. Sprich Sätze laut nach, schreibe eigene Beispiele und erkläre eine Grammatikregel einem Lernpartner. So merkst du sofort, ob du das Thema wirklich verstanden hast.\nDrittens: Simuliere einmal pro Woche eine echte Prüfung mit Timer. Wenn du das Format kennst, fühlst du dich am Prüfungstag ruhiger und sicherer.",
+        "questions": [
+          {
+            "stem": "Was ist laut Text wirksamer als langes Lernen am letzten Abend?",
+            "correct": "Kurze, tägliche Lerneinheiten.",
+            "options": [
+              "Kurze, tägliche Lerneinheiten.",
+              "Gar nicht zu lernen.",
+              "Nur Grammatiktabellen anzusehen."
+            ],
+            "whyDe": "„Dreißig Minuten konzentriertes Üben bringen mehr als vier Stunden kurz vor dem Test.“",
+            "why": "الجلسات اليومية القصيرة المركزة أنفع من السهر في الليلة الأخيرة."
+          },
+          {
+            "stem": "Wie merkt man laut Tipp 2, ob man eine Regel wirklich verstanden hat?",
+            "correct": "Indem man sie aktiv anwendet oder einem Partner erklärt.",
+            "options": [
+              "Indem man sie aktiv anwendet oder einem Partner erklärt.",
+              "Indem man das Buch einmal durchblättert.",
+              "Indem man nur zuhört."
+            ],
+            "whyDe": "„erkläre eine Grammatikregel einem Lernpartner. So merkst du sofort, ob du das Thema wirklich verstanden hast.“",
+            "why": "بالتطبيق النشط وشرح القاعدة لزميل."
+          },
+          {
+            "stem": "Warum soll man einmal pro Woche eine Prüfung mit Timer simulieren?",
+            "correct": "Damit man das Format kennt und am Prüfungstag ruhiger bleibt.",
+            "options": [
+              "Damit man das Format kennt und am Prüfungstag ruhiger bleibt.",
+              "Damit man schneller müde wird.",
+              "Weil man keine Wörter lernen muss."
+            ],
+            "whyDe": "„Wenn du das Format kennst, fühlst du dich am Prüfungstag ruhiger und sicherer.“",
+            "why": "لتعتاد على شكل الامتحان وتكون أهدأ وأكثر ثقة."
+          },
+          {
+            "stem": "Welches Verb passt im Text zu „eine Prüfung“?",
+            "correct": "simulieren / bestehen",
+            "options": [
+              "simulieren / bestehen",
+              "vermieten",
+              "kochen"
+            ],
+            "whyDe": "Im Text steht „Simuliere … eine echte Prüfung“.",
+            "why": "محاكاة امتحان حقيقي بمؤقت."
+          }
+        ]
+      },
+      {
+        "title": "Mein Weg zur Anerkennung als Pflegefachkraft",
+        "text": "Hallo, ich bin Hani! Vor vier Jahren habe ich in Ägypten mein Pflegestudium abgeschlossen. Schon damals wollte ich später einmal internationale Erfahrung sammeln. Am Anfang musste ich viele Dokumente übersetzen lassen und mich gleichzeitig auf die Sprachprüfungen vorbereiten. Ich fand es manchmal anstrengend, nach der Arbeit noch Grammatik zu üben, aber meine Lerngruppe hat mich motiviert. Heute weiß ich, dass sich jede Stunde gelohnt hat: Letzten Monat habe ich meine B2-Prüfung bestanden, und jetzt beginne ich mit dem Kurs für medizinische Fachsprache. Mein Rat an alle: Vergleiche dich nicht mit anderen, sondern schau auf deinen eigenen Fortschritt!",
+        "questions": [
+          {
+            "stem": "Wann hat Hani sein Pflegestudium abgeschlossen?",
+            "correct": "Vor vier Jahren.",
+            "options": [
+              "Vor vier Jahren.",
+              "Letzten Monat.",
+              "Vor vier Monaten."
+            ],
+            "whyDe": "„Vor vier Jahren habe ich in Ägypten mein Pflegestudium abgeschlossen.“",
+            "why": "أنهى دراسته قبل أربع سنوات."
+          },
+          {
+            "stem": "Was hat Hani motiviert, nach der Arbeit weiterzulernen?",
+            "correct": "Seine Lerngruppe.",
+            "options": [
+              "Seine Lerngruppe.",
+              "Ein Stipendium.",
+              "Sein alter Schullehrer."
+            ],
+            "whyDe": "„aber meine Lerngruppe hat mich motiviert.“",
+            "why": "مجموعة المذاكرة كانت دافعًا له."
+          },
+          {
+            "stem": "Welchen Erfolg hatte Hani letzten Monat?",
+            "correct": "Er hat die B2-Prüfung bestanden.",
+            "options": [
+              "Er hat die B2-Prüfung bestanden.",
+              "Er hat ein Restaurant eröffnet.",
+              "Er ist durchgefallen."
+            ],
+            "whyDe": "„Letzten Monat habe ich meine B2-Prüfung bestanden.“",
+            "why": "نجح في امتحان B2 الشهر الماضي."
+          },
+          {
+            "stem": "Welchen Kurs beginnt Hani jetzt?",
+            "correct": "Einen Kurs für medizinische Fachsprache.",
+            "options": [
+              "Einen Kurs für medizinische Fachsprache.",
+              "Einen A0-Anfängerkurs.",
+              "Einen Kochkurs."
+            ],
+            "whyDe": "„jetzt beginne ich mit dem Kurs für medizinische Fachsprache.“",
+            "why": "يبدأ الآن كورس اللغة الطبية التخصصية."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Beratungsgespräch in der Sprachschule",
+        "text": "Beraterin: Guten Tag! Wie kann ich Ihnen helfen?\nDina: Guten Tag! Ich lerne gerade auf Niveau A2 und möchte mich bald für eine Ausbildung als Apothekerassistentin bewerben. Ich bin aber unsicher, ob A2 dafür schon reicht.\nBeraterin: Für die meisten Ausbildungen brauchen Sie mindestens B1, noch besser ist B2, weil Sie im Alltag Fachbegriffe verstehen und Kunden beraten müssen.\nDina: Verstehe! Können Sie mir sagen, wie lange ein B1-Kurs bei Ihnen dauert?\nBeraterin: Unser Abendkurs dauert zwölf Wochen. Wenn Sie zusätzlich jeden Tag dreißig Minuten zu Hause wiederholen, schaffen Sie die Prüfung gut. Haben Sie schon eine Idee, wann Sie starten möchten?\nDina: Am liebsten nächsten Monat! Ich glaube, dass ein fester Kursplan mir sehr hilft.",
+        "questions": [
+          {
+            "stem": "Für welche Ausbildung interessiert sich Dina?",
+            "correct": "Als Apothekerassistentin.",
+            "options": [
+              "Als Apothekerassistentin.",
+              "Als Mechanikerin.",
+              "Als Informatikerin."
+            ],
+            "whyDe": "„für eine Ausbildung als Apothekerassistentin bewerben.“",
+            "why": "تريد التقدم لتدريب مساعدة صيدلي."
+          },
+          {
+            "stem": "Welches Sprachniveau empfiehlt die Beraterin mindestens?",
+            "correct": "Mindestens B1 (noch besser B2).",
+            "options": [
+              "Mindestens B1 (noch besser B2).",
+              "Nur A0.",
+              "Nur A1."
+            ],
+            "whyDe": "„brauchen Sie mindestens B1, noch besser ist B2.“",
+            "why": "على الأقل B1 والأفضل B2."
+          },
+          {
+            "stem": "Wie lange dauert der Abendkurs für B1?",
+            "correct": "Zwölf Wochen.",
+            "options": [
+              "Zwölf Wochen.",
+              "Zwei Wochen.",
+              "Zwölf Monate."
+            ],
+            "whyDe": "„Unser Abendkurs dauert zwölf Wochen.“",
+            "why": "يستغرق الكورس المسائي 12 أسبوعًا."
+          },
+          {
+            "stem": "Wann möchte Dina am liebsten starten?",
+            "correct": "Nächsten Monat.",
+            "options": [
+              "Nächsten Monat.",
+              "Erst nächstes Jahr.",
+              "Schon gestern."
+            ],
+            "whyDe": "„Am liebsten nächsten Monat!“",
+            "why": "تفضل البدء الشهر القادم."
+          }
+        ]
+      },
+      {
+        "title": "Erinnerungen an die Schulzeit",
+        "text": "Am Wochenende habe ich alte Fotos aus meiner Schulzeit gefunden und lange gelacht. Damals musste ich jeden Morgen um halb sieben aufstehen, weil der Schulbus um sieben Uhr abfuhr. Mein Lieblingsfach war Geschichte, denn unser Lehrer konnte so spannend erzählen wie ein Schauspieler. Leider mochte ich Chemie überhaupt nicht – vor jeder Klausur war ich nervös und sollte mehr Formeln üben. In den Pausen durften wir im Schulhof Fußball spielen. Wenn ich heute daran denke, merke ich, wie viel ich in der Schule für mein späteres Leben gelernt habe – besonders Teamarbeit und Pünktlichkeit.",
+        "questions": [
+          {
+            "stem": "Warum musste die Person morgens um halb sieben aufstehen?",
+            "correct": "Weil der Schulbus um sieben Uhr abfuhr.",
+            "options": [
+              "Weil der Schulbus um sieben Uhr abfuhr.",
+              "Weil die Schule um sechs Uhr begann.",
+              "Weil sie morgens arbeitete."
+            ],
+            "whyDe": "„weil der Schulbus um sieben Uhr abfuhr.“",
+            "why": "لأن حافلة المدرسة كانت تتحرك الساعة السابعة."
+          },
+          {
+            "stem": "Welches Fach war das Lieblingsfach?",
+            "correct": "Geschichte.",
+            "options": [
+              "Geschichte.",
+              "Chemie.",
+              "Physik."
+            ],
+            "whyDe": "„Mein Lieblingsfach war Geschichte.“",
+            "why": "التاريخ كان مادتها المفضلة."
+          },
+          {
+            "stem": "Welches Fach mochte die Person nicht?",
+            "correct": "Chemie.",
+            "options": [
+              "Chemie.",
+              "Geschichte.",
+              "Sport."
+            ],
+            "whyDe": "„Leider mochte ich Chemie überhaupt nicht.“",
+            "why": "لم تحب الكيمياء."
+          },
+          {
+            "stem": "Was hat sie in der Schule besonders für das spätere Leben gelernt?",
+            "correct": "Teamarbeit und Pünktlichkeit.",
+            "options": [
+              "Teamarbeit und Pünktlichkeit.",
+              "Autofahren.",
+              "Kochen."
+            ],
+            "whyDe": "„besonders Teamarbeit und Pünktlichkeit.“",
+            "why": "العمل الجماعي والانضباط بالمواعيد."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an eine Sprachschule (Kursanfrage)",
+        "prompt": "اكتب بريدًا إلكترونيًا رسميًا (55–75 كلمة) لمدرسة لغات تسأل فيه عن دورة مسائية لمستوى A2/B1. استخدم سؤالين غير مباشرين بـ `ob` و`wann` أو `wie viel`.",
+        "model": "Sehr geehrte Damen und Herren, ich lerne zurzeit Deutsch auf Niveau A2 und möchte mich bald auf die B1-Prüfung vorbereiten. Da ich tagsüber im Krankenhaus arbeite, suche ich einen Abendkurs. Können Sie mir bitte sagen, wann der nächste Kurs beginnt und wie viel er kostet? Außerdem möchte ich wissen, ob eine Prüfungsvorbereitung im Kurs enthalten ist. Vielen Dank im Voraus. Mit freundlichen Grüßen, Sara Mansour",
+        "check": "تحية وخاتمة رسمية · سؤال غير مباشر بـ wann/wie viel · سؤال غير مباشر بـ ob · الفعل في نهاية الجملة الفرعية."
+      },
+      {
+        "title": "Studium oder Ausbildung? Meine Meinung",
+        "prompt": "اكتب 6–8 جمل تعبّر فيها عن رأيك: أيهما تفضل — الدراسة الجامعية أم التدريب المهني المزدوج؟ استخدم `Ich finde, dass …` وجملتي مقارنة (`als` و`so … wie`).",
+        "model": "Ich finde, dass beide Wege große Vorteile haben. Ein Studium ist theoretischer als eine Ausbildung, aber es eröffnet viele akademische Chancen. Eine duale Ausbildung finde ich besonders praktisch, weil man Theorie und Arbeit direkt verbindet und schon Geld verdient. Für mich ist praktische Erfahrung genauso wichtig wie gutes Fachwissen. Deshalb gefällt mir ein praxisnahes Studium oder eine Ausbildung am besten.",
+        "check": "استخدام dass بشكل سليم · مقارنة بـ Komparativ + als · مساواة بـ genauso … wie."
+      },
+      {
+        "title": "Meine Schulzeit (Erinnerungen im Präteritum)",
+        "prompt": "احكِ عن أيام المدرسة في 6–8 جمل باستخدام `als ich … war` وأربعة أفعال ناقصة في الماضي (`musste`, `durfte`, `konnte`, `wollte`, `mochte`).",
+        "model": "Als ich noch zur Schule ging, musste ich jeden Tag früh aufstehen. Mein Lieblingsfach war Englisch, weil ich schon früh gern fremde Sprachen mochte. Im Unterricht durften wir keine Handys benutzen und sollten immer gut aufpassen. Nachmittags konnte ich mich mit Freunden treffen, wenn meine Hausaufgaben fertig waren. Damals wollte ich eigentlich Lehrer werden, heute arbeite ich aber sehr gern im Gesundheitsbereich.",
+        "check": "أربعة أفعال ناقصة في Präteritum بدون Umlaut + Infinitiv آخر الجملة · استخدام صحيح لـ als و wenn."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Kurzpräsentation: Mein Beruf oder Traumberuf (90 Sekunden)",
+        "prompt": "قدّم عرضًا شفهيًا قصيرًا (90 ثانية) عن مهنتك الحالية أو مهنة أحلامك: ما هي المهام؟ ما المؤهلات المطلوبة؟ ما المزايا والتحديات؟",
+        "model": "Heute möchte ich kurz meinen Beruf als Krankenpfleger vorstellen. Zu meinen täglichen Aufgaben gehören die Betreuung von Patienten, die Dokumentation und die Arbeit im Team. Für diesen Beruf braucht man Fachwissen, Geduld und Teamfähigkeit. Natürlich ist der Schichtdienst manchmal anstrengender als ein normaler Bürojob, aber ich finde, dass die Arbeit mit Menschen viel sinnvoller ist. Deshalb bin ich froh, dass ich diesen Weg gewählt habe.",
+        "check": "تنظيم العرض (مقدمة – مهام – مؤهلات – رأي) · استخدام dass و Komparativ + als."
+      },
+      {
+        "title": "Gespräch: Lerntipps vor einer wichtigen Prüfung",
+        "prompt": "زميلك خائف من امتحان اللغة القادم. تحدّث معه لمدة دقيقة وقدّم له 3 نصائح عملية مستخدمًا `wenn`, `besser als`, `ich empfehle dir, dass …`.",
+        "model": "Mach dir keinen Stress, Prüfungsangst ist ganz normal! Wenn du jeden Tag dreißig Minuten gezielt übst, bist du viel ruhiger als beim Lernen in der letzten Nacht. Ich empfehle dir, dass du laut sprichst und deine Fehler sofort noch einmal wiederholst. Und mach einmal pro Woche einen Probetest mit Timer – das hat mir vor meiner letzten Prüfung am besten geholfen!",
+        "check": "ثلاث نصائح واضحة · توظيف wenn و besser als و am besten بنبرة مشجعة."
+      }
+    ],
+    "studyGoal": "أتقن الأفعال الناقصة في الماضي (Präteritum) والجمل الفرعية (dass, als, wenn, ob) والمقارنة (Komparativ) للحديث عن المدرسة والتدريب المهني والامتحانات والمهنة بثقة."
+  },
+  "glossary": [
+    {
+      "de": "das Lieblingsfach",
+      "form": "die Lieblingsfächer",
+      "ar": "المادة الدراسية المفضلة",
+      "example": "In der Schule war Biologie immer mein Lieblingsfach.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Schulfach",
+      "form": "die Schulfächer",
+      "ar": "المادة الدراسية",
+      "example": "Welche Schulfächer fandest du am interessantesten?",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Grundschule",
+      "form": "die Grundschulen",
+      "ar": "المدرسة الابتدائية",
+      "example": "In Deutschland dauert die Grundschule meistens vier Jahre.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Gymnasium",
+      "form": "die Gymnasien",
+      "ar": "المدرسة الثانوية الأكاديمية",
+      "example": "Nach dem Gymnasium machen viele Schülerinnen das Abitur.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Abitur",
+      "form": "Singular",
+      "ar": "شهادة الثانوية العامة الألمانية",
+      "example": "Mit dem Abitur darf man an jeder Universität studieren.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Abschluss",
+      "form": "die Abschlüsse",
+      "ar": "الشهادة الدراسية / التخرج",
+      "example": "Nach drei Jahren Ausbildung bekommt man einen staatlichen Abschluss.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Zeugnis",
+      "form": "die Zeugnisse",
+      "ar": "الشهادة (درجات / خبرة عمل)",
+      "example": "Für die Bewerbung braucht man Kopien von allen Zeugnissen.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Note",
+      "form": "die Noten",
+      "ar": "الدرجة / التقدير",
+      "example": "In Deutschland ist die Note 1 („sehr gut“) die beste Note.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Hausaufgabe",
+      "form": "die Hausaufgaben",
+      "ar": "الواجب المنزلي",
+      "example": "Früher musste ich nachmittags zuerst meine Hausaufgaben machen.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Unterricht",
+      "form": "Singular",
+      "ar": "الحصة / التدريس",
+      "example": "Der praktische Unterricht im Labor hat mir besonders gefallen.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Stundenplan",
+      "form": "die Stundenpläne",
+      "ar": "الجدول الدراسي",
+      "example": "Am Montag stehen Mathe, Biologie und Englisch auf dem Stundenplan.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Klassenfahrt",
+      "form": "die Klassenfahrten",
+      "ar": "الرحلة المدرسية",
+      "example": "An unsere Klassenfahrt ans Meer erinnere ich mich noch gern.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Studium",
+      "form": "die Studien",
+      "ar": "الدراسة الجامعية",
+      "example": "Während des Studiums habe ich mehrere Praktika gemacht.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Universität",
+      "form": "die Universitäten (Uni)",
+      "ar": "الجامعة",
+      "example": "An der Universität lernt man sehr selbstständig.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Vorlesung",
+      "form": "die Vorlesungen",
+      "ar": "المحاضرة الجامعية",
+      "example": "Die Vorlesung in Anatomie beginnt jeden Dienstag um acht Uhr.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Semester",
+      "form": "die Semester",
+      "ar": "الفصل الدراسي الجامعي",
+      "example": "Im dritten Semester hatte ich meine erste klinische Prüfung.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Stipendium",
+      "form": "die Stipendien",
+      "ar": "المنحة الدراسية",
+      "example": "Sie hat ein Stipendium für ihr Masterstudium bekommen.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Bibliothek",
+      "form": "die Bibliotheken",
+      "ar": "المكتبة",
+      "example": "Vor den Prüfungen lerne ich am liebsten in der ruhigen Bibliothek.",
+      "category": "Schule & Studium · المدرسة والدراسة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Ausbildung",
+      "form": "die Ausbildungen",
+      "ar": "التدريب المهني المزدوج",
+      "example": "Eine duale Ausbildung verbindet Berufsschule und Praxis im Betrieb.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Berufsschule",
+      "form": "die Berufsschulen",
+      "ar": "المدرسة المهنية",
+      "example": "Die Auszubildenden gehen zwei Tage pro Woche in die Berufsschule.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Auszubildende",
+      "form": "die Auszubildenden (Azubi)",
+      "ar": "المتدرّب المهني",
+      "example": "Als Auszubildender lernt man den Beruf direkt in der Praxis.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Praktikum",
+      "form": "die Praktika",
+      "ar": "التدريب العملي المؤقت",
+      "example": "Vor der Ausbildung habe ich ein Praktikum im Krankenhaus gemacht.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Anerkennung",
+      "form": "die Anerkennungen",
+      "ar": "معادلة الشهادة المهنية",
+      "example": "Für die Anerkennung meines Pflegeabschlusses brauche ich B2-Deutsch.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Berufswunsch",
+      "form": "die Berufswünsche",
+      "ar": "المهنة المرغوبة / حلم الوظيفة",
+      "example": "Als Kind war mein Berufswunsch Pilot oder Arzt.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Traumberuf",
+      "form": "die Traumberufe",
+      "ar": "وظيفة الأحلام",
+      "example": "Krankenpfleger ist ein anspruchsvoller Beruf, aber für viele ein Traumberuf.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Pflegefachkraft",
+      "form": "die Pflegefachkräfte",
+      "ar": "أخصائي/أخصائية تمريض",
+      "example": "Pflegefachkräfte werden in vielen Kliniken dringend gesucht.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Mechaniker",
+      "form": "die Mechaniker / die Mechanikerin",
+      "ar": "الميكانيكي",
+      "example": "Mein Bruder macht eine Ausbildung als Kfz-Mechaniker.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Informatiker",
+      "form": "die Informatiker / die Informatikerin",
+      "ar": "متخصص المعلوماتية / البرمجة",
+      "example": "Als Informatikerin programmiert sie medizinische Software.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Erzieher",
+      "form": "die Erzieher / die Erzieherin",
+      "ar": "مربي الأطفال (في الروضة)",
+      "example": "Erzieherinnen arbeiten meist in Kindergärten und Schulen.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Apotheker",
+      "form": "die Apotheker / die Apothekerin",
+      "ar": "الصيدلي",
+      "example": "Die Apothekerin berät Kunden zu Medikamenten.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Betrieb",
+      "form": "die Betriebe",
+      "ar": "المؤسسة / مكان التدريب العملي",
+      "example": "Im Betrieb übernehmen die Azubis immer mehr eigene Aufgaben.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Praxis",
+      "form": "die Praxen (auch: praktische Erfahrung)",
+      "ar": "العيادة / وأيضًا التطبيق العملي",
+      "example": "Theorie und Praxis gehören in der Ausbildung zusammen.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Theorie",
+      "form": "die Theorien",
+      "ar": "الجانب النظري",
+      "example": "In der Theorie klingt manches einfacher als in der Praxis.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Karriere",
+      "form": "die Karrieren",
+      "ar": "المسيرة المهنية",
+      "example": "Sprachkenntnisse eröffnen neue Wege für die Karriere.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Vertrag",
+      "form": "die Verträge (Ausbildungsvertrag)",
+      "ar": "العقد (عقد التدريب/العمل)",
+      "example": "Nach dem Gespräch haben beide Seiten den Ausbildungsvertrag unterschrieben.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Prüfung",
+      "form": "die Prüfungen",
+      "ar": "الامتحان",
+      "example": "Ich bereite mich intensiv auf die schriftliche und mündliche Prüfung vor.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Prüfung bestehen",
+      "form": "bestand · hat bestanden",
+      "ar": "ينجح في الامتحان",
+      "example": "Alle aus unserer Lerngruppe haben die A2-Prüfung bestanden!",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "durchfallen",
+      "form": "fiel durch · ist durchgefallen (bei + Dat.)",
+      "ar": "يرسب في الامتحان",
+      "example": "Wer bei der Prüfung durchfällt, darf sie wiederholen.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Zertifikat",
+      "form": "die Zertifikate",
+      "ar": "الشهادة المعتمدة (مثل Goethe/telc)",
+      "example": "Nach dem Kurs erhalten Sie ein offizielles Zertifikat.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Qualifikation",
+      "form": "die Qualifikationen",
+      "ar": "المؤهل / الكفاءة",
+      "example": "Zusätzliche Qualifikationen verbessern die Chancen auf dem Arbeitsmarkt.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Kenntnisse",
+      "form": "Plural (Sprachkenntnisse)",
+      "ar": "المعارف / المهارات (مثل مهارات اللغة)",
+      "example": "Gute Sprachkenntnisse sind im Gespräch mit Patienten unverzichtbar.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Fähigkeit",
+      "form": "die Fähigkeiten",
+      "ar": "القدرة / المهارة",
+      "example": "Teamfähigkeit und Geduld sind wichtige Fähigkeiten.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Stärke",
+      "form": "die Stärken",
+      "ar": "نقطة القوة",
+      "example": "Eine meiner Stärken ist, dass ich auch unter Zeitdruck ruhig bleibe.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Schwäche",
+      "form": "die Schwächen",
+      "ar": "نقطة الضعف",
+      "example": "Wir arbeiten gezielt an unseren Schwächen beim Hören.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Vorbereitung",
+      "form": "die Vorbereitungen",
+      "ar": "التحضير / الاستعداد",
+      "example": "Eine gute Vorbereitung reduziert die Nervosität vor dem Test.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Präsentation",
+      "form": "die Präsentationen",
+      "ar": "العرض التقديمي",
+      "example": "Morgen halte ich eine kurze Präsentation über meinen Beruf.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Disziplin",
+      "form": "Singular",
+      "ar": "الانضباط / الالتزام",
+      "example": "Regelmäßiges Lernen braucht ein bisschen Disziplin.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Konzentration",
+      "form": "Singular",
+      "ar": "التركيز",
+      "example": "Nach einer kurzen Pause ist meine Konzentration wieder besser.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Fehler",
+      "form": "die Fehler",
+      "ar": "الخطأ",
+      "example": "Aus Fehlern lernt man am meisten – hab keine Angst vor Fehlern!",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Fortschritt",
+      "form": "die Fortschritte",
+      "ar": "التقدم",
+      "example": "Nach vier Wochen sieht man schon einen deutlichen Fortschritt.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "können (Prät.)",
+      "form": "konnte · hat gekonnt",
+      "ar": "استطاع / كان يستطيع",
+      "example": "Früher konnte ich noch keine langen Texte auf Deutsch lesen.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "müssen (Prät.)",
+      "form": "musste · hat gemusst",
+      "ar": "اضطر / كان يجب أن",
+      "example": "Vor der Prüfung musste ich auch am Wochenende lernen.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "dürfen (Prät.)",
+      "form": "durfte · hat gedurft",
+      "ar": "سُمِح له",
+      "example": "In der Schule durften wir im Unterricht keine Handys benutzen.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "wollen (Prät.)",
+      "form": "wollte · hat gewollt",
+      "ar": "أراد",
+      "example": "Als Kind wollte ich immer Tierärztin werden.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "sollen (Prät.)",
+      "form": "sollte · hat gesollt",
+      "ar": "كان ينبغي عليه",
+      "example": "Wir sollten für heute einen kurzen Aufsatz schreiben.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "mögen (Prät.)",
+      "form": "mochte · hat gemocht",
+      "ar": "أحبّ (شيئًا/مادة)",
+      "example": "Ich mochte Biologie viel lieber als Physik.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "sich vorbereiten",
+      "form": "bereitete sich vor · hat sich vorbereitet (auf + Akk.)",
+      "ar": "يستعد لـ",
+      "example": "Ich bereite mich gezielt auf die Fachsprachprüfung vor.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "sich bewerben",
+      "form": "bewarb sich · hat sich beworben (um + Akk.)",
+      "ar": "يتقدم لوظيفة",
+      "example": "Nach dem Abschluss bewirbt er sich um eine Stelle in der Klinik.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "sich erinnern",
+      "form": "erinnerte sich · hat sich erinnert (an + Akk.)",
+      "ar": "يتذكر",
+      "example": "Erinnerst du dich noch an deinen ersten Schultag?",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "bestehen",
+      "form": "bestand · hat bestanden",
+      "ar": "ينجح في (امتحان)",
+      "example": "Mit guter Vorbereitung wirst du die Prüfung sicher bestehen.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "wiederholen",
+      "form": "wiederholte · hat wiederholt",
+      "ar": "يعيد / يراجع",
+      "example": "Vor dem Test wiederholen wir die Modalverben im Präteritum.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "erklären",
+      "form": "erklärte · hat erklärt",
+      "ar": "يشرح",
+      "example": "Unser Lehrer konnte schwierige Regeln sehr einfach erklären.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "verbessern",
+      "form": "verbesserte · hat verbessert",
+      "ar": "يحسّن",
+      "example": "Durch tägliches Lesen verbessere ich meinen Wortschatz.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "schaffen",
+      "form": "schaffte · hat geschafft",
+      "ar": "ينجز / ينجح في تجاوز",
+      "example": "Du schaffst das – mach einfach jeden Tag weiter!",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "empfehlen",
+      "form": "empfahl · hat empfohlen (empfiehlt)",
+      "ar": "ينصح بـ / يوصي بـ",
+      "example": "Welche Lernmethode kannst du mir empfehlen?",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "entscheiden",
+      "form": "entschied · hat entschieden",
+      "ar": "يقرر",
+      "example": "Nach der Schule musste ich entscheiden: Studium oder Ausbildung?",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "übernehmen",
+      "form": "übernahm · hat übernommen",
+      "ar": "يتولى (مسؤولية / مهمة)",
+      "example": "Im zweiten Ausbildungsjahr übernimmt man mehr Verantwortung.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "aufpassen",
+      "form": "passte auf · hat aufgepasst",
+      "ar": "ينتبه / يركز",
+      "example": "Im Unterricht musste man gut aufpassen.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "mitschreiben",
+      "form": "schrieb mit · hat mitgeschrieben",
+      "ar": "يدوّن الملاحظات أثناء الشرح",
+      "example": "In der Vorlesung schreibe ich die wichtigsten Punkte mit.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "auswendig lernen",
+      "form": "lernte auswendig · hat auswendig gelernt",
+      "ar": "يحفظ عن ظهر قلب",
+      "example": "Statt nur Regeln auswendig zu lernen, übe ich ganze Sätze.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "versuchen",
+      "form": "versuchte · hat versucht",
+      "ar": "يحاول",
+      "example": "Ich versuche, jeden Tag zehn Minuten laut auf Deutsch zu sprechen.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "träumen",
+      "form": "träumte · hat geträumt (von + Dat.)",
+      "ar": "يحلم بـ",
+      "example": "Als Jugendlicher träumte er von einem Studium im Ausland.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "beenden",
+      "form": "beendete · hat beendet",
+      "ar": "يُنهي",
+      "example": "Im Juni beendet sie ihren Sprachkurs.",
+      "category": "Modalverben & Lernverben · الأفعال الناقصة وأفعال التعلم",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "dass",
+      "form": "Nebensatz (Verb am Ende)",
+      "ar": "أنّ (تربط رأيًا أو معلومة)",
+      "example": "Ich finde, dass eine praktische Ausbildung sehr nützlich ist.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "als",
+      "form": "Nebensatz (einmalig in der Vergangenheit)",
+      "ar": "عندما (لمرة واحدة أو مرحلة بالماضي)",
+      "example": "Als ich zehn Jahre alt war, wollte ich Arzt werden.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "wenn",
+      "form": "Nebensatz (Bedingung / wiederholt)",
+      "ar": "إذا / كلما",
+      "example": "Wenn man regelmäßig übt, sieht man schnell Erfolge.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "ob",
+      "form": "indirekte Ja-/Nein-Frage (Verb am Ende)",
+      "ar": "ما إذا كان / هل (في السؤال غير المباشر)",
+      "example": "Ich frage mich, ob ich morgen genug Zeit zum Lernen habe.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "als (Vergleich)",
+      "form": "Komparativ + als",
+      "ar": "مِن (في المقارنة عند الاختلاف)",
+      "example": "Die praktische Arbeit ist interessanter als die reine Theorie.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "so … wie",
+      "form": "Positiv (Gleichheit)",
+      "ar": "مثل / بنفس قدر",
+      "example": "Mündliches Üben ist genauso wichtig wie Grammatik.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "lieber / am liebsten",
+      "form": "Steigerung von „gern“",
+      "ar": "بشكل مفضّل أكثر / الأكثر تفضيلًا",
+      "example": "Ich lerne lieber mit Beispielen als mit trockenen Listen.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "besser / am besten",
+      "form": "Steigerung von „gut“",
+      "ar": "أفضل / الأفضل",
+      "example": "Morgens kann ich mich am besten konzentrieren.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "streng",
+      "form": "Adjektiv",
+      "ar": "صارم / حازم",
+      "example": "Unser Mathelehrer war streng, aber immer fair.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "fair",
+      "form": "Adjektiv",
+      "ar": "عادل / منصف",
+      "example": "Die Bewertung in der Prüfung war sehr fair.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "praktisch",
+      "form": "Adjektiv",
+      "ar": "عملي",
+      "example": "Die praktischen Übungen helfen mir am meisten.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "theoretisch",
+      "form": "Adjektiv",
+      "ar": "نظري",
+      "example": "Der Kurs hat einen theoretischen und einen praktischen Teil.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "schriftlich",
+      "form": "Adjektiv",
+      "ar": "تحريري / كتابي",
+      "example": "Am Montag ist die schriftliche Prüfung.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "mündlich",
+      "form": "Adjektiv",
+      "ar": "شفهي",
+      "example": "Für die mündliche Prüfung übe ich Dialoge mit einer Partnerin.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "staatlich",
+      "form": "Adjektiv",
+      "ar": "حكومي / معتمد من الدولة",
+      "example": "Sie hat eine staatliche Anerkennung als Pflegefachkraft.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "anspruchsvoll",
+      "form": "Adjektiv",
+      "ar": "متطلب / يحتاج مجهودًا عاليًا",
+      "example": "Die Arbeit auf der Intensivstation ist anspruchsvoll, aber sinnvoll.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "sinnvoll",
+      "form": "Adjektiv",
+      "ar": "ذو معنى / مفيد",
+      "example": "Ich möchte einen sinnvollen Beruf ausüben, in dem ich Menschen helfe.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "nützlich",
+      "form": "Adjektiv",
+      "ar": "نافع / مفيد عمليًا",
+      "example": "Diese Redemittel sind im Berufsalltag sehr nützlich.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "erforderlich",
+      "form": "Adjektiv",
+      "ar": "مطلوب / ضروري",
+      "example": "Für diese Stelle sind gute Deutschkenntnisse erforderlich.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "sicher",
+      "form": "Adjektiv",
+      "ar": "واثق / آمن",
+      "example": "Nach vielen Übungen fühle ich mich beim Sprechen sicherer.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "unsicher",
+      "form": "Adjektiv",
+      "ar": "غير واثق / متردد",
+      "example": "Bei neuen Grammatikregeln bin ich am Anfang manchmal unsicher.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "fleißig",
+      "form": "Adjektiv",
+      "ar": "مجتهد",
+      "example": "Wer fleißig übt, besteht auch schwierige Prüfungen.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "kreativ",
+      "form": "Adjektiv",
+      "ar": "مبدع",
+      "example": "Sie hat immer kreative Ideen für den Unterricht.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "zuverlässig",
+      "form": "Adjektiv",
+      "ar": "موثوق / يُعتمد عليه",
+      "example": "Arbeitgeber schätzen zuverlässige Mitarbeiterinnen sehr.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "pünktlich",
+      "form": "Adjektiv",
+      "ar": "منضبط بالمواعيد",
+      "example": "Im Praktikum war ich jeden Morgen pünktlich um sieben da.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "dringend",
+      "form": "Adjektiv / Adverb",
+      "ar": "بشكل عاجل / ماسّ",
+      "example": "Gut ausgebildete Fachkräfte werden dringend gesucht.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "unbedingt",
+      "form": "Adverb",
+      "ar": "حتماً / لا بد",
+      "example": "Ich möchte unbedingt bald das B1-Zertifikat machen.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "schließlich",
+      "form": "Adverb",
+      "ar": "في النهاية / أخيرًا",
+      "example": "Nach langem Überlegen habe ich mich schließlich für die Pflege entschieden.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "damals",
+      "form": "Adverb",
+      "ar": "آنذاك / في ذلك الوقت",
+      "example": "Damals wollte ich eigentlich Architektur studieren.",
+      "category": "Vergleich & Sätze · المقارنة والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "der Arbeitsmarkt",
+      "form": "Singular",
+      "ar": "سوق العمل",
+      "example": "Auf dem Arbeitsmarkt sind gute Sprachkenntnisse ein großer Vorteil.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Fachsprache",
+      "form": "die Fachsprachen",
+      "ar": "اللغة التخصصية / المهنية",
+      "example": "Nach B2 beginnt das Training für die medizinische Fachsprache.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Lerntechnik",
+      "form": "die Lerntechniken",
+      "ar": "أسلوب / تقنية المذاكرة",
+      "example": "Wiederholung in Abständen ist eine sehr wirksame Lerntechnik.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Teamfähigkeit",
+      "form": "Singular",
+      "ar": "القدرة على العمل ضمن فريق",
+      "example": "Im Krankenhaus ist Teamfähigkeit genauso wichtig wie Fachwissen.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Berufserfahrung",
+      "form": "die Berufserfahrungen",
+      "ar": "الخبرة المهنية",
+      "example": "Ich bringe vier Jahre Berufserfahrung aus der Chirurgie mit.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Fortbildung",
+      "form": "die Fortbildungen",
+      "ar": "الدورة التدريبية التخصصية",
+      "example": "Nächsten Monat besuche ich eine Fortbildung zum Thema Hygiene.",
+      "category": "Ausbildung & Beruf · التدريب المهني والوظيفة",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "das Fachwissen",
+      "form": "Singular",
+      "ar": "المعرفة التخصصية",
+      "example": "Sie verbindet starkes Fachwissen mit viel Empathie.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    },
+    {
+      "de": "die Prüfungsangst",
+      "form": "Singular",
+      "ar": "قلق / رهبة الامتحان",
+      "example": "Probeklausuren helfen sehr gegen Prüfungsangst.",
+      "category": "Prüfung & Qualifikation · الامتحانات والكفاءات",
+      "source": "Spektrum/A2-Themen · Kapitel 2"
+    }
+  ]
+}

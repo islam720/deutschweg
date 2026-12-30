@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Goethe-Institut – Deutsch üben",
+    "level": "A1–B2",
+    "category": "Offizieller Anbieter",
+    "url": "https://www.goethe.de/de/spr/ueb.html",
+    "note": "Zusätzliche öffentliche Übungen."
+  },
+  {
+    "title": "Goethe-Zertifikat A1 – Übungsmaterial",
+    "level": "A1",
+    "category": "Prüfungsorientierung",
+    "url": "https://www.goethe.de/de/spr/prf/ueb/pa1.html",
+    "note": "Offizielle Materialien zum eigenen Üben."
+  },
+  {
+    "title": "Schubert Verlag – Aufgaben A2",
+    "level": "A2",
+    "category": "Verlag",
+    "url": "https://schubert-verlag.de/aufgaben/uebungen_a2/sa2_uebungen_index.htm",
+    "note": "Öffentlicher Link zu ergänzenden Übungen."
+  },
+  {
+    "title": "Atlas zur deutschen Alltagssprache",
+    "level": "A1–B2",
+    "category": "Alltagsdeutsch",
+    "url": "https://www.atlas-alltagssprache.de/",
+    "note": "Regionale Varianten erkennen; keine verpflichtenden Dialektformen."
+  }
+]

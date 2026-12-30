@@ -1,0 +1,3987 @@
+{
+  "chapter": {
+    "id": "A1-9",
+    "num": 9,
+    "level": "A1",
+    "title": "Meine Wohnung",
+    "ar": "شقتي والغرف والأثاث والانتقال",
+    "topics": [
+      4,
+      8,
+      9,
+      11
+    ],
+    "rule": "صف الشقة بـ es gibt + Akkusativ. استخدم حروف الجر المتغيرة (in, an, auf, unter, über, vor, hinter, neben, zwischen) مع Dativ للموقع الثابت (Wo?) ومع Akkusativ للحركة والوضع (Wohin?). فرّق بين stellen/stehen و legen/liegen، وعبّر عن الإعجاب بـ gefallen + Dativ والرد الإيجابي على النفي بـ doch.",
+    "words": [
+      {
+        "de": "die Wohnung",
+        "form": "die Wohnungen",
+        "ar": "الشقة",
+        "example": "Unsere Wohnung hat drei Zimmer und einen Balkon.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Zimmer",
+        "form": "die Zimmer",
+        "ar": "الغرفة",
+        "example": "Das Zimmer ist sehr hell und ruhig.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Wohnzimmer",
+        "form": "die Wohnzimmer",
+        "ar": "غرفة المعيشة",
+        "example": "Abends sitzen wir zusammen im Wohnzimmer.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Schlafzimmer",
+        "form": "die Schlafzimmer",
+        "ar": "غرفة النوم",
+        "example": "Im Schlafzimmer stehen ein großes Bett und ein Schrank.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Kinderzimmer",
+        "form": "die Kinderzimmer",
+        "ar": "غرفة الأطفال",
+        "example": "Die Kinder spielen gern im Kinderzimmer.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Arbeitszimmer",
+        "form": "die Arbeitszimmer",
+        "ar": "غرفة المكتب / العمل",
+        "example": "Mein Vater arbeitet oft im Arbeitszimmer.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Bad",
+        "form": "die Bäder",
+        "ar": "الحمام",
+        "example": "Das Bad hat eine moderne Dusche und ein Fenster.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Toilette",
+        "form": "die Toiletten",
+        "ar": "دورة المياه / المرحاض",
+        "example": "Wo ist bitte die Toilette? – Links am Ende vom Flur.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Küche",
+        "form": "die Küchen",
+        "ar": "المطبخ",
+        "example": "In der Küche kochen wir jeden Abend warm.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Flur",
+        "form": "die Flure",
+        "ar": "الممر / الصالة الداخلية",
+        "example": "Im Flur hängen unsere Jacken und Mäntel.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Balkon",
+        "form": "die Balkone",
+        "ar": "الشرفة / البلكونة",
+        "example": "Im Sommer frühstücken wir gern auf dem Balkon.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Terrasse",
+        "form": "die Terrassen",
+        "ar": "التراس / الفناء الخارجي",
+        "example": "Die Wohnung im Erdgeschoss hat eine schöne Terrasse.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Garten",
+        "form": "die Gärten",
+        "ar": "الحديقة",
+        "example": "Hinter dem Haus gibt es einen kleinen Garten.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Raum",
+        "form": "die Räume",
+        "ar": "الحجرة / المساحة الداخلية",
+        "example": "Alle Räume sind renoviert und sehr sauber.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Decke",
+        "form": "die Decken",
+        "ar": "السقف (وأيضًا البطانية)",
+        "example": "In Altbauwohnungen sind die Decken oft sehr hoch.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Tür",
+        "form": "die Türen",
+        "ar": "الباب",
+        "example": "Mach bitte die Tür zu, es ist kalt im Flur.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Fenster",
+        "form": "die Fenster",
+        "ar": "الشباك / النافذة",
+        "example": "Öffne bitte das Fenster, wir brauchen frische Luft.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Wand",
+        "form": "die Wände",
+        "ar": "الحائط / الجدار",
+        "example": "An der Wand hängt ein großes Foto von unserer Familie.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Boden",
+        "form": "die Böden",
+        "ar": "الأرضية",
+        "example": "Der Boden im Wohnzimmer ist aus hellem Holz.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Treppe",
+        "form": "die Treppen",
+        "ar": "السلم / الدرج",
+        "example": "Wir wohnen im dritten Stock und gehen immer die Treppe hoch.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Erdgeschoss",
+        "form": "die Erdgeschosse (EG)",
+        "ar": "الدور الأرضي",
+        "example": "Im Erdgeschoss wohnt eine ältere Nachbarin.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Stock",
+        "form": "die Stockwerke (im 2. Stock)",
+        "ar": "الطابق / الدور",
+        "example": "Meine Wohnung liegt im zweiten Stock links.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Keller",
+        "form": "die Keller",
+        "ar": "القبو / البدروم",
+        "example": "Im Keller stehen unsere Fahrräder und alte Kisten.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Aufzug",
+        "form": "die Aufzüge",
+        "ar": "المصعد / الأسانسير",
+        "example": "Das Hochhaus hat einen großen Aufzug.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Lieblingsort",
+        "form": "die Lieblingsorte",
+        "ar": "المكان المفضل",
+        "example": "Der Balkon ist im Frühling mein Lieblingsort.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Lieblingszimmer",
+        "form": "die Lieblingszimmer",
+        "ar": "الغرفة المفضلة",
+        "example": "Mein Lieblingszimmer ist die helle Küche.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Licht",
+        "form": "die Lichter",
+        "ar": "الضوء / الإضاءة",
+        "example": "Mach bitte das Licht an, es wird schon dunkel.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Dusche",
+        "form": "die Duschen",
+        "ar": "الدُش",
+        "example": "Morgens gehe ich schnell unter die Dusche.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Badewanne",
+        "form": "die Badewannen",
+        "ar": "حوض الاستحمام / البانيو",
+        "example": "Das Bad ist groß und hat sogar eine Badewanne.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "das Waschbecken",
+        "form": "die Waschbecken",
+        "ar": "حوض الغسيل",
+        "example": "Über dem Waschbecken hängt ein runder Spiegel.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Heizung",
+        "form": "die Heizungen",
+        "ar": "التدفئة / الدفاية",
+        "example": "Im Winter schalten wir die Heizung abends an.",
+        "category": "Zimmer & Wohnung · الغرف والشقة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Möbel",
+        "form": "Plural",
+        "ar": "الأثاث",
+        "example": "Wir kaufen neue Möbel für das Wohnzimmer.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Gerät",
+        "form": "die Geräte",
+        "ar": "الجهاز",
+        "example": "Die Küche ist modern und hat alle wichtigen Geräte.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Tisch",
+        "form": "die Tische",
+        "ar": "الطاولة / الترابيزة",
+        "example": "Der Tisch steht mitten im Esszimmer.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Schreibtisch",
+        "form": "die Schreibtische",
+        "ar": "المكتب (طاولة الكتابة)",
+        "example": "Mein Laptop liegt auf dem Schreibtisch.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Stuhl",
+        "form": "die Stühle",
+        "ar": "الكرسي",
+        "example": "Um den Tisch stehen vier Holzstühle.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Sessel",
+        "form": "die Sessel",
+        "ar": "كرسي بذراعين / فوتيه",
+        "example": "Opa liest abends immer in seinem Sessel.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Sofa",
+        "form": "die Sofas",
+        "ar": "الأريكة / الكنبة",
+        "example": "Das neue Sofa ist grau und sehr bequem.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Bett",
+        "form": "die Betten",
+        "ar": "السرير",
+        "example": "Neben dem Bett steht eine kleine Lampe.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Schrank",
+        "form": "die Schränke",
+        "ar": "الدولاب / الخزانة",
+        "example": "Alle Winterjacken hängen im Schrank.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Regal",
+        "form": "die Regale",
+        "ar": "الرف / المكتبة",
+        "example": "Im Regal stehen viele Deutschbücher.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Lampe",
+        "form": "die Lampen",
+        "ar": "المصباح / اللمبة",
+        "example": "Über dem Esstisch hängt eine weiße Lampe.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Teppich",
+        "form": "die Teppiche",
+        "ar": "السجادة",
+        "example": "Auf dem Boden liegt ein warmer Teppich.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Fernseher",
+        "form": "die Fernseher",
+        "ar": "التلفاز",
+        "example": "Der Fernseher steht gegenüber vom Sofa.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Herd",
+        "form": "die Herde",
+        "ar": "البوتاجاز / الموقد",
+        "example": "Auf dem Herd kocht gerade die Suppe.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Kühlschrank",
+        "form": "die Kühlschränke",
+        "ar": "الثلاجة",
+        "example": "Die Milch und der Käse stehen im Kühlschrank.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Spülmaschine",
+        "form": "die Spülmaschinen",
+        "ar": "غسالة الأطباق",
+        "example": "Nach dem Essen räumen wir alles in die Spülmaschine.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Waschmaschine",
+        "form": "die Waschmaschinen",
+        "ar": "غسالة الملابس",
+        "example": "Unsere Waschmaschine steht im Bad.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Kaffeemaschine",
+        "form": "die Kaffeemaschinen",
+        "ar": "ماكينة القهوة",
+        "example": "Morgens schalte ich zuerst die Kaffeemaschine ein.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Spiegel",
+        "form": "die Spiegel",
+        "ar": "المرآة",
+        "example": "Im Flur hängt ein großer Spiegel neben der Tür.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Pflanze",
+        "form": "die Pflanzen",
+        "ar": "النبات / الزرع",
+        "example": "Auf dem Balkon stehen viele grüne Pflanzen.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Blume",
+        "form": "die Blumen",
+        "ar": "الزهرة / الوردة",
+        "example": "Auf dem Tisch stehen frische Blumen in einer Vase.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Baum",
+        "form": "die Bäume",
+        "ar": "الشجرة",
+        "example": "Vor unserem Fenster steht ein großer Baum.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Bild",
+        "form": "die Bilder",
+        "ar": "الصورة / اللوحة",
+        "example": "Wir hängen das Bild über das Sofa.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "das Kissen",
+        "form": "die Kissen",
+        "ar": "الوسادة / المخدة",
+        "example": "Auf dem Sofa liegen drei bunte Kissen.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Vorhang",
+        "form": "die Vorhänge",
+        "ar": "الستارة",
+        "example": "Die weißen Vorhänge passen gut ins Schlafzimmer.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Steckdose",
+        "form": "die Steckdosen",
+        "ar": "المقبس الكهربائي / الفيشة",
+        "example": "Neben dem Schreibtisch gibt es zwei Steckdosen.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Schlüssel",
+        "form": "die Schlüssel",
+        "ar": "المفتاح",
+        "example": "Der Vermieter gibt uns heute den Wohnungsschlüssel.",
+        "category": "Möbel & Geräte · الأثاث والأجهزة",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Wohnungssuche",
+        "form": "Singular",
+        "ar": "البحث عن شقة",
+        "example": "Die Wohnungssuche in einer Großstadt dauert oft einige Wochen.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Wohnungsanzeige",
+        "form": "die Wohnungsanzeigen",
+        "ar": "إعلان شقة",
+        "example": "Wir lesen jeden Morgen neue Wohnungsanzeigen im Internet.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Miete",
+        "form": "die Mieten",
+        "ar": "الإيجار",
+        "example": "Die Miete beträgt 750 Euro warm im Monat.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Kaltmiete",
+        "form": "die Kaltmieten (KM)",
+        "ar": "الإيجار بدون مرافق",
+        "example": "Die Kaltmiete liegt bei 600 Euro.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Warmmiete",
+        "form": "die Warmmieten (WM)",
+        "ar": "الإيجار شامل التدفئة والمرافق",
+        "example": "In der Warmmiete sind Heizung und Wasser schon drin.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Nebenkosten",
+        "form": "Plural (NK)",
+        "ar": "المصاريف الجانبية / المرافق",
+        "example": "Die Nebenkosten betragen 150 Euro pro Monat.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Kaution",
+        "form": "die Kautionen",
+        "ar": "التأمين المالي للشقة",
+        "example": "Vor dem Einzug zahlt man oft zwei Monatsmieten Kaution.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Wohnfläche",
+        "form": "die Wohnflächen",
+        "ar": "المساحة السكنية",
+        "example": "Die Wohnung hat eine Wohnfläche von 65 Quadratmetern.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Quadratmeter",
+        "form": "die Quadratmeter (qm / m²)",
+        "ar": "المتر المربع",
+        "example": "Das Wohnzimmer ist 24 Quadratmeter groß.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Zentrum",
+        "form": "die Zentren",
+        "ar": "وسط المدينة / المركز",
+        "example": "Wir suchen eine Wohnung nicht weit vom Zentrum.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Nähe",
+        "form": "in der Nähe von + Dat.",
+        "ar": "القرب / بالجوار",
+        "example": "In der Nähe gibt es eine U-Bahn-Station und einen Supermarkt.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Lage",
+        "form": "die Lagen",
+        "ar": "الموقع",
+        "example": "Die Lage der Wohnung ist ruhig und trotzdem zentral.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Blick",
+        "form": "die Blicke (Blick auf + Akk.)",
+        "ar": "الإطلالة / المنظر",
+        "example": "Vom Balkon haben wir einen schönen Blick auf den Park.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Apartment",
+        "form": "die Apartments",
+        "ar": "الشقة الصغيرة / الاستوديو",
+        "example": "Für eine Person ist ein kleines Apartment ideal.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Wunsch",
+        "form": "die Wünsche",
+        "ar": "الأمنية / الرغبة",
+        "example": "Unser größter Wunsch ist ein heller Balkon.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "vermieten",
+        "form": "hat vermietet",
+        "ar": "يؤجّر (لغيره)",
+        "example": "Herr Weber vermietet eine Zweizimmerwohnung im Zentrum.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "mieten",
+        "form": "hat gemietet",
+        "ar": "يستأجر",
+        "example": "Wir möchten ab Mai eine größere Wohnung mieten.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Vermieter",
+        "form": "die Vermieter",
+        "ar": "المؤجّر / المالك",
+        "example": "Unser Vermieter ist sehr freundlich und hilfsbereit.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Vermieterin",
+        "form": "die Vermieterinnen",
+        "ar": "المؤجّرة / المالكة",
+        "example": "Die Vermieterin zeigt uns morgen um zehn Uhr die Wohnung.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Mieter",
+        "form": "die Mieter",
+        "ar": "المستأجر",
+        "example": "Die neuen Mieter ziehen nächste Woche ein.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "maximal",
+        "form": "Adverb",
+        "ar": "بحد أقصى",
+        "example": "Wir wollen maximal 800 Euro Miete bezahlen.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "ungefähr",
+        "form": "Adverb",
+        "ar": "تقريبًا",
+        "example": "Die Wohnung ist ungefähr 55 Quadratmeter groß.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "zentral",
+        "form": "Adjektiv",
+        "ar": "مركزي / في وسط المدينة",
+        "example": "Die Wohnung liegt sehr zentral, fünf Minuten vom Bahnhof.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "direkt",
+        "form": "Adverb / Adjektiv",
+        "ar": "مباشرةً",
+        "example": "Die Bushaltestelle ist direkt vor dem Haus.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "weit",
+        "form": "weit weg von + Dat.",
+        "ar": "بعيد",
+        "example": "Meine Arbeit ist nicht weit von meiner neuen Wohnung.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "günstig",
+        "form": "Adjektiv",
+        "ar": "مناسب السعر / اقتصادي",
+        "example": "Die Miete ist für diese Lage wirklich günstig.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "billig",
+        "form": "Adjektiv",
+        "ar": "رخيص",
+        "example": "Das alte Regal war sehr billig, aber es ist stabil.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "teuer",
+        "form": "Adjektiv",
+        "ar": "غالٍ",
+        "example": "Wohnungen im Stadtzentrum sind leider oft teuer.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "renoviert",
+        "form": "Adjektiv (Partizip II)",
+        "ar": "مجدَّد / مُرمَّم",
+        "example": "Das Bad ist frisch renoviert und sieht super aus.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "top",
+        "form": "Adjektiv (umgangssprachlich)",
+        "ar": "ممتاز / رائع",
+        "example": "Die Lage und der Preis sind einfach top!",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "ideal",
+        "form": "Adjektiv",
+        "ar": "مثالي",
+        "example": "Die Wohnung ist ideal für ein junges Paar.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "zurzeit",
+        "form": "Adverb",
+        "ar": "حاليًا / في الوقت الحالي",
+        "example": "Zurzeit wohne ich noch in einer kleinen WG.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "ein paar",
+        "form": "Indefinitpronomen",
+        "ar": "بضعة / قليل من",
+        "example": "Wir brauchen noch ein paar Stühle für die Küche.",
+        "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "besichtigen",
+        "form": "hat besichtigt",
+        "ar": "يعاين (شقة / مكانًا)",
+        "example": "Am Freitag besichtigen wir zwei Wohnungen in der Innenstadt.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Vertrag",
+        "form": "die Verträge (Mietvertrag)",
+        "ar": "العقد (عقد الإيجار)",
+        "example": "Lies den Vertrag vor dem Unterschreiben genau durch.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "unterschreiben",
+        "form": "hat unterschrieben",
+        "ar": "يوقّع",
+        "example": "Heute unterschreiben wir endlich den Mietvertrag.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "ausfüllen",
+        "form": "hat ausgefüllt",
+        "ar": "يملأ (استمارة)",
+        "example": "Füllen Sie bitte das Formular für die Wohnung aus.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "umziehen",
+        "form": "ist umgezogen",
+        "ar": "ينتقل إلى سكن جديد",
+        "example": "Nächsten Samstag ziehen wir in unsere neue Wohnung um.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "einziehen",
+        "form": "ist eingezogen",
+        "ar": "ينتقل للسكن داخل مكان",
+        "example": "Am ersten Juni ziehen die neuen Nachbarn ein.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "ausziehen",
+        "form": "ist ausgezogen",
+        "ar": "يغادر السكن القديم",
+        "example": "Wir müssen bis Ende des Monats ausziehen.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Umzug",
+        "form": "die Umzüge",
+        "ar": "الانتقال / العزال",
+        "example": "Beim Umzug helfen uns drei gute Freunde.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Kiste",
+        "form": "die Kisten (Umzugskiste)",
+        "ar": "الصندوق / الكرتونة",
+        "example": "Alle Bücher sind schon in den Kisten.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "packen",
+        "form": "hat gepackt",
+        "ar": "يحزم / يعبّئ",
+        "example": "Wir packen heute Abend unsere Teller und Gläser.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "ziehen",
+        "form": "ist gezogen / hat gezogen",
+        "ar": "ينتقل / يسحب",
+        "example": "Unsere Freunde ziehen bald nach Hamburg.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "stellen",
+        "form": "hat gestellt (+ Akk.)",
+        "ar": "يضع (واقفًا / عموديًا)",
+        "example": "Wir stellen das Sofa direkt vor das Fenster.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "stehen",
+        "form": "hat gestanden (+ Dat.)",
+        "ar": "يقف / يكون موضوعًا عموديًا",
+        "example": "Das Sofa steht jetzt vor dem Fenster.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "legen",
+        "form": "hat gelegt (+ Akk.)",
+        "ar": "يضع (أفقيًا)",
+        "example": "Ich lege den Teppich unter den Couchtisch.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "liegen",
+        "form": "hat gelegen (+ Dat.)",
+        "ar": "يستلقي / يكون موضوعًا أفقيًا",
+        "example": "Der Teppich liegt schon unter dem Tisch.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "hängen",
+        "form": "hat gehängt (+ Akk.) / hat gehangen (+ Dat.)",
+        "ar": "يعلّق / يكون معلّقًا",
+        "example": "Wir hängen die Lampe über den Tisch. Jetzt hängt sie gerade.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "schließen",
+        "form": "hat geschlossen",
+        "ar": "يغلق",
+        "example": "Bitte schließen Sie abends immer die Haustür.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "zumachen",
+        "form": "hat zugemacht",
+        "ar": "يقفل (عامي/يومي)",
+        "example": "Kannst du bitte das Fenster zumachen?",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "öffnen",
+        "form": "hat geöffnet",
+        "ar": "يفتح",
+        "example": "Sie öffnet die Tür und begrüßt ihre Gäste.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "putzen",
+        "form": "hat geputzt",
+        "ar": "ينظّف",
+        "example": "Vor dem Einzug putzen wir die Küche und das Bad.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "aufräumen",
+        "form": "hat aufgeräumt",
+        "ar": "يرتّب",
+        "example": "Nach dem Umzug räumen wir alle Zimmer auf.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "sich freuen",
+        "form": "hat sich gefreut (auf + Akk.)",
+        "ar": "يفرح / يتشوّق إلى",
+        "example": "Ich freue mich schon sehr auf unsere neue Wohnung.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "scheinen",
+        "form": "hat geschienen",
+        "ar": "تشرق (الشمس) / يبدو",
+        "example": "Morgens scheint die Sonne direkt in die Küche.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "fehlen",
+        "form": "hat gefehlt (fehlend)",
+        "ar": "ينقص / يغيب",
+        "example": "Uns fehlen nur noch zwei Stühle für den Balkon.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "bald",
+        "form": "Adverb",
+        "ar": "قريبًا",
+        "example": "Hoffentlich finden wir bald eine passende Wohnung.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Feier",
+        "form": "die Feiern",
+        "ar": "الحفلة / الاحتفال",
+        "example": "Am Samstagabend machen wir eine kleine Feier.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Einweihungsfeier",
+        "form": "die Einweihungsfeiern",
+        "ar": "حفلة الانتقال للمنزل الجديد",
+        "example": "Wir laden alle Freunde zur Einweihungsfeier ein.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Glückwunsch",
+        "form": "die Glückwünsche",
+        "ar": "التهنئة (مبروك)",
+        "example": "Herzlichen Glückwunsch zur neuen Wohnung!",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Samstagabend",
+        "form": "die Samstagabende",
+        "ar": "مساء السبت",
+        "example": "Am Samstagabend kommen unsere Nachbarn vorbei.",
+        "category": "Umzug & Vertrag · الانتقال والعقد",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "oben",
+        "form": "Adverb",
+        "ar": "في الأعلى / فوق",
+        "example": "Die Schlafzimmer sind oben im zweiten Stock.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "unten",
+        "form": "Adverb",
+        "ar": "في الأسفل / تحت",
+        "example": "Unten im Erdgeschoss sind die Küche und das Wohnzimmer.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "in",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "في / إلى داخل",
+        "example": "Das Bett steht im Schlafzimmer. Ich gehe ins Schlafzimmer.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "auf",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "على (سطح أفقي)",
+        "example": "Die Lampe steht auf dem Tisch. Ich stelle sie auf den Tisch.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "an",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "على (حائط/جانب) / بجانب",
+        "example": "Das Bild hängt an der Wand.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "unter",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "تحت",
+        "example": "Die Schuhe stehen unter dem Bett.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "über",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "فوق (بدون تلامس)",
+        "example": "Die Lampe hängt über dem Esstisch.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "vor",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "أمام",
+        "example": "Der Stuhl steht vor dem Schreibtisch.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "hinter",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "خلف / وراء",
+        "example": "Der Garten liegt direkt hinter dem Haus.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "neben",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "بجانب",
+        "example": "Der Kühlschrank steht neben dem Herd.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "zwischen",
+        "form": "Wechselpräposition (Dat./Akk.)",
+        "ar": "بين",
+        "example": "Der Sessel steht zwischen dem Sofa und dem Fenster.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "genau",
+        "form": "Adverb / Adjektiv",
+        "ar": "بالضبط / بدقة",
+        "example": "Der Teppich liegt genau in der Mitte.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "nie",
+        "form": "Adverb",
+        "ar": "أبدًا",
+        "example": "In unserer Straße ist es nie laut.",
+        "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "hell",
+        "form": "Adjektiv",
+        "ar": "مضيء / فاتح اللون",
+        "example": "Durch die großen Fenster ist das Zimmer sehr hell.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "dunkel",
+        "form": "Adjektiv",
+        "ar": "مظلم / داكن اللون",
+        "example": "Der Flur hat kein Fenster und ist leider etwas dunkel.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "gemütlich",
+        "form": "Adjektiv",
+        "ar": "مريح ودافئ (جو منزلي لطيف)",
+        "example": "Mit dem Teppich und den Lampen wirkt das Wohnzimmer sehr gemütlich.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "hässlich",
+        "form": "Adjektiv",
+        "ar": "قبيح",
+        "example": "Der alte Schrank ist wirklich hässlich, wir kaufen einen neuen.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "elegant",
+        "form": "Adjektiv",
+        "ar": "أنيق",
+        "example": "Das weiße Sofa sieht sehr elegant aus.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "modern",
+        "form": "Adjektiv",
+        "ar": "حديث / عصري",
+        "example": "Die Küche ist ganz modern eingerichtet.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "ruhig",
+        "form": "Adjektiv",
+        "ar": "هادئ",
+        "example": "Unser Schlafzimmer liegt zum Garten und ist sehr ruhig.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "laut",
+        "form": "Adjektiv",
+        "ar": "صاخب / عالٍ",
+        "example": "An der Hauptstraße ist es morgens manchmal laut.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "groß",
+        "form": "Adjektiv",
+        "ar": "كبير",
+        "example": "Das Kinderzimmer ist groß genug für zwei Betten.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "klein",
+        "form": "Adjektiv",
+        "ar": "صغير",
+        "example": "Das Bad ist klein, aber sehr praktisch.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "jung",
+        "form": "Adjektiv",
+        "ar": "شاب / صغير السن",
+        "example": "Im Haus wohnen viele junge Familien und Studierende.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "besonders",
+        "form": "Adverb",
+        "ar": "بشكل خاص / خصوصًا",
+        "example": "Mir gefällt besonders der große Balkon.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "aus",
+        "form": "Präposition + Dativ (Material)",
+        "ar": "مصنوع من",
+        "example": "Der Tisch ist aus Holz und die Lampe ist aus Metall.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Holz",
+        "form": "Singular",
+        "ar": "الخشب",
+        "example": "Möbel aus Holz machen einen Raum sofort warm.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "weiß",
+        "form": "Farbe",
+        "ar": "أبيض",
+        "example": "Die Wände im Flur sind alle weiß gestrichen.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "schwarz",
+        "form": "Farbe",
+        "ar": "أسود",
+        "example": "Auf dem Schreibtisch steht eine schwarze Lampe.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "grau",
+        "form": "Farbe",
+        "ar": "رمادي",
+        "example": "Wir haben ein graues Sofa und weiße Kissen.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "braun",
+        "form": "Farbe",
+        "ar": "بني",
+        "example": "Der große Schrank im Schlafzimmer ist braun.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "gelb",
+        "form": "Farbe",
+        "ar": "أصفر",
+        "example": "Die gelben Blumen passen gut auf den Balkon.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "orange",
+        "form": "Farbe",
+        "ar": "برتقالي",
+        "example": "Im Kinderzimmer liegt ein Teppich in Orange.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "lila",
+        "form": "Farbe",
+        "ar": "بنفسجي",
+        "example": "Meine Schwester hat lila Kissen auf ihrem Bett.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "grün",
+        "form": "Farbe",
+        "ar": "أخضر",
+        "example": "Grüne Pflanzen bringen Leben in die Wohnung.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "blau",
+        "form": "Farbe",
+        "ar": "أزرق",
+        "example": "Im Bad haben wir blaue Handtücher.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "rot",
+        "form": "Farbe",
+        "ar": "أحمر",
+        "example": "Der rote Sessel ist ein richtiger Hingucker.",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "aussehen",
+        "form": "hat ausgesehen (sieht aus)",
+        "ar": "يبدو (من حيث الشكل)",
+        "example": "Die renovierte Küche sieht toll aus!",
+        "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Wohnform",
+        "form": "die Wohnformen",
+        "ar": "نوع / نمط السكن",
+        "example": "Welche Wohnform passt am besten zu dir?",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Wohnsituation",
+        "form": "die Wohnsituationen",
+        "ar": "وضع السكن",
+        "example": "Im Kurs sprechen wir über unsere aktuelle Wohnsituation.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Altbauwohnung",
+        "form": "die Altbauwohnungen",
+        "ar": "شقة في مبنى قديم (أسقف عالية)",
+        "example": "Eine Altbauwohnung hat oft hohe Decken und große Fenster.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Hochhaus",
+        "form": "die Hochhäuser",
+        "ar": "البرج السكني / المبنى الشاهق",
+        "example": "Vom zehnten Stock im Hochhaus sieht man die ganze Stadt.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Reihenhaus",
+        "form": "die Reihenhäuser",
+        "ar": "منزل ضمن صف منازل متلاصقة",
+        "example": "Die Familie wohnt in einem Reihenhaus mit Garten.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Fachwerkhaus",
+        "form": "die Fachwerkhäuser",
+        "ar": "منزل تقليدي بهيكل خشبي",
+        "example": "In der Altstadt stehen viele historische Fachwerkhäuser.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Loft",
+        "form": "die Lofts",
+        "ar": "شقة مفتوحة واسعة (لوفت)",
+        "example": "Ein Loft hat sehr große offene Räume ohne viele Wände.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die WG",
+        "form": "die WGs (Wohngemeinschaft)",
+        "ar": "السكن المشترك",
+        "example": "Viele Studierende teilen sich eine Küche in einer WG.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Bewohner",
+        "form": "die Bewohner",
+        "ar": "الساكن",
+        "example": "Alle Bewohner des Hauses treffen sich im Garten.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Bewohnerin",
+        "form": "die Bewohnerinnen",
+        "ar": "الساكنة",
+        "example": "Die Bewohnerin im Erdgeschoss gießt oft die Blumen.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Nachbar",
+        "form": "die Nachbarn",
+        "ar": "الجار",
+        "example": "Unser Nachbar hilft uns beim Tragen der Kisten.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "der Vorteil",
+        "form": "die Vorteile",
+        "ar": "الميزة",
+        "example": "Ein großer Vorteil der Wohnung ist die ruhige Lage.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Nachteil",
+        "form": "die Nachteile",
+        "ar": "العيب",
+        "example": "Ein Nachteil ist, dass es keinen Aufzug gibt.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Begeisterung",
+        "form": "Singular",
+        "ar": "الحماس / الإعجاب الشديد",
+        "example": "Mit großer Begeisterung zeigt sie uns ihren neuen Balkon.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Gefallen",
+        "form": "Singular",
+        "ar": "الإعجاب / الاستحسان",
+        "example": "Mit „Das gefällt mir sehr“ drückt man Gefallen aus.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Missfallen",
+        "form": "Singular",
+        "ar": "عدم الإعجاب / الاستياء",
+        "example": "Mit „Das finde ich nicht so schön“ zeigt man Missfallen.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "gefallen",
+        "form": "hat gefallen (+ Dat.)",
+        "ar": "يعجب (مع حالة Dativ)",
+        "example": "Die helle Wohnung gefällt mir wirklich sehr gut.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Eigene Ergänzung · Kapitel 9"
+      },
+      {
+        "de": "die Äußerung",
+        "form": "die Äußerungen",
+        "ar": "التعبير / القول",
+        "example": "Ist diese Äußerung positiv oder negativ?",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "positiv",
+        "form": "Adjektiv",
+        "ar": "إيجابي",
+        "example": "Ihre Meinung zur Wohnung ist sehr positiv.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "negativ",
+        "form": "Adjektiv",
+        "ar": "سلبي",
+        "example": "Das einzige negative Detail ist der kleine Flur.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "zufrieden",
+        "form": "Adjektiv (zufrieden mit + Dat.)",
+        "ar": "راضٍ",
+        "example": "Wir sind mit unserer neuen Wohnung total zufrieden.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "doch",
+        "form": "Antwortpartikel",
+        "ar": "بلى (للرد الإيجابي على سؤال منفي)",
+        "example": "Gefällt dir das Sofa nicht? – Doch, es ist sehr bequem!",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "nicht mehr",
+        "form": "Negation",
+        "ar": "لم يعد",
+        "example": "Ich wohne nicht mehr bei meinen Eltern, sondern in einer WG.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "die Überschrift",
+        "form": "die Überschriften",
+        "ar": "العنوان",
+        "example": "Welche Überschrift passt zu dieser Wohnungsanzeige?",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "das Heft",
+        "form": "die Hefte",
+        "ar": "الكراسة / الدفتر",
+        "example": "Ich schreibe alle neuen Wörter zur Wohnung in mein Heft.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      },
+      {
+        "de": "der Textbaustein",
+        "form": "die Textbausteine",
+        "ar": "عبارة جاهزة للكتابة",
+        "example": "Mit guten Textbausteinen schreibt man schneller eine E-Mail.",
+        "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+        "source": "Glossar Netzwerk neu A1 · S. 38–41"
+      }
+    ],
+    "examples": [
+      {
+        "de": "In unserer Wohnung gibt es einen hellen Balkon.",
+        "ar": "في شقتنا توجد شرفة مضيئة."
+      },
+      {
+        "de": "Das Sofa steht vor dem Fenster und die Lampe hängt über dem Tisch.",
+        "ar": "الأريكة أمام الشباك والمصباح معلّق فوق الطاولة."
+      },
+      {
+        "de": "Ich stelle den Stuhl neben den Schreibtisch.",
+        "ar": "أضع الكرسي بجانب المكتب."
+      },
+      {
+        "de": "Der Esstisch ist aus Holz und gefällt mir sehr gut.",
+        "ar": "طاولة الطعام مصنوعة من الخشب وتعجبني جدًا."
+      },
+      {
+        "de": "Gefällt dir das Bad nicht? – Doch, es ist frisch renoviert!",
+        "ar": "ألا يعجبك الحمام؟ – بلى، إنه مجدَّد حديثًا!"
+      },
+      {
+        "de": "Nächsten Samstag ziehen wir in unsere neue Altbauwohnung um.",
+        "ar": "السبت القادم ننتقل إلى شقتنا الجديدة في المبنى القديم."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "In unserer Wohnung gibt es ___ Balkon.",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "whyDe": "„es gibt“ verlangt den Akkusativ; „der Balkon“ ist maskulin → einen.",
+        "why": "عبارة es gibt تأخذ Akkusativ، و der Balkon مذكر ← einen."
+      },
+      {
+        "stem": "Leider gibt es im Haus ___ Aufzug.",
+        "correct": "keinen",
+        "options": [
+          "keinen",
+          "kein",
+          "keine"
+        ],
+        "whyDe": "„der Aufzug“ ist maskulin; im Akkusativ heißt die Verneinung „keinen“.",
+        "why": "der Aufzug مذكر، ونفيه في حالة Akkusativ هو keinen."
+      },
+      {
+        "stem": "Gibt es in der Küche ___ Spülmaschine?",
+        "correct": "eine",
+        "options": [
+          "eine",
+          "einen",
+          "ein"
+        ],
+        "whyDe": "„die Spülmaschine“ ist feminin; im Akkusativ bleibt es „eine“.",
+        "why": "die Spülmaschine مؤنث ← في Akkusativ تبقى eine."
+      },
+      {
+        "stem": "Das Buch liegt auf ___ Tisch.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "Frage „Wo?“ verlangt Dativ; „der Tisch“ → auf dem Tisch.",
+        "why": "السؤال Wo? يتطلب Dativ، و der Tisch تصبح dem Tisch."
+      },
+      {
+        "stem": "Der Kühlschrank steht in ___ Küche.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "whyDe": "„Wo steht der Kühlschrank?“ → Dativ feminin: in der Küche.",
+        "why": "المكان ثابت (Wo?) مع die Küche المؤنثة ← in der Küche."
+      },
+      {
+        "stem": "Das Sofa steht vor ___ Fenster.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "das",
+          "den"
+        ],
+        "whyDe": "„Wo?“ + „das Fenster“ (Neutrum) → Dativ: vor dem Fenster.",
+        "why": "das Fenster محايد وفي حالة Dativ (Wo?) يصبح dem Fenster."
+      },
+      {
+        "stem": "Die Lampe hängt über ___ Esstisch.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "„Wo hängt die Lampe?“ → Dativ maskulin: über dem Esstisch.",
+        "why": "الثبات (Wo?) مع der Esstisch المذكر ← über dem Esstisch."
+      },
+      {
+        "stem": "Der Sessel steht zwischen ___ Sofa und dem Regal.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "das",
+          "den"
+        ],
+        "whyDe": "„Wo?“ + „das Sofa“ → Dativ Neutrum: zwischen dem Sofa.",
+        "why": "بين (zwischen) لمكان ثابت مع das Sofa ← dem Sofa."
+      },
+      {
+        "stem": "Die Schuhe stehen unter ___ Bett.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "das",
+          "der"
+        ],
+        "whyDe": "„Wo?“ + „das Bett“ → Dativ Neutrum: unter dem Bett.",
+        "why": "das Bett محايد ← في Dativ يصبح unter dem Bett."
+      },
+      {
+        "stem": "Das Foto hängt an ___ Wand.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "whyDe": "„Wo hängt das Foto?“ → „die Wand“ im Dativ: an der Wand.",
+        "why": "die Wand مؤنث، ومع Wo? تأخذ Dativ ← an der Wand."
+      },
+      {
+        "stem": "Ich stelle den Stuhl neben ___ Schreibtisch.",
+        "correct": "den",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "whyDe": "„stellen“ drückt eine Richtung aus (Wohin?) → Akkusativ maskulin: neben den Schreibtisch.",
+        "why": "الفعل stellen يدل على الحركة (Wohin?) ← Akkusativ مع المذكر den."
+      },
+      {
+        "stem": "Wir hängen das neue Bild an ___ Wand.",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "whyDe": "„Wohin hängen wir das Bild?“ → Akkusativ feminin: an die Wand.",
+        "why": "نعلّق الصورة (حركة Wohin?) ← Akkusativ مع المؤنث die Wand."
+      },
+      {
+        "stem": "Er legt den Teppich in ___ Wohnzimmer.",
+        "correct": "das",
+        "options": [
+          "das",
+          "dem",
+          "den"
+        ],
+        "whyDe": "„legen“ = Bewegung (Wohin?) → Akkusativ Neutrum: in das (ins) Wohnzimmer.",
+        "why": "الفعل legen يأخذ Akkusativ (Wohin?) مع المحايد das."
+      },
+      {
+        "stem": "Bitte ___ die Kaffeemaschine auf den Tisch!",
+        "correct": "stell",
+        "options": [
+          "stell",
+          "steh",
+          "lieg"
+        ],
+        "whyDe": "Für die Handlung (etwas hinstellen) nutzt man „stellen“.",
+        "why": "لوضع شيء عموديًا نستخدم stellen وليس stehen."
+      },
+      {
+        "stem": "Der Teppich ___ schon im Flur.",
+        "correct": "liegt",
+        "options": [
+          "liegt",
+          "legt",
+          "stellt"
+        ],
+        "whyDe": "Für einen flachen Zustand (Wo?) braucht man „liegen“.",
+        "why": "السجادة مفروشة بالفعل (حالة ثابتة أفقية) ← liegt."
+      },
+      {
+        "stem": "Wir wohnen im dritten ___.",
+        "correct": "Stock",
+        "options": [
+          "Stock",
+          "Balkon",
+          "Flur"
+        ],
+        "whyDe": "Stockwerke nennt man mit „im ersten/zweiten/dritten Stock“.",
+        "why": "الطابق بالألمانية هو der Stock (im dritten Stock)."
+      },
+      {
+        "stem": "Die Wohnung hat eine ___ von 68 Quadratmetern.",
+        "correct": "Wohnfläche",
+        "options": [
+          "Wohnfläche",
+          "Wohnform",
+          "Warmmiete"
+        ],
+        "whyDe": "Die Größe in Quadratmetern heißt „Wohnfläche“.",
+        "why": "المساحة بالمتر المربع تُسمى die Wohnfläche."
+      },
+      {
+        "stem": "Was bedeutet die Abkürzung „EG“ in einer Anzeige?",
+        "correct": "Erdgeschoss",
+        "options": [
+          "Erdgeschoss",
+          "Einbauküche",
+          "Eigentum"
+        ],
+        "whyDe": "EG steht in Wohnungsanzeigen für „Erdgeschoss“.",
+        "why": "الاختصار EG يعني Erdgeschoss (الدور الأرضي)."
+      },
+      {
+        "stem": "Was bedeutet „WM“ in einer Wohnungsanzeige?",
+        "correct": "Warmmiete",
+        "options": [
+          "Warmmiete",
+          "Wohnzimmer",
+          "Waschmaschine"
+        ],
+        "whyDe": "WM steht für „Warmmiete“ (Kaltmiete plus Nebenkosten).",
+        "why": "الاختصار WM يعني Warmmiete (الإيجار شامل المرافق)."
+      },
+      {
+        "stem": "Der Tisch ist ___ Holz.",
+        "correct": "aus",
+        "options": [
+          "aus",
+          "von",
+          "mit"
+        ],
+        "whyDe": "Materialien nennt man im Deutschen mit „aus“ + Dativ.",
+        "why": "لوصف المادة المصنوع منها الأثاث نستخدم aus (aus Holz)."
+      },
+      {
+        "stem": "Das Gegenteil von „hell“ ist ___.",
+        "correct": "dunkel",
+        "options": [
+          "dunkel",
+          "ruhig",
+          "günstig"
+        ],
+        "whyDe": "„hell“ (viel Licht) ↔ „dunkel“ (wenig Licht).",
+        "why": "عكس كلمة hell (مضيء) هو dunkel (مظلم)."
+      },
+      {
+        "stem": "Das Gegenteil von „teuer“ ist ___.",
+        "correct": "günstig",
+        "options": [
+          "günstig",
+          "hässlich",
+          "zentral"
+        ],
+        "whyDe": "„günstig“ (oder „billig“) ist das Gegenteil von „teuer“.",
+        "why": "عكس teuer (غالٍ) هو günstig (مناسب السعر)."
+      },
+      {
+        "stem": "Die neue Wohnung gefällt ___ sehr gut!",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "whyDe": "Das Verb „gefallen“ verlangt immer den Dativ: mir, dir, ihm, ihr.",
+        "why": "الفعل gefallen يأخذ دائمًا حالة Dativ ← mir."
+      },
+      {
+        "stem": "Die hellen Möbel ___ uns wirklich gut.",
+        "correct": "gefallen",
+        "options": [
+          "gefallen",
+          "gefällt",
+          "gefallt"
+        ],
+        "whyDe": "Subjekt ist „die hellen Möbel“ (Plural) → Verb im Plural: gefallen.",
+        "why": "الفاعل هنا die Möbel (جمع) لذلك نستخدم gefallen."
+      },
+      {
+        "stem": "Gefällt dir das Sofa nicht? – ___, ich finde es sehr gemütlich!",
+        "correct": "Doch",
+        "options": [
+          "Doch",
+          "Ja",
+          "Nein"
+        ],
+        "whyDe": "Auf eine verneinte Frage antwortet man bei Zustimmung mit „Doch“.",
+        "why": "للرد الإيجابي على سؤال منفي (nicht) نستخدم Doch."
+      },
+      {
+        "stem": "Vor dem Einzug müssen wir den Mietvertrag ___.",
+        "correct": "unterschreiben",
+        "options": [
+          "unterschreiben",
+          "ausfüllen",
+          "vermieten"
+        ],
+        "whyDe": "Einen Vertrag unterschreibt man (unterschreiben).",
+        "why": "العقد (Vertrag) يُوقّع باستخدام الفعل unterschreiben."
+      },
+      {
+        "stem": "Nächsten Samstag ___ wir in die Altbauwohnung ___.",
+        "correct": "ziehen ... um",
+        "options": [
+          "ziehen ... um",
+          "umziehen ... —",
+          "ziehen ... aus"
+        ],
+        "whyDe": "„umziehen“ ist trennbar: Wir ziehen in eine neue Wohnung um.",
+        "why": "الفعل umziehen منفصل ← ziehen في الموضع الثاني و um في النهاية."
+      },
+      {
+        "stem": "Letzte Woche sind meine Freunde nach Köln ___.",
+        "correct": "umgezogen",
+        "options": [
+          "umgezogen",
+          "geumzogen",
+          "umgeziehen"
+        ],
+        "whyDe": "Trennbare Verben bilden Partizip II mit -ge- zwischen Vorsilbe und Stamm: um-ge-zogen.",
+        "why": "التصريف الثالث من umziehen هو umgezogen مع sein."
+      },
+      {
+        "stem": "Ein großer ___ der Wohnung ist der sonnige Balkon.",
+        "correct": "Vorteil",
+        "options": [
+          "Vorteil",
+          "Nachteil",
+          "Vertrag"
+        ],
+        "whyDe": "Etwas Positives nennt man einen „Vorteil“ (Gegenteil: Nachteil).",
+        "why": "الشيء الإيجابي يسمى der Vorteil (الميزة)."
+      },
+      {
+        "stem": "Wir sind mit unserer neuen Wohnung sehr ___.",
+        "correct": "zufrieden",
+        "options": [
+          "zufrieden",
+          "fehlend",
+          "negativ"
+        ],
+        "whyDe": "Die feste Verbindung lautet „zufrieden sein mit + Dativ“.",
+        "why": "التعبير الصحيح هو zufrieden sein mit (راضٍ عن)."
+      },
+      {
+        "stem": "Kannst du bitte das Fenster ___? Es ist kalt.",
+        "correct": "zumachen",
+        "options": [
+          "zumachen",
+          "ausfüllen",
+          "besichtigen"
+        ],
+        "whyDe": "„zumachen“ (schließen) passt zu Tür und Fenster.",
+        "why": "لإغلاق الشباك نستخدم zumachen أو schließen."
+      },
+      {
+        "stem": "Ich wohne ___ bei meinen Eltern, sondern in einer WG.",
+        "correct": "nicht mehr",
+        "options": [
+          "nicht mehr",
+          "kein mehr",
+          "nie mehr"
+        ],
+        "whyDe": "„nicht mehr“ drückt aus, dass ein früherer Zustand vorbei ist.",
+        "why": "للتعبير عن أن حالة سابقة انتهت نستخدم nicht mehr."
+      }
+    ],
+    "speaking": "صف شقتك أو منزل أحلامك خلال 60 ثانية: اذكر عدد الغرف والمساحة والأثاث الأساسي وموقعه باستخدام Wechselpräpositionen، واذكر ميزتها الأجمل.",
+    "writing": "اكتب إعلانًا أو وصفًا لشقة (45–60 كلمة): اذكر عدد الغرف، المساحة بالمتر المربع، الدور، المميزات (بلكونة/مطبخ/موقع)، وقيمة الإيجار Kaltmiete و Warmmiete.",
+    "model": "Unsere Wohnung liegt im zweiten Stock und ist 65 Quadratmeter groß. Es gibt ein helles Wohnzimmer, ein Schlafzimmer, eine moderne Küche, ein Bad mit Dusche und einen kleinen Balkon. Im Wohnzimmer steht ein graues Sofa vor dem Fenster, und ein Holztisch steht in der Mitte. Die Lage ist ruhig und zentral. Die Warmmiete beträgt 780 Euro.",
+    "listening": "Vermieter: Guten Tag, Herr Youssef! Willkommen zur Besichtigung. Kommen Sie herein!\nYoussef: Guten Tag, Herr Berg! Vielen Dank für den Termin. Oh, der Flur ist ja schön hell.\nVermieter: Ja, und rechts geht es direkt ins Wohnzimmer. Es hat 22 Quadratmeter und einen Balkon nach Süden. Dort scheint nachmittags die Sonne.\nYoussef: Das gefällt mir sehr gut! Und wo ist die Küche?\nVermieter: Links neben dem Wohnzimmer. Der Herd, der Kühlschrank und die Spülmaschine gehören schon zur Wohnung.\nYoussef: Super! Und die Waschmaschine passt ins Bad?\nVermieter: Genau, im Bad gibt es einen Anschluss neben der Dusche. Die Wohnung kostet 620 Euro kalt plus 140 Euro Nebenkosten.\nYoussef: Das passt in mein Budget. Wann kann ich das Formular ausfüllen?\nVermieter: Gern gleich heute – und nächste Woche können wir den Vertrag unterschreiben.",
+    "listenQ": {
+      "stem": "Wie groß ist das Wohnzimmer?",
+      "correct": "22 Quadratmeter.",
+      "options": [
+        "22 Quadratmeter.",
+        "14 Quadratmeter.",
+        "62 Quadratmeter."
+      ],
+      "whyDe": "Der Vermieter sagt: „Es hat 22 Quadratmeter.“",
+      "why": "يذكر المؤجر أن مساحة غرفة المعيشة 22 مترًا مربعًا."
+    },
+    "reading": {
+      "text": "Lena hat endlich eine neue Altbauwohnung in Leipzig gefunden. Die Wohnung liegt im zweiten Stock, ist 64 Quadratmeter groß und hat zwei helle Zimmer, eine große Küche, ein renoviertes Bad mit Dusche und einen kleinen Balkon zum Garten. Die hohen Decken und der alte Holzboden gefallen Lena besonders gut. Die Kaltmiete beträgt 590 Euro, und mit Nebenkosten zahlt sie 740 Euro warm. Ein kleiner Nachteil ist, dass das Haus keinen Aufzug hat. Trotzdem ist Lena sehr zufrieden: Die Lage ist ruhig, eine Straßenbahn hält direkt um die Ecke, und am Samstagabend lädt sie ihre Freunde zur Einweihungsfeier ein.",
+      "questions": [
+        {
+          "stem": "In welchem Stock liegt Lenas neue Wohnung?",
+          "correct": "Im zweiten Stock.",
+          "options": [
+            "Im zweiten Stock.",
+            "Im Erdgeschoss.",
+            "Im vierten Stock."
+          ],
+          "whyDe": "Im Text steht: „Die Wohnung liegt im zweiten Stock.“",
+          "why": "ورد في النص أن الشقة في الطابق الثاني (im zweiten Stock)."
+        },
+        {
+          "stem": "Wie groß ist die Wohnung?",
+          "correct": "64 Quadratmeter.",
+          "options": [
+            "64 Quadratmeter.",
+            "59 Quadratmeter.",
+            "74 Quadratmeter."
+          ],
+          "whyDe": "Die Wohnfläche beträgt 64 Quadratmeter.",
+          "why": "مساحة الشقة 64 مترًا مربعًا."
+        },
+        {
+          "stem": "Wie hoch ist die Warmmiete?",
+          "correct": "740 Euro.",
+          "options": [
+            "740 Euro.",
+            "590 Euro.",
+            "150 Euro."
+          ],
+          "whyDe": "„mit Nebenkosten zahlt sie 740 Euro warm.“",
+          "why": "الإيجار الشامل للمرافق (warm) هو 740 يورو."
+        },
+        {
+          "stem": "Was gefällt Lena an der Wohnung besonders gut?",
+          "correct": "Die hohen Decken und der Holzboden.",
+          "options": [
+            "Die hohen Decken und der Holzboden.",
+            "Der neue Aufzug und der Keller.",
+            "Die große Garage vor dem Haus."
+          ],
+          "whyDe": "„Die hohen Decken und der alte Holzboden gefallen Lena besonders gut.“",
+          "why": "أعجبتها الأسقف العالية والأرضية الخشبية."
+        },
+        {
+          "stem": "Welchen Nachteil nennt der Text?",
+          "correct": "Es gibt keinen Aufzug.",
+          "options": [
+            "Es gibt keinen Aufzug.",
+            "Es gibt keinen Balkon.",
+            "Die Straße ist sehr laut."
+          ],
+          "whyDe": "„Ein kleiner Nachteil ist, dass das Haus keinen Aufzug hat.“",
+          "why": "العيب المذكور هو عدم وجود مصعد (keinen Aufzug)."
+        },
+        {
+          "stem": "Was macht Lena am Samstagabend?",
+          "correct": "Sie macht eine Einweihungsfeier mit Freunden.",
+          "options": [
+            "Sie macht eine Einweihungsfeier mit Freunden.",
+            "Sie unterschreibt erst den Vertrag.",
+            "Sie besichtigt noch eine Wohnung."
+          ],
+          "whyDe": "„am Samstagabend lädt sie ihre Freunde zur Einweihungsfeier ein.“",
+          "why": "تدعو أصدقاءها مساء السبت لحفلة الانتقال للمنزل الجديد."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "grammarSections": [
+      [
+        "es gibt + Akkusativ",
+        "تُستخدم عبارة es gibt لوصف ما يوجد في الشقة أو الغرفة، ويأتي الاسم بعدها دائمًا في حالة المفعول به (Akkusativ). تتغير فقط أداة المذكر: der → den، ein → einen، kein → keinen.",
+        "In der Wohnung gibt es einen Balkon. | Gibt es hier eine Spülmaschine? | Leider gibt es keinen Aufzug. | Es gibt ein großes Wohnzimmer und zwei Schlafzimmer."
+      ],
+      [
+        "Wechselpräpositionen mit Dativ (Wo?)",
+        "حروف الجر التسعة المتغيرة (in, an, auf, unter, über, vor, hinter, neben, zwischen) تأخذ حالة Dativ عندما نسأل بـ Wo? (موقع ثابت بدون حركة نقل). التحويلات: der/das → dem، die → der، Plural → den + -n.",
+        "Der Tisch steht in der Küche. | Das Sofa steht vor dem Fenster. | Die Lampe hängt über dem Tisch. | Die Stühle stehen neben den Schränken."
+      ],
+      [
+        "Wechselpräpositionen mit Akkusativ (Wohin?)",
+        "نفس حروف الجر التسعة تأخذ حالة Akkusativ عندما نسأل بـ Wohin? (اتجاه أو وضع شيء في مكان جديد). هنا يتغير المذكر فقط: der → den، بينما تبقى die و das و Plural كما هي.",
+        "Wir stellen das Sofa vor das Fenster. | Ich stelle den Stuhl neben den Tisch. | Er legt den Teppich in das Wohnzimmer. | Sie hängt das Bild an die Wand."
+      ],
+      [
+        "stellen/stehen · legen/liegen · hängen",
+        "للتمييز العملي بين الحركة والثبات: stellen (يضع عموديًا + Akk.) مقابل stehen (يقف ثابتًا + Dat.)؛ legen (يضع أفقيًا + Akk.) مقابل liegen (موضوع أفقيًا + Dat.)؛ والفعل hängen يُستخدم للحالتين (مع Akk. للوضع ومع Dat. للثبات).",
+        "Ich stelle die Lampe auf den Tisch. → Die Lampe steht auf dem Tisch. | Ich lege das Buch auf das Bett. → Das Buch liegt auf dem Bett. | Wir hängen den Spiegel an die Wand. → Der Spiegel hängt an der Wand."
+      ],
+      [
+        "Adjektive & Gegenteile zur Wohnung",
+        "لوصف الشقة والغرف نستخدم صفات متقابلة واضحة بعد فعل sein (بدون نهايات في الموقع الخبري): hell ↔ dunkel، groß ↔ klein، ruhig ↔ laut، günstig ↔ teuer، gemütlich ↔ hässlich، modern ↔ alt.",
+        "Das Wohnzimmer ist hell, aber der Flur ist dunkel. | Die Lage ist ruhig und zentral. | Die Miete ist günstig, nicht teuer. | Unsere Wohnung ist klein, aber sehr gemütlich."
+      ],
+      [
+        "Farben und Materialien (aus + Dativ)",
+        "للحديث عن الألوان والمواد الخام للأثاث نستخدم حرف الجر aus متبوعًا بحالة Dativ (وغالبًا بدون أداة للمواد): aus Holz، aus Glas، aus Metall، aus Plastik. الألوان قبل الاسم تأخذ نهاية الصفة، وبعد sein تبقى بدون نهاية.",
+        "Der Esstisch ist aus Holz und die Stühle sind weiß. | Die Lampe ist aus Metall. | Wir haben ein graues Sofa und gelbe Kissen. | Das Regal ist braun."
+      ],
+      [
+        "Gefallen, Missfallen und die Antwort „doch“",
+        "للتعبير عن الإعجاب نستخدم gefallen + Dativ (Das Zimmer gefällt mir / Die Möbel gefallen mir) أو finden + Akkusativ. وللرد الإيجابي على سؤال أو جملة منفية نستخدم doch بدلًا من ja.",
+        "Die Altbauwohnung gefällt mir sehr gut! | Ich finde den Balkon super, aber das Bad zu klein. | Gefällt dir der Teppich nicht? – Doch, ich finde ihn total schön!"
+      ],
+      [
+        "Wohnungsanzeigen & Abkürzungen verstehen",
+        "في إعلانات السكن الألمانية تتكرر اختصارات ثابتة يجب معرفتها: Zi. (Zimmer)، qm / m² (Quadratmeter)، KM (Kaltmiete)، WM (Warmmiete)، NK (Nebenkosten)، EG (Erdgeschoss)، OG (Obergeschoss)، EBK (Einbauküche)، WG (Wohngemeinschaft).",
+        "3-Zi.-Wohnung, 72 qm, 2. OG, mit Balkon und EBK. | KM 680 € + NK 170 € = WM 850 €. | Ruhiges WG-Zimmer im EG, 16 m², ab sofort frei."
+      ]
+    ],
+    "verbTable": [
+      [
+        "wohnen",
+        "hat gewohnt",
+        "يسكن"
+      ],
+      [
+        "mieten",
+        "hat gemietet",
+        "يستأجر"
+      ],
+      [
+        "vermieten",
+        "hat vermietet",
+        "يؤجّر"
+      ],
+      [
+        "suchen",
+        "hat gesucht",
+        "يبحث عن"
+      ],
+      [
+        "finden",
+        "hat gefunden",
+        "يجد"
+      ],
+      [
+        "besichtigen",
+        "hat besichtigt",
+        "يعاين (شقة)"
+      ],
+      [
+        "ausfüllen",
+        "hat ausgefüllt",
+        "يملأ (استمارة)"
+      ],
+      [
+        "unterschreiben",
+        "hat unterschrieben",
+        "يوقّع"
+      ],
+      [
+        "bezahlen",
+        "hat bezahlt",
+        "يدفع"
+      ],
+      [
+        "umziehen",
+        "ist umgezogen",
+        "ينتقل لسكن جديد"
+      ],
+      [
+        "einziehen",
+        "ist eingezogen",
+        "يدخل للسكن الجديد"
+      ],
+      [
+        "ausziehen",
+        "ist ausgezogen",
+        "يترك السكن القديم"
+      ],
+      [
+        "packen",
+        "hat gepackt",
+        "يحزم / يعبّئ"
+      ],
+      [
+        "tragen",
+        "hat getragen",
+        "يحمل"
+      ],
+      [
+        "stellen",
+        "hat gestellt",
+        "يضع (عموديًا)"
+      ],
+      [
+        "stehen",
+        "hat gestanden",
+        "يقف / يكون موضوعًا عموديًا"
+      ],
+      [
+        "legen",
+        "hat gelegt",
+        "يضع (أفقيًا)"
+      ],
+      [
+        "liegen",
+        "hat gelegen",
+        "يكون موضوعًا أفقيًا"
+      ],
+      [
+        "hängen",
+        "hat gehängt / hat gehangen",
+        "يعلّق / يكون معلّقًا"
+      ],
+      [
+        "öffnen",
+        "hat geöffnet",
+        "يفتح"
+      ],
+      [
+        "schließen",
+        "hat geschlossen",
+        "يغلق"
+      ],
+      [
+        "zumachen",
+        "hat zugemacht",
+        "يقفل"
+      ],
+      [
+        "renovieren",
+        "hat renoviert",
+        "يرمّم / يجدّد"
+      ],
+      [
+        "putzen",
+        "hat geputzt",
+        "ينظّف"
+      ],
+      [
+        "aufräumen",
+        "hat aufgeräumt",
+        "يرتّب"
+      ],
+      [
+        "kaufen",
+        "hat gekauft",
+        "يشتري"
+      ],
+      [
+        "brauchen",
+        "hat gebraucht",
+        "يحتاج"
+      ],
+      [
+        "gefallen",
+        "hat gefallen (+ Dat.)",
+        "يعجب"
+      ],
+      [
+        "aussehen",
+        "hat ausgesehen",
+        "يبدو"
+      ],
+      [
+        "scheinen",
+        "hat geschienen",
+        "تشرق (الشمس)"
+      ],
+      [
+        "fehlen",
+        "hat gefehlt",
+        "ينقص"
+      ],
+      [
+        "sich freuen",
+        "hat sich gefreut",
+        "يفرح / يتشوّق"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Drei Wohnungsanzeigen im Vergleich",
+        "text": "Anzeige A: Moderne 2-Zi.-Wohnung im Zentrum, 52 qm, 3. OG mit Aufzug und kleinem Balkon. Frisch renoviertes Bad mit Dusche, Einbauküche vorhanden. KM 720 €, NK 160 € (WM 880 €). Frei ab 1. Juli.\nAnzeige B: Gemütliches WG-Zimmer in einer Altbauwohnung, 18 qm, 1. OG. Große Wohnküche und Bad zur gemeinsamen Nutzung mit zwei freundlichen Studierenden. Sehr ruhige Lage am Park, 10 Minuten mit dem Fahrrad bis zur Uni. WM 430 € inklusive Internet.\nAnzeige C: Helles Reihenhaus am Stadtrand, 110 qm, 4 Zimmer, Arbeitszimmer, Terrasse und großer Garten. Ideal für eine Familie mit Kindern. Keine Haustiere erlaubt. KM 1.150 € + NK 250 €.",
+        "questions": [
+          {
+            "stem": "Welche Anzeige hat die günstigste Warmmiete?",
+            "correct": "Anzeige B (430 €).",
+            "options": [
+              "Anzeige B (430 €).",
+              "Anzeige A (880 €).",
+              "Anzeige C (1.400 €)."
+            ],
+            "whyDe": "Das WG-Zimmer in Anzeige B kostet 430 € warm inklusive Internet.",
+            "why": "غرفة السكن المشترك في الإعلان B هي الأرخص بـ 430 يورو شامل الإنترنت."
+          },
+          {
+            "stem": "Welche Wohnung hat einen Aufzug?",
+            "correct": "Die Wohnung in Anzeige A.",
+            "options": [
+              "Die Wohnung in Anzeige A.",
+              "Die Altbauwohnung in Anzeige B.",
+              "Das Reihenhaus in Anzeige C."
+            ],
+            "whyDe": "Anzeige A schreibt: „3. OG mit Aufzug“.",
+            "why": "الإعلان A يذكر وجود مصعد (mit Aufzug)."
+          },
+          {
+            "stem": "Wie viel beträgt die Warmmiete für das Reihenhaus in Anzeige C?",
+            "correct": "1.400 €.",
+            "options": [
+              "1.400 €.",
+              "1.150 €.",
+              "880 €"
+            ],
+            "whyDe": "KM 1.150 € + NK 250 € = 1.400 € Warmmiete.",
+            "why": "1150 إيجار أساسي + 250 مرافق = 1400 يورو."
+          },
+          {
+            "stem": "Für wen ist Anzeige C besonders passend?",
+            "correct": "Für eine Familie mit Kindern.",
+            "options": [
+              "Für eine Familie mit Kindern.",
+              "Für eine Person mit Hund.",
+              "Für Studierende mit kleinem Budget."
+            ],
+            "whyDe": "Anzeige C sagt „Ideal für eine Familie mit Kindern“ und „Keine Haustiere erlaubt“.",
+            "why": "الإعلان C مناسب لعائلة لديها أطفال ولا يسمح بالحيوانات الأليفة."
+          },
+          {
+            "stem": "Was ist in Anzeige B im Preis enthalten?",
+            "correct": "Auch das Internet.",
+            "options": [
+              "Auch das Internet.",
+              "Ein eigenes Bad.",
+              "Ein eigener Garten."
+            ],
+            "whyDe": "In Anzeige B steht: „WM 430 € inklusive Internet.“",
+            "why": "السعر في الإعلان B يشمل الإنترنت أيضًا."
+          }
+        ]
+      },
+      {
+        "title": "Umzug am Samstag – Stress und Freude",
+        "text": "Am Samstagmorgen um acht Uhr beginnt der Umzug von Karim und Nadia. Drei Freunde sind pünktlich da und helfen beim Tragen. Zuerst bringen sie die schweren Möbel in den kleinen Transporter: das graue Sofa, den Holztisch, das Bett und den großen Kleiderschrank. Über zwanzig Kisten stehen schon fertig gepackt im Flur. Um elf Uhr kommen sie an der neuen Wohnung im ersten Stock an. Nadia sagt genau, wohin alles gehört: „Stellt bitte das Sofa vor das Fenster, legt den Teppich in die Mitte und stellt den Schreibtisch ins Arbeitszimmer neben das Regal!“ Gegen fünf Uhr nachmittags stehen fast alle Möbel an ihrem Platz. Alle sind müde, bestellen Pizza und freuen sich auf das neue Zuhause.",
+        "questions": [
+          {
+            "stem": "Wann beginnt der Umzug?",
+            "correct": "Am Samstagmorgen um acht Uhr.",
+            "options": [
+              "Am Samstagmorgen um acht Uhr.",
+              "Am Samstagabend um acht Uhr.",
+              "Am Freitag um elf Uhr."
+            ],
+            "whyDe": "„Am Samstagmorgen um acht Uhr beginnt der Umzug.“",
+            "why": "يبدأ الانتقال صباح السبت الساعة الثامنة."
+          },
+          {
+            "stem": "Wie viele Freunde helfen Karim und Nadia?",
+            "correct": "Drei Freunde.",
+            "options": [
+              "Drei Freunde.",
+              "Zwei Freunde.",
+              "Zwanzig Freunde."
+            ],
+            "whyDe": "„Drei Freunde sind pünktlich da und helfen beim Tragen.“",
+            "why": "ثلاثة أصدقاء يساعدونهما في الحمل."
+          },
+          {
+            "stem": "Wohin soll das Sofa gestellt werden?",
+            "correct": "Vor das Fenster.",
+            "options": [
+              "Vor das Fenster.",
+              "Ins Arbeitszimmer.",
+              "In den Flur."
+            ],
+            "whyDe": "Nadia sagt: „Stellt bitte das Sofa vor das Fenster.“",
+            "why": "تطلب نادية وضع الأريكة أمام النافذة."
+          },
+          {
+            "stem": "Wo steht der Schreibtisch am Ende?",
+            "correct": "Im Arbeitszimmer neben dem Regal.",
+            "options": [
+              "Im Arbeitszimmer neben dem Regal.",
+              "In der Küche neben dem Herd.",
+              "Auf dem Balkon."
+            ],
+            "whyDe": "„stellt den Schreibtisch ins Arbeitszimmer neben das Regal!“",
+            "why": "في غرفة المكتب بجانب الرف."
+          },
+          {
+            "stem": "Was machen alle am Nachmittag nach der Arbeit?",
+            "correct": "Sie bestellen Pizza und freuen sich.",
+            "options": [
+              "Sie bestellen Pizza und freuen sich.",
+              "Sie packen noch mehr Kisten.",
+              "Sie kaufen neue Möbel."
+            ],
+            "whyDe": "„Alle sind müde, bestellen Pizza und freuen sich auf das neue Zuhause.“",
+            "why": "يطلبون بيتزا ويفرحون بالمنزل الجديد."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Wie groß ist das Wohnzimmer?",
+        "correct": "22 Quadratmeter.",
+        "options": [
+          "22 Quadratmeter.",
+          "14 Quadratmeter.",
+          "62 Quadratmeter."
+        ],
+        "whyDe": "Der Vermieter sagt: „Es hat 22 Quadratmeter.“",
+        "why": "يذكر المؤجر أن مساحة غرفة المعيشة 22 مترًا مربعًا."
+      },
+      {
+        "stem": "Wann scheint die Sonne auf den Balkon?",
+        "correct": "Nachmittags.",
+        "options": [
+          "Nachmittags.",
+          "Nur morgens.",
+          "Nie."
+        ],
+        "whyDe": "„einen Balkon nach Süden. Dort scheint nachmittags die Sonne.“",
+        "why": "تشرق الشمس على الشرفة بعد الظهر."
+      },
+      {
+        "stem": "Welche Geräte sind schon in der Küche?",
+        "correct": "Herd, Kühlschrank und Spülmaschine.",
+        "options": [
+          "Herd, Kühlschrank und Spülmaschine.",
+          "Nur ein Kühlschrank.",
+          "Waschmaschine und Fernseher."
+        ],
+        "whyDe": "„Der Herd, der Kühlschrank und die Spülmaschine gehören schon zur Wohnung.“",
+        "why": "المطبخ يحتوي بالفعل على بوتاجاز وثلاجة وغسالة أطباق."
+      },
+      {
+        "stem": "Wo kann die Waschmaschine stehen?",
+        "correct": "Im Bad neben der Dusche.",
+        "options": [
+          "Im Bad neben der Dusche.",
+          "Im Flur neben der Tür.",
+          "Auf dem Balkon."
+        ],
+        "whyDe": "„im Bad gibt es einen Anschluss neben der Dusche.“",
+        "why": "في الحمام بجانب الدش."
+      },
+      {
+        "stem": "Wie hoch ist die gesamte Warmmiete?",
+        "correct": "760 Euro.",
+        "options": [
+          "760 Euro.",
+          "620 Euro.",
+          "480 Euro."
+        ],
+        "whyDe": "620 Euro Kaltmiete + 140 Euro Nebenkosten = 760 Euro.",
+        "why": "620 إيجار أساسي + 140 مرافق = 760 يورو."
+      },
+      {
+        "stem": "Wann wollen sie den Mietvertrag unterschreiben?",
+        "correct": "Nächste Woche.",
+        "options": [
+          "Nächste Woche.",
+          "Erst nächsten Monat.",
+          "Heute Abend."
+        ],
+        "whyDe": "„nächste Woche können wir den Vertrag unterschreiben.“",
+        "why": "الأسبوع القادم."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Im Möbelhaus: Farben und Materialien",
+        "text": "Verkäuferin: Guten Tag! Kann ich Ihnen helfen?\nTarek: Ja, bitte. Wir suchen einen neuen Esstisch und vier Stühle für unsere Küche.\nVerkäuferin: Gern! Mögen Sie lieber Holz oder Glas?\nTarek: Auf jeden Fall Holz, das wirkt gemütlicher. Der Tisch darf aber nicht zu groß sein, höchstens ein Meter sechzig lang.\nVerkäuferin: Schauen Sie mal hier: Dieser helle Holztisch ist 1,50 Meter lang und kostet 290 Euro. Dazu passen diese grauen Stühle sehr gut.\nTarek: Hm, grau finde ich für die Küche etwas dunkel. Gibt es die Stühle auch in Weiß?\nVerkäuferin: Ja, klar! In Weiß haben wir sie auf Lager. Ein Stuhl kostet 55 Euro.\nTarek: Perfekt! Dann nehmen wir den Tisch und vier weiße Stühle. Können Sie die Möbel am Freitag liefern?",
+        "questions": [
+          {
+            "stem": "Was sucht Tarek im Möbelhaus?",
+            "correct": "Einen Esstisch und vier Stühle.",
+            "options": [
+              "Einen Esstisch und vier Stühle.",
+              "Ein Sofa und zwei Sessel.",
+              "Ein Bett und einen Schrank."
+            ],
+            "whyDe": "„Wir suchen einen neuen Esstisch und vier Stühle.“",
+            "why": "يبحث طارق عن طاولة طعام وأربعة كراسي."
+          },
+          {
+            "stem": "Welches Material bevorzugt Tarek?",
+            "correct": "Holz.",
+            "options": [
+              "Holz.",
+              "Glas.",
+              "Metall."
+            ],
+            "whyDe": "„Auf jeden Fall Holz, das wirkt gemütlicher.“",
+            "why": "يفضل الخشب لأنه يبدو أكثر دفئًا وراحة."
+          },
+          {
+            "stem": "Wie lang ist der empfohlene Tisch?",
+            "correct": "1,50 Meter.",
+            "options": [
+              "1,50 Meter.",
+              "1,60 Meter.",
+              "2,90 Meter."
+            ],
+            "whyDe": "„Dieser helle Holztisch ist 1,50 Meter lang.“",
+            "why": "طول الطاولة 1.50 متر."
+          },
+          {
+            "stem": "Warum möchte Tarek keine grauen Stühle?",
+            "correct": "Er findet Grau für die Küche etwas dunkel.",
+            "options": [
+              "Er findet Grau für die Küche etwas dunkel.",
+              "Sie sind zu teuer.",
+              "Sie sind nicht auf Lager."
+            ],
+            "whyDe": "„grau finde ich für die Küche etwas dunkel.“",
+            "why": "يرى أن اللون الرمادي داكن قليلًا للمطبخ."
+          },
+          {
+            "stem": "Welche Farbe wählt Tarek für die vier Stühle?",
+            "correct": "Weiß.",
+            "options": [
+              "Weiß.",
+              "Braun.",
+              "Gelb."
+            ],
+            "whyDe": "„Dann nehmen wir den Tisch und vier weiße Stühle.“",
+            "why": "يختار اللون الأبيض للكراسي الأربعة."
+          }
+        ]
+      },
+      {
+        "title": "Einladung zur Einweihungsfeier",
+        "text": "Hannah: Hallo Sami! Wir haben es geschafft – alle Kisten sind endlich ausgepackt!\nSami: Herzlichen Glückwunsch zur neuen Wohnung! Wie fühlt ihr euch dort?\nHannah: Total wohl! Besonders unser Wohnzimmer mit der gelben Lampe und den vielen Pflanzen ist richtig gemütlich geworden. Nur im Flur fehlt noch ein Spiegel.\nSami: Das klingt toll! Wann kann ich mir die Wohnung mal anschauen?\nHannah: Genau deshalb rufe ich an! Wir machen am Samstagabend ab 19 Uhr eine kleine Einweihungsfeier. Hast du Zeit?\nSami: Ja, sehr gern! Soll ich etwas mitbringen – vielleicht einen Salat oder Getränke?\nHannah: Ein Salat wäre super! Für Getränke und Brot sorgen wir. Unsere neue Adresse ist Parkstraße 14, im zweiten Stock links. Die Klingel funktioniert schon.",
+        "questions": [
+          {
+            "stem": "Warum ruft Hannah Sami an?",
+            "correct": "Sie lädt ihn zur Einweihungsfeier ein.",
+            "options": [
+              "Sie lädt ihn zur Einweihungsfeier ein.",
+              "Sie braucht Hilfe beim Umzug.",
+              "Sie sucht eine neue Wohnung."
+            ],
+            "whyDe": "„Wir machen am Samstagabend ab 19 Uhr eine kleine Einweihungsfeier.“",
+            "why": "تدعوه لحفلة الانتقال للمنزل الجديد."
+          },
+          {
+            "stem": "Was fehlt noch im Flur?",
+            "correct": "Ein Spiegel.",
+            "options": [
+              "Ein Spiegel.",
+              "Eine Lampe.",
+              "Ein Sofa."
+            ],
+            "whyDe": "„Nur im Flur fehlt noch ein Spiegel.“",
+            "why": "لا تزال هناك مرآة ناقصة في الممر."
+          },
+          {
+            "stem": "Wann beginnt die Feier?",
+            "correct": "Am Samstagabend ab 19 Uhr.",
+            "options": [
+              "Am Samstagabend ab 19 Uhr.",
+              "Am Sonntag um 14 Uhr.",
+              "Am Freitag ab 19 Uhr."
+            ],
+            "whyDe": "„am Samstagabend ab 19 Uhr“.",
+            "why": "مساء السبت ابتداءً من الساعة 19."
+          },
+          {
+            "stem": "Was möchte Sami mitbringen?",
+            "correct": "Einen Salat.",
+            "options": [
+              "Einen Salat.",
+              "Getränke und Brot.",
+              "Eine Pflanze."
+            ],
+            "whyDe": "Sami fragt nach Salat oder Getränken und Hannah sagt: „Ein Salat wäre super!“",
+            "why": "سيحضر سلطة."
+          },
+          {
+            "stem": "Wo wohnt Hannah jetzt genau?",
+            "correct": "Parkstraße 14, im zweiten Stock links.",
+            "options": [
+              "Parkstraße 14, im zweiten Stock links.",
+              "Parkstraße 19, im Erdgeschoss.",
+              "Bahnhofstraße 14, im dritten Stock."
+            ],
+            "whyDe": "„Parkstraße 14, im zweiten Stock links.“",
+            "why": "شارع بارك شتراسه 14، الدور الثاني يسار."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an den Vermieter (Besichtigung)",
+        "prompt": "اكتب بريدًا إلكترونيًا رسميًا (45–65 كلمة) لمؤجّر شقة أعجبتك في إعلان. عرّف بنفسك ومهنتك، واذكر سبب اهتمامك بالشقة، واسأل عن موعد للمعاينة وعن قيمة الإيجار شامل المرافق (Warmmiete).",
+        "model": "Sehr geehrter Herr Weber, ich habe Ihre Wohnungsanzeige für die 2-Zimmer-Wohnung im Zentrum gelesen und interessiere mich sehr dafür. Ich bin 27 Jahre alt, arbeite als Pflegekraft in einer Klinik und suche ab nächsten Monat eine ruhige Wohnung. Wie hoch ist die Warmmiete genau? Wann könnte ich die Wohnung besichtigen? Vielen Dank im Voraus. Mit freundlichen Grüßen, Rami Khaled",
+        "check": "تحية وخاتمة رسمية · التعريف بالعمل · سؤال عن Warmmiete وموعد Besichtigung · الفعل في الموضع الثاني."
+      },
+      {
+        "title": "Einladung zur Einweihungsfeier",
+        "prompt": "اكتب رسالة لصديق (40–60 كلمة) تدعوه فيها لحفلة الانتقال لشقتك الجديدة. صف الشقة في جملتين (الغرف/البلكونة/الموقع)، واذكر اليوم والساعة والعنوان، وماذا يمكنه أن يحضر معه.",
+        "model": "Hallo Tariq, wir sind endlich umgezogen! Unsere neue Wohnung liegt im zweiten Stock, ist sehr hell und hat einen schönen Balkon zum Garten. Am Samstagabend ab 19 Uhr machen wir eine Einweihungsfeier. Hast du Zeit? Unsere neue Adresse ist Lindenstraße 8. Bring bitte nur gute Laune mit – für Essen und Getränke ist gesorgt. Liebe Grüße, Omar",
+        "check": "وصف قصير للشقة · الموعد والعنوان بوضوح · صيغة ودية مناسبة للأصدقاء · توظيف umgezogen أو Balkon."
+      },
+      {
+        "title": "Mein Traumzimmer beschreiben",
+        "prompt": "صف غرفتك المفضلة أو غرفة أحلامك في 6–8 جمل. استخدم es gibt + Akkusativ وموقع 4 قطع أثاث على الأقل مع Wechselpräpositionen + Dativ (مثل: neben dem Fenster، über dem Tisch) واذكر الألوان والمواد.",
+        "model": "Mein Lieblingszimmer ist das Wohnzimmer. Es ist groß, hell und sehr gemütlich. In der Mitte liegt ein grauer Teppich. Vor dem großen Fenster steht ein bequemes Sofa mit gelben Kissen. Neben dem Sofa steht eine weiße Lampe aus Metall. An der Wand hängen zwei Bilder, und zwischen dem Regal und der Tür steht ein kleiner Schreibtisch aus Holz. Es gibt auch viele grüne Pflanzen.",
+        "check": "استخدام es gibt + Akkusativ · أربع جمل سليمة مع Wechselpräpositionen + Dativ · ألوان ومواد (aus Holz/Metall)."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Telefonat: Termin zur Wohnungsbesichtigung",
+        "prompt": "تخيّل أنك تتصل بمؤجّرة للسؤال عن شقة من غرفتين. حيّها، اذكر الإعلان، اسأل عن المساحة (Quadratmeter) ووجود بلكونة، واتفق على موعد للمعاينة. تدرّب على الدورين بصوت مسموع.",
+        "model": "Guten Tag, Frau Klein, hier spricht Sara Mansour. Ich rufe wegen Ihrer 2-Zimmer-Wohnung in der Gartenstraße an. Ist die Wohnung noch frei? Wie groß ist sie, und gibt es einen Balkon? – Ja, sie ist 58 Quadratmeter groß und hat einen Balkon. – Super! Kann ich sie am Donnerstag um 17 Uhr besichtigen? – Gern, bis Donnerstag!",
+        "check": "تحية واضحة مع الاسم · سؤال عن التوافر والمساحة والبلكونة · اقتراح موعد واضح ووداع مهذب."
+      },
+      {
+        "title": "Wohnformen vergleichen (WG vs. eigene Wohnung)",
+        "prompt": "تحدث لمدة 60 ثانية عن الفرق بين السكن المشترك (WG) والشقة المستقلة. اذكر ميزة (Vorteil) وعيبًا (Nachteil) لكل منهما، وعبّر عن تفضيلك الشخصي باستخدام gefällt mir و ich finde.",
+        "model": "Ich finde beide Wohnformen interessant. Ein großer Vorteil von einer WG ist die günstige Miete, und man ist nicht allein. Ein Nachteil ist aber, dass die Küche oft besetzt oder manchmal laut ist. In einer eigenen Wohnung hat man mehr Ruhe und Platz, aber die Miete ist höher. Zurzeit gefällt mir eine kleine eigene Wohnung mit Balkon am besten, weil ich nach der Arbeit Ruhe brauche.",
+        "check": "ذكر Vorteil و Nachteil بوضوح · مقارنة منظمة · استخدام gefällt mir أو ich finde · نطق واضح للأدوات."
+      }
+    ],
+    "studyGoal": "أتقن مفردات السكن والغرف والأثاث وإعلانات الشقق من Glossar A1، واستخدم es gibt وحروف الجر المتغيرة (Wo?/Wohin?) والانتقال والعقود بثقة في القراءة والاستماع والكتابة والتحدث."
+  },
+  "glossary": [
+    {
+      "de": "die Wohnung",
+      "form": "die Wohnungen",
+      "ar": "الشقة",
+      "example": "Unsere Wohnung hat drei Zimmer und einen Balkon.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Zimmer",
+      "form": "die Zimmer",
+      "ar": "الغرفة",
+      "example": "Das Zimmer ist sehr hell und ruhig.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Wohnzimmer",
+      "form": "die Wohnzimmer",
+      "ar": "غرفة المعيشة",
+      "example": "Abends sitzen wir zusammen im Wohnzimmer.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Schlafzimmer",
+      "form": "die Schlafzimmer",
+      "ar": "غرفة النوم",
+      "example": "Im Schlafzimmer stehen ein großes Bett und ein Schrank.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Kinderzimmer",
+      "form": "die Kinderzimmer",
+      "ar": "غرفة الأطفال",
+      "example": "Die Kinder spielen gern im Kinderzimmer.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Arbeitszimmer",
+      "form": "die Arbeitszimmer",
+      "ar": "غرفة المكتب / العمل",
+      "example": "Mein Vater arbeitet oft im Arbeitszimmer.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Bad",
+      "form": "die Bäder",
+      "ar": "الحمام",
+      "example": "Das Bad hat eine moderne Dusche und ein Fenster.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Toilette",
+      "form": "die Toiletten",
+      "ar": "دورة المياه / المرحاض",
+      "example": "Wo ist bitte die Toilette? – Links am Ende vom Flur.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Küche",
+      "form": "die Küchen",
+      "ar": "المطبخ",
+      "example": "In der Küche kochen wir jeden Abend warm.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Flur",
+      "form": "die Flure",
+      "ar": "الممر / الصالة الداخلية",
+      "example": "Im Flur hängen unsere Jacken und Mäntel.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Balkon",
+      "form": "die Balkone",
+      "ar": "الشرفة / البلكونة",
+      "example": "Im Sommer frühstücken wir gern auf dem Balkon.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Terrasse",
+      "form": "die Terrassen",
+      "ar": "التراس / الفناء الخارجي",
+      "example": "Die Wohnung im Erdgeschoss hat eine schöne Terrasse.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Garten",
+      "form": "die Gärten",
+      "ar": "الحديقة",
+      "example": "Hinter dem Haus gibt es einen kleinen Garten.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Raum",
+      "form": "die Räume",
+      "ar": "الحجرة / المساحة الداخلية",
+      "example": "Alle Räume sind renoviert und sehr sauber.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Decke",
+      "form": "die Decken",
+      "ar": "السقف (وأيضًا البطانية)",
+      "example": "In Altbauwohnungen sind die Decken oft sehr hoch.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Tür",
+      "form": "die Türen",
+      "ar": "الباب",
+      "example": "Mach bitte die Tür zu, es ist kalt im Flur.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Fenster",
+      "form": "die Fenster",
+      "ar": "الشباك / النافذة",
+      "example": "Öffne bitte das Fenster, wir brauchen frische Luft.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Wand",
+      "form": "die Wände",
+      "ar": "الحائط / الجدار",
+      "example": "An der Wand hängt ein großes Foto von unserer Familie.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Boden",
+      "form": "die Böden",
+      "ar": "الأرضية",
+      "example": "Der Boden im Wohnzimmer ist aus hellem Holz.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Treppe",
+      "form": "die Treppen",
+      "ar": "السلم / الدرج",
+      "example": "Wir wohnen im dritten Stock und gehen immer die Treppe hoch.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Erdgeschoss",
+      "form": "die Erdgeschosse (EG)",
+      "ar": "الدور الأرضي",
+      "example": "Im Erdgeschoss wohnt eine ältere Nachbarin.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Stock",
+      "form": "die Stockwerke (im 2. Stock)",
+      "ar": "الطابق / الدور",
+      "example": "Meine Wohnung liegt im zweiten Stock links.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Keller",
+      "form": "die Keller",
+      "ar": "القبو / البدروم",
+      "example": "Im Keller stehen unsere Fahrräder und alte Kisten.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Aufzug",
+      "form": "die Aufzüge",
+      "ar": "المصعد / الأسانسير",
+      "example": "Das Hochhaus hat einen großen Aufzug.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Lieblingsort",
+      "form": "die Lieblingsorte",
+      "ar": "المكان المفضل",
+      "example": "Der Balkon ist im Frühling mein Lieblingsort.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Lieblingszimmer",
+      "form": "die Lieblingszimmer",
+      "ar": "الغرفة المفضلة",
+      "example": "Mein Lieblingszimmer ist die helle Küche.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Licht",
+      "form": "die Lichter",
+      "ar": "الضوء / الإضاءة",
+      "example": "Mach bitte das Licht an, es wird schon dunkel.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Dusche",
+      "form": "die Duschen",
+      "ar": "الدُش",
+      "example": "Morgens gehe ich schnell unter die Dusche.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Badewanne",
+      "form": "die Badewannen",
+      "ar": "حوض الاستحمام / البانيو",
+      "example": "Das Bad ist groß und hat sogar eine Badewanne.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "das Waschbecken",
+      "form": "die Waschbecken",
+      "ar": "حوض الغسيل",
+      "example": "Über dem Waschbecken hängt ein runder Spiegel.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Heizung",
+      "form": "die Heizungen",
+      "ar": "التدفئة / الدفاية",
+      "example": "Im Winter schalten wir die Heizung abends an.",
+      "category": "Zimmer & Wohnung · الغرف والشقة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Möbel",
+      "form": "Plural",
+      "ar": "الأثاث",
+      "example": "Wir kaufen neue Möbel für das Wohnzimmer.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Gerät",
+      "form": "die Geräte",
+      "ar": "الجهاز",
+      "example": "Die Küche ist modern und hat alle wichtigen Geräte.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Tisch",
+      "form": "die Tische",
+      "ar": "الطاولة / الترابيزة",
+      "example": "Der Tisch steht mitten im Esszimmer.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Schreibtisch",
+      "form": "die Schreibtische",
+      "ar": "المكتب (طاولة الكتابة)",
+      "example": "Mein Laptop liegt auf dem Schreibtisch.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Stuhl",
+      "form": "die Stühle",
+      "ar": "الكرسي",
+      "example": "Um den Tisch stehen vier Holzstühle.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Sessel",
+      "form": "die Sessel",
+      "ar": "كرسي بذراعين / فوتيه",
+      "example": "Opa liest abends immer in seinem Sessel.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Sofa",
+      "form": "die Sofas",
+      "ar": "الأريكة / الكنبة",
+      "example": "Das neue Sofa ist grau und sehr bequem.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Bett",
+      "form": "die Betten",
+      "ar": "السرير",
+      "example": "Neben dem Bett steht eine kleine Lampe.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Schrank",
+      "form": "die Schränke",
+      "ar": "الدولاب / الخزانة",
+      "example": "Alle Winterjacken hängen im Schrank.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Regal",
+      "form": "die Regale",
+      "ar": "الرف / المكتبة",
+      "example": "Im Regal stehen viele Deutschbücher.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Lampe",
+      "form": "die Lampen",
+      "ar": "المصباح / اللمبة",
+      "example": "Über dem Esstisch hängt eine weiße Lampe.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Teppich",
+      "form": "die Teppiche",
+      "ar": "السجادة",
+      "example": "Auf dem Boden liegt ein warmer Teppich.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Fernseher",
+      "form": "die Fernseher",
+      "ar": "التلفاز",
+      "example": "Der Fernseher steht gegenüber vom Sofa.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Herd",
+      "form": "die Herde",
+      "ar": "البوتاجاز / الموقد",
+      "example": "Auf dem Herd kocht gerade die Suppe.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Kühlschrank",
+      "form": "die Kühlschränke",
+      "ar": "الثلاجة",
+      "example": "Die Milch und der Käse stehen im Kühlschrank.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Spülmaschine",
+      "form": "die Spülmaschinen",
+      "ar": "غسالة الأطباق",
+      "example": "Nach dem Essen räumen wir alles in die Spülmaschine.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Waschmaschine",
+      "form": "die Waschmaschinen",
+      "ar": "غسالة الملابس",
+      "example": "Unsere Waschmaschine steht im Bad.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Kaffeemaschine",
+      "form": "die Kaffeemaschinen",
+      "ar": "ماكينة القهوة",
+      "example": "Morgens schalte ich zuerst die Kaffeemaschine ein.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Spiegel",
+      "form": "die Spiegel",
+      "ar": "المرآة",
+      "example": "Im Flur hängt ein großer Spiegel neben der Tür.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Pflanze",
+      "form": "die Pflanzen",
+      "ar": "النبات / الزرع",
+      "example": "Auf dem Balkon stehen viele grüne Pflanzen.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Blume",
+      "form": "die Blumen",
+      "ar": "الزهرة / الوردة",
+      "example": "Auf dem Tisch stehen frische Blumen in einer Vase.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Baum",
+      "form": "die Bäume",
+      "ar": "الشجرة",
+      "example": "Vor unserem Fenster steht ein großer Baum.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Bild",
+      "form": "die Bilder",
+      "ar": "الصورة / اللوحة",
+      "example": "Wir hängen das Bild über das Sofa.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "das Kissen",
+      "form": "die Kissen",
+      "ar": "الوسادة / المخدة",
+      "example": "Auf dem Sofa liegen drei bunte Kissen.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Vorhang",
+      "form": "die Vorhänge",
+      "ar": "الستارة",
+      "example": "Die weißen Vorhänge passen gut ins Schlafzimmer.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Steckdose",
+      "form": "die Steckdosen",
+      "ar": "المقبس الكهربائي / الفيشة",
+      "example": "Neben dem Schreibtisch gibt es zwei Steckdosen.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Schlüssel",
+      "form": "die Schlüssel",
+      "ar": "المفتاح",
+      "example": "Der Vermieter gibt uns heute den Wohnungsschlüssel.",
+      "category": "Möbel & Geräte · الأثاث والأجهزة",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Wohnungssuche",
+      "form": "Singular",
+      "ar": "البحث عن شقة",
+      "example": "Die Wohnungssuche in einer Großstadt dauert oft einige Wochen.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Wohnungsanzeige",
+      "form": "die Wohnungsanzeigen",
+      "ar": "إعلان شقة",
+      "example": "Wir lesen jeden Morgen neue Wohnungsanzeigen im Internet.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Miete",
+      "form": "die Mieten",
+      "ar": "الإيجار",
+      "example": "Die Miete beträgt 750 Euro warm im Monat.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Kaltmiete",
+      "form": "die Kaltmieten (KM)",
+      "ar": "الإيجار بدون مرافق",
+      "example": "Die Kaltmiete liegt bei 600 Euro.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Warmmiete",
+      "form": "die Warmmieten (WM)",
+      "ar": "الإيجار شامل التدفئة والمرافق",
+      "example": "In der Warmmiete sind Heizung und Wasser schon drin.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Nebenkosten",
+      "form": "Plural (NK)",
+      "ar": "المصاريف الجانبية / المرافق",
+      "example": "Die Nebenkosten betragen 150 Euro pro Monat.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Kaution",
+      "form": "die Kautionen",
+      "ar": "التأمين المالي للشقة",
+      "example": "Vor dem Einzug zahlt man oft zwei Monatsmieten Kaution.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Wohnfläche",
+      "form": "die Wohnflächen",
+      "ar": "المساحة السكنية",
+      "example": "Die Wohnung hat eine Wohnfläche von 65 Quadratmetern.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Quadratmeter",
+      "form": "die Quadratmeter (qm / m²)",
+      "ar": "المتر المربع",
+      "example": "Das Wohnzimmer ist 24 Quadratmeter groß.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Zentrum",
+      "form": "die Zentren",
+      "ar": "وسط المدينة / المركز",
+      "example": "Wir suchen eine Wohnung nicht weit vom Zentrum.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Nähe",
+      "form": "in der Nähe von + Dat.",
+      "ar": "القرب / بالجوار",
+      "example": "In der Nähe gibt es eine U-Bahn-Station und einen Supermarkt.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Lage",
+      "form": "die Lagen",
+      "ar": "الموقع",
+      "example": "Die Lage der Wohnung ist ruhig und trotzdem zentral.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Blick",
+      "form": "die Blicke (Blick auf + Akk.)",
+      "ar": "الإطلالة / المنظر",
+      "example": "Vom Balkon haben wir einen schönen Blick auf den Park.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Apartment",
+      "form": "die Apartments",
+      "ar": "الشقة الصغيرة / الاستوديو",
+      "example": "Für eine Person ist ein kleines Apartment ideal.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Wunsch",
+      "form": "die Wünsche",
+      "ar": "الأمنية / الرغبة",
+      "example": "Unser größter Wunsch ist ein heller Balkon.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "vermieten",
+      "form": "hat vermietet",
+      "ar": "يؤجّر (لغيره)",
+      "example": "Herr Weber vermietet eine Zweizimmerwohnung im Zentrum.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "mieten",
+      "form": "hat gemietet",
+      "ar": "يستأجر",
+      "example": "Wir möchten ab Mai eine größere Wohnung mieten.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Vermieter",
+      "form": "die Vermieter",
+      "ar": "المؤجّر / المالك",
+      "example": "Unser Vermieter ist sehr freundlich und hilfsbereit.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Vermieterin",
+      "form": "die Vermieterinnen",
+      "ar": "المؤجّرة / المالكة",
+      "example": "Die Vermieterin zeigt uns morgen um zehn Uhr die Wohnung.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Mieter",
+      "form": "die Mieter",
+      "ar": "المستأجر",
+      "example": "Die neuen Mieter ziehen nächste Woche ein.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "maximal",
+      "form": "Adverb",
+      "ar": "بحد أقصى",
+      "example": "Wir wollen maximal 800 Euro Miete bezahlen.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "ungefähr",
+      "form": "Adverb",
+      "ar": "تقريبًا",
+      "example": "Die Wohnung ist ungefähr 55 Quadratmeter groß.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "zentral",
+      "form": "Adjektiv",
+      "ar": "مركزي / في وسط المدينة",
+      "example": "Die Wohnung liegt sehr zentral, fünf Minuten vom Bahnhof.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "direkt",
+      "form": "Adverb / Adjektiv",
+      "ar": "مباشرةً",
+      "example": "Die Bushaltestelle ist direkt vor dem Haus.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "weit",
+      "form": "weit weg von + Dat.",
+      "ar": "بعيد",
+      "example": "Meine Arbeit ist nicht weit von meiner neuen Wohnung.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "günstig",
+      "form": "Adjektiv",
+      "ar": "مناسب السعر / اقتصادي",
+      "example": "Die Miete ist für diese Lage wirklich günstig.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "billig",
+      "form": "Adjektiv",
+      "ar": "رخيص",
+      "example": "Das alte Regal war sehr billig, aber es ist stabil.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "teuer",
+      "form": "Adjektiv",
+      "ar": "غالٍ",
+      "example": "Wohnungen im Stadtzentrum sind leider oft teuer.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "renoviert",
+      "form": "Adjektiv (Partizip II)",
+      "ar": "مجدَّد / مُرمَّم",
+      "example": "Das Bad ist frisch renoviert und sieht super aus.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "top",
+      "form": "Adjektiv (umgangssprachlich)",
+      "ar": "ممتاز / رائع",
+      "example": "Die Lage und der Preis sind einfach top!",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "ideal",
+      "form": "Adjektiv",
+      "ar": "مثالي",
+      "example": "Die Wohnung ist ideal für ein junges Paar.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "zurzeit",
+      "form": "Adverb",
+      "ar": "حاليًا / في الوقت الحالي",
+      "example": "Zurzeit wohne ich noch in einer kleinen WG.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "ein paar",
+      "form": "Indefinitpronomen",
+      "ar": "بضعة / قليل من",
+      "example": "Wir brauchen noch ein paar Stühle für die Küche.",
+      "category": "Wohnungssuche & Miete · البحث عن شقة والإيجار",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "besichtigen",
+      "form": "hat besichtigt",
+      "ar": "يعاين (شقة / مكانًا)",
+      "example": "Am Freitag besichtigen wir zwei Wohnungen in der Innenstadt.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Vertrag",
+      "form": "die Verträge (Mietvertrag)",
+      "ar": "العقد (عقد الإيجار)",
+      "example": "Lies den Vertrag vor dem Unterschreiben genau durch.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "unterschreiben",
+      "form": "hat unterschrieben",
+      "ar": "يوقّع",
+      "example": "Heute unterschreiben wir endlich den Mietvertrag.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "ausfüllen",
+      "form": "hat ausgefüllt",
+      "ar": "يملأ (استمارة)",
+      "example": "Füllen Sie bitte das Formular für die Wohnung aus.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "umziehen",
+      "form": "ist umgezogen",
+      "ar": "ينتقل إلى سكن جديد",
+      "example": "Nächsten Samstag ziehen wir in unsere neue Wohnung um.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "einziehen",
+      "form": "ist eingezogen",
+      "ar": "ينتقل للسكن داخل مكان",
+      "example": "Am ersten Juni ziehen die neuen Nachbarn ein.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "ausziehen",
+      "form": "ist ausgezogen",
+      "ar": "يغادر السكن القديم",
+      "example": "Wir müssen bis Ende des Monats ausziehen.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Umzug",
+      "form": "die Umzüge",
+      "ar": "الانتقال / العزال",
+      "example": "Beim Umzug helfen uns drei gute Freunde.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Kiste",
+      "form": "die Kisten (Umzugskiste)",
+      "ar": "الصندوق / الكرتونة",
+      "example": "Alle Bücher sind schon in den Kisten.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "packen",
+      "form": "hat gepackt",
+      "ar": "يحزم / يعبّئ",
+      "example": "Wir packen heute Abend unsere Teller und Gläser.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "ziehen",
+      "form": "ist gezogen / hat gezogen",
+      "ar": "ينتقل / يسحب",
+      "example": "Unsere Freunde ziehen bald nach Hamburg.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "stellen",
+      "form": "hat gestellt (+ Akk.)",
+      "ar": "يضع (واقفًا / عموديًا)",
+      "example": "Wir stellen das Sofa direkt vor das Fenster.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "stehen",
+      "form": "hat gestanden (+ Dat.)",
+      "ar": "يقف / يكون موضوعًا عموديًا",
+      "example": "Das Sofa steht jetzt vor dem Fenster.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "legen",
+      "form": "hat gelegt (+ Akk.)",
+      "ar": "يضع (أفقيًا)",
+      "example": "Ich lege den Teppich unter den Couchtisch.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "liegen",
+      "form": "hat gelegen (+ Dat.)",
+      "ar": "يستلقي / يكون موضوعًا أفقيًا",
+      "example": "Der Teppich liegt schon unter dem Tisch.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "hängen",
+      "form": "hat gehängt (+ Akk.) / hat gehangen (+ Dat.)",
+      "ar": "يعلّق / يكون معلّقًا",
+      "example": "Wir hängen die Lampe über den Tisch. Jetzt hängt sie gerade.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "schließen",
+      "form": "hat geschlossen",
+      "ar": "يغلق",
+      "example": "Bitte schließen Sie abends immer die Haustür.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "zumachen",
+      "form": "hat zugemacht",
+      "ar": "يقفل (عامي/يومي)",
+      "example": "Kannst du bitte das Fenster zumachen?",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "öffnen",
+      "form": "hat geöffnet",
+      "ar": "يفتح",
+      "example": "Sie öffnet die Tür und begrüßt ihre Gäste.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "putzen",
+      "form": "hat geputzt",
+      "ar": "ينظّف",
+      "example": "Vor dem Einzug putzen wir die Küche und das Bad.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "aufräumen",
+      "form": "hat aufgeräumt",
+      "ar": "يرتّب",
+      "example": "Nach dem Umzug räumen wir alle Zimmer auf.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "sich freuen",
+      "form": "hat sich gefreut (auf + Akk.)",
+      "ar": "يفرح / يتشوّق إلى",
+      "example": "Ich freue mich schon sehr auf unsere neue Wohnung.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "scheinen",
+      "form": "hat geschienen",
+      "ar": "تشرق (الشمس) / يبدو",
+      "example": "Morgens scheint die Sonne direkt in die Küche.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "fehlen",
+      "form": "hat gefehlt (fehlend)",
+      "ar": "ينقص / يغيب",
+      "example": "Uns fehlen nur noch zwei Stühle für den Balkon.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "bald",
+      "form": "Adverb",
+      "ar": "قريبًا",
+      "example": "Hoffentlich finden wir bald eine passende Wohnung.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Feier",
+      "form": "die Feiern",
+      "ar": "الحفلة / الاحتفال",
+      "example": "Am Samstagabend machen wir eine kleine Feier.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Einweihungsfeier",
+      "form": "die Einweihungsfeiern",
+      "ar": "حفلة الانتقال للمنزل الجديد",
+      "example": "Wir laden alle Freunde zur Einweihungsfeier ein.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Glückwunsch",
+      "form": "die Glückwünsche",
+      "ar": "التهنئة (مبروك)",
+      "example": "Herzlichen Glückwunsch zur neuen Wohnung!",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Samstagabend",
+      "form": "die Samstagabende",
+      "ar": "مساء السبت",
+      "example": "Am Samstagabend kommen unsere Nachbarn vorbei.",
+      "category": "Umzug & Vertrag · الانتقال والعقد",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "oben",
+      "form": "Adverb",
+      "ar": "في الأعلى / فوق",
+      "example": "Die Schlafzimmer sind oben im zweiten Stock.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "unten",
+      "form": "Adverb",
+      "ar": "في الأسفل / تحت",
+      "example": "Unten im Erdgeschoss sind die Küche und das Wohnzimmer.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "in",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "في / إلى داخل",
+      "example": "Das Bett steht im Schlafzimmer. Ich gehe ins Schlafzimmer.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "auf",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "على (سطح أفقي)",
+      "example": "Die Lampe steht auf dem Tisch. Ich stelle sie auf den Tisch.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "an",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "على (حائط/جانب) / بجانب",
+      "example": "Das Bild hängt an der Wand.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "unter",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "تحت",
+      "example": "Die Schuhe stehen unter dem Bett.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "über",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "فوق (بدون تلامس)",
+      "example": "Die Lampe hängt über dem Esstisch.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "vor",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "أمام",
+      "example": "Der Stuhl steht vor dem Schreibtisch.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "hinter",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "خلف / وراء",
+      "example": "Der Garten liegt direkt hinter dem Haus.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "neben",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "بجانب",
+      "example": "Der Kühlschrank steht neben dem Herd.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "zwischen",
+      "form": "Wechselpräposition (Dat./Akk.)",
+      "ar": "بين",
+      "example": "Der Sessel steht zwischen dem Sofa und dem Fenster.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "genau",
+      "form": "Adverb / Adjektiv",
+      "ar": "بالضبط / بدقة",
+      "example": "Der Teppich liegt genau in der Mitte.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "nie",
+      "form": "Adverb",
+      "ar": "أبدًا",
+      "example": "In unserer Straße ist es nie laut.",
+      "category": "Lage & Wechselpräpositionen · الموقع وحروف الجر",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "hell",
+      "form": "Adjektiv",
+      "ar": "مضيء / فاتح اللون",
+      "example": "Durch die großen Fenster ist das Zimmer sehr hell.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "dunkel",
+      "form": "Adjektiv",
+      "ar": "مظلم / داكن اللون",
+      "example": "Der Flur hat kein Fenster und ist leider etwas dunkel.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "gemütlich",
+      "form": "Adjektiv",
+      "ar": "مريح ودافئ (جو منزلي لطيف)",
+      "example": "Mit dem Teppich und den Lampen wirkt das Wohnzimmer sehr gemütlich.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "hässlich",
+      "form": "Adjektiv",
+      "ar": "قبيح",
+      "example": "Der alte Schrank ist wirklich hässlich, wir kaufen einen neuen.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "elegant",
+      "form": "Adjektiv",
+      "ar": "أنيق",
+      "example": "Das weiße Sofa sieht sehr elegant aus.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "modern",
+      "form": "Adjektiv",
+      "ar": "حديث / عصري",
+      "example": "Die Küche ist ganz modern eingerichtet.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "ruhig",
+      "form": "Adjektiv",
+      "ar": "هادئ",
+      "example": "Unser Schlafzimmer liegt zum Garten und ist sehr ruhig.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "laut",
+      "form": "Adjektiv",
+      "ar": "صاخب / عالٍ",
+      "example": "An der Hauptstraße ist es morgens manchmal laut.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "groß",
+      "form": "Adjektiv",
+      "ar": "كبير",
+      "example": "Das Kinderzimmer ist groß genug für zwei Betten.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "klein",
+      "form": "Adjektiv",
+      "ar": "صغير",
+      "example": "Das Bad ist klein, aber sehr praktisch.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "jung",
+      "form": "Adjektiv",
+      "ar": "شاب / صغير السن",
+      "example": "Im Haus wohnen viele junge Familien und Studierende.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "besonders",
+      "form": "Adverb",
+      "ar": "بشكل خاص / خصوصًا",
+      "example": "Mir gefällt besonders der große Balkon.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "aus",
+      "form": "Präposition + Dativ (Material)",
+      "ar": "مصنوع من",
+      "example": "Der Tisch ist aus Holz und die Lampe ist aus Metall.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Holz",
+      "form": "Singular",
+      "ar": "الخشب",
+      "example": "Möbel aus Holz machen einen Raum sofort warm.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "weiß",
+      "form": "Farbe",
+      "ar": "أبيض",
+      "example": "Die Wände im Flur sind alle weiß gestrichen.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "schwarz",
+      "form": "Farbe",
+      "ar": "أسود",
+      "example": "Auf dem Schreibtisch steht eine schwarze Lampe.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "grau",
+      "form": "Farbe",
+      "ar": "رمادي",
+      "example": "Wir haben ein graues Sofa und weiße Kissen.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "braun",
+      "form": "Farbe",
+      "ar": "بني",
+      "example": "Der große Schrank im Schlafzimmer ist braun.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "gelb",
+      "form": "Farbe",
+      "ar": "أصفر",
+      "example": "Die gelben Blumen passen gut auf den Balkon.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "orange",
+      "form": "Farbe",
+      "ar": "برتقالي",
+      "example": "Im Kinderzimmer liegt ein Teppich in Orange.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "lila",
+      "form": "Farbe",
+      "ar": "بنفسجي",
+      "example": "Meine Schwester hat lila Kissen auf ihrem Bett.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "grün",
+      "form": "Farbe",
+      "ar": "أخضر",
+      "example": "Grüne Pflanzen bringen Leben in die Wohnung.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "blau",
+      "form": "Farbe",
+      "ar": "أزرق",
+      "example": "Im Bad haben wir blaue Handtücher.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "rot",
+      "form": "Farbe",
+      "ar": "أحمر",
+      "example": "Der rote Sessel ist ein richtiger Hingucker.",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "aussehen",
+      "form": "hat ausgesehen (sieht aus)",
+      "ar": "يبدو (من حيث الشكل)",
+      "example": "Die renovierte Küche sieht toll aus!",
+      "category": "Farben, Material & Beschreibung · الألوان والمواد والوصف",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Wohnform",
+      "form": "die Wohnformen",
+      "ar": "نوع / نمط السكن",
+      "example": "Welche Wohnform passt am besten zu dir?",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Wohnsituation",
+      "form": "die Wohnsituationen",
+      "ar": "وضع السكن",
+      "example": "Im Kurs sprechen wir über unsere aktuelle Wohnsituation.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Altbauwohnung",
+      "form": "die Altbauwohnungen",
+      "ar": "شقة في مبنى قديم (أسقف عالية)",
+      "example": "Eine Altbauwohnung hat oft hohe Decken und große Fenster.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Hochhaus",
+      "form": "die Hochhäuser",
+      "ar": "البرج السكني / المبنى الشاهق",
+      "example": "Vom zehnten Stock im Hochhaus sieht man die ganze Stadt.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Reihenhaus",
+      "form": "die Reihenhäuser",
+      "ar": "منزل ضمن صف منازل متلاصقة",
+      "example": "Die Familie wohnt in einem Reihenhaus mit Garten.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Fachwerkhaus",
+      "form": "die Fachwerkhäuser",
+      "ar": "منزل تقليدي بهيكل خشبي",
+      "example": "In der Altstadt stehen viele historische Fachwerkhäuser.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Loft",
+      "form": "die Lofts",
+      "ar": "شقة مفتوحة واسعة (لوفت)",
+      "example": "Ein Loft hat sehr große offene Räume ohne viele Wände.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die WG",
+      "form": "die WGs (Wohngemeinschaft)",
+      "ar": "السكن المشترك",
+      "example": "Viele Studierende teilen sich eine Küche in einer WG.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Bewohner",
+      "form": "die Bewohner",
+      "ar": "الساكن",
+      "example": "Alle Bewohner des Hauses treffen sich im Garten.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Bewohnerin",
+      "form": "die Bewohnerinnen",
+      "ar": "الساكنة",
+      "example": "Die Bewohnerin im Erdgeschoss gießt oft die Blumen.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Nachbar",
+      "form": "die Nachbarn",
+      "ar": "الجار",
+      "example": "Unser Nachbar hilft uns beim Tragen der Kisten.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "der Vorteil",
+      "form": "die Vorteile",
+      "ar": "الميزة",
+      "example": "Ein großer Vorteil der Wohnung ist die ruhige Lage.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Nachteil",
+      "form": "die Nachteile",
+      "ar": "العيب",
+      "example": "Ein Nachteil ist, dass es keinen Aufzug gibt.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Begeisterung",
+      "form": "Singular",
+      "ar": "الحماس / الإعجاب الشديد",
+      "example": "Mit großer Begeisterung zeigt sie uns ihren neuen Balkon.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Gefallen",
+      "form": "Singular",
+      "ar": "الإعجاب / الاستحسان",
+      "example": "Mit „Das gefällt mir sehr“ drückt man Gefallen aus.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Missfallen",
+      "form": "Singular",
+      "ar": "عدم الإعجاب / الاستياء",
+      "example": "Mit „Das finde ich nicht so schön“ zeigt man Missfallen.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "gefallen",
+      "form": "hat gefallen (+ Dat.)",
+      "ar": "يعجب (مع حالة Dativ)",
+      "example": "Die helle Wohnung gefällt mir wirklich sehr gut.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Eigene Ergänzung · Kapitel 9"
+    },
+    {
+      "de": "die Äußerung",
+      "form": "die Äußerungen",
+      "ar": "التعبير / القول",
+      "example": "Ist diese Äußerung positiv oder negativ?",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "positiv",
+      "form": "Adjektiv",
+      "ar": "إيجابي",
+      "example": "Ihre Meinung zur Wohnung ist sehr positiv.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "negativ",
+      "form": "Adjektiv",
+      "ar": "سلبي",
+      "example": "Das einzige negative Detail ist der kleine Flur.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "zufrieden",
+      "form": "Adjektiv (zufrieden mit + Dat.)",
+      "ar": "راضٍ",
+      "example": "Wir sind mit unserer neuen Wohnung total zufrieden.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "doch",
+      "form": "Antwortpartikel",
+      "ar": "بلى (للرد الإيجابي على سؤال منفي)",
+      "example": "Gefällt dir das Sofa nicht? – Doch, es ist sehr bequem!",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "nicht mehr",
+      "form": "Negation",
+      "ar": "لم يعد",
+      "example": "Ich wohne nicht mehr bei meinen Eltern, sondern in einer WG.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "die Überschrift",
+      "form": "die Überschriften",
+      "ar": "العنوان",
+      "example": "Welche Überschrift passt zu dieser Wohnungsanzeige?",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "das Heft",
+      "form": "die Hefte",
+      "ar": "الكراسة / الدفتر",
+      "example": "Ich schreibe alle neuen Wörter zur Wohnung in mein Heft.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    },
+    {
+      "de": "der Textbaustein",
+      "form": "die Textbausteine",
+      "ar": "عبارة جاهزة للكتابة",
+      "example": "Mit guten Textbausteinen schreibt man schneller eine E-Mail.",
+      "category": "Wohnformen & Meinung · أنواع السكن والآراء",
+      "source": "Glossar Netzwerk neu A1 · S. 38–41"
+    }
+  ]
+}

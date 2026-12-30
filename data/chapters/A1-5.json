@@ -1,0 +1,3341 @@
+{
+  "chapter": {
+    "id": "A1-5",
+    "num": 5,
+    "level": "A1",
+    "title": "Alltag und Familie",
+    "ar": "يومي والمواعيد",
+    "topics": [],
+    "rule": "في الجملة الرئيسية يأتي الفعل المصرف في الموضع الثاني. مع Modalverb، يصرف الفعل المساعد ويأتي المصدر في النهاية. الملكية: اختر أساس الأداة حسب صاحب الشيء، ثم النهاية حسب جنس الاسم وحالته.",
+    "words": [
+      {
+        "de": "der Alltag",
+        "ar": "الحياة اليومية"
+      },
+      {
+        "de": "besuchen",
+        "ar": "يزور / يحضر"
+      },
+      {
+        "de": "die Bibliothek",
+        "ar": "مكتبة"
+      },
+      {
+        "de": "duschen",
+        "ar": "يستحم"
+      },
+      {
+        "de": "die Familie",
+        "ar": "العائلة"
+      },
+      {
+        "de": "die Mensa",
+        "ar": "مطعم الجامعة"
+      },
+      {
+        "de": "die Oma",
+        "ar": "الجدة"
+      },
+      {
+        "de": "treffen",
+        "ar": "يقابل"
+      },
+      {
+        "de": "die Uni",
+        "ar": "الجامعة (اختصار)"
+      },
+      {
+        "de": "nummerieren",
+        "ar": "يرقّم"
+      },
+      {
+        "de": "lange",
+        "ar": "وقتًا طويلًا"
+      },
+      {
+        "de": "die Zeitung",
+        "ar": "جريدة"
+      },
+      {
+        "de": "zu Mittag essen",
+        "ar": "يتناول الغداء"
+      },
+      {
+        "de": "abwechselnd",
+        "ar": "بالتناوب"
+      },
+      {
+        "de": "das Büro",
+        "ar": "مكتب"
+      },
+      {
+        "de": "die Uhrzeit",
+        "ar": "وقت الساعة"
+      },
+      {
+        "de": "vor",
+        "ar": "قبل / إلا في الساعة"
+      },
+      {
+        "de": "inoffiziell",
+        "ar": "غير رسمي"
+      },
+      {
+        "de": "kurz",
+        "ar": "قصير / قليل"
+      },
+      {
+        "de": "nach",
+        "ar": "بعد"
+      },
+      {
+        "de": "offiziell",
+        "ar": "رسمي"
+      },
+      {
+        "de": "spät",
+        "ar": "متأخر"
+      },
+      {
+        "de": "die Uhr",
+        "ar": "ساعة"
+      },
+      {
+        "de": "das Viertel",
+        "ar": "ربع"
+      },
+      {
+        "de": "Wie spät ist es?",
+        "ar": "كم الساعة؟"
+      },
+      {
+        "de": "Wie viel Uhr ist es?",
+        "ar": "كم الساعة؟"
+      },
+      {
+        "de": "der Englisch-Test",
+        "ar": "اختبار إنجليزي"
+      },
+      {
+        "de": "der Geburtstag",
+        "ar": "عيد الميلاد"
+      },
+      {
+        "de": "die Geige",
+        "ar": "آلة الكمان"
+      },
+      {
+        "de": "der Geigenunterricht",
+        "ar": "درس كمان"
+      },
+      {
+        "de": "der Kalender",
+        "ar": "تقويم / أجندة"
+      },
+      {
+        "de": "der Mathe-Test",
+        "ar": "اختبار رياضيات"
+      },
+      {
+        "de": "die Mutter",
+        "ar": "الأم"
+      },
+      {
+        "de": "der Onkel",
+        "ar": "العم أو الخال"
+      },
+      {
+        "de": "das Spiel",
+        "ar": "لعبة / مباراة"
+      },
+      {
+        "de": "das Training",
+        "ar": "تدريب"
+      },
+      {
+        "de": "die Trompete",
+        "ar": "آلة البوق"
+      },
+      {
+        "de": "wie lange",
+        "ar": "كم من الوقت"
+      },
+      {
+        "de": "bleiben",
+        "ar": "يبقى"
+      },
+      {
+        "de": "die Eltern",
+        "ar": "الوالدان"
+      },
+      {
+        "de": "falsch",
+        "ar": "خطأ"
+      },
+      {
+        "de": "das Kind",
+        "ar": "طفل"
+      },
+      {
+        "de": "krank",
+        "ar": "مريض"
+      },
+      {
+        "de": "die Musikschule",
+        "ar": "مدرسة موسيقى"
+      },
+      {
+        "de": "der Sohn",
+        "ar": "الابن"
+      },
+      {
+        "de": "telefonieren",
+        "ar": "يتحدث هاتفيًا"
+      },
+      {
+        "de": "die Tochter",
+        "ar": "الابنة"
+      },
+      {
+        "de": "der Trompetenunterricht",
+        "ar": "درس البوق"
+      },
+      {
+        "de": "der Vater",
+        "ar": "الأب"
+      },
+      {
+        "de": "zu Hause",
+        "ar": "في البيت"
+      },
+      {
+        "de": "beschreiben",
+        "ar": "يصف"
+      },
+      {
+        "de": "der Bruder",
+        "ar": "الأخ"
+      },
+      {
+        "de": "gehen",
+        "ar": "يذهب / يمشي"
+      },
+      {
+        "de": "ledig",
+        "ar": "أعزب"
+      },
+      {
+        "de": "der Possessivartikel",
+        "ar": "أداة الملكية"
+      },
+      {
+        "de": "die Schwester",
+        "ar": "الأخت"
+      },
+      {
+        "de": "der Techniker",
+        "ar": "فني"
+      },
+      {
+        "de": "die Technikerin",
+        "ar": "فنية"
+      },
+      {
+        "de": "verheiratet",
+        "ar": "متزوج"
+      },
+      {
+        "de": "die Geschwister",
+        "ar": "الإخوة والأخوات"
+      },
+      {
+        "de": "die Großeltern",
+        "ar": "الجد والجدة"
+      },
+      {
+        "de": "die Großmutter",
+        "ar": "الجدة"
+      },
+      {
+        "de": "der Großvater",
+        "ar": "الجد"
+      },
+      {
+        "de": "der Opa",
+        "ar": "الجد"
+      },
+      {
+        "de": "der/die Verwandte",
+        "ar": "قريب / قريبة"
+      },
+      {
+        "de": "die Fantasie",
+        "ar": "خيال"
+      },
+      {
+        "de": "das Baby",
+        "ar": "رضيع"
+      },
+      {
+        "de": "der Junge",
+        "ar": "ولد"
+      },
+      {
+        "de": "das Mädchen",
+        "ar": "بنت"
+      },
+      {
+        "de": "die Regel",
+        "ar": "قاعدة"
+      },
+      {
+        "de": "das Wortende",
+        "ar": "نهاية الكلمة"
+      },
+      {
+        "de": "der Ball",
+        "ar": "كرة"
+      },
+      {
+        "de": "das Gästebuch",
+        "ar": "دفتر الزوار"
+      },
+      {
+        "de": "die Homepage",
+        "ar": "الصفحة الرئيسية للموقع"
+      },
+      {
+        "de": "der Hund",
+        "ar": "كلب"
+      },
+      {
+        "de": "das Motorrad",
+        "ar": "دراجة نارية"
+      },
+      {
+        "de": "der Sport",
+        "ar": "الرياضة"
+      },
+      {
+        "de": "unser",
+        "ar": "ملكنا / لنا"
+      },
+      {
+        "de": "willkommen",
+        "ar": "مرحبًا / مرحب بك"
+      },
+      {
+        "de": "cool",
+        "ar": "رائع"
+      },
+      {
+        "de": "der Eintrag",
+        "ar": "إدخال / تدوينة"
+      },
+      {
+        "de": "euer",
+        "ar": "ملككم"
+      },
+      {
+        "de": "das Familienfoto",
+        "ar": "صورة العائلة"
+      },
+      {
+        "de": "der Hamster",
+        "ar": "هامستر"
+      },
+      {
+        "de": "hey",
+        "ar": "هاي (غير رسمي)"
+      },
+      {
+        "de": "die Maus",
+        "ar": "فأر / فأرة كمبيوتر"
+      },
+      {
+        "de": "das Saxofon",
+        "ar": "ساكسفون"
+      },
+      {
+        "de": "süß",
+        "ar": "حلو / لطيف"
+      },
+      {
+        "de": "die Tour",
+        "ar": "جولة"
+      },
+      {
+        "de": "die Karte",
+        "ar": "بطاقة / تذكرة / خريطة"
+      },
+      {
+        "de": "plus",
+        "ar": "زائد"
+      },
+      {
+        "de": "das Pronomen",
+        "ar": "ضمير"
+      },
+      {
+        "de": "der Stapel",
+        "ar": "كومة / رزمة"
+      },
+      {
+        "de": "ziehen",
+        "ar": "يسحب"
+      },
+      {
+        "de": "der Gruß",
+        "ar": "تحية"
+      },
+      {
+        "de": "die Hausaufgabe",
+        "ar": "واجب منزلي"
+      },
+      {
+        "de": "können",
+        "ar": "يستطيع"
+      },
+      {
+        "de": "lieb",
+        "ar": "لطيف / عزيز"
+      },
+      {
+        "de": "das Modalverb",
+        "ar": "فعل مساعد دال على الإمكانية أو الضرورة ونحوها"
+      },
+      {
+        "de": "müssen",
+        "ar": "يجب"
+      },
+      {
+        "de": "nächste",
+        "ar": "التالي"
+      },
+      {
+        "de": "das Problem",
+        "ar": "مشكلة"
+      },
+      {
+        "de": "der Sonntagnachmittag",
+        "ar": "عصر الأحد"
+      },
+      {
+        "de": "der Stress",
+        "ar": "ضغط / توتر"
+      },
+      {
+        "de": "wollen",
+        "ar": "يريد"
+      },
+      {
+        "de": "ja",
+        "ar": "نعم / كما تعلم"
+      },
+      {
+        "de": "die Party",
+        "ar": "حفلة"
+      },
+      {
+        "de": "dreimal",
+        "ar": "ثلاث مرات"
+      },
+      {
+        "de": "die Idee",
+        "ar": "فكرة"
+      },
+      {
+        "de": "leidtun",
+        "ar": "يؤسف"
+      },
+      {
+        "de": "mir",
+        "ar": "لي"
+      },
+      {
+        "de": "schade",
+        "ar": "يا خسارة"
+      },
+      {
+        "de": "der Sprachkurs",
+        "ar": "دورة لغة"
+      },
+      {
+        "de": "verschieden",
+        "ar": "مختلف"
+      },
+      {
+        "de": "auf Wiederhören",
+        "ar": "إلى اللقاء (على الهاتف)"
+      },
+      {
+        "de": "die Aussage",
+        "ar": "قول / إفادة"
+      },
+      {
+        "de": "frei",
+        "ar": "خالٍ / متاح / حر"
+      },
+      {
+        "de": "haben",
+        "ar": "يملك / لديه"
+      },
+      {
+        "de": "noch mal",
+        "ar": "مرة أخرى"
+      },
+      {
+        "de": "die Praxis",
+        "ar": "عيادة / ممارسة"
+      },
+      {
+        "de": "tun",
+        "ar": "يفعل"
+      },
+      {
+        "de": "ab",
+        "ar": "ابتداءً من"
+      },
+      {
+        "de": "höflich",
+        "ar": "مهذب"
+      },
+      {
+        "de": "die Höflichkeit",
+        "ar": "اللباقة / الأدب"
+      },
+      {
+        "de": "der Kunde",
+        "ar": "عميل"
+      },
+      {
+        "de": "die Kundin",
+        "ar": "عميلة"
+      },
+      {
+        "de": "offen",
+        "ar": "مفتوح"
+      },
+      {
+        "de": "die Rollenkarte",
+        "ar": "بطاقة دور في حوار"
+      },
+      {
+        "de": "die Sprachschule",
+        "ar": "مدرسة لغة"
+      },
+      {
+        "de": "das Telefongespräch",
+        "ar": "مكالمة هاتفية"
+      },
+      {
+        "de": "überlegen",
+        "ar": "يفكر قبل القرار"
+      },
+      {
+        "de": "unhöflich",
+        "ar": "غير مهذب"
+      },
+      {
+        "de": "vereinbaren",
+        "ar": "يتفق على"
+      },
+      {
+        "de": "vorbereiten",
+        "ar": "يحضّر"
+      },
+      {
+        "de": "vorher",
+        "ar": "قبل ذلك"
+      },
+      {
+        "de": "die Bar",
+        "ar": "حانة / بار"
+      },
+      {
+        "de": "die Besprechung",
+        "ar": "اجتماع"
+      },
+      {
+        "de": "da sein",
+        "ar": "يكون حاضرًا"
+      },
+      {
+        "de": "die Minute",
+        "ar": "دقيقة"
+      },
+      {
+        "de": "die Pünktlichkeit",
+        "ar": "الالتزام بالمواعيد"
+      },
+      {
+        "de": "sitzen",
+        "ar": "يجلس"
+      },
+      {
+        "de": "zu",
+        "ar": "أكثر من اللازم"
+      },
+      {
+        "de": "die halbe Stunde",
+        "ar": "نصف ساعة"
+      },
+      {
+        "de": "die Sekunde",
+        "ar": "ثانية"
+      },
+      {
+        "de": "die Verspätung",
+        "ar": "تأخير"
+      },
+      {
+        "de": "die Zeitangabe",
+        "ar": "تعبير زمني"
+      },
+      {
+        "de": "entschuldigen",
+        "ar": "يعذر؛ sich entschuldigen يعتذر"
+      },
+      {
+        "de": "gut",
+        "ar": "جيد"
+      },
+      {
+        "de": "machen",
+        "ar": "يفعل / يعمل"
+      },
+      {
+        "de": "pünktlich",
+        "ar": "ملتزم بالموعد"
+      },
+      {
+        "de": "um",
+        "ar": "في الساعة / يطلب شيئًا (bitten um)"
+      },
+      {
+        "de": "das Satzende",
+        "ar": "نهاية الجملة"
+      },
+      {
+        "de": "die Satzklammer",
+        "ar": "إطار الفعل المنقسم في الجملة"
+      },
+      {
+        "de": "die Tageszeit",
+        "ar": "وقت من اليوم"
+      },
+      {
+        "de": "aufstehen",
+        "ar": "ينهض / يقوم من النوم"
+      },
+      {
+        "de": "frühstücken",
+        "ar": "يتناول الإفطار"
+      },
+      {
+        "de": "der Wecker",
+        "ar": "منبه"
+      },
+      {
+        "de": "die Schicht",
+        "ar": "وردية عمل"
+      },
+      {
+        "de": "sich beeilen",
+        "ar": "يسرع"
+      },
+      {
+        "de": "der Feierabend",
+        "ar": "نهاية وقت العمل"
+      },
+      {
+        "de": "die Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "de": "der Stundenplan",
+        "ar": "جدول الحصص"
+      },
+      {
+        "de": "absagen",
+        "ar": "يلغي موعدًا"
+      },
+      {
+        "de": "verschieben",
+        "ar": "يؤجل / ينقل موعدًا"
+      },
+      {
+        "de": "der Terminkalender",
+        "ar": "أجندة المواعيد"
+      },
+      {
+        "de": "sich verspäten",
+        "ar": "يتأخر"
+      },
+      {
+        "de": "der Schwiegervater",
+        "ar": "حمو / والد الزوج أو الزوجة"
+      },
+      {
+        "de": "die Schwiegermutter",
+        "ar": "حماة / والدة الزوج أو الزوجة"
+      },
+      {
+        "de": "der Ehemann",
+        "ar": "الزوج"
+      },
+      {
+        "de": "die Ehefrau",
+        "ar": "الزوجة"
+      },
+      {
+        "de": "der Enkel",
+        "ar": "الحفيد"
+      },
+      {
+        "de": "die Enkelin",
+        "ar": "الحفيدة"
+      },
+      {
+        "de": "der Schwager",
+        "ar": "صهر / أخو الزوج أو الزوجة"
+      },
+      {
+        "de": "die Schwägerin",
+        "ar": "أخت الزوج أو الزوجة / زوجة الأخ"
+      },
+      {
+        "de": "der Schwiegersohn",
+        "ar": "زوج الابنة"
+      },
+      {
+        "de": "der Neffe",
+        "ar": "ابن الأخ أو الأخت"
+      },
+      {
+        "de": "die Nichte",
+        "ar": "ابنة الأخ أو الأخت"
+      },
+      {
+        "de": "die Cousine",
+        "ar": "ابنة العم أو الخال أو العمة أو الخالة"
+      },
+      {
+        "de": "das Ehepaar",
+        "ar": "زوجان"
+      },
+      {
+        "de": "geschieden",
+        "ar": "مطلق"
+      },
+      {
+        "de": "verwitwet",
+        "ar": "أرمل"
+      },
+      {
+        "de": "verwandt",
+        "ar": "تربطه قرابة"
+      },
+      {
+        "de": "das Paar",
+        "ar": "زوج / ثنائي"
+      },
+      {
+        "de": "der/die Bekannte",
+        "ar": "معارف / شخص معروف"
+      },
+      {
+        "de": "der/die Erwachsene",
+        "ar": "شخص بالغ"
+      },
+      {
+        "de": "die Zwillinge",
+        "ar": "توأم"
+      },
+      {
+        "de": "der Patenonkel",
+        "ar": "عرّاب (في التقاليد المسيحية)"
+      },
+      {
+        "de": "die Patentante",
+        "ar": "عرّابة (في التقاليد المسيحية)"
+      },
+      {
+        "de": "der Stiefvater",
+        "ar": "زوج الأم"
+      },
+      {
+        "de": "die Stiefmutter",
+        "ar": "زوجة الأب"
+      },
+      {
+        "de": "der Stiefbruder",
+        "ar": "أخ غير بيولوجي من زواج أحد الوالدين"
+      },
+      {
+        "de": "die Stiefschwester",
+        "ar": "أخت غير بيولوجية من زواج أحد الوالدين"
+      },
+      {
+        "de": "der Nachbar",
+        "ar": "جار"
+      },
+      {
+        "de": "die Nachbarin",
+        "ar": "جارة"
+      },
+      {
+        "de": "sich umarmen",
+        "ar": "يتعانق"
+      },
+      {
+        "de": "winken",
+        "ar": "يلوح بيده"
+      },
+      {
+        "de": "weinen",
+        "ar": "يبكي"
+      },
+      {
+        "de": "lachen",
+        "ar": "يضحك"
+      },
+      {
+        "de": "die Hochzeit",
+        "ar": "زفاف"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich muss um sechs Uhr arbeiten.",
+        "ar": "يجب أن أعمل الساعة السادسة."
+      },
+      {
+        "de": "Das ist mein Termin.",
+        "ar": "هذا موعدي."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich stehe ___ sieben Uhr auf.",
+        "correct": "um",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "why": "الوقت المحدد um."
+      },
+      {
+        "stem": "Wir ___ heute lernen. (müssen)",
+        "correct": "müssen",
+        "options": [
+          "müssen",
+          "muss",
+          "musst"
+        ],
+        "why": "wir müssen."
+      },
+      {
+        "stem": "06:30 informell?",
+        "correct": "halb sieben",
+        "options": [
+          "halb sieben",
+          "halb sechs",
+          "Viertel vor sieben"
+        ],
+        "why": "نصف إلى السابعة."
+      },
+      {
+        "stem": "19:45 informell?",
+        "correct": "Viertel vor acht abends",
+        "options": [
+          "Viertel vor acht abends",
+          "Viertel nach sieben",
+          "halb acht"
+        ],
+        "why": "قبل الثامنة بربع."
+      },
+      {
+        "stem": "06:25 informell?",
+        "correct": "fünf vor halb sieben",
+        "options": [
+          "fünf vor halb sieben",
+          "fünf nach halb sieben",
+          "zehn vor sieben"
+        ],
+        "why": "خمسة قبل 6:30."
+      },
+      {
+        "stem": "15:35 formell?",
+        "correct": "fünfzehn Uhr fünfunddreißig",
+        "options": [
+          "fünfzehn Uhr fünfunddreißig",
+          "fünf Uhr fünfunddreißig",
+          "fünfzehn Uhr drei"
+        ],
+        "why": "24 ساعة."
+      },
+      {
+        "stem": "Ich habe ___ Freitag frei.",
+        "correct": "am",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "why": "am + يوم."
+      },
+      {
+        "stem": "Der Dienst beginnt ___ 7 Uhr.",
+        "correct": "um",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "why": "um + ساعة."
+      },
+      {
+        "stem": "Wir arbeiten ___ acht bis zwölf.",
+        "correct": "von",
+        "options": [
+          "von",
+          "um",
+          "am"
+        ],
+        "why": "بداية الفترة von."
+      },
+      {
+        "stem": "___ der Nacht schlafe ich.",
+        "correct": "In",
+        "options": [
+          "In",
+          "Am",
+          "Um"
+        ],
+        "why": "in der Nacht."
+      },
+      {
+        "stem": "Am Morgen ___ ich Kaffee.",
+        "correct": "trinke",
+        "options": [
+          "trinke",
+          "ich trinke",
+          "trinken"
+        ],
+        "why": "الوقت أولًا ثم الفعل."
+      },
+      {
+        "stem": "Danach ___ er seine Kinder ___.",
+        "correct": "holt / ab",
+        "options": [
+          "holt / ab",
+          "abholt / –",
+          "hole / ab"
+        ],
+        "why": "er holt … ab."
+      },
+      {
+        "stem": "___ stehst du auf? – Um sechs.",
+        "correct": "Wann",
+        "options": [
+          "Wann",
+          "Wen",
+          "Woher"
+        ],
+        "why": "السؤال عن الوقت."
+      },
+      {
+        "stem": "Das ist ___ Bruder. (ich)",
+        "correct": "mein",
+        "options": [
+          "mein",
+          "meinen",
+          "meine"
+        ],
+        "why": "Nominativ مذكر."
+      },
+      {
+        "stem": "Ich besuche ___ Bruder. (ich)",
+        "correct": "meinen",
+        "options": [
+          "meinen",
+          "mein",
+          "meine"
+        ],
+        "why": "Akkusativ مذكر."
+      },
+      {
+        "stem": "Das sind ___ Eltern. (du)",
+        "correct": "deine",
+        "options": [
+          "deine",
+          "dein",
+          "deinen"
+        ],
+        "why": "جمع Nominativ."
+      },
+      {
+        "stem": "Anna hat ein Kind. ___ Kind ist drei.",
+        "correct": "Ihr",
+        "options": [
+          "Ihr",
+          "Sein",
+          "Ihre"
+        ],
+        "why": "Anna → ihr؛ Kind محايد."
+      },
+      {
+        "stem": "Ali hat eine Schwester. ___ Schwester ist nett.",
+        "correct": "Seine",
+        "options": [
+          "Seine",
+          "Sein",
+          "Ihre"
+        ],
+        "why": "Ali → sein؛ Schwester مؤنث."
+      },
+      {
+        "stem": "Wir besuchen ___ Großvater.",
+        "correct": "unseren",
+        "options": [
+          "unseren",
+          "unsere",
+          "unser"
+        ],
+        "why": "Akkusativ der Großvater."
+      },
+      {
+        "stem": "Ihr habt ein Auto. Das ist ___ Auto.",
+        "correct": "euer",
+        "options": [
+          "euer",
+          "eure",
+          "euren"
+        ],
+        "why": "محايد Nominativ."
+      },
+      {
+        "stem": "Ich kenne ___ Eltern. (ihr)",
+        "correct": "eure",
+        "options": [
+          "eure",
+          "euer",
+          "eueren"
+        ],
+        "why": "جمع Akkusativ."
+      },
+      {
+        "stem": "Frau Meyer, ist das ___ Tasche?",
+        "correct": "Ihre",
+        "options": [
+          "Ihre",
+          "ihr",
+          "Ihren"
+        ],
+        "why": "Sie الرسمي، مؤنث."
+      },
+      {
+        "stem": "Ich ___ heute arbeiten. (müssen)",
+        "correct": "muss",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "why": "ich muss."
+      },
+      {
+        "stem": "___ du schwimmen? (können)",
+        "correct": "Kannst",
+        "options": [
+          "Kannst",
+          "Kann",
+          "Könnt"
+        ],
+        "why": "du kannst."
+      },
+      {
+        "stem": "Er ___ heute zu Hause bleiben. (wollen)",
+        "correct": "will",
+        "options": [
+          "will",
+          "wollt",
+          "wollen"
+        ],
+        "why": "er will."
+      },
+      {
+        "stem": "Ihr ___ hier sitzen. (dürfen)",
+        "correct": "dürft",
+        "options": [
+          "dürft",
+          "darf",
+          "dürfen"
+        ],
+        "why": "ihr dürft."
+      },
+      {
+        "stem": "Du ___ die Lehrerin anrufen. (sollen)",
+        "correct": "sollst",
+        "options": [
+          "sollst",
+          "soll",
+          "sollen"
+        ],
+        "why": "du sollst."
+      },
+      {
+        "stem": "Ich möchte morgen früh ___.",
+        "correct": "aufstehen",
+        "options": [
+          "aufstehen",
+          "stehe auf",
+          "aufstehe"
+        ],
+        "why": "مصدر كامل بعد Modalverb."
+      },
+      {
+        "stem": "Kannst du morgen ___?",
+        "correct": "kommen",
+        "options": [
+          "kommen",
+          "kommst",
+          "zu kommen"
+        ],
+        "why": "مصدر بلا zu."
+      },
+      {
+        "stem": "Hier darf man nicht parken bedeutet …",
+        "correct": "Parken ist verboten.",
+        "options": [
+          "Parken ist verboten.",
+          "Parken ist nicht nötig.",
+          "Parken ist erwünscht."
+        ],
+        "why": "nicht dürfen = ممنوع."
+      },
+      {
+        "stem": "Ich muss morgen nicht arbeiten bedeutet …",
+        "correct": "Ich habe keine Pflicht zu arbeiten.",
+        "options": [
+          "Ich habe keine Pflicht zu arbeiten.",
+          "Arbeiten ist verboten.",
+          "Ich will unbedingt arbeiten."
+        ],
+        "why": "nicht müssen = لا ضرورة."
+      },
+      {
+        "stem": "Sie möchten höflich einen Termin.",
+        "correct": "Ich hätte gern einen Termin.",
+        "options": [
+          "Ich hätte gern einen Termin.",
+          "Du musst mir einen Termin geben!",
+          "Ich bin ein Termin."
+        ],
+        "why": "طلب مهذب."
+      },
+      {
+        "stem": "Der Termin ist Montag. Neuer Termin Dienstag. Was tun?",
+        "correct": "verschieben",
+        "options": [
+          "verschieben",
+          "absagen ohne Ersatz",
+          "besuchen"
+        ],
+        "why": "تغيير الموعد."
+      },
+      {
+        "stem": "Ich kann gar nicht kommen. Ich möchte den Termin ___.",
+        "correct": "absagen",
+        "options": [
+          "absagen",
+          "anrufen",
+          "ausruhen"
+        ],
+        "why": "إلغاء الموعد."
+      },
+      {
+        "stem": "Passender Satz zu „Leider kann ich nicht.“",
+        "correct": "Macht nichts.",
+        "options": [
+          "Macht nichts.",
+          "Ich bin gestern.",
+          "Ich heiße Termin."
+        ],
+        "why": "رد تقبّل الاعتذار."
+      },
+      {
+        "stem": "„Kein Stress!“ bedeutet …",
+        "correct": "لا داعي للقلق",
+        "options": [
+          "لا داعي للقلق",
+          "عليك الإسراع",
+          "ممنوع الدخول"
+        ],
+        "why": "عبارة دارجة."
+      }
+    ],
+    "speaking": "سجّل دقيقة أو دقيقتين: اذكر خمسة أوقات في يومك واثنين من أفراد عائلتك، ثم أخبر شريكك متى تستطيع ومتى لا تستطيع اللقاء.",
+    "writing": "اكتب 7–9 جمل لصديق عن يوم عادي: مواعيد، فردان من العائلة، عمل أو دراسة، وسبب عدم تفرغك. استخدم possessiv وModalverb مرتين.",
+    "model": "Hallo Karim, ich stehe um halb sieben auf. Mein Sohn frühstückt mit mir. Um acht fahre ich zur Arbeit. Ich muss bis vier arbeiten. Danach besuche ich meine Mutter. Am Abend kann ich nicht ins Kino gehen. Ich muss noch Deutsch lernen. Am Samstag habe ich Zeit. Bis bald!",
+    "listening": "Am Montag hat Mia um neun einen Termin. Danach arbeitet sie bis vier. A: Mia, hast du heute Abend Zeit? B: Leider nicht. Ich besuche meine Oma. Sie wohnt am Stadtpark. A: Und morgen? B: Morgen muss ich um halb sieben aufstehen, aber ich habe ab drei Uhr frei. A: Gut. Treffen wir uns um vier im Café am Bahnhof? B: Vier geht nicht, mein Bus kommt erst um Viertel nach vier an. Können wir uns um halb fünf treffen? A: Ja, das passt. Bis morgen!",
+    "listenQ": {
+      "stem": "Wann hat Mia den Termin?",
+      "correct": "Um neun.",
+      "options": [
+        "Um neun.",
+        "Um vier.",
+        "Am Sonntag."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Nina arbeitet von acht bis vier. Um halb eins hat sie Mittagspause. Nach der Arbeit geht sie einkaufen. Am Morgen steht sie um sechs Uhr auf. Sie frühstückt mit ihrem Sohn. Um sieben bringt sie ihn zur Schule. Dann fährt sie mit dem Bus ins Büro. Heute muss sie nach der Arbeit noch ihre Mutter besuchen. Ihre Mutter hat Geburtstag. Nina kauft eine kleine Torte und Blumen. Am Abend isst die ganze Familie zusammen. Um neun geht ihr Sohn ins Bett. Nina liest noch ein Buch.",
+      "q": {
+        "stem": "Wann macht Nina Mittagspause?",
+        "correct": "Um 12:30 Uhr.",
+        "options": [
+          "Um 12:30 Uhr.",
+          "Um 13:30 Uhr.",
+          "Um 16 Uhr."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Wann macht Nina Mittagspause?",
+          "correct": "Um 12:30 Uhr.",
+          "options": [
+            "Um 12:30 Uhr.",
+            "Um 13:30 Uhr.",
+            "Um 16 Uhr."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Wann steht Nina auf?",
+          "correct": "Um sechs Uhr.",
+          "options": [
+            "Um sechs Uhr.",
+            "Um sieben Uhr.",
+            "Um acht Uhr."
+          ],
+          "why": "تستيقظ السادسة."
+        },
+        {
+          "stem": "Womit fährt Nina ins Büro?",
+          "correct": "Mit dem Bus.",
+          "options": [
+            "Mit dem Bus.",
+            "Mit dem Fahrrad.",
+            "Mit dem Zug."
+          ],
+          "why": "تذهب بالحافلة."
+        },
+        {
+          "stem": "Wer hat Geburtstag?",
+          "correct": "Ihre Mutter.",
+          "options": [
+            "Ihre Mutter.",
+            "Ihr Sohn.",
+            "Nina."
+          ],
+          "why": "والدتها."
+        },
+        {
+          "stem": "Was kauft Nina?",
+          "correct": "Eine Torte und Blumen.",
+          "options": [
+            "Eine Torte und Blumen.",
+            "Ein Buch und Brot.",
+            "Zwei Karten."
+          ],
+          "why": "تورتة وورد."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "احكِ عن يومك وعائلتك، اقرأ الساعة بنظام 24 ساعة وباللغة اليومية، استخدم mein/dein/sein/ihr/unser/euer في Nominativ وAkkusativ، عبّر عن الإمكانية والضرورة والرغبة، واتفق على موعد أو غيّره بأدب.",
+    "grammarSections": [
+      [
+        "Modul 1 · Uhrzeit رسمي ويومي",
+        "الوقت الرسمي يستخدم 24 ساعة: 15:30 = fünfzehn Uhr dreißig. في الحديث اليومي halb vier يعني الثالثة والنصف؛ نصف الطريق إلى الرابعة، وليس الرابعة والنصف. قبل الساعة vor، وبعدها nach. انتبه إلى السياق صباحًا أو مساءً.",
+        "06:15 = Viertel nach sechs | 06:25 = fünf vor halb sieben | 06:35 = fünf nach halb sieben | 18:45 = Viertel vor sieben abends | 20:10 = zwanzig Uhr zehn"
+      ],
+      [
+        "Wann? · um, am, von … bis",
+        "um للساعة، am لليوم أو جزء اليوم، im للشهر أو الفصل. الاستثناء in der Nacht. von … bis يحددان طرفي الفترة، بينما dauert يصف طولها.",
+        "am Dienstag um acht | am Morgen | in der Nacht | von neun bis zwölf Uhr | Der Kurs dauert drei Stunden."
+      ],
+      [
+        "Tagesablauf · Verbposition",
+        "الموضع الثاني يعني المكوّن الثاني وليس دائمًا الكلمة الثانية: Am frühen Morgen يمثل مكوّنًا واحدًا. إذا بدأت بالوقت، يأتي الفاعل بعد الفعل. مع aufstehen وeinkaufen تأتي البادئة في نهاية الجملة.",
+        "Ich stehe früh auf. | Am Morgen stehe ich um sechs auf. | Danach frühstücke ich. | Um fünf kauft er ein."
+      ],
+      [
+        "Modul 2 · Possessivartikel: المالك",
+        "الأساس بحسب المالك: ich→mein, du→dein, er/es→sein, sie مفرد→ihr, wir→unser, ihr→euer, sie جمع→ihr, Sie الرسمي→Ihr. الجنس النحوي للاسم المملوك يحدد النهاية وليس جنس المالك.",
+        "Das ist mein Vater. | Das ist meine Mutter. | Nora hat einen Bruder. Ihr Bruder ist elf. | Tom hat eine Schwester. Seine Schwester heißt Paula."
+      ],
+      [
+        "Possessivartikel: Nominativ / Akkusativ",
+        "مثل ein: Nominativ mein Bruder/mein Kind/meine Schwester/meine Eltern. Akkusativ meinen Bruder/mein Kind/meine Schwester/meine Eltern. euer يفقد e الثانية عند إضافة نهاية: eure, euren. لا تجمع أداة الملكية مع der/die/das.",
+        "Wir sehen unseren Vater. | Ich besuche meine Tante. | Ihr habt ein Kind. Wie heißt euer Kind? | Ich kenne euren Bruder. | Haben Sie Ihre Karte dabei?"
+      ],
+      [
+        "Modalverben · المعنى والتصريف",
+        "können: يستطيع/يمكن؛ müssen: ضرورة؛ wollen: إرادة؛ dürfen: سماح؛ sollen: تكليف/توصية؛ mögen: يحب؛ möchte: رغبة مهذبة. ich وer/sie/es لهما نفس صيغة المفرد في هذه الأفعال غالبًا: kann, muss, will, darf, soll, mag. du kannst/musst/willst/darfst/sollst/magst؛ wir können/müssen/wollen/dürfen/sollen/mögen؛ ihr könnt/müsst/wollt/dürft/sollt/mögt. möchten صيغة Konjunktiv II من mögen: möchte/möchtest/möchte/möchten/möchtet/möchten.",
+        "Ich muss arbeiten. | Du kannst morgen kommen. | Er will spielen. | Wir dürfen hier sitzen. | Ihr sollt anrufen. | Ich möchte einen Termin."
+      ],
+      [
+        "Satzklammer · سؤال ونفي مع Modalverb",
+        "الفعل المساعد المصرف في V2، المصدر في النهاية بلا zu. سؤال نعم/لا يبدأ بالفعل المصرف. nicht müssen = ليس مضطرًا، nicht dürfen = ممنوع، لا تخلط بينهما.",
+        "Heute kann ich nicht kommen. | Kannst du um zehn kommen? | Wir müssen morgen nicht arbeiten. | Hier darf man nicht rauchen. | Ich will früh aufstehen."
+      ],
+      [
+        "Termine · صيغة مهذبة والرد",
+        "vereinbaren/ausmachen = تحديد الموعد، verschieben = تغيير الموعد لوقت آخر، absagen = إلغاؤه. طلب مهذب: Ich hätte gern … أو Ich möchte …؛ Passt Ihnen …? عند الرسمي، Passt dir …? غير رسمي.",
+        "Ich hätte gern einen Termin am Montag. | Können wir den Termin auf Dienstag verschieben? | Leider muss ich absagen. | Passt Ihnen halb zehn? | Ja, das passt."
+      ],
+      [
+        "Alltagsdeutsch & Aussprache",
+        "Sag mal… لافتتاح سؤال مع صديق، Tut mir leid اعتذار، Kein Stress لا داعي للقلق (غير رسمي)، Na klar / Natürlich للتأكيد. قارن möchte (ö مستدير) وmusste (u)، ودرّب نبر AUFstehen مقابل beSUCHen؛ استخدم صوت الكتاب ثم سجّل نفسك.",
+        "Sag mal, hast du morgen Zeit? | Nee, tut mir leid. | Kein Stress! | Guten Tag, ich hätte gern einen Termin."
+      ],
+      [
+        "Perfekt-Ausblick · Modalverben",
+        "*عند استخدام Modalverb وحده: hat gekonnt. وعندما يتبعه مصدر فعل آخر في Perfekt نستخدم المصدرين (Ersatzinfinitiv): Ich habe arbeiten müssen. هذه نظرة مستقبلية؛ ركز هنا على Präsens، ولا تختلق Perfekt مستقلًا لـ möchte.",
+        "Ich musste arbeiten. | Ich habe arbeiten müssen. | Ich mag Kaffee. | Ich möchte einen Kaffee."
+      ]
+    ],
+    "verbTable": [
+      [
+        "aufstehen",
+        "ist aufgestanden",
+        "ينهض"
+      ],
+      [
+        "aufwachen",
+        "ist aufgewacht",
+        "يستيقظ"
+      ],
+      [
+        "duschen",
+        "hat geduscht",
+        "يستحم"
+      ],
+      [
+        "frühstücken",
+        "hat gefrühstückt",
+        "يفطر"
+      ],
+      [
+        "arbeiten",
+        "hat gearbeitet",
+        "يعمل"
+      ],
+      [
+        "lernen",
+        "hat gelernt",
+        "يتعلم"
+      ],
+      [
+        "besuchen",
+        "hat besucht",
+        "يزور"
+      ],
+      [
+        "treffen",
+        "hat getroffen",
+        "يقابل"
+      ],
+      [
+        "teilnehmen",
+        "hat teilgenommen",
+        "يشارك"
+      ],
+      [
+        "spazieren gehen",
+        "ist spazieren gegangen",
+        "يتمشى"
+      ],
+      [
+        "einkaufen",
+        "hat eingekauft",
+        "يتسوق"
+      ],
+      [
+        "kochen",
+        "hat gekocht",
+        "يطبخ"
+      ],
+      [
+        "essen",
+        "hat gegessen",
+        "يأكل"
+      ],
+      [
+        "lesen",
+        "hat gelesen",
+        "يقرأ"
+      ],
+      [
+        "schlafen",
+        "hat geschlafen",
+        "ينام"
+      ],
+      [
+        "anrufen",
+        "hat angerufen",
+        "يتصل"
+      ],
+      [
+        "ausmachen",
+        "hat ausgemacht",
+        "يتفق على موعد"
+      ],
+      [
+        "vereinbaren",
+        "hat vereinbart",
+        "يحدد موعدًا"
+      ],
+      [
+        "absagen",
+        "hat abgesagt",
+        "يلغي"
+      ],
+      [
+        "verschieben",
+        "hat verschoben",
+        "يؤجل"
+      ],
+      [
+        "warten",
+        "hat gewartet",
+        "ينتظر"
+      ],
+      [
+        "sich anmelden",
+        "hat sich angemeldet",
+        "يسجّل"
+      ],
+      [
+        "sich verspäten",
+        "hat sich verspätet",
+        "يتأخر"
+      ],
+      [
+        "müssen",
+        "hat gemusst*",
+        "يضطر"
+      ],
+      [
+        "können",
+        "hat gekonnt*",
+        "يستطيع"
+      ],
+      [
+        "wollen",
+        "hat gewollt*",
+        "يريد"
+      ],
+      [
+        "dürfen",
+        "hat gedurft*",
+        "يُسمح له"
+      ],
+      [
+        "sollen",
+        "hat gesollt*",
+        "عليه أن"
+      ],
+      [
+        "mögen",
+        "hat gemocht",
+        "يحب"
+      ],
+      [
+        "helfen",
+        "hat geholfen",
+        "يساعد"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Ein Familienkalender",
+        "text": "Bei Familie Reuter ist diese Woche viel los. Am Montag hat der Vater von neun bis zwölf Uhr eine Besprechung. Am Dienstag hat die Tochter um halb fünf Musikunterricht. Die Mutter arbeitet am Mittwoch bis sechs Uhr. Am Donnerstag muss der Sohn zum Zahnarzt. Sein Termin ist um Viertel nach drei. Am Freitag haben alle am Abend Zeit. Sie möchten ihre Großeltern besuchen. Die Großeltern wohnen nicht weit weg. Am Samstag wollen die Kinder lange schlafen. Um zehn Uhr frühstücken alle zusammen. Der Sonntag bleibt frei.",
+        "questions": [
+          {
+            "stem": "Wann hat der Vater die Besprechung?",
+            "correct": "Am Montag.",
+            "options": [
+              "Am Montag.",
+              "Am Donnerstag.",
+              "Am Freitag."
+            ],
+            "why": "الاثنين."
+          },
+          {
+            "stem": "Wann beginnt der Musikunterricht?",
+            "correct": "Um 16:30 Uhr.",
+            "options": [
+              "Um 16:30 Uhr.",
+              "Um 15:30 Uhr.",
+              "Um 17 Uhr."
+            ],
+            "why": "halb fünf."
+          },
+          {
+            "stem": "Wer hat am Donnerstag einen Termin?",
+            "correct": "Der Sohn.",
+            "options": [
+              "Der Sohn.",
+              "Die Mutter.",
+              "Der Vater."
+            ],
+            "why": "الابن."
+          },
+          {
+            "stem": "Was plant die Familie am Freitag?",
+            "correct": "Die Großeltern besuchen.",
+            "options": [
+              "Die Großeltern besuchen.",
+              "Zum Zahnarzt gehen.",
+              "Lange arbeiten."
+            ],
+            "why": "زيارة الجد والجدة."
+          }
+        ]
+      },
+      {
+        "title": "Eine Nachricht aus dem Sprachkurs",
+        "text": "Liebe Jana, ich kann morgen leider nicht mit dir lernen. Ich muss bis vier Uhr im Krankenhaus arbeiten. Danach habe ich einen Termin bei der Friseurin. Meine Schwester kommt auch zu mir. Sie bleibt bis Donnerstag bei uns. Am Freitag habe ich aber frei und möchte mit dir in die Bibliothek gehen. Können wir uns um zehn Uhr am Eingang treffen? Dort ist auch ein kleines Café. Wir können zuerst eine Tasse Tee trinken und dann Deutsch üben. Schreib mir bitte heute Abend. Liebe Grüße, Samira.",
+        "questions": [
+          {
+            "stem": "Warum kann Samira morgen nicht lernen?",
+            "correct": "Sie muss arbeiten und hat einen Termin.",
+            "options": [
+              "Sie muss arbeiten und hat einen Termin.",
+              "Die Bibliothek ist zu.",
+              "Sie fährt in Urlaub."
+            ],
+            "why": "العمل والموعد."
+          },
+          {
+            "stem": "Wie lange bleibt die Schwester?",
+            "correct": "Bis Donnerstag.",
+            "options": [
+              "Bis Donnerstag.",
+              "Bis Montag.",
+              "Bis Freitagabend."
+            ],
+            "why": "الخميس."
+          },
+          {
+            "stem": "Wo möchte Samira Jana treffen?",
+            "correct": "Am Eingang der Bibliothek.",
+            "options": [
+              "Am Eingang der Bibliothek.",
+              "Im Krankenhaus.",
+              "Beim Friseur."
+            ],
+            "why": "مدخل المكتبة."
+          },
+          {
+            "stem": "Was möchten sie zuerst machen?",
+            "correct": "Tee trinken.",
+            "options": [
+              "Tee trinken.",
+              "Deutsch üben.",
+              "Einkaufen."
+            ],
+            "why": "الشاي أولًا."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Wann hat Mia den Termin?",
+        "correct": "Um neun.",
+        "options": [
+          "Um neun.",
+          "Um vier.",
+          "Am Sonntag."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Wen besucht Mia heute Abend?",
+        "correct": "Ihre Oma.",
+        "options": [
+          "Ihre Oma.",
+          "Ihren Bruder.",
+          "Ihre Lehrerin."
+        ],
+        "why": "جدتها."
+      },
+      {
+        "stem": "Wann muss Mia morgen aufstehen?",
+        "correct": "Um 6:30 Uhr.",
+        "options": [
+          "Um 6:30 Uhr.",
+          "Um 7:30 Uhr.",
+          "Um 6 Uhr."
+        ],
+        "why": "halb sieben."
+      },
+      {
+        "stem": "Wann kommt der Bus an?",
+        "correct": "Um 16:15 Uhr.",
+        "options": [
+          "Um 16:15 Uhr.",
+          "Um 16:45 Uhr.",
+          "Um 15 Uhr."
+        ],
+        "why": "Viertel nach vier."
+      },
+      {
+        "stem": "Wann treffen sie sich schließlich?",
+        "correct": "Um 16:30 Uhr.",
+        "options": [
+          "Um 16:30 Uhr.",
+          "Um 15:30 Uhr.",
+          "Um 4 Uhr morgens."
+        ],
+        "why": "halb fünf."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Ein Termin am Telefon",
+        "text": "A: Guten Morgen, hier ist die Praxis am Markt. Was kann ich für Sie tun? B: Guten Morgen, ich hätte gern einen Termin für meine Tochter. A: Können Sie am Dienstag um zehn Uhr kommen? B: Nein, sie hat bis zwölf Unterricht. Ich arbeite auch am Vormittag. A: Dann vielleicht am Mittwoch um halb vier? B: Ja, das passt gut. Wie lange dauert der Termin? A: Circa zwanzig Minuten. Bringen Sie bitte ihre Versichertenkarte mit. B: Natürlich. Vielen Dank und auf Wiederhören. A: Gern. Bis Mittwoch.",
+        "questions": [
+          {
+            "stem": "Für wen ist der Termin?",
+            "correct": "Für die Tochter.",
+            "options": [
+              "Für die Tochter.",
+              "Für den Vater.",
+              "Für die Mutter."
+            ],
+            "why": "البنت."
+          },
+          {
+            "stem": "Warum geht Dienstag nicht?",
+            "correct": "Die Tochter hat Unterricht.",
+            "options": [
+              "Die Tochter hat Unterricht.",
+              "Die Praxis ist geschlossen.",
+              "Die Mutter ist im Urlaub."
+            ],
+            "why": "الحصص."
+          },
+          {
+            "stem": "Wann ist der neue Termin?",
+            "correct": "Mittwoch um 15:30 Uhr.",
+            "options": [
+              "Mittwoch um 15:30 Uhr.",
+              "Dienstag um 10 Uhr.",
+              "Mittwoch um 16:30 Uhr."
+            ],
+            "why": "halb vier."
+          },
+          {
+            "stem": "Was soll die Person mitbringen?",
+            "correct": "Die Versichertenkarte.",
+            "options": [
+              "Die Versichertenkarte.",
+              "Ein Schulbuch.",
+              "Ein Geschenk."
+            ],
+            "why": "بطاقة التأمين."
+          }
+        ]
+      },
+      {
+        "title": "Ein voller Samstag",
+        "text": "A: Was machst du am Samstag, Jonas? B: Morgens gehe ich mit meinem Bruder joggen. Um neun frühstücken wir zu Hause. Um elf muss ich meine Oma besuchen. Danach essen wir zusammen zu Mittag. A: Kannst du am Nachmittag Fußball spielen? B: Um drei habe ich noch einen Deutschkurs. Aber um fünf ist der Kurs zu Ende. A: Dann spielen wir um halb sechs auf dem Sportplatz. B: Super, ich bringe meinen Ball mit. A: Und bring bitte Wasser mit! B: Klar, bis Samstag.",
+        "questions": [
+          {
+            "stem": "Mit wem joggt Jonas?",
+            "correct": "Mit seinem Bruder.",
+            "options": [
+              "Mit seinem Bruder.",
+              "Mit seiner Oma.",
+              "Mit seiner Schwester."
+            ],
+            "why": "أخوه."
+          },
+          {
+            "stem": "Wann besucht er seine Oma?",
+            "correct": "Um elf.",
+            "options": [
+              "Um elf.",
+              "Um neun.",
+              "Um drei."
+            ],
+            "why": "11."
+          },
+          {
+            "stem": "Wann endet der Kurs?",
+            "correct": "Um fünf.",
+            "options": [
+              "Um fünf.",
+              "Um drei.",
+              "Um sechs."
+            ],
+            "why": "17:00."
+          },
+          {
+            "stem": "Was soll Jonas mitbringen?",
+            "correct": "Ball und Wasser.",
+            "options": [
+              "Ball und Wasser.",
+              "Tee und Brot.",
+              "Sein Deutschbuch."
+            ],
+            "why": "كرة وماء."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Termin vereinbaren",
+        "prompt": "اكتب طلبًا مهذبًا لموعد بأسلوب رسمي، اذكر موعدك المتاح واطلب تأكيده.",
+        "model": "Guten Tag, ich hätte gern einen Termin am Mittwoch. Ich arbeite bis zwölf Uhr. Können Sie mir einen Termin um halb drei geben? Vielen Dank. Mit freundlichen Grüßen, Amir.",
+        "check": "تحية رسمية · موعد · um/am · سؤال مهذب · ختام."
+      },
+      {
+        "title": "Termin verschieben",
+        "prompt": "عندك موعد الخميس 10 صباحًا. اكتب اعتذارًا واقترح الجمعة 15:30 دون إعطاء معلومات حساسة.",
+        "model": "Guten Tag, ich habe am Donnerstag um zehn Uhr einen Termin. Leider kann ich nicht kommen. Können wir den Termin auf Freitag um halb vier verschieben? Vielen Dank!",
+        "check": "القديم والجديد · Akkusativ den Termin · صيغة polite."
+      },
+      {
+        "title": "Familie beschreiben",
+        "prompt": "اكتب 6 جمل عن عائلة حقيقية أو خيالية مع mein, meine, meinen, unser, unsere. اذكر شخصًا تزوره.",
+        "model": "Meine Familie wohnt in Alexandria. Mein Bruder heißt Adam. Unsere Wohnung ist klein. Ich besuche meinen Onkel am Freitag. Meine Schwester lernt Deutsch. Unser Vater arbeitet viel.",
+        "check": "المالك · الجنس · Nominativ/Akkusativ."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Uhrzeit-Training",
+        "prompt": "انطق دون كتابة: 06:25، 06:35، 15:30، 18:45 رسميًا ويوميًا، وحدد الصباح أو المساء.",
+        "model": "Sechs Uhr fünfundzwanzig – fünf vor halb sieben. Sechs Uhr fünfunddreißig – fünf nach halb sieben. Fünfzehn Uhr dreißig – halb vier nachmittags. Achtzehn Uhr fünfundvierzig – Viertel vor sieben abends.",
+        "check": "halb = الساعة التالية · نبر Viertel · 24-Stunden-Zeit."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Guten Tag, ich hätte gern einen Termin. Können Sie am Dienstag kommen? Leider nicht. Geht es am Mittwoch um elf? Ja, das passt. Auf Wiederhören!",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Ich hätte gern einen Termin. Geht es auch am Montag? Ja, das geht. / Sag mal, hast du Zeit?",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "der Alltag",
+      "form": "Singular",
+      "ar": "الحياة اليومية",
+      "example": "Mein Alltag beginnt um sechs Uhr.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "besuchen",
+      "form": "hat besucht",
+      "ar": "يزور / يحضر",
+      "example": "Ich besuche meine Oma.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Bibliothek",
+      "form": "die Bibliotheken",
+      "ar": "مكتبة",
+      "example": "Ich lerne in der Bibliothek.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "duschen",
+      "form": "hat geduscht",
+      "ar": "يستحم",
+      "example": "Ich dusche am Morgen.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Familie",
+      "form": "die Familien",
+      "ar": "العائلة",
+      "example": "Meine Familie wohnt in Kairo.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Mensa",
+      "form": "die Mensen",
+      "ar": "مطعم الجامعة",
+      "example": "Wir essen in der Mensa.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Oma",
+      "form": "die Omas",
+      "ar": "الجدة",
+      "example": "Meine Oma ist zu Hause.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "treffen",
+      "form": "trifft · hat getroffen",
+      "ar": "يقابل",
+      "example": "Ich treffe heute einen Freund.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Uni",
+      "form": "die Unis",
+      "ar": "الجامعة (اختصار)",
+      "example": "Sie fährt zur Uni.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "nummerieren",
+      "form": "hat nummeriert",
+      "ar": "يرقّم",
+      "example": "Nummeriere die Sätze.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "lange",
+      "form": "Adverb",
+      "ar": "وقتًا طويلًا",
+      "example": "Wir telefonieren lange.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Zeitung",
+      "form": "die Zeitungen",
+      "ar": "جريدة",
+      "example": "Papa liest die Zeitung.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "zu Mittag essen",
+      "form": "hat zu Mittag gegessen",
+      "ar": "يتناول الغداء",
+      "example": "Wir essen um eins zu Mittag.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "abwechselnd",
+      "form": "Adverb",
+      "ar": "بالتناوب",
+      "example": "Wir arbeiten abwechselnd.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Büro",
+      "form": "die Büros",
+      "ar": "مكتب",
+      "example": "Ich bin heute im Büro.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Uhrzeit",
+      "form": "die Uhrzeiten",
+      "ar": "وقت الساعة",
+      "example": "Welche Uhrzeit passt dir?",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "vor",
+      "form": "Präposition + Dativ",
+      "ar": "قبل / إلا في الساعة",
+      "example": "Es ist zehn vor neun.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "inoffiziell",
+      "form": "Adjektiv",
+      "ar": "غير رسمي",
+      "example": "Halb neun ist eine inoffizielle Uhrzeit.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "kurz",
+      "form": "Adjektiv / Adverb",
+      "ar": "قصير / قليل",
+      "example": "Ich komme kurz nach sieben.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "nach",
+      "form": "Präposition + Dativ",
+      "ar": "بعد",
+      "example": "Es ist fünf nach acht.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "offiziell",
+      "form": "Adjektiv",
+      "ar": "رسمي",
+      "example": "Der Zug fährt offiziell um 14 Uhr.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "spät",
+      "form": "Adjektiv / Adverb",
+      "ar": "متأخر",
+      "example": "Ich komme heute spät nach Hause.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Uhr",
+      "form": "die Uhren",
+      "ar": "ساعة",
+      "example": "Meine Uhr ist kaputt.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Viertel",
+      "form": "die Viertel",
+      "ar": "ربع",
+      "example": "Es ist Viertel nach vier.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "Wie spät ist es?",
+      "form": "Frage",
+      "ar": "كم الساعة؟",
+      "example": "Wie spät ist es? Es ist halb zehn.",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "Wie viel Uhr ist es?",
+      "form": "Frage",
+      "ar": "كم الساعة؟",
+      "example": "Wie viel Uhr ist es jetzt?",
+      "category": "Alltag und Uhrzeit · الروتين والساعة",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Englisch-Test",
+      "form": "die Englisch-Tests",
+      "ar": "اختبار إنجليزي",
+      "example": "Morgen habe ich einen Englisch-Test.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Geburtstag",
+      "form": "die Geburtstage",
+      "ar": "عيد الميلاد",
+      "example": "Wann ist dein Geburtstag?",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Geige",
+      "form": "die Geigen",
+      "ar": "آلة الكمان",
+      "example": "Meine Schwester spielt Geige.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Geigenunterricht",
+      "form": "Singular",
+      "ar": "درس كمان",
+      "example": "Anna hat am Dienstag Geigenunterricht.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Kalender",
+      "form": "die Kalender",
+      "ar": "تقويم / أجندة",
+      "example": "Der Termin steht im Kalender.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Mathe-Test",
+      "form": "die Mathe-Tests",
+      "ar": "اختبار رياضيات",
+      "example": "Der Mathe-Test ist am Montag.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Mutter",
+      "form": "die Mütter",
+      "ar": "الأم",
+      "example": "Meine Mutter arbeitet heute.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Onkel",
+      "form": "die Onkel",
+      "ar": "العم أو الخال",
+      "example": "Mein Onkel wohnt in Bonn.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Spiel",
+      "form": "die Spiele",
+      "ar": "لعبة / مباراة",
+      "example": "Das Spiel beginnt um drei.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Training",
+      "form": "die Trainings",
+      "ar": "تدريب",
+      "example": "Unser Training ist am Abend.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Trompete",
+      "form": "die Trompeten",
+      "ar": "آلة البوق",
+      "example": "Er spielt Trompete.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "wie lange",
+      "form": "Fragewort",
+      "ar": "كم من الوقت",
+      "example": "Wie lange dauert der Kurs?",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "bleiben",
+      "form": "ist geblieben",
+      "ar": "يبقى",
+      "example": "Wir bleiben heute zu Hause.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Eltern",
+      "form": "Plural",
+      "ar": "الوالدان",
+      "example": "Meine Eltern kommen morgen.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "falsch",
+      "form": "Adjektiv",
+      "ar": "خطأ",
+      "example": "Die Nummer ist falsch.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Kind",
+      "form": "die Kinder",
+      "ar": "طفل",
+      "example": "Das Kind spielt draußen.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "krank",
+      "form": "Adjektiv",
+      "ar": "مريض",
+      "example": "Mein Sohn ist krank.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Musikschule",
+      "form": "die Musikschulen",
+      "ar": "مدرسة موسيقى",
+      "example": "Lena geht in die Musikschule.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Sohn",
+      "form": "die Söhne",
+      "ar": "الابن",
+      "example": "Ihr Sohn ist vier Jahre alt.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "telefonieren",
+      "form": "hat telefoniert",
+      "ar": "يتحدث هاتفيًا",
+      "example": "Ich telefoniere mit meinem Bruder.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Tochter",
+      "form": "die Töchter",
+      "ar": "الابنة",
+      "example": "Seine Tochter lernt Deutsch.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Trompetenunterricht",
+      "form": "Singular",
+      "ar": "درس البوق",
+      "example": "Ich habe morgen Trompetenunterricht.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Vater",
+      "form": "die Väter",
+      "ar": "الأب",
+      "example": "Mein Vater liest ein Buch.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "zu Hause",
+      "form": "Ortsangabe",
+      "ar": "في البيت",
+      "example": "Sind Sie heute zu Hause?",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "beschreiben",
+      "form": "hat beschrieben",
+      "ar": "يصف",
+      "example": "Beschreiben Sie Ihre Familie.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Bruder",
+      "form": "die Brüder",
+      "ar": "الأخ",
+      "example": "Meine Brüder wohnen in Berlin.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "gehen",
+      "form": "ist gegangen",
+      "ar": "يذهب / يمشي",
+      "example": "Ich gehe zur Arbeit.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "ledig",
+      "form": "Adjektiv",
+      "ar": "أعزب",
+      "example": "Er ist ledig.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Possessivartikel",
+      "form": "die Possessivartikel",
+      "ar": "أداة الملكية",
+      "example": "Mein ist ein Possessivartikel.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Schwester",
+      "form": "die Schwestern",
+      "ar": "الأخت",
+      "example": "Meine Schwester ist Ärztin.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Techniker",
+      "form": "die Techniker",
+      "ar": "فني",
+      "example": "Mein Bruder ist Techniker.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Technikerin",
+      "form": "die Technikerinnen",
+      "ar": "فنية",
+      "example": "Die Technikerin arbeitet im Betrieb.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "verheiratet",
+      "form": "Adjektiv",
+      "ar": "متزوج",
+      "example": "Wir sind seit zwei Jahren verheiratet.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Geschwister",
+      "form": "Plural",
+      "ar": "الإخوة والأخوات",
+      "example": "Hast du Geschwister?",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Großeltern",
+      "form": "Plural",
+      "ar": "الجد والجدة",
+      "example": "Wir besuchen unsere Großeltern.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Großmutter",
+      "form": "die Großmütter",
+      "ar": "الجدة",
+      "example": "Meine Großmutter kocht gern.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Großvater",
+      "form": "die Großväter",
+      "ar": "الجد",
+      "example": "Mein Großvater liest viel.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Opa",
+      "form": "die Opas",
+      "ar": "الجد",
+      "example": "Opa kommt am Sonntag.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der/die Verwandte",
+      "form": "die Verwandten",
+      "ar": "قريب / قريبة",
+      "example": "Eine Verwandte besucht uns.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Fantasie",
+      "form": "Singular / die Fantasien",
+      "ar": "خيال",
+      "example": "Kinder haben viel Fantasie.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Baby",
+      "form": "die Babys",
+      "ar": "رضيع",
+      "example": "Das Baby schläft.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Junge",
+      "form": "die Jungen",
+      "ar": "ولد",
+      "example": "Der Junge spielt Fußball.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Mädchen",
+      "form": "die Mädchen",
+      "ar": "بنت",
+      "example": "Das Mädchen malt ein Bild.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Regel",
+      "form": "die Regeln",
+      "ar": "قاعدة",
+      "example": "Wir lernen eine neue Regel.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Wortende",
+      "form": "die Wortenden",
+      "ar": "نهاية الكلمة",
+      "example": "Achte auf das Wortende.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Ball",
+      "form": "die Bälle",
+      "ar": "كرة",
+      "example": "Das Kind hat einen Ball.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Gästebuch",
+      "form": "die Gästebücher",
+      "ar": "دفتر الزوار",
+      "example": "Schreib etwas ins Gästebuch.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Homepage",
+      "form": "die Homepages",
+      "ar": "الصفحة الرئيسية للموقع",
+      "example": "Auf der Homepage steht die Adresse.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Hund",
+      "form": "die Hunde",
+      "ar": "كلب",
+      "example": "Mein Hund ist drei Jahre alt.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Motorrad",
+      "form": "die Motorräder",
+      "ar": "دراجة نارية",
+      "example": "Er fährt mit dem Motorrad.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Sport",
+      "form": "Singular",
+      "ar": "الرياضة",
+      "example": "Wir machen gern Sport.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "unser",
+      "form": "Possessivartikel",
+      "ar": "ملكنا / لنا",
+      "example": "Unser Haus ist klein.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "willkommen",
+      "form": "Adjektiv / Gruß",
+      "ar": "مرحبًا / مرحب بك",
+      "example": "Herzlich willkommen bei uns!",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "cool",
+      "form": "Umgangssprache",
+      "ar": "رائع",
+      "example": "Das ist echt cool.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Eintrag",
+      "form": "die Einträge",
+      "ar": "إدخال / تدوينة",
+      "example": "Der Eintrag ist im Kalender.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "euer",
+      "form": "Possessivartikel",
+      "ar": "ملككم",
+      "example": "Ist das euer Hund?",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Familienfoto",
+      "form": "die Familienfotos",
+      "ar": "صورة العائلة",
+      "example": "Hier ist unser Familienfoto.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Hamster",
+      "form": "die Hamster",
+      "ar": "هامستر",
+      "example": "Meine Tochter hat einen Hamster.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "hey",
+      "form": "Interjektion",
+      "ar": "هاي (غير رسمي)",
+      "example": "Hey, wie geht es dir?",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Maus",
+      "form": "die Mäuse",
+      "ar": "فأر / فأرة كمبيوتر",
+      "example": "Die Maus liegt neben dem Laptop.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Saxofon",
+      "form": "die Saxofone",
+      "ar": "ساكسفون",
+      "example": "Er spielt Saxofon.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "süß",
+      "form": "Adjektiv",
+      "ar": "حلو / لطيف",
+      "example": "Dein Hund ist sehr süß.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Tour",
+      "form": "die Touren",
+      "ar": "جولة",
+      "example": "Wir machen eine Tour durch die Stadt.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Karte",
+      "form": "die Karten",
+      "ar": "بطاقة / تذكرة / خريطة",
+      "example": "Zieh bitte eine Karte.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "plus",
+      "form": "Rechenwort",
+      "ar": "زائد",
+      "example": "Zwei plus drei ist fünf.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Pronomen",
+      "form": "die Pronomen",
+      "ar": "ضمير",
+      "example": "Wir üben die Pronomen.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Stapel",
+      "form": "die Stapel",
+      "ar": "كومة / رزمة",
+      "example": "Auf dem Tisch liegt ein Stapel Bücher.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "ziehen",
+      "form": "hat gezogen",
+      "ar": "يسحب",
+      "example": "Zieh eine Karte aus dem Stapel.",
+      "category": "Familie und Termine · العائلة والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Gruß",
+      "form": "die Grüße",
+      "ar": "تحية",
+      "example": "Liebe Grüße aus Hamburg!",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Hausaufgabe",
+      "form": "die Hausaufgaben",
+      "ar": "واجب منزلي",
+      "example": "Ich mache meine Hausaufgaben.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "können",
+      "form": "kann · hat gekonnt",
+      "ar": "يستطيع",
+      "example": "Kannst du mich morgen besuchen?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "lieb",
+      "form": "Adjektiv",
+      "ar": "لطيف / عزيز",
+      "example": "Das ist lieb von dir.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Modalverb",
+      "form": "die Modalverben",
+      "ar": "فعل مساعد دال على الإمكانية أو الضرورة ونحوها",
+      "example": "Müssen ist ein Modalverb.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "müssen",
+      "form": "muss · hat gemusst",
+      "ar": "يجب",
+      "example": "Ich muss heute arbeiten.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "nächste",
+      "form": "Adjektiv",
+      "ar": "التالي",
+      "example": "Nächste Woche habe ich frei.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Problem",
+      "form": "die Probleme",
+      "ar": "مشكلة",
+      "example": "Das ist kein Problem.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Sonntagnachmittag",
+      "form": "die Sonntagnachmittage",
+      "ar": "عصر الأحد",
+      "example": "Am Sonntagnachmittag habe ich Zeit.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Stress",
+      "form": "Singular",
+      "ar": "ضغط / توتر",
+      "example": "Ich habe heute viel Stress.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "wollen",
+      "form": "will · hat gewollt",
+      "ar": "يريد",
+      "example": "Wir wollen ins Kino gehen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "ja",
+      "form": "Partikel",
+      "ar": "نعم / كما تعلم",
+      "example": "Wir können ja morgen sprechen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Party",
+      "form": "die Partys",
+      "ar": "حفلة",
+      "example": "Die Party beginnt um acht.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "dreimal",
+      "form": "Adverb",
+      "ar": "ثلاث مرات",
+      "example": "Ich trainiere dreimal pro Woche.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Idee",
+      "form": "die Ideen",
+      "ar": "فكرة",
+      "example": "Das ist eine gute Idee.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "leidtun",
+      "form": "tut leid · hat leidgetan",
+      "ar": "يؤسف",
+      "example": "Es tut mir leid.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "mir",
+      "form": "Personalpronomen Dativ",
+      "ar": "لي",
+      "example": "Kannst du mir helfen?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "schade",
+      "form": "Interjektion",
+      "ar": "يا خسارة",
+      "example": "Schade, ich habe keine Zeit.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Sprachkurs",
+      "form": "die Sprachkurse",
+      "ar": "دورة لغة",
+      "example": "Mein Sprachkurs beginnt morgen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "verschieden",
+      "form": "Adjektiv",
+      "ar": "مختلف",
+      "example": "Wir haben verschiedene Termine.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "auf Wiederhören",
+      "form": "Gruß am Telefon",
+      "ar": "إلى اللقاء (على الهاتف)",
+      "example": "Vielen Dank und auf Wiederhören!",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Aussage",
+      "form": "die Aussagen",
+      "ar": "قول / إفادة",
+      "example": "Welche Aussage ist richtig?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "frei",
+      "form": "Adjektiv",
+      "ar": "خالٍ / متاح / حر",
+      "example": "Ist am Mittwoch ein Termin frei?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "haben",
+      "form": "hat gehabt",
+      "ar": "يملك / لديه",
+      "example": "Ich hätte gern einen Termin.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "noch mal",
+      "form": "Ausdruck",
+      "ar": "مرة أخرى",
+      "example": "Wie war noch mal Ihr Name?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Praxis",
+      "form": "die Praxen",
+      "ar": "عيادة / ممارسة",
+      "example": "Ich rufe in der Praxis an.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "tun",
+      "form": "hat getan",
+      "ar": "يفعل",
+      "example": "Was kann ich für Sie tun?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "ab",
+      "form": "Präposition + Dativ",
+      "ar": "ابتداءً من",
+      "example": "Ab Montag bin ich wieder da.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "höflich",
+      "form": "Adjektiv",
+      "ar": "مهذب",
+      "example": "Bitte fragen Sie höflich.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Höflichkeit",
+      "form": "Singular",
+      "ar": "اللباقة / الأدب",
+      "example": "Höflichkeit ist im Beruf wichtig.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "der Kunde",
+      "form": "die Kunden",
+      "ar": "عميل",
+      "example": "Der Kunde wartet draußen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Kundin",
+      "form": "die Kundinnen",
+      "ar": "عميلة",
+      "example": "Die Kundin hat einen Termin.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "offen",
+      "form": "Adjektiv",
+      "ar": "مفتوح",
+      "example": "Die Praxis ist noch offen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Rollenkarte",
+      "form": "die Rollenkarten",
+      "ar": "بطاقة دور في حوار",
+      "example": "Lies deine Rollenkarte.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Sprachschule",
+      "form": "die Sprachschulen",
+      "ar": "مدرسة لغة",
+      "example": "Die Sprachschule ist im Zentrum.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Telefongespräch",
+      "form": "die Telefongespräche",
+      "ar": "مكالمة هاتفية",
+      "example": "Das Telefongespräch dauert fünf Minuten.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "überlegen",
+      "form": "hat überlegt",
+      "ar": "يفكر قبل القرار",
+      "example": "Ich muss kurz überlegen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "unhöflich",
+      "form": "Adjektiv",
+      "ar": "غير مهذب",
+      "example": "Das klingt unhöflich.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "vereinbaren",
+      "form": "hat vereinbart",
+      "ar": "يتفق على",
+      "example": "Ich möchte einen Termin vereinbaren.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "vorbereiten",
+      "form": "hat vorbereitet",
+      "ar": "يحضّر",
+      "example": "Ich bereite das Gespräch vor.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "vorher",
+      "form": "Adverb",
+      "ar": "قبل ذلك",
+      "example": "Ruf mich bitte vorher an.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Bar",
+      "form": "die Bars",
+      "ar": "حانة / بار",
+      "example": "Wir treffen uns vor der Bar.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Besprechung",
+      "form": "die Besprechungen",
+      "ar": "اجتماع",
+      "example": "Die Besprechung beginnt um neun.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "da sein",
+      "form": "ist da gewesen",
+      "ar": "يكون حاضرًا",
+      "example": "Ich bin ab acht da.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Minute",
+      "form": "die Minuten",
+      "ar": "دقيقة",
+      "example": "Warte bitte fünf Minuten.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Pünktlichkeit",
+      "form": "Singular",
+      "ar": "الالتزام بالمواعيد",
+      "example": "Pünktlichkeit ist hier wichtig.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "sitzen",
+      "form": "hat gesessen",
+      "ar": "يجلس",
+      "example": "Wir sitzen im Wartezimmer.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "zu",
+      "form": "Gradpartikel",
+      "ar": "أكثر من اللازم",
+      "example": "Ich komme zu spät.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die halbe Stunde",
+      "form": "die halben Stunden",
+      "ar": "نصف ساعة",
+      "example": "Wir warten eine halbe Stunde.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Sekunde",
+      "form": "die Sekunden",
+      "ar": "ثانية",
+      "example": "Warte eine Sekunde.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Verspätung",
+      "form": "die Verspätungen",
+      "ar": "تأخير",
+      "example": "Der Bus hat Verspätung.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Zeitangabe",
+      "form": "die Zeitangaben",
+      "ar": "تعبير زمني",
+      "example": "Um sieben ist eine Zeitangabe.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "entschuldigen",
+      "form": "hat entschuldigt",
+      "ar": "يعذر؛ sich entschuldigen يعتذر",
+      "example": "Ich möchte mich entschuldigen.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "gut",
+      "form": "Adjektiv / Adverb",
+      "ar": "جيد",
+      "example": "Alles gut, kein Problem.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "machen",
+      "form": "hat gemacht",
+      "ar": "يفعل / يعمل",
+      "example": "Macht nichts!",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "pünktlich",
+      "form": "Adjektiv",
+      "ar": "ملتزم بالموعد",
+      "example": "Bitte sei pünktlich.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "um",
+      "form": "Präposition + Akkusativ",
+      "ar": "في الساعة / يطلب شيئًا (bitten um)",
+      "example": "Ich komme um zehn.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "das Satzende",
+      "form": "die Satzenden",
+      "ar": "نهاية الجملة",
+      "example": "Das Modalverb steht nicht am Satzende.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Satzklammer",
+      "form": "die Satzklammern",
+      "ar": "إطار الفعل المنقسم في الجملة",
+      "example": "Wir üben die Satzklammer.",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "die Tageszeit",
+      "form": "die Tageszeiten",
+      "ar": "وقت من اليوم",
+      "example": "Welche Tageszeit passt dir?",
+      "category": "Verabredung und Höflichkeit · الاتفاق والمواعيد",
+      "source": "Glossar Netzwerk neu A1 · 22–26"
+    },
+    {
+      "de": "aufstehen",
+      "form": "ist aufgestanden",
+      "ar": "ينهض / يقوم من النوم",
+      "example": "Ich stehe um sechs auf.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "frühstücken",
+      "form": "hat gefrühstückt",
+      "ar": "يتناول الإفطار",
+      "example": "Wir frühstücken zusammen.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Wecker",
+      "form": "die Wecker",
+      "ar": "منبه",
+      "example": "Mein Wecker klingelt um fünf.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Schicht",
+      "form": "die Schichten",
+      "ar": "وردية عمل",
+      "example": "Meine Schicht beginnt um sieben.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "sich beeilen",
+      "form": "hat sich beeilt",
+      "ar": "يسرع",
+      "example": "Ich muss mich beeilen.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Feierabend",
+      "form": "Singular",
+      "ar": "نهاية وقت العمل",
+      "example": "Um vier habe ich Feierabend.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "Singular",
+      "ar": "وقت الفراغ",
+      "example": "In meiner Freizeit lese ich.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Stundenplan",
+      "form": "die Stundenpläne",
+      "ar": "جدول الحصص",
+      "example": "Ich schaue auf den Stundenplan.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "absagen",
+      "form": "hat abgesagt",
+      "ar": "يلغي موعدًا",
+      "example": "Ich muss den Termin absagen.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "verschieben",
+      "form": "hat verschoben",
+      "ar": "يؤجل / ينقل موعدًا",
+      "example": "Können wir den Termin verschieben?",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Terminkalender",
+      "form": "die Terminkalender",
+      "ar": "أجندة المواعيد",
+      "example": "Mein Terminkalender ist voll.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "sich verspäten",
+      "form": "hat sich verspätet",
+      "ar": "يتأخر",
+      "example": "Der Zug hat sich verspätet.",
+      "category": "Extra · Alltagspraxis",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Schwiegervater",
+      "form": "die Schwiegerväter",
+      "ar": "حمو / والد الزوج أو الزوجة",
+      "example": "Mein Schwiegervater wohnt in Berlin.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Schwiegermutter",
+      "form": "die Schwiegermütter",
+      "ar": "حماة / والدة الزوج أو الزوجة",
+      "example": "Meine Schwiegermutter besucht uns.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Ehemann",
+      "form": "die Ehemänner",
+      "ar": "الزوج",
+      "example": "Ihr Ehemann ist Lehrer.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Ehefrau",
+      "form": "die Ehefrauen",
+      "ar": "الزوجة",
+      "example": "Seine Ehefrau arbeitet im Krankenhaus.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Enkel",
+      "form": "die Enkel",
+      "ar": "الحفيد",
+      "example": "Ihr Enkel ist fünf Jahre alt.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Enkelin",
+      "form": "die Enkelinnen",
+      "ar": "الحفيدة",
+      "example": "Meine Enkelin geht zur Schule.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Schwager",
+      "form": "die Schwäger",
+      "ar": "صهر / أخو الزوج أو الزوجة",
+      "example": "Mein Schwager kommt morgen.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Schwägerin",
+      "form": "die Schwägerinnen",
+      "ar": "أخت الزوج أو الزوجة / زوجة الأخ",
+      "example": "Ich telefoniere mit meiner Schwägerin.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Schwiegersohn",
+      "form": "die Schwiegersöhne",
+      "ar": "زوج الابنة",
+      "example": "Ihr Schwiegersohn ist sehr nett.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Neffe",
+      "form": "die Neffen",
+      "ar": "ابن الأخ أو الأخت",
+      "example": "Mein Neffe spielt Fußball.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Nichte",
+      "form": "die Nichten",
+      "ar": "ابنة الأخ أو الأخت",
+      "example": "Meine Nichte hat bald Geburtstag.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Cousine",
+      "form": "die Cousinen",
+      "ar": "ابنة العم أو الخال أو العمة أو الخالة",
+      "example": "Meine Cousine wohnt in Bonn.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "das Ehepaar",
+      "form": "die Ehepaare",
+      "ar": "زوجان",
+      "example": "Das Ehepaar hat zwei Kinder.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "geschieden",
+      "form": "Adjektiv / Partizip",
+      "ar": "مطلق",
+      "example": "Er ist geschieden.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "verwitwet",
+      "form": "Adjektiv",
+      "ar": "أرمل",
+      "example": "Frau Klein ist verwitwet.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "verwandt",
+      "form": "Adjektiv",
+      "ar": "تربطه قرابة",
+      "example": "Sind Sie miteinander verwandt?",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "das Paar",
+      "form": "die Paare",
+      "ar": "زوج / ثنائي",
+      "example": "Das Paar wohnt neben uns.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der/die Bekannte",
+      "form": "die Bekannten",
+      "ar": "معارف / شخص معروف",
+      "example": "Eine Bekannte kommt zum Essen.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der/die Erwachsene",
+      "form": "die Erwachsenen",
+      "ar": "شخص بالغ",
+      "example": "Ein Erwachsener begleitet das Kind.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Zwillinge",
+      "form": "Plural",
+      "ar": "توأم",
+      "example": "Die Zwillinge sind vier Jahre alt.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Patenonkel",
+      "form": "die Patenonkel",
+      "ar": "عرّاب (في التقاليد المسيحية)",
+      "example": "Mein Patenonkel wohnt weit weg.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Patentante",
+      "form": "die Patentanten",
+      "ar": "عرّابة (في التقاليد المسيحية)",
+      "example": "Meine Patentante hat Geburtstag.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Stiefvater",
+      "form": "die Stiefväter",
+      "ar": "زوج الأم",
+      "example": "Mein Stiefvater kocht gern.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Stiefmutter",
+      "form": "die Stiefmütter",
+      "ar": "زوجة الأب",
+      "example": "Seine Stiefmutter ist Ärztin.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Stiefbruder",
+      "form": "die Stiefbrüder",
+      "ar": "أخ غير بيولوجي من زواج أحد الوالدين",
+      "example": "Mein Stiefbruder spielt Tennis.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Stiefschwester",
+      "form": "die Stiefschwestern",
+      "ar": "أخت غير بيولوجية من زواج أحد الوالدين",
+      "example": "Ihre Stiefschwester lebt in München.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "der Nachbar",
+      "form": "die Nachbarn",
+      "ar": "جار",
+      "example": "Unser Nachbar ist freundlich.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Nachbarin",
+      "form": "die Nachbarinnen",
+      "ar": "جارة",
+      "example": "Die Nachbarin hilft mir.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "sich umarmen",
+      "form": "hat sich umarmt",
+      "ar": "يتعانق",
+      "example": "Die Freunde umarmen sich.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "winken",
+      "form": "hat gewinkt",
+      "ar": "يلوح بيده",
+      "example": "Das Kind winkt seiner Mutter.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "weinen",
+      "form": "hat geweint",
+      "ar": "يبكي",
+      "example": "Warum weint das Baby?",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "lachen",
+      "form": "hat gelacht",
+      "ar": "يضحك",
+      "example": "Wir lachen zusammen.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    },
+    {
+      "de": "die Hochzeit",
+      "form": "die Hochzeiten",
+      "ar": "زفاف",
+      "example": "Die Hochzeit ist im Mai.",
+      "category": "PONS · Familie und Beziehungen",
+      "source": "PONS Bildwörterbuch S. 10–14 · إثراء موضوعي"
+    }
+  ]
+}

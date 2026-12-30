@@ -1,0 +1,3230 @@
+{
+  "chapter": {
+    "id": "A1-11",
+    "num": 11,
+    "level": "A1",
+    "title": "Die Jacke gefällt mir!",
+    "ar": "الملابس والتسوق",
+    "topics": [
+      5,
+      11,
+      32
+    ],
+    "rule": "احفظ الاسم مع أداة التعريف. Welcher/dieser مع der في Nominativ وwelchen/diesen في Akkusativ؛ das → welches/dieses، die → welche/diese، والجمع welche/diese. أفعال مثل gefallen، passen، stehen (في سياق الملابس)، helfen، danken، gehören تحتاج Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen (الترتيب ich, du, er, sie, es, wir, ihr, sie/Sie). أفعال مثل anrufen تأخذ Akkusativ. في Perfekt: أنفصل مثل anziehen → angezogen؛ بادئات غير منفصلة مثل be-/ver- لا تأخذ ge: bestellt, verkauft.",
+    "words": [
+      {
+        "de": "gefallen",
+        "ar": "يعجب"
+      },
+      {
+        "de": "die Jacke",
+        "ar": "سترة / جاكيت"
+      },
+      {
+        "de": "doof",
+        "ar": "سخيف / غبي بالعامية"
+      },
+      {
+        "de": "eng",
+        "ar": "ضيق"
+      },
+      {
+        "de": "das Hemd",
+        "ar": "قميص"
+      },
+      {
+        "de": "die Hose",
+        "ar": "بنطلون"
+      },
+      {
+        "de": "der Rock",
+        "ar": "تنورة"
+      },
+      {
+        "de": "stehen",
+        "ar": "يليق بشخص"
+      },
+      {
+        "de": "das T-Shirt",
+        "ar": "تي شيرت"
+      },
+      {
+        "de": "viel zu",
+        "ar": "أكثر من اللازم بكثير"
+      },
+      {
+        "de": "weit",
+        "ar": "واسع / بعيد حسب السياق"
+      },
+      {
+        "de": "die Geschichte",
+        "ar": "قصة / تاريخ"
+      },
+      {
+        "de": "der Anzug",
+        "ar": "بدلة رسمية"
+      },
+      {
+        "de": "ausgehen",
+        "ar": "يخرج للتنزه"
+      },
+      {
+        "de": "das Kleid",
+        "ar": "فستان"
+      },
+      {
+        "de": "die Kleidung",
+        "ar": "الملابس"
+      },
+      {
+        "de": "die Krawatte",
+        "ar": "ربطة عنق"
+      },
+      {
+        "de": "der Pullover",
+        "ar": "بلوفر"
+      },
+      {
+        "de": "tragen",
+        "ar": "يرتدي / يحمل"
+      },
+      {
+        "de": "die Bluse",
+        "ar": "بلوزة"
+      },
+      {
+        "de": "die Jeans",
+        "ar": "بنطلون جينز"
+      },
+      {
+        "de": "der Mantel",
+        "ar": "معطف"
+      },
+      {
+        "de": "die Mütze",
+        "ar": "طاقية / قبعة شتوية"
+      },
+      {
+        "de": "der Schuh",
+        "ar": "حذاء"
+      },
+      {
+        "de": "der Stiefel",
+        "ar": "حذاء طويل الرقبة"
+      },
+      {
+        "de": "die Tasche",
+        "ar": "حقيبة / جيب"
+      },
+      {
+        "de": "gleich",
+        "ar": "مماثل / حالًا"
+      },
+      {
+        "de": "das Kleidergeschäft",
+        "ar": "محل ملابس"
+      },
+      {
+        "de": "der Laden",
+        "ar": "محل"
+      },
+      {
+        "de": "der Secondhand-Laden",
+        "ar": "محل ملابس مستعملة"
+      },
+      {
+        "de": "weiterhören",
+        "ar": "يواصل الاستماع"
+      },
+      {
+        "de": "also",
+        "ar": "إذن / حسنًا"
+      },
+      {
+        "de": "besser",
+        "ar": "أفضل"
+      },
+      {
+        "de": "daneben",
+        "ar": "بجانبه"
+      },
+      {
+        "de": "die Entscheidung",
+        "ar": "قرار"
+      },
+      {
+        "de": "der Hut",
+        "ar": "قبعة"
+      },
+      {
+        "de": "meinen",
+        "ar": "يقصد / يرى"
+      },
+      {
+        "de": "der Quatsch",
+        "ar": "كلام فارغ"
+      },
+      {
+        "de": "schauen",
+        "ar": "ينظر / يشاهد"
+      },
+      {
+        "de": "der Schal",
+        "ar": "وشاح"
+      },
+      {
+        "de": "das Sweatshirt",
+        "ar": "قميص رياضي سميك"
+      },
+      {
+        "de": "das Tuch",
+        "ar": "قطعة قماش / منديل"
+      },
+      {
+        "de": "ankommen",
+        "ar": "يصل"
+      },
+      {
+        "de": "böse",
+        "ar": "غاضب / سيئ"
+      },
+      {
+        "de": "empfehlen",
+        "ar": "ينصح بـ / يوصي"
+      },
+      {
+        "de": "entdecken",
+        "ar": "يكتشف"
+      },
+      {
+        "de": "die Klamotten",
+        "ar": "الهدوم (عامية)"
+      },
+      {
+        "de": "nerven",
+        "ar": "يزعج"
+      },
+      {
+        "de": "ohne",
+        "ar": "بدون"
+      },
+      {
+        "de": "online",
+        "ar": "عبر الإنترنت"
+      },
+      {
+        "de": "passen",
+        "ar": "يناسب المقاس"
+      },
+      {
+        "de": "die Reaktion",
+        "ar": "رد الفعل"
+      },
+      {
+        "de": "die Sache",
+        "ar": "شيء / أمر / أغراض"
+      },
+      {
+        "de": "umtauschen",
+        "ar": "يستبدل سلعة"
+      },
+      {
+        "de": "vorgestern",
+        "ar": "أول أمس"
+      },
+      {
+        "de": "zurückschicken",
+        "ar": "يعيد إرسال / يرجع السلعة"
+      },
+      {
+        "de": "das Präfix",
+        "ar": "بادئة الفعل أو الكلمة"
+      },
+      {
+        "de": "betont",
+        "ar": "مشدّد صوتيًا"
+      },
+      {
+        "de": "die Betonung",
+        "ar": "النبر"
+      },
+      {
+        "de": "fernsehen",
+        "ar": "يشاهد التلفزيون"
+      },
+      {
+        "de": "anprobieren",
+        "ar": "يقيس الملابس"
+      },
+      {
+        "de": "ausziehen",
+        "ar": "يخلع ملابس / يغادر المسكن"
+      },
+      {
+        "de": "shoppen",
+        "ar": "يتسوق"
+      },
+      {
+        "de": "der Pulli",
+        "ar": "بلوفر (تعبير دارج)"
+      },
+      {
+        "de": "die Abendkleidung",
+        "ar": "ملابس السهرة"
+      },
+      {
+        "de": "die Bademode",
+        "ar": "ملابس السباحة"
+      },
+      {
+        "de": "die CD",
+        "ar": "قرص مدمج"
+      },
+      {
+        "de": "die Damenmode",
+        "ar": "أزياء النساء"
+      },
+      {
+        "de": "das Duschgel",
+        "ar": "جل استحمام"
+      },
+      {
+        "de": "das Elektrogerät",
+        "ar": "جهاز كهربائي"
+      },
+      {
+        "de": "das Fitnessgerät",
+        "ar": "جهاز لياقة بدنية"
+      },
+      {
+        "de": "das Fotozubehör",
+        "ar": "إكسسوارات التصوير"
+      },
+      {
+        "de": "die Freizeitkleidung",
+        "ar": "ملابس كاجوال"
+      },
+      {
+        "de": "die Haushaltswaren",
+        "ar": "أدوات منزلية"
+      },
+      {
+        "de": "die Herrenmode",
+        "ar": "أزياء الرجال"
+      },
+      {
+        "de": "der/die Jugendliche",
+        "ar": "شاب / شابة مراهقة"
+      },
+      {
+        "de": "die Kamera",
+        "ar": "كاميرا"
+      },
+      {
+        "de": "die Kasse",
+        "ar": "صندوق الدفع / الكاشير"
+      },
+      {
+        "de": "die Kosmetik",
+        "ar": "مستحضرات تجميل"
+      },
+      {
+        "de": "der Kugelschreiber",
+        "ar": "قلم جاف"
+      },
+      {
+        "de": "die Mode",
+        "ar": "الموضة / الأزياء"
+      },
+      {
+        "de": "das Parfüm",
+        "ar": "عطر"
+      },
+      {
+        "de": "die Parfümerie",
+        "ar": "محل عطور"
+      },
+      {
+        "de": "der Schmuck",
+        "ar": "مجوهرات"
+      },
+      {
+        "de": "die Schreibwaren",
+        "ar": "أدوات مكتبية"
+      },
+      {
+        "de": "die Spielwaren",
+        "ar": "ألعاب الأطفال"
+      },
+      {
+        "de": "die Sportkleidung",
+        "ar": "ملابس رياضية"
+      },
+      {
+        "de": "die Technik",
+        "ar": "التقنية / قسم الأجهزة"
+      },
+      {
+        "de": "die Uhr",
+        "ar": "ساعة"
+      },
+      {
+        "de": "das Untergeschoss",
+        "ar": "الطابق تحت الأرض"
+      },
+      {
+        "de": "der USB-Stick",
+        "ar": "فلاشة تخزين"
+      },
+      {
+        "de": "die Zeitschrift",
+        "ar": "مجلة"
+      },
+      {
+        "de": "das Produkt",
+        "ar": "منتج"
+      },
+      {
+        "de": "der Bleistift",
+        "ar": "قلم رصاص"
+      },
+      {
+        "de": "kaputt",
+        "ar": "تالف / لا يعمل"
+      },
+      {
+        "de": "das Papier",
+        "ar": "ورق"
+      },
+      {
+        "de": "die Tafel",
+        "ar": "لوحة / سبورة"
+      },
+      {
+        "de": "der Wortteil",
+        "ar": "جزء من كلمة"
+      },
+      {
+        "de": "danken",
+        "ar": "يشكر"
+      },
+      {
+        "de": "kriegen",
+        "ar": "يحصل على (دارج)"
+      },
+      {
+        "de": "der Buchladen",
+        "ar": "مكتبة لبيع الكتب"
+      },
+      {
+        "de": "auf sein",
+        "ar": "مفتوح"
+      },
+      {
+        "de": "geschlossen",
+        "ar": "مغلق"
+      },
+      {
+        "de": "öffnen",
+        "ar": "يفتح"
+      },
+      {
+        "de": "das Schild",
+        "ar": "يافطة / لافتة"
+      },
+      {
+        "de": "schließen",
+        "ar": "يغلق"
+      },
+      {
+        "de": "zu sein",
+        "ar": "مغلق"
+      },
+      {
+        "de": "zuhaben",
+        "ar": "يكون مغلقًا"
+      },
+      {
+        "de": "das Atelier",
+        "ar": "مرسم / أتيليه"
+      },
+      {
+        "de": "attraktiv",
+        "ar": "جذاب"
+      },
+      {
+        "de": "auf jeden Fall",
+        "ar": "بالتأكيد / على أي حال"
+      },
+      {
+        "de": "das Design",
+        "ar": "تصميم"
+      },
+      {
+        "de": "der Designfan",
+        "ar": "محب للتصميم"
+      },
+      {
+        "de": "die Fernsehproduktion",
+        "ar": "إنتاج تلفزيوني"
+      },
+      {
+        "de": "die Filmproduktion",
+        "ar": "إنتاج أفلام"
+      },
+      {
+        "de": "der Fotograf",
+        "ar": "مصور"
+      },
+      {
+        "de": "die Fotografin",
+        "ar": "مصورة"
+      },
+      {
+        "de": "die Hauptstadt",
+        "ar": "عاصمة"
+      },
+      {
+        "de": "individuell",
+        "ar": "فردي / مميز حسب الشخص"
+      },
+      {
+        "de": "der Infotext",
+        "ar": "نص معلومات"
+      },
+      {
+        "de": "das Label",
+        "ar": "ماركة / علامة"
+      },
+      {
+        "de": "lebendig",
+        "ar": "نابض بالحياة"
+      },
+      {
+        "de": "der Modedesigner",
+        "ar": "مصمم أزياء"
+      },
+      {
+        "de": "die Modedesignerin",
+        "ar": "مصممة أزياء"
+      },
+      {
+        "de": "der Modefan",
+        "ar": "محب الموضة"
+      },
+      {
+        "de": "die Modeschule",
+        "ar": "مدرسة أزياء"
+      },
+      {
+        "de": "die Musikproduktion",
+        "ar": "إنتاج موسيقي"
+      },
+      {
+        "de": "rund",
+        "ar": "حوالي / مستدير"
+      },
+      {
+        "de": "die Szene",
+        "ar": "مشهد / الوسط الفني"
+      },
+      {
+        "de": "die Trendstadt",
+        "ar": "مدينة رائجة في الموضة"
+      },
+      {
+        "de": "bequem",
+        "ar": "مريح"
+      },
+      {
+        "de": "der Deckel",
+        "ar": "غطاء"
+      },
+      {
+        "de": "der Flagship-Store",
+        "ar": "المتجر الرئيسي للعلامة"
+      },
+      {
+        "de": "der Haushalt",
+        "ar": "منزل / أعمال منزلية"
+      },
+      {
+        "de": "der Individualist",
+        "ar": "شخص مستقل في اختياراته"
+      },
+      {
+        "de": "die Individualistin",
+        "ar": "شخصية مستقلة في اختياراتها"
+      },
+      {
+        "de": "das Modell",
+        "ar": "موديل / نموذج"
+      },
+      {
+        "de": "nicht nur",
+        "ar": "ليس فقط"
+      },
+      {
+        "de": "die Saison",
+        "ar": "موسم"
+      },
+      {
+        "de": "der Schuhfan",
+        "ar": "محب للأحذية"
+      },
+      {
+        "de": "der Schuhladen",
+        "ar": "محل أحذية"
+      },
+      {
+        "de": "der Shop",
+        "ar": "متجر"
+      },
+      {
+        "de": "das Souvenir",
+        "ar": "تذكار"
+      },
+      {
+        "de": "unterwegs",
+        "ar": "في الطريق / خارج البيت"
+      },
+      {
+        "de": "die Variation",
+        "ar": "تنويع / شكل مختلف"
+      },
+      {
+        "de": "die Architektur",
+        "ar": "العمارة"
+      },
+      {
+        "de": "der Designer",
+        "ar": "مصمم"
+      },
+      {
+        "de": "die Designerin",
+        "ar": "مصممة"
+      },
+      {
+        "de": "einfach",
+        "ar": "بسيط / ببساطة"
+      },
+      {
+        "de": "die Erfindung",
+        "ar": "اختراع"
+      },
+      {
+        "de": "das Gadget",
+        "ar": "أداة تقنية صغيرة"
+      },
+      {
+        "de": "der Hof",
+        "ar": "فناء"
+      },
+      {
+        "de": "originell",
+        "ar": "مبتكر / غير تقليدي"
+      },
+      {
+        "de": "praktisch",
+        "ar": "عملي"
+      },
+      {
+        "de": "topaktuell",
+        "ar": "حديث جدًا / مواكب"
+      },
+      {
+        "de": "der Stichpunkt",
+        "ar": "نقطة مختصرة"
+      },
+      {
+        "de": "die Öffnungszeiten",
+        "ar": "مواعيد العمل"
+      },
+      {
+        "de": "der Demonstrativartikel",
+        "ar": "أداة الإشارة"
+      },
+      {
+        "de": "der Interrogativartikel",
+        "ar": "أداة استفهام مع الاسم"
+      },
+      {
+        "de": "der Kleiderkauf",
+        "ar": "شراء الملابس"
+      },
+      {
+        "de": "sich orientieren",
+        "ar": "يستدل على الطريق / يحدد موقعه"
+      },
+      {
+        "de": "die Größe",
+        "ar": "المقاس"
+      },
+      {
+        "de": "die Umkleidekabine",
+        "ar": "غرفة قياس الملابس"
+      },
+      {
+        "de": "der Spiegel",
+        "ar": "مرآة"
+      },
+      {
+        "de": "die Rolltreppe",
+        "ar": "سلم متحرك"
+      },
+      {
+        "de": "die Abteilung",
+        "ar": "قسم داخل المتجر"
+      },
+      {
+        "de": "das Erdgeschoss",
+        "ar": "الطابق الأرضي"
+      },
+      {
+        "de": "der Stock",
+        "ar": "طابق"
+      },
+      {
+        "de": "die Kundin",
+        "ar": "زبونة"
+      },
+      {
+        "de": "der Kunde",
+        "ar": "زبون"
+      },
+      {
+        "de": "der Verkäufer",
+        "ar": "بائع"
+      },
+      {
+        "de": "die Verkäuferin",
+        "ar": "بائعة"
+      },
+      {
+        "de": "der Preis",
+        "ar": "سعر"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "فاتورة"
+      },
+      {
+        "de": "der Kassenbon",
+        "ar": "إيصال الدفع"
+      },
+      {
+        "de": "anziehen",
+        "ar": "يرتدي (عملية اللبس)"
+      },
+      {
+        "de": "anhaben",
+        "ar": "يرتدي بالفعل"
+      },
+      {
+        "de": "bekommen",
+        "ar": "يحصل على"
+      },
+      {
+        "de": "bestellen",
+        "ar": "يطلب / يحجز طلبًا"
+      },
+      {
+        "de": "die Farbe",
+        "ar": "لون"
+      },
+      {
+        "de": "das Angebot",
+        "ar": "عرض"
+      },
+      {
+        "de": "billig",
+        "ar": "رخيص"
+      },
+      {
+        "de": "teuer",
+        "ar": "غالي"
+      },
+      {
+        "de": "sich unterhalten",
+        "ar": "يتبادل الحديث"
+      },
+      {
+        "de": "die Party",
+        "ar": "حفلة"
+      },
+      {
+        "de": "die Jogginghose",
+        "ar": "بنطلون رياضي"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Welchen Mantel kaufst du? – Diesen Mantel.",
+        "ar": "أي معطف تشتري؟ هذا المعطف."
+      },
+      {
+        "de": "Das Hemd gefällt mir, aber es passt mir nicht.",
+        "ar": "القميص يعجبني لكنه لا يناسب مقاسي."
+      },
+      {
+        "de": "Der Verkäufer hat die Jacke umgetauscht.",
+        "ar": "البائع استبدل السترة."
+      },
+      {
+        "de": "Ich rufe dich an. Aber ich helfe dir.",
+        "ar": "أتصل بك، لكن أساعدك."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ Mantel möchten Sie kaufen?",
+        "correct": "Welchen",
+        "options": [
+          "Welchen",
+          "Welcher",
+          "Welche"
+        ],
+        "why": "der Mantel في Akkusativ: welchen."
+      },
+      {
+        "stem": "Ich nehme ___ Kleid.",
+        "correct": "dieses",
+        "options": [
+          "dieses",
+          "diesen",
+          "dieser"
+        ],
+        "why": "das Kleid في Akkusativ: dieses."
+      },
+      {
+        "stem": "Die Schuhe gefallen ___. (ich)",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "why": "gefallen يحتاج Dativ، mir."
+      },
+      {
+        "stem": "Ich helfe ___. (du)",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "du"
+        ],
+        "why": "helfen + Dativ."
+      },
+      {
+        "stem": "Gestern habe ich die Hose ___. (anprobieren)",
+        "correct": "anprobiert",
+        "options": [
+          "anprobiert",
+          "angeprobiert",
+          "anprobieren"
+        ],
+        "why": "anprobieren من الأفعال التي تنتهي بـ -ieren، لذلك لا ge."
+      },
+      {
+        "stem": "Die Jacke ist zu klein. Was möchtest du tun?",
+        "correct": "Ich möchte sie umtauschen.",
+        "options": [
+          "Ich möchte sie umtauschen.",
+          "Ich möchte sie danken.",
+          "Ich bin sie umtauschen."
+        ],
+        "why": "umtauschen = استبدال سلعة."
+      },
+      {
+        "stem": "___ Mantel ist schön?",
+        "correct": "Welcher",
+        "options": [
+          "Welcher",
+          "Welchen",
+          "Welches"
+        ],
+        "why": "Mantel مذكر، وهو الفاعل: welcher."
+      },
+      {
+        "stem": "___ Rock nehme ich.",
+        "correct": "Diesen",
+        "options": [
+          "Diesen",
+          "Dieser",
+          "Dieses"
+        ],
+        "why": "Rock مذكر، مفعول Akkusativ: diesen."
+      },
+      {
+        "stem": "___ Bluse gefällt Ihnen?",
+        "correct": "Welche",
+        "options": [
+          "Welche",
+          "Welchen",
+          "Welches"
+        ],
+        "why": "Bluse مؤنث، فاعل: welche."
+      },
+      {
+        "stem": "___ Schuhe kaufen wir.",
+        "correct": "Diese",
+        "options": [
+          "Diese",
+          "Diesen",
+          "Dieses"
+        ],
+        "why": "Schuhe جمع، Akkusativ: diese."
+      },
+      {
+        "stem": "Das Kleid gefällt ___. (sie, Singular)",
+        "correct": "ihr",
+        "options": [
+          "ihr",
+          "sie",
+          "ihnen"
+        ],
+        "why": "sie مفرد مؤنث في Dativ = ihr."
+      },
+      {
+        "stem": "Der Mantel steht ___. (er)",
+        "correct": "ihm",
+        "options": [
+          "ihm",
+          "ihn",
+          "er"
+        ],
+        "why": "stehen هنا + Dativ: ihm."
+      },
+      {
+        "stem": "Kann ich ___ helfen? (Sie, höflich)",
+        "correct": "Ihnen",
+        "options": [
+          "Ihnen",
+          "Sie",
+          "ihr"
+        ],
+        "why": "الضمير الرسمي Dativ = Ihnen بحرف كبير."
+      },
+      {
+        "stem": "Die Tasche gehört ___. (wir)",
+        "correct": "uns",
+        "options": [
+          "uns",
+          "wir",
+          "euch"
+        ],
+        "why": "gehören + Dativ: uns."
+      },
+      {
+        "stem": "Wir danken ___. (ihr)",
+        "correct": "euch",
+        "options": [
+          "euch",
+          "ihr",
+          "ihnen"
+        ],
+        "why": "ihr المخاطب جمع → euch."
+      },
+      {
+        "stem": "Die Schuhe ___ mir gut.",
+        "correct": "gefallen",
+        "options": [
+          "gefallen",
+          "gefällt",
+          "gefallt"
+        ],
+        "why": "Schuhe جمع، لذلك gefallen."
+      },
+      {
+        "stem": "Die Hose ist schön, aber die Größe ist falsch. Sie ___ mir nicht.",
+        "correct": "passt",
+        "options": [
+          "passt",
+          "steht",
+          "gehört"
+        ],
+        "why": "المقاس هو passen."
+      },
+      {
+        "stem": "Der Pullover ist meine Größe, aber die Farbe ist nicht schön an mir. Er ___ mir nicht gut.",
+        "correct": "steht",
+        "options": [
+          "steht",
+          "passt",
+          "gehört"
+        ],
+        "why": "stehen في سياق الشكل واللون: يليق."
+      },
+      {
+        "stem": "Ich ___ gerade die Jacke an.",
+        "correct": "ziehe",
+        "options": [
+          "ziehe",
+          "trage",
+          "gehe"
+        ],
+        "why": "anziehen ينفصل في الجملة الرئيسية."
+      },
+      {
+        "stem": "Gestern ___ er einen Anzug getragen.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "ist",
+          "haben"
+        ],
+        "why": "tragen مع haben."
+      },
+      {
+        "stem": "Das Paket ___ am Montag angekommen.",
+        "correct": "ist",
+        "options": [
+          "ist",
+          "hat",
+          "sind"
+        ],
+        "why": "ankommen انتقال → sein."
+      },
+      {
+        "stem": "Ich habe den Schal ___. (bestellen)",
+        "correct": "bestellt",
+        "options": [
+          "bestellt",
+          "gebestellt",
+          "bestellen"
+        ],
+        "why": "be- لا تأخذ ge إضافية."
+      },
+      {
+        "stem": "Sie hat die Schuhe ___. (zurückschicken)",
+        "correct": "zurückgeschickt",
+        "options": [
+          "zurückgeschickt",
+          "gezurückschickt",
+          "zurückschicken"
+        ],
+        "why": "بادئة منفصلة ge بين البادئة والجذر."
+      },
+      {
+        "stem": "Er hat mir einen Laden ___. (empfehlen)",
+        "correct": "empfohlen",
+        "options": [
+          "empfohlen",
+          "geempfohlen",
+          "empfehlt"
+        ],
+        "why": "emp- غير منفصلة، والفعل قوي."
+      },
+      {
+        "stem": "Wo ist die Kasse? – ___ Erdgeschoss.",
+        "correct": "Im",
+        "options": [
+          "Im",
+          "Ins",
+          "In das"
+        ],
+        "why": "Wo? مكان ثابت → im (in dem)."
+      },
+      {
+        "stem": "Gehen Sie bitte ___ Untergeschoss.",
+        "correct": "ins",
+        "options": [
+          "ins",
+          "im",
+          "am"
+        ],
+        "why": "Wohin? وجهة → ins (in das)."
+      },
+      {
+        "stem": "Die Hose kostet 40 € und ich habe 50 €. Was kann ich sagen?",
+        "correct": "Ich nehme sie.",
+        "options": [
+          "Ich nehme sie.",
+          "Sie ist für mich zu teuer, weil ich nur 20 € habe.",
+          "Ich kann nicht bezahlen."
+        ],
+        "why": "معي مبلغ كافٍ، يمكنني اختيارها."
+      },
+      {
+        "stem": "Welche Frage passt zum Kleiderkauf?",
+        "correct": "Kann ich die Jacke anprobieren?",
+        "options": [
+          "Kann ich die Jacke anprobieren?",
+          "Fährt der Zug von Gleis vier?",
+          "Wo ist mein Reisepass?"
+        ],
+        "why": "anprobieren = تجربة الملابس."
+      },
+      {
+        "stem": "Die Jacke ist zu klein, aber du hast die Rechnung. Was möchtest du?",
+        "correct": "Ich möchte sie umtauschen.",
+        "options": [
+          "Ich möchte sie umtauschen.",
+          "Ich möchte sie erfahren.",
+          "Ich möchte sie gefallen."
+        ],
+        "why": "umtauschen = استبدال."
+      },
+      {
+        "stem": "Was ist der Plural von der Mantel?",
+        "correct": "die Mäntel",
+        "options": [
+          "die Mäntel",
+          "die Manteln",
+          "die Mantels"
+        ],
+        "why": "الجمع بتغيير الحركة دون لاحقة."
+      },
+      {
+        "stem": "„Wie findest du die Klamotten?“ Was ist neutraler?",
+        "correct": "Wie findest du die Kleidung?",
+        "options": [
+          "Wie findest du die Kleidung?",
+          "Wo steht der Bahnhof?",
+          "Was kostet das Gepäck?"
+        ],
+        "why": "Klamotten دارجة، Kleidung محايدة."
+      },
+      {
+        "stem": "Ich habe ___ Verkäuferin gefragt.",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "why": "fragen يأخذ الشخص Akkusativ، die مؤنث."
+      },
+      {
+        "stem": "Er hilft ___ Verkäuferin.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "why": "helfen + Dativ، die → der."
+      }
+    ],
+    "speaking": "مثّل حوارًا مدته دقيقة في محل: المقاس، اللون، السعر، تجربة القطعة، رأيك فيها. استخدم passt mir / gefällt mir.",
+    "writing": "اكتب رسالة قصيرة لمتجر: اشتريت سترة أمس، لا تناسبك، وتريد استبدالها. اذكر اللون والمقاس الذي تريده.",
+    "model": "Guten Tag, gestern habe ich eine blaue Jacke gekauft. Leider ist sie zu klein. Haben Sie die Jacke in Größe L? Ich möchte sie gern umtauschen. Vielen Dank!",
+    "listening": "Verkäuferin: Guten Tag, kann ich Ihnen helfen? Kundin: Ja, gerne. Ich suche eine schwarze Hose in Größe M. Ich brauche sie für meine Arbeit im Büro. Verkäuferin: Wir haben hier zwei Hosen. Möchten Sie diese zuerst anprobieren? Kundin: Ja, die gefällt mir. Wo ist die Umkleidekabine? Verkäuferin: Da hinten, neben dem Spiegel. Kundin: Danke. Die Hose ist schön, aber leider zu lang. Haben Sie eine kürzere? Verkäuferin: Ja, probieren Sie diese zweite Hose an. Kundin: Diese passt mir gut. Wie viel kostet sie? Verkäuferin: Heute nur 32 Euro. Kundin: Super, ich nehme sie. Kann ich mit Karte bezahlen? Verkäuferin: Natürlich. Die Kasse ist vorne rechts. Kundin: Danke für Ihre Hilfe! Verkäuferin: Gern geschehen. Einen schönen Tag!",
+    "listenQ": {
+      "stem": "Welche Hose passt der Kundin?",
+      "correct": "Die zweite Hose.",
+      "options": [
+        "Die zweite Hose.",
+        "Die erste Hose.",
+        "Keine Hose."
+      ],
+      "why": "الثانية تناسب مقاسها."
+    },
+    "reading": {
+      "text": "Unser Geschäft tauscht ungetragene Kleidung innerhalb von 14 Tagen um. Bitte bringen Sie die Rechnung mit. Am Sonntag bleibt das Geschäft geschlossen.\n\nVon Montag bis Freitag haben wir von 9 bis 18 Uhr geöffnet, am Samstag von 10 bis 16 Uhr. Wenn die Kleidung zu klein oder zu groß ist, helfen Ihnen unsere Mitarbeiter gern. Die Umkleidekabinen sind im ersten Stock. Dort können Sie die neue Kleidung anprobieren. Sie möchten lieber etwas anderes kaufen? In der Damenmode gibt es gerade viele neue Jacken. Die Herrenmode finden Sie im zweiten Stock. Bezahlen können Sie an jeder Kasse bar oder mit Karte.",
+      "q": {
+        "stem": "Was soll der Kunde mitbringen?",
+        "correct": "Die Rechnung.",
+        "options": [
+          "Die Rechnung.",
+          "Eine Fahrkarte.",
+          "Eine neue Jacke."
+        ],
+        "why": "Die Rechnung mitbringen = إحضار الفاتورة؛ النص يذكر هذا صراحة."
+      },
+      "questions": [
+        {
+          "stem": "Was soll der Kunde mitbringen?",
+          "correct": "Die Rechnung.",
+          "options": [
+            "Die Rechnung.",
+            "Eine Fahrkarte.",
+            "Eine neue Jacke."
+          ],
+          "why": "Die Rechnung mitbringen = إحضار الفاتورة؛ النص يذكر هذا صراحة."
+        },
+        {
+          "stem": "Wie lange kann man ungetragene Kleidung umtauschen?",
+          "correct": "Innerhalb von 14 Tagen.",
+          "options": [
+            "Innerhalb von 14 Tagen.",
+            "Nur einen Tag.",
+            "Drei Monate."
+          ],
+          "why": "innerhalb von 14 Tagen."
+        },
+        {
+          "stem": "Wann ist das Geschäft geschlossen?",
+          "correct": "Sonntag.",
+          "options": [
+            "Sonntag.",
+            "Samstag.",
+            "Montag."
+          ],
+          "why": "Am Sonntag ... geschlossen."
+        },
+        {
+          "stem": "Wo sind die Umkleidekabinen?",
+          "correct": "Im ersten Stock.",
+          "options": [
+            "Im ersten Stock.",
+            "Im zweiten Stock.",
+            "Im Untergeschoss."
+          ],
+          "why": "im ersten Stock."
+        },
+        {
+          "stem": "Was ist die Hauptinformation des Textes?",
+          "correct": "Umtausch, Öffnungszeiten und Abteilungen.",
+          "options": [
+            "Umtausch, Öffnungszeiten und Abteilungen.",
+            "Die Abfahrt eines Zuges.",
+            "Ein Bewerbungsgespräch."
+          ],
+          "why": "إعلان خدمة متجر: الاستبدال والمواعيد والأقسام."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "تعلّم توصف الملابس وتختارها. فرّق بين Nominativ وAkkusativ وDativ، ثم استخدم العبارات في محل الملابس والشراء والاستبدال.",
+    "grammarSections": [
+      [
+        "Welcher? / Dieser: Nominativ وAkkusativ",
+        "أداة الاستفهام welcher تسأل عن اختيار محدد، وdieser تشير إلى شيء معين. في الرفع (فاعل): welcher/dieser Mantel؛ في النصب (مفعول): welchen/diesen Mantel. مع das: welches/dieses؛ مع die مؤنث أو جمع: welche/diese في الحالتين. حدّد وظيفة الاسم قبل اختيار النهاية.",
+        "Welcher Mantel ist teuer? | Welchen Mantel kaufst du? | Diesen Mantel nehme ich. | Welches Kleid gefällt dir? | Diese Schuhe sind bequem."
+      ],
+      [
+        "Dativ-Personalpronomen",
+        "اسأل Wem? لمن؟ ich→mir، du→dir، er/es→ihm، sie→ihr، wir→uns، ihr→euch، sie→ihnen، Sie→Ihnen. لا تختار الضمير بناء على ترجمة حرفية فقط: بعض الأفعال تفرض Dativ.",
+        "Kann ich Ihnen helfen? | Das Kleid gefällt mir. | Der Mantel gehört ihm. | Die Schuhe passen ihr. | Wir danken euch."
+      ],
+      [
+        "gefallen vs passen vs stehen",
+        "gefallen = الشيء يعجب شخصًا؛ passen = مناسب للمقاس؛ stehen = يليق بالشخص شكلاً أو لونًا. الفاعل هو الشيء، والمتلقي Dativ. لذلك: Die Hose gefällt mir لكن Die Hosen gefallen mir.",
+        "Der Rock gefällt mir. | Die Hose passt dir nicht. | Die Farbe steht ihr. | Die Schuhe gefallen uns."
+      ],
+      [
+        "tragen / anhaben / anziehen / ausziehen",
+        "tragen وanhaben يصفان ما يرتديه الشخص بالفعل؛ anziehen وausziehen حركة ارتداء أو خلع. tragen: ich trage, du trägst, er trägt. anziehen منفصل: Ich ziehe ... an؛ Perfekt hat angezogen.",
+        "Ich trage eine Uniform. | Ich habe einen Mantel an. | Zieh die Jacke an! | Ich habe den Mantel ausgezogen."
+      ],
+      [
+        "Perfekt: trennbar / untrennbar / -ieren",
+        "ein|kaufen → eingekauft، zurück|schicken → zurückgeschickt، fern|sehen → ferngesehen؛ be-/ver-/emp- لا يأخذ ge إضافية: bestellt, verkauft, empfohlen. anprobieren ينتهي -ieren فلا ge رغم كونه منفصلًا في Präsens. النبر عادة على البادئة المنفصلة؛ لا تحكم من الكتابة وحدها.",
+        "Ich habe online eingekauft. | Die Ware ist angekommen. | Ich habe die Rechnung bezahlt. | Wir haben die Hose anprobiert."
+      ],
+      [
+        "Im Kaufhaus: مكان واتجاه",
+        "Wo? المكان ثابت: im ersten Stock, im Erdgeschoss, in der Technikabteilung. Wohin? الوجهة: in den ersten Stock, ins Erdgeschoss, in die Technikabteilung. السؤال الرسمي أين توجد ...: Wo finde ich ...?",
+        "Wo gibt es Schreibwaren? – Im Erdgeschoss. | Gehen Sie in den zweiten Stock. | Wo kann ich bezahlen? – An der Kasse."
+      ],
+      [
+        "Akkusativ أم Dativ؟",
+        "أفعال مثل kaufen, nehmen, anrufen تطلب Akkusativ للمفعول؛ helfen, danken, gehören, gefallen, passen, stehen (في سياق الملابس) تقبل شخصًا بـDativ. الملكية ليست نفس الإعجاب.",
+        "Ich rufe dich an. | Ich helfe dir. | Ich kaufe den Rock. | Der Rock gefällt mir."
+      ]
+    ],
+    "verbTable": [
+      [
+        "kaufen",
+        "hat gekauft",
+        "يشتري"
+      ],
+      [
+        "einkaufen",
+        "hat eingekauft",
+        "يتسوق"
+      ],
+      [
+        "verkaufen",
+        "hat verkauft",
+        "يبيع"
+      ],
+      [
+        "bestellen",
+        "hat bestellt",
+        "يطلب"
+      ],
+      [
+        "bezahlen",
+        "hat bezahlt",
+        "يدفع"
+      ],
+      [
+        "zahlen",
+        "hat gezahlt",
+        "يدفع"
+      ],
+      [
+        "nehmen",
+        "hat genommen",
+        "يأخذ"
+      ],
+      [
+        "geben",
+        "hat gegeben",
+        "يعطي"
+      ],
+      [
+        "suchen",
+        "hat gesucht",
+        "يبحث"
+      ],
+      [
+        "finden",
+        "hat gefunden",
+        "يجد"
+      ],
+      [
+        "tragen",
+        "hat getragen",
+        "يرتدي"
+      ],
+      [
+        "anhaben",
+        "hat angehabt",
+        "يرتدي بالفعل"
+      ],
+      [
+        "anziehen",
+        "hat angezogen",
+        "يلبس"
+      ],
+      [
+        "ausziehen",
+        "hat ausgezogen / ist ausgezogen",
+        "يخلع / ينتقل من السكن"
+      ],
+      [
+        "anprobieren",
+        "hat anprobiert",
+        "يقيس"
+      ],
+      [
+        "passen",
+        "hat gepasst",
+        "يناسب"
+      ],
+      [
+        "gefallen",
+        "hat gefallen",
+        "يعجب"
+      ],
+      [
+        "stehen",
+        "hat gestanden",
+        "يليق / يقف"
+      ],
+      [
+        "helfen",
+        "hat geholfen",
+        "يساعد"
+      ],
+      [
+        "danken",
+        "hat gedankt",
+        "يشكر"
+      ],
+      [
+        "gehören",
+        "hat gehört",
+        "يخص"
+      ],
+      [
+        "umtauschen",
+        "hat umgetauscht",
+        "يستبدل"
+      ],
+      [
+        "zurückschicken",
+        "hat zurückgeschickt",
+        "يرجع"
+      ],
+      [
+        "ankommen",
+        "ist angekommen",
+        "يصل"
+      ],
+      [
+        "bekommen",
+        "hat bekommen",
+        "يحصل على"
+      ],
+      [
+        "empfehlen",
+        "hat empfohlen",
+        "يوصي"
+      ],
+      [
+        "entdecken",
+        "hat entdeckt",
+        "يكتشف"
+      ],
+      [
+        "ausgehen",
+        "ist ausgegangen",
+        "يخرج"
+      ],
+      [
+        "schauen",
+        "hat geschaut",
+        "ينظر"
+      ],
+      [
+        "aussehen",
+        "hat ausgesehen",
+        "يبدو"
+      ],
+      [
+        "fernsehen",
+        "hat ferngesehen",
+        "يشاهد التلفاز"
+      ],
+      [
+        "öffnen",
+        "hat geöffnet",
+        "يفتح"
+      ],
+      [
+        "schließen",
+        "hat geschlossen",
+        "يغلق"
+      ],
+      [
+        "kriegen",
+        "hat gekriegt",
+        "يحصل (دارجًا)"
+      ],
+      [
+        "sich unterhalten",
+        "hat sich unterhalten",
+        "يتحادث"
+      ],
+      [
+        "shoppen",
+        "hat geshoppt",
+        "يتسوق"
+      ],
+      [
+        "sich orientieren",
+        "hat sich orientiert",
+        "يستدل على الطريق"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Nour sucht eine Jacke",
+        "text": "Am Samstag braucht Nour eine Jacke für den Deutschkurs. Es regnet, und ihre alte Jacke ist zu dünn. Im Geschäft findet sie eine blaue Jacke. Sie gefällt ihr sehr, aber sie ist zu groß. Die Verkäuferin sucht eine kleinere Jacke. In Blau gibt es nur Größe L. In Grün gibt es Größe M.\n\nNour probiert die grüne Jacke an. Sie passt gut, aber sie kostet 45 Euro. Nour hat nur 40 Euro dabei. An der Kasse sagt die Verkäuferin: Heute kostet die Jacke nur 35 Euro. Nour bezahlt und wartet vor dem Geschäft auf ihre Freundin. Jetzt kann sie mit ihr noch einen Kaffee trinken.",
+        "questions": [
+          {
+            "stem": "Warum braucht Nour eine neue Jacke?",
+            "correct": "Ihre alte Jacke ist zu dünn, und es regnet.",
+            "options": [
+              "Ihre alte Jacke ist zu dünn, und es regnet.",
+              "Die alte Jacke ist grün.",
+              "Sie hat schon zwei neue Jacken."
+            ],
+            "why": "السبب في بداية القصة: Regen وzu dünn."
+          },
+          {
+            "stem": "Warum kauft Nour nicht die blaue Jacke?",
+            "correct": "Sie ist zu groß.",
+            "options": [
+              "Sie ist zu groß.",
+              "Sie ist zu klein.",
+              "Sie ist kaputt."
+            ],
+            "why": "In Blau gibt es nur L، وهو كبير عليها."
+          },
+          {
+            "stem": "Welche Jacke kauft sie?",
+            "correct": "Die grüne in Größe M.",
+            "options": [
+              "Die grüne in Größe M.",
+              "Die blaue in Größe L.",
+              "Keine Jacke."
+            ],
+            "why": "المقاس M يناسبها."
+          },
+          {
+            "stem": "Wie viel bezahlt Nour?",
+            "correct": "35 Euro.",
+            "options": [
+              "35 Euro.",
+              "40 Euro.",
+              "45 Euro."
+            ],
+            "why": "السعر عند الدفع أصبح 35 وليس 45."
+          },
+          {
+            "stem": "Hat Nour nach dem Kauf noch Geld?",
+            "correct": "Ja, fünf Euro.",
+            "options": [
+              "Ja, fünf Euro.",
+              "Nein, gar nichts.",
+              "Ja, zehn Euro."
+            ],
+            "why": "40−35=5 يورو، ولذلك يمكنها شرب قهوة."
+          }
+        ]
+      },
+      {
+        "title": "Ein Samstag im Kaufhaus",
+        "text": "Max möchte heute Geschenke kaufen. Seine Mutter hat nächste Woche Geburtstag. Sie liest gern und mag Parfüm. Max fährt mit dem Bus in die Stadt und geht in ein großes Kaufhaus. Im Erdgeschoss sieht er viele Parfüms. Ein kleines Parfüm kostet 28 Euro. Max findet den Preis gut, aber er möchte zuerst nach einem Buch schauen.\n\nIm zweiten Stock gibt es einen Buchladen. Max findet ein Buch über Berlin. Seine Mutter war noch nie in Berlin, aber sie interessiert sich für die Stadt. Das Buch kostet zwölf Euro. Max hat insgesamt 50 Euro. Er nimmt das Buch und geht noch einmal ins Erdgeschoss. Dort kauft er das Parfüm. Im Café trifft er später seine Schwester. Sie findet die beiden Geschenke sehr schön.",
+        "questions": [
+          {
+            "stem": "Für wen kauft Max Geschenke?",
+            "correct": "Für seine Mutter.",
+            "options": [
+              "Für seine Mutter.",
+              "Für seine Schwester.",
+              "Für einen Kollegen."
+            ],
+            "why": "عيد ميلاد الأم هو سبب التسوق."
+          },
+          {
+            "stem": "Wo findet er den Buchladen?",
+            "correct": "Im zweiten Stock.",
+            "options": [
+              "Im zweiten Stock.",
+              "Im Erdgeschoss.",
+              "Im Untergeschoss."
+            ],
+            "why": "der zweite Stock."
+          },
+          {
+            "stem": "Warum passt das Buch zu seiner Mutter?",
+            "correct": "Sie interessiert sich für Berlin.",
+            "options": [
+              "Sie interessiert sich für Berlin.",
+              "Sie wohnt in Berlin.",
+              "Sie verkauft Bücher."
+            ],
+            "why": "هي مهتمة ببرلين."
+          },
+          {
+            "stem": "Wie viel kosten beide Geschenke zusammen?",
+            "correct": "40 Euro.",
+            "options": [
+              "40 Euro.",
+              "50 Euro.",
+              "28 Euro."
+            ],
+            "why": "28 + 12 = 40."
+          },
+          {
+            "stem": "Wen trifft er im Café?",
+            "correct": "Seine Schwester.",
+            "options": [
+              "Seine Schwester.",
+              "Seine Mutter.",
+              "Einen Verkäufer."
+            ],
+            "why": "seine Schwester."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Welche Hose passt der Kundin?",
+        "correct": "Die zweite Hose.",
+        "options": [
+          "Die zweite Hose.",
+          "Die erste Hose.",
+          "Keine Hose."
+        ],
+        "why": "الثانية تناسب مقاسها."
+      },
+      {
+        "stem": "Welche Farbe sucht die Kundin?",
+        "correct": "Schwarz.",
+        "options": [
+          "Schwarz.",
+          "Blau.",
+          "Rot."
+        ],
+        "why": "schwarze Hose."
+      },
+      {
+        "stem": "Warum braucht sie die Hose?",
+        "correct": "Für die Arbeit im Büro.",
+        "options": [
+          "Für die Arbeit im Büro.",
+          "Für eine Reise.",
+          "Zum Schwimmen."
+        ],
+        "why": "für ihre Arbeit im Büro."
+      },
+      {
+        "stem": "Was stimmt mit der ersten Hose nicht?",
+        "correct": "Sie ist zu lang.",
+        "options": [
+          "Sie ist zu lang.",
+          "Sie ist zu kurz.",
+          "Sie ist zu teuer."
+        ],
+        "why": "zu lang."
+      },
+      {
+        "stem": "Wie viel kostet die zweite Hose?",
+        "correct": "32 Euro.",
+        "options": [
+          "32 Euro.",
+          "23 Euro.",
+          "42 Euro."
+        ],
+        "why": "32 Euro."
+      },
+      {
+        "stem": "Wie möchte sie bezahlen?",
+        "correct": "Mit Karte.",
+        "options": [
+          "Mit Karte.",
+          "Nur bar.",
+          "Per E-Mail."
+        ],
+        "why": "mit Karte bezahlen."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Der Online-Umtausch",
+        "text": "Kundenservice: Guten Morgen, hier ist der Kundenservice. Wie kann ich Ihnen helfen? Omar: Guten Morgen. Ich habe letzte Woche online einen Pullover bestellt. Das Paket ist gestern angekommen. Leider ist der Pullover zu klein. Kundenservice: Welche Größe haben Sie bestellt? Omar: Größe S. Normalerweise passt mir S, aber diesmal brauche ich M. Kundenservice: Kein Problem. Sie können den Pullover kostenlos zurückschicken. Haben Sie die Rechnung noch? Omar: Ja, sie ist im Paket. Kundenservice: Sehr gut. Legen Sie die Rechnung bitte dazu. Wir schicken Ihnen dann den Pullover in Größe M. Omar: Gibt es ihn auch in Grau? Kundenservice: Ja, Blau und Grau sind noch da. Omar: Dann hätte ich gern Grau. Vielen Dank! Kundenservice: Gerne. Auf Wiederhören!",
+        "questions": [
+          {
+            "stem": "Was hat Omar online bestellt?",
+            "correct": "Einen Pullover.",
+            "options": [
+              "Einen Pullover.",
+              "Eine Hose.",
+              "Schuhe."
+            ],
+            "why": "Pullover."
+          },
+          {
+            "stem": "Wann ist das Paket angekommen?",
+            "correct": "Gestern.",
+            "options": [
+              "Gestern.",
+              "Vor einer Woche.",
+              "Heute."
+            ],
+            "why": "gestern; الطلب كان الأسبوع الماضي."
+          },
+          {
+            "stem": "Welche neue Größe braucht er?",
+            "correct": "M.",
+            "options": [
+              "M.",
+              "S.",
+              "L."
+            ],
+            "why": "Größe M."
+          },
+          {
+            "stem": "Was soll er mit dem Pullover zurückschicken?",
+            "correct": "Die Rechnung.",
+            "options": [
+              "Die Rechnung.",
+              "Seinen Ausweis.",
+              "Sein Handy."
+            ],
+            "why": "Rechnung."
+          },
+          {
+            "stem": "Welche Farbe wählt er?",
+            "correct": "Grau.",
+            "options": [
+              "Grau.",
+              "Blau.",
+              "Schwarz."
+            ],
+            "why": "Grau."
+          }
+        ]
+      },
+      {
+        "title": "Im Einkaufszentrum",
+        "text": "Lea: Hallo Tom! Wo bist du? Tom: Ich bin gerade im Einkaufszentrum. Ich brauche Sportschuhe. Lea: Und ich suche ein Geschenk für meine Schwester. Können wir uns treffen? Tom: Gerne. Ich bin im dritten Stock bei der Sportkleidung. Lea: Ich interessiere mich für eine Kamera. Weißt du, wo die Technik ist? Tom: Die Technikabteilung ist im ersten Stock. Fahr mit der Rolltreppe nach oben. Lea: Gut. Zuerst kaufe ich die Kamera. Danach komme ich zu dir. Tom: Okay, ich muss noch zwei Paar Schuhe anprobieren. Lea: Hast du später Zeit für einen Kaffee? Tom: Ja! Das Café ist im Erdgeschoss, neben dem Ausgang. Treffen wir uns um halb vier dort? Lea: Abgemacht. Bis später!",
+        "questions": [
+          {
+            "stem": "Was sucht Tom?",
+            "correct": "Sportschuhe.",
+            "options": [
+              "Sportschuhe.",
+              "Eine Kamera.",
+              "Ein Parfüm."
+            ],
+            "why": "Sportschuhe."
+          },
+          {
+            "stem": "Wo ist die Technikabteilung?",
+            "correct": "Im ersten Stock.",
+            "options": [
+              "Im ersten Stock.",
+              "Im dritten Stock.",
+              "Im Untergeschoss."
+            ],
+            "why": "erster Stock."
+          },
+          {
+            "stem": "Für wen kauft Lea ein Geschenk?",
+            "correct": "Für ihre Schwester.",
+            "options": [
+              "Für ihre Schwester.",
+              "Für Tom.",
+              "Für ihren Chef."
+            ],
+            "why": "ihre Schwester."
+          },
+          {
+            "stem": "Wann treffen sie sich im Café?",
+            "correct": "Um 15:30 Uhr.",
+            "options": [
+              "Um 15:30 Uhr.",
+              "Um 16:30 Uhr.",
+              "Um 14:30 Uhr."
+            ],
+            "why": "halb vier = 3:30، في هذا السياق بعد الظهر."
+          },
+          {
+            "stem": "Wo ist das Café?",
+            "correct": "Im Erdgeschoss neben dem Ausgang.",
+            "options": [
+              "Im Erdgeschoss neben dem Ausgang.",
+              "Im dritten Stock.",
+              "Am Bahnhof."
+            ],
+            "why": "Erdgeschoss neben dem Ausgang."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Reklamation per E-Mail",
+        "prompt": "اكتب رسالة رسمية من 50–70 كلمة: طلبت حذاءً عبر الإنترنت، وصل أمس، لكن المقاس خطأ. اذكر رقم طلب خياليًا، المقاس الذي تريده، واسأل عن طريقة الإرجاع والتكلفة.",
+        "model": "Guten Tag, ich habe am Montag Schuhe in Größe 42 bestellt. Meine Bestellnummer ist 12345. Das Paket ist gestern angekommen. Leider sind die Schuhe zu groß. Ich brauche Größe 41. Kann ich die Schuhe umtauschen? Wie kann ich das Paket zurückschicken? Muss ich dafür bezahlen? Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Omar",
+        "check": "تحية رسمية · تفاصيل الطلب والمشكلة · طلب المقاس · سؤالان واضحان · ختام. راجع Dativ/Akkusativ وPerfekt."
+      },
+      {
+        "title": "Meine Kleidung",
+        "prompt": "اكتب 6–8 جمل: ماذا ترتدي في البيت والعمل والرياضة والخروج؟ اذكر قطعتين ومقاسًا ولونًا ورأيك باستخدام gefallen/passen/stehen.",
+        "model": "Zu Hause trage ich meistens ein T-Shirt und eine Jogginghose. Bei der Arbeit trage ich eine Uniform. Beim Sport ziehe ich Sportschuhe an. Am Wochenende gehe ich gern mit Freunden aus. Meine blaue Jacke gefällt mir sehr. Sie passt mir gut. Schwarze Kleidung steht mir auch gut.",
+        "check": "مواقف متنوعة · 5 أسماء مع Artikel · رأي شخصي · 3 أفعال مناسبة · ترتيب الفعل صحيح."
+      },
+      {
+        "title": "Technik im Kaufhaus: Produkte vergleichen",
+        "prompt": "اكتب 5–7 جمل عن ثلاث منتجات: Kamera 79 €, USB-Stick 9 €, Kopfhörer 25 €. اذكر السعر والاستخدام باستخدام mit + Dativ ثم اختر هدية لصديق.",
+        "model": "Die Kamera kostet 79 Euro. Mit der Kamera kann man Fotos machen. Der USB-Stick kostet neun Euro. Mit dem USB-Stick kann man Dateien speichern. Die Kopfhörer kosten 25 Euro. Mit den Kopfhörern kann man Musik hören. Ich kaufe die Kopfhörer für meinen Freund, weil er gern Musik hört.",
+        "check": "Artikel + سعر · mit dem/der/den · can + Infinitiv · اختيار وسبب. تطبيق أصلي لنمط B3 من Lesen & Schreiben A1."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Im Kleidergeschäft",
+        "prompt": "دور الزبون: تسأل عن بنطلون في لون ومقاس محددين، تجرّبه، تشرح أنه واسع، تطلب قطعة أخرى وتسأل السعر. مثّل دور البائع بالردود.",
+        "model": "Guten Tag, ich suche eine schwarze Hose in Größe M. – Welche Hose gefällt Ihnen? – Diese Hose. Kann ich sie anprobieren? – Ja, dort ist die Umkleidekabine. – Leider ist sie zu weit. Haben Sie eine kleinere? – Ja, probieren Sie diese. – Sie passt mir gut. Wie viel kostet sie?",
+        "check": "تحية رسمية · welcher/dieser · passt mir / gefällt mir · سعر ومقاس · ختام."
+      },
+      {
+        "title": "Geschenk im Kaufhaus",
+        "prompt": "صديقك يبحث عن هدية. اعرض عليه اقتراحين، أخبره أين يجد القسم، واشرح أي هدية تفضل ولماذا. تكلم لمدة 60–90 ثانية.",
+        "model": "Meine Freundin hat morgen Geburtstag. Sie liest gern. Wir können ein Buch kaufen. Der Buchladen ist im zweiten Stock. Oder wir kaufen ihr ein Parfüm im Erdgeschoss. Das Buch kostet weniger. Ich finde das Buch besser, denn sie liest jeden Abend.",
+        "check": "اقتراحان · مكان القسم · سعر أو سبب · جملة كاملة · Dativ للشخص عند الحاجة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "gefallen",
+      "form": "hat gefallen · + Dativ",
+      "ar": "يعجب",
+      "example": "Die blaue Jacke gefällt mir.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Jacke",
+      "form": "die Jacken",
+      "ar": "سترة / جاكيت",
+      "example": "Meine Jacke ist warm.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "doof",
+      "form": "Adjektiv · Umgangssprache",
+      "ar": "سخيف / غبي بالعامية",
+      "example": "Ich finde den Film doof.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "eng",
+      "form": "Adjektiv",
+      "ar": "ضيق",
+      "example": "Die Hose ist zu eng.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Hemd",
+      "form": "die Hemden",
+      "ar": "قميص",
+      "example": "Er trägt ein weißes Hemd.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Hose",
+      "form": "die Hosen",
+      "ar": "بنطلون",
+      "example": "Diese Hose passt mir.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Rock",
+      "form": "die Röcke",
+      "ar": "تنورة",
+      "example": "Sie kauft einen schwarzen Rock.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "stehen",
+      "form": "hat gestanden · + Dativ (Kleidung)",
+      "ar": "يليق بشخص",
+      "example": "Die Farbe steht dir gut.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das T-Shirt",
+      "form": "die T-Shirts",
+      "ar": "تي شيرت",
+      "example": "Ich brauche ein neues T-Shirt.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "viel zu",
+      "form": "Ausdruck",
+      "ar": "أكثر من اللازم بكثير",
+      "example": "Das Kleid ist viel zu kurz.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "weit",
+      "form": "Adjektiv",
+      "ar": "واسع / بعيد حسب السياق",
+      "example": "Der Pullover ist zu weit.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Geschichte",
+      "form": "die Geschichten",
+      "ar": "قصة / تاريخ",
+      "example": "Er erzählt eine lustige Geschichte.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Anzug",
+      "form": "die Anzüge",
+      "ar": "بدلة رسمية",
+      "example": "Zur Hochzeit trägt er einen Anzug.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "ausgehen",
+      "form": "ist ausgegangen",
+      "ar": "يخرج للتنزه",
+      "example": "Wir sind gestern ausgegangen.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Kleid",
+      "form": "die Kleider",
+      "ar": "فستان",
+      "example": "Das Kleid kostet 30 Euro.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Kleidung",
+      "form": "Singular",
+      "ar": "الملابس",
+      "example": "Im Winter brauche ich warme Kleidung.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Krawatte",
+      "form": "die Krawatten",
+      "ar": "ربطة عنق",
+      "example": "Die Krawatte ist dunkelblau.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Pullover",
+      "form": "die Pullover",
+      "ar": "بلوفر",
+      "example": "Dieser Pullover ist sehr weich.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "tragen",
+      "form": "hat getragen · er trägt",
+      "ar": "يرتدي / يحمل",
+      "example": "Was trägst du bei der Arbeit?",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Bluse",
+      "form": "die Blusen",
+      "ar": "بلوزة",
+      "example": "Ich trage eine weiße Bluse.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Jeans",
+      "form": "die Jeans",
+      "ar": "بنطلون جينز",
+      "example": "Meine Jeans ist neu.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Mantel",
+      "form": "die Mäntel",
+      "ar": "معطف",
+      "example": "Im Winter trage ich einen Mantel.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Mütze",
+      "form": "die Mützen",
+      "ar": "طاقية / قبعة شتوية",
+      "example": "Die Mütze hält mich warm.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Schuh",
+      "form": "die Schuhe",
+      "ar": "حذاء",
+      "example": "Die Schuhe sind bequem.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Stiefel",
+      "form": "die Stiefel",
+      "ar": "حذاء طويل الرقبة",
+      "example": "Die Stiefel sind braun.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Tasche",
+      "form": "die Taschen",
+      "ar": "حقيبة / جيب",
+      "example": "Das Handy ist in meiner Tasche.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "gleich",
+      "form": "Adjektiv / Adverb",
+      "ar": "مماثل / حالًا",
+      "example": "Die beiden Jacken sehen gleich aus.",
+      "category": "Kleidung & Ausgehen · الملابس والخروج",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Kleidergeschäft",
+      "form": "die Kleidergeschäfte",
+      "ar": "محل ملابس",
+      "example": "Das Kleidergeschäft ist im Zentrum.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Laden",
+      "form": "die Läden",
+      "ar": "محل",
+      "example": "Wann öffnet der Laden?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Secondhand-Laden",
+      "form": "die Secondhand-Läden",
+      "ar": "محل ملابس مستعملة",
+      "example": "Ich kaufe gern im Secondhand-Laden.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "weiterhören",
+      "form": "hat weitergehört",
+      "ar": "يواصل الاستماع",
+      "example": "Hör bitte bis zum Ende weiter.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "also",
+      "form": "Adverb / Gesprächspartikel",
+      "ar": "إذن / حسنًا",
+      "example": "Also, ich nehme die Hose.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "besser",
+      "form": "Komparativ von gut",
+      "ar": "أفضل",
+      "example": "Diese Jacke passt besser.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "daneben",
+      "form": "Adverb",
+      "ar": "بجانبه",
+      "example": "Das Café ist direkt daneben.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Entscheidung",
+      "form": "die Entscheidungen",
+      "ar": "قرار",
+      "example": "Die Entscheidung ist nicht leicht.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Hut",
+      "form": "die Hüte",
+      "ar": "قبعة",
+      "example": "Der Hut ist zu groß.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "meinen",
+      "form": "hat gemeint",
+      "ar": "يقصد / يرى",
+      "example": "Welches Kleid meinst du?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Quatsch",
+      "form": "Singular · Umgangssprache",
+      "ar": "كلام فارغ",
+      "example": "Das ist doch Quatsch!",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "schauen",
+      "form": "hat geschaut",
+      "ar": "ينظر / يشاهد",
+      "example": "Schau mal, die Schuhe sind schön.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Schal",
+      "form": "die Schals",
+      "ar": "وشاح",
+      "example": "Im Winter trage ich einen Schal.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Sweatshirt",
+      "form": "die Sweatshirts",
+      "ar": "قميص رياضي سميك",
+      "example": "Das Sweatshirt gefällt mir.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Tuch",
+      "form": "die Tücher",
+      "ar": "قطعة قماش / منديل",
+      "example": "Sie trägt ein buntes Tuch.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "ankommen",
+      "form": "ist angekommen",
+      "ar": "يصل",
+      "example": "Das Paket ist gestern angekommen.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "böse",
+      "form": "Adjektiv",
+      "ar": "غاضب / سيئ",
+      "example": "Bist du böse auf mich?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "empfehlen",
+      "form": "hat empfohlen · er empfiehlt",
+      "ar": "ينصح بـ / يوصي",
+      "example": "Kannst du mir einen Laden empfehlen?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "entdecken",
+      "form": "hat entdeckt",
+      "ar": "يكتشف",
+      "example": "Wir haben einen schönen Laden entdeckt.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Klamotten",
+      "form": "Plural · Umgangssprache",
+      "ar": "الهدوم (عامية)",
+      "example": "Ich habe meine Klamotten eingepackt.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "nerven",
+      "form": "hat genervt",
+      "ar": "يزعج",
+      "example": "Der Lärm nervt mich.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "ohne",
+      "form": "+ Akkusativ",
+      "ar": "بدون",
+      "example": "Ich gehe nicht ohne meine Jacke raus.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "online",
+      "form": "Adverb",
+      "ar": "عبر الإنترنت",
+      "example": "Er bestellt die Schuhe online.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "passen",
+      "form": "hat gepasst · + Dativ",
+      "ar": "يناسب المقاس",
+      "example": "Passt dir das Hemd?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Reaktion",
+      "form": "die Reaktionen",
+      "ar": "رد الفعل",
+      "example": "Ihre Reaktion war freundlich.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Sache",
+      "form": "die Sachen",
+      "ar": "شيء / أمر / أغراض",
+      "example": "Pack deine Sachen ein.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "umtauschen",
+      "form": "hat umgetauscht (Ware)",
+      "ar": "يستبدل سلعة",
+      "example": "Kann ich die Hose umtauschen?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "vorgestern",
+      "form": "Adverb",
+      "ar": "أول أمس",
+      "example": "Vorgestern habe ich eingekauft.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "zurückschicken",
+      "form": "hat zurückgeschickt",
+      "ar": "يعيد إرسال / يرجع السلعة",
+      "example": "Ich habe das Paket zurückgeschickt.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Präfix",
+      "form": "die Präfixe",
+      "ar": "بادئة الفعل أو الكلمة",
+      "example": "„ver-“ ist ein Präfix.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "betont",
+      "form": "Partizip / Adjektiv",
+      "ar": "مشدّد صوتيًا",
+      "example": "Bei „einkaufen“ ist „ein“ betont.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Betonung",
+      "form": "die Betonungen",
+      "ar": "النبر",
+      "example": "Achte auf die Betonung.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "fernsehen",
+      "form": "hat ferngesehen",
+      "ar": "يشاهد التلفزيون",
+      "example": "Wir haben gestern ferngesehen.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "anprobieren",
+      "form": "hat anprobiert",
+      "ar": "يقيس الملابس",
+      "example": "Darf ich das Kleid anprobieren?",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "ausziehen",
+      "form": "hat ausgezogen (Kleidung) / ist ausgezogen (Wohnung)",
+      "ar": "يخلع ملابس / يغادر المسكن",
+      "example": "Er hat den Mantel ausgezogen.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "shoppen",
+      "form": "hat geshoppt",
+      "ar": "يتسوق",
+      "example": "Am Samstag haben wir geshoppt.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Pulli",
+      "form": "die Pullis · Umgangssprache",
+      "ar": "بلوفر (تعبير دارج)",
+      "example": "Mein Pulli ist grau.",
+      "category": "Einkaufen & Entscheidungen · التسوق والاختيار",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Abendkleidung",
+      "form": "Singular",
+      "ar": "ملابس السهرة",
+      "example": "Im zweiten Stock gibt es Abendkleidung.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Bademode",
+      "form": "die Bademoden",
+      "ar": "ملابس السباحة",
+      "example": "Die Bademode ist im Angebot.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die CD",
+      "form": "die CDs",
+      "ar": "قرص مدمج",
+      "example": "Ich habe noch viele CDs.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Damenmode",
+      "form": "die Damenmoden",
+      "ar": "أزياء النساء",
+      "example": "Damenmode finden Sie im ersten Stock.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Duschgel",
+      "form": "die Duschgels",
+      "ar": "جل استحمام",
+      "example": "Wo finde ich das Duschgel?",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Elektrogerät",
+      "form": "die Elektrogeräte",
+      "ar": "جهاز كهربائي",
+      "example": "Das Elektrogerät ist kaputt.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Fitnessgerät",
+      "form": "die Fitnessgeräte",
+      "ar": "جهاز لياقة بدنية",
+      "example": "Das Fitnessgerät ist teuer.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Fotozubehör",
+      "form": "Singular",
+      "ar": "إكسسوارات التصوير",
+      "example": "Fotozubehör gibt es bei der Technik.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Freizeitkleidung",
+      "form": "Singular",
+      "ar": "ملابس كاجوال",
+      "example": "Ich mag bequeme Freizeitkleidung.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Haushaltswaren",
+      "form": "Plural",
+      "ar": "أدوات منزلية",
+      "example": "Die Haushaltswaren sind im Untergeschoss.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Herrenmode",
+      "form": "die Herrenmoden",
+      "ar": "أزياء الرجال",
+      "example": "Die Herrenmode ist im dritten Stock.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der/die Jugendliche",
+      "form": "die Jugendlichen",
+      "ar": "شاب / شابة مراهقة",
+      "example": "Viele Jugendliche kaufen online ein.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Kamera",
+      "form": "die Kameras",
+      "ar": "كاميرا",
+      "example": "Ich suche eine kleine Kamera.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Kasse",
+      "form": "die Kassen",
+      "ar": "صندوق الدفع / الكاشير",
+      "example": "Die Kasse ist rechts.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Kosmetik",
+      "form": "Singular (المنتجات)",
+      "ar": "مستحضرات تجميل",
+      "example": "Wo gibt es Kosmetik?",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Kugelschreiber",
+      "form": "die Kugelschreiber",
+      "ar": "قلم جاف",
+      "example": "Ich brauche einen Kugelschreiber.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Mode",
+      "form": "die Moden",
+      "ar": "الموضة / الأزياء",
+      "example": "Mode ist für ihn nicht wichtig.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Parfüm",
+      "form": "die Parfüms / Parfüme",
+      "ar": "عطر",
+      "example": "Ich kaufe ein Parfüm für meine Mutter.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Parfümerie",
+      "form": "die Parfümerien",
+      "ar": "محل عطور",
+      "example": "Die Parfümerie ist neben der Kasse.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Schmuck",
+      "form": "Singular",
+      "ar": "مجوهرات",
+      "example": "In diesem Laden gibt es Schmuck.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Schreibwaren",
+      "form": "Plural",
+      "ar": "أدوات مكتبية",
+      "example": "Die Schreibwaren sind im Erdgeschoss.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Spielwaren",
+      "form": "Plural",
+      "ar": "ألعاب الأطفال",
+      "example": "Wo finde ich die Spielwaren?",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Sportkleidung",
+      "form": "Singular",
+      "ar": "ملابس رياضية",
+      "example": "Zum Training brauche ich Sportkleidung.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Technik",
+      "form": "die Techniken",
+      "ar": "التقنية / قسم الأجهزة",
+      "example": "Ich gehe in die Technikabteilung.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Uhr",
+      "form": "die Uhren",
+      "ar": "ساعة",
+      "example": "Die Uhr kostet 25 Euro.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Untergeschoss",
+      "form": "die Untergeschosse",
+      "ar": "الطابق تحت الأرض",
+      "example": "Der Lift fährt ins Untergeschoss.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der USB-Stick",
+      "form": "die USB-Sticks",
+      "ar": "فلاشة تخزين",
+      "example": "Haben Sie einen USB-Stick?",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Zeitschrift",
+      "form": "die Zeitschriften",
+      "ar": "مجلة",
+      "example": "Ich lese eine Zeitschrift.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Produkt",
+      "form": "die Produkte",
+      "ar": "منتج",
+      "example": "Dieses Produkt ist neu.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Bleistift",
+      "form": "die Bleistifte",
+      "ar": "قلم رصاص",
+      "example": "Das Kind braucht einen Bleistift.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "kaputt",
+      "form": "Adjektiv",
+      "ar": "تالف / لا يعمل",
+      "example": "Mein Handy ist kaputt.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Papier",
+      "form": "die Papiere (مواد/أوراق)",
+      "ar": "ورق",
+      "example": "Gibt es hier Papier?",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Tafel",
+      "form": "die Tafeln",
+      "ar": "لوحة / سبورة",
+      "example": "Lies die Tafel am Eingang.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Wortteil",
+      "form": "die Wortteile",
+      "ar": "جزء من كلمة",
+      "example": "Markiere jeden Wortteil.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "danken",
+      "form": "hat gedankt · + Dativ",
+      "ar": "يشكر",
+      "example": "Ich danke Ihnen für die Hilfe.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "kriegen",
+      "form": "hat gekriegt · Umgangssprache",
+      "ar": "يحصل على (دارج)",
+      "example": "Kriege ich eine Quittung?",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Buchladen",
+      "form": "die Buchläden",
+      "ar": "مكتبة لبيع الكتب",
+      "example": "Der Buchladen ist noch offen.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "auf sein",
+      "form": "ist auf gewesen · Umgangssprache",
+      "ar": "مفتوح",
+      "example": "Der Laden ist schon auf.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "geschlossen",
+      "form": "Adjektiv / Partizip",
+      "ar": "مغلق",
+      "example": "Am Sonntag ist der Laden geschlossen.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "öffnen",
+      "form": "hat geöffnet",
+      "ar": "يفتح",
+      "example": "Der Laden öffnet um neun.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Schild",
+      "form": "die Schilder",
+      "ar": "يافطة / لافتة",
+      "example": "Auf dem Schild steht der Preis.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "schließen",
+      "form": "hat geschlossen · er schließt",
+      "ar": "يغلق",
+      "example": "Das Geschäft schließt um acht.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "zu sein",
+      "form": "ist zu gewesen · Umgangssprache",
+      "ar": "مغلق",
+      "example": "Die Kasse ist schon zu.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "zuhaben",
+      "form": "hat zugehabt · Umgangssprache",
+      "ar": "يكون مغلقًا",
+      "example": "Der Laden hat gestern zugehabt.",
+      "category": "Im Kaufhaus · أقسام المتجر والخدمات",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Atelier",
+      "form": "die Ateliers",
+      "ar": "مرسم / أتيليه",
+      "example": "Die Designerin arbeitet im Atelier.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "attraktiv",
+      "form": "Adjektiv",
+      "ar": "جذاب",
+      "example": "Die Stadt ist für Touristen attraktiv.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "auf jeden Fall",
+      "form": "Ausdruck",
+      "ar": "بالتأكيد / على أي حال",
+      "example": "Ich komme auf jeden Fall mit.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Design",
+      "form": "die Designs",
+      "ar": "تصميم",
+      "example": "Das Design gefällt mir.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Designfan",
+      "form": "die Designfans",
+      "ar": "محب للتصميم",
+      "example": "Mein Bruder ist ein Designfan.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Fernsehproduktion",
+      "form": "die Fernsehproduktionen",
+      "ar": "إنتاج تلفزيوني",
+      "example": "Sie arbeitet in der Fernsehproduktion.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Filmproduktion",
+      "form": "die Filmproduktionen",
+      "ar": "إنتاج أفلام",
+      "example": "Er arbeitet in einer Filmproduktion.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Fotograf",
+      "form": "die Fotografen",
+      "ar": "مصور",
+      "example": "Der Fotograf macht ein Foto.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Fotografin",
+      "form": "die Fotografinnen",
+      "ar": "مصورة",
+      "example": "Die Fotografin arbeitet in Berlin.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Hauptstadt",
+      "form": "die Hauptstädte",
+      "ar": "عاصمة",
+      "example": "Berlin ist die Hauptstadt Deutschlands.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "individuell",
+      "form": "Adjektiv",
+      "ar": "فردي / مميز حسب الشخص",
+      "example": "Jeder hat einen individuellen Stil.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Infotext",
+      "form": "die Infotexte",
+      "ar": "نص معلومات",
+      "example": "Lies zuerst den Infotext.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Label",
+      "form": "die Labels",
+      "ar": "ماركة / علامة",
+      "example": "Das Label macht Kleidung.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "lebendig",
+      "form": "Adjektiv",
+      "ar": "نابض بالحياة",
+      "example": "Die Stadt ist lebendig.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Modedesigner",
+      "form": "die Modedesigner",
+      "ar": "مصمم أزياء",
+      "example": "Er ist Modedesigner.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Modedesignerin",
+      "form": "die Modedesignerinnen",
+      "ar": "مصممة أزياء",
+      "example": "Die Modedesignerin hat ein Atelier.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Modefan",
+      "form": "die Modefans",
+      "ar": "محب الموضة",
+      "example": "Sie ist ein großer Modefan.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Modeschule",
+      "form": "die Modeschulen",
+      "ar": "مدرسة أزياء",
+      "example": "Er lernt an einer Modeschule.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Musikproduktion",
+      "form": "die Musikproduktionen",
+      "ar": "إنتاج موسيقي",
+      "example": "Sie arbeitet in der Musikproduktion.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "rund",
+      "form": "Adverb / Adjektiv",
+      "ar": "حوالي / مستدير",
+      "example": "Rund 100 Leute sind hier.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Szene",
+      "form": "die Szenen",
+      "ar": "مشهد / الوسط الفني",
+      "example": "Berlin hat eine kreative Szene.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Trendstadt",
+      "form": "die Trendstädte",
+      "ar": "مدينة رائجة في الموضة",
+      "example": "Die Trendstadt zieht Designer an.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "bequem",
+      "form": "Adjektiv",
+      "ar": "مريح",
+      "example": "Die Schuhe sind bequem.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Deckel",
+      "form": "die Deckel",
+      "ar": "غطاء",
+      "example": "Der Deckel passt nicht auf den Topf.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Flagship-Store",
+      "form": "die Flagship-Stores",
+      "ar": "المتجر الرئيسي للعلامة",
+      "example": "Das Label hat einen Flagship-Store.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Haushalt",
+      "form": "die Haushalte",
+      "ar": "منزل / أعمال منزلية",
+      "example": "Wir teilen die Arbeit im Haushalt.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Individualist",
+      "form": "die Individualisten",
+      "ar": "شخص مستقل في اختياراته",
+      "example": "Er ist ein Individualist.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Individualistin",
+      "form": "die Individualistinnen",
+      "ar": "شخصية مستقلة في اختياراتها",
+      "example": "Sie ist eine Individualistin.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Modell",
+      "form": "die Modelle",
+      "ar": "موديل / نموذج",
+      "example": "Dieses Modell gibt es in Blau.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "nicht nur",
+      "form": "Ausdruck",
+      "ar": "ليس فقط",
+      "example": "Wir verkaufen nicht nur Schuhe.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Saison",
+      "form": "die Saisons / Saisonen",
+      "ar": "موسم",
+      "example": "Die neue Saison beginnt im Herbst.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Schuhfan",
+      "form": "die Schuhfans",
+      "ar": "محب للأحذية",
+      "example": "Mein Freund ist ein Schuhfan.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Schuhladen",
+      "form": "die Schuhläden",
+      "ar": "محل أحذية",
+      "example": "Der Schuhladen hat geöffnet.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Shop",
+      "form": "die Shops",
+      "ar": "متجر",
+      "example": "Der Shop ist klein.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Souvenir",
+      "form": "die Souvenirs",
+      "ar": "تذكار",
+      "example": "Wir kaufen ein Souvenir.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "unterwegs",
+      "form": "Adverb",
+      "ar": "في الطريق / خارج البيت",
+      "example": "Ich bin noch unterwegs.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Variation",
+      "form": "die Variationen",
+      "ar": "تنويع / شكل مختلف",
+      "example": "Diese Variation gefällt mir.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Architektur",
+      "form": "Singular",
+      "ar": "العمارة",
+      "example": "Alte Architektur interessiert mich.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Designer",
+      "form": "die Designer",
+      "ar": "مصمم",
+      "example": "Der Designer arbeitet im Team.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Designerin",
+      "form": "die Designerinnen",
+      "ar": "مصممة",
+      "example": "Die Designerin ist aus Köln.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "einfach",
+      "form": "Adjektiv / Adverb",
+      "ar": "بسيط / ببساطة",
+      "example": "Das ist ganz einfach.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Erfindung",
+      "form": "die Erfindungen",
+      "ar": "اختراع",
+      "example": "Das ist eine praktische Erfindung.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "das Gadget",
+      "form": "die Gadgets",
+      "ar": "أداة تقنية صغيرة",
+      "example": "Das Gadget passt in die Tasche.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Hof",
+      "form": "die Höfe",
+      "ar": "فناء",
+      "example": "Wir treffen uns im Hof.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "originell",
+      "form": "Adjektiv",
+      "ar": "مبتكر / غير تقليدي",
+      "example": "Das Geschenk ist originell.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "praktisch",
+      "form": "Adjektiv",
+      "ar": "عملي",
+      "example": "Diese Tasche ist sehr praktisch.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "topaktuell",
+      "form": "Adjektiv",
+      "ar": "حديث جدًا / مواكب",
+      "example": "Die Mode im Laden ist topaktuell.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Stichpunkt",
+      "form": "die Stichpunkte",
+      "ar": "نقطة مختصرة",
+      "example": "Notiere drei Stichpunkte.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Öffnungszeiten",
+      "form": "Plural",
+      "ar": "مواعيد العمل",
+      "example": "Die Öffnungszeiten stehen an der Tür.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Demonstrativartikel",
+      "form": "die Demonstrativartikel",
+      "ar": "أداة الإشارة",
+      "example": "„Dieser“ ist ein Demonstrativartikel.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Interrogativartikel",
+      "form": "die Interrogativartikel",
+      "ar": "أداة استفهام مع الاسم",
+      "example": "„Welcher“ ist ein Interrogativartikel.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "der Kleiderkauf",
+      "form": "die Kleiderkäufe",
+      "ar": "شراء الملابس",
+      "example": "Der Kleiderkauf hat Spaß gemacht.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "sich orientieren",
+      "form": "hat sich orientiert",
+      "ar": "يستدل على الطريق / يحدد موقعه",
+      "example": "Ich orientiere mich am Schild.",
+      "category": "Berlin & Design · برلين والتصميم",
+      "source": "Glossar Netzwerk neu A1 · 45–49"
+    },
+    {
+      "de": "die Größe",
+      "form": "die Größen",
+      "ar": "المقاس",
+      "example": "Haben Sie das in Größe M?",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Umkleidekabine",
+      "form": "die Umkleidekabinen",
+      "ar": "غرفة قياس الملابس",
+      "example": "Die Umkleidekabine ist hinten.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Spiegel",
+      "form": "die Spiegel",
+      "ar": "مرآة",
+      "example": "Schau in den Spiegel.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Rolltreppe",
+      "form": "die Rolltreppen",
+      "ar": "سلم متحرك",
+      "example": "Wir nehmen die Rolltreppe.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Abteilung",
+      "form": "die Abteilungen",
+      "ar": "قسم داخل المتجر",
+      "example": "Die Sportabteilung ist oben.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Erdgeschoss",
+      "form": "die Erdgeschosse",
+      "ar": "الطابق الأرضي",
+      "example": "Die Kasse ist im Erdgeschoss.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Stock",
+      "form": "die Stockwerke (Etagen)",
+      "ar": "طابق",
+      "example": "Bücher gibt es im zweiten Stock.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Kundin",
+      "form": "die Kundinnen",
+      "ar": "زبونة",
+      "example": "Die Kundin braucht Hilfe.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Kunde",
+      "form": "die Kunden",
+      "ar": "زبون",
+      "example": "Der Kunde bezahlt bar.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Verkäufer",
+      "form": "die Verkäufer",
+      "ar": "بائع",
+      "example": "Der Verkäufer zeigt mir die Hose.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Verkäuferin",
+      "form": "die Verkäuferinnen",
+      "ar": "بائعة",
+      "example": "Die Verkäuferin hilft mir.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Preis",
+      "form": "die Preise",
+      "ar": "سعر",
+      "example": "Der Preis ist zu hoch.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Rechnung",
+      "form": "die Rechnungen",
+      "ar": "فاتورة",
+      "example": "Ich bezahle die Rechnung.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Kassenbon",
+      "form": "die Kassenbons",
+      "ar": "إيصال الدفع",
+      "example": "Haben Sie den Kassenbon dabei?",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "anziehen",
+      "form": "hat angezogen",
+      "ar": "يرتدي (عملية اللبس)",
+      "example": "Ich ziehe den Mantel an.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "anhaben",
+      "form": "hat angehabt",
+      "ar": "يرتدي بالفعل",
+      "example": "Ich habe eine Jacke an.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "bekommen",
+      "form": "hat bekommen",
+      "ar": "يحصل على",
+      "example": "Ich habe ein Paket bekommen.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "bestellen",
+      "form": "hat bestellt",
+      "ar": "يطلب / يحجز طلبًا",
+      "example": "Ich habe eine Hose bestellt.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Farbe",
+      "form": "die Farben",
+      "ar": "لون",
+      "example": "Welche Farbe gefällt dir?",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Angebot",
+      "form": "die Angebote",
+      "ar": "عرض",
+      "example": "Die Schuhe sind im Angebot.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "billig",
+      "form": "Adjektiv",
+      "ar": "رخيص",
+      "example": "Das T-Shirt ist billig.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "teuer",
+      "form": "Adjektiv",
+      "ar": "غالي",
+      "example": "Der Mantel ist zu teuer.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "sich unterhalten",
+      "form": "hat sich unterhalten",
+      "ar": "يتبادل الحديث",
+      "example": "Wir haben uns im Café unterhalten.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Party",
+      "form": "die Partys",
+      "ar": "حفلة",
+      "example": "Wir gehen heute auf eine Party.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Jogginghose",
+      "form": "die Jogginghosen",
+      "ar": "بنطلون رياضي",
+      "example": "Zu Hause trage ich eine Jogginghose.",
+      "category": "Erweiterung · مقاس وسعر وعبارات من المذكرة",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "A2-9",
+    "num": 9,
+    "level": "A2.2",
+    "title": "Sport und Meinungen",
+    "ar": "الرياضة والتعبير عن الرأي",
+    "topics": [
+      6,
+      28,
+      18
+    ],
+    "rule": "deshalb نتيجة وtrotzdem نتيجة غير متوقعة؛ كلاهما يليهما الفعل في الجملة الرئيسية. عند فعل بمفعولين مثل geben: Dativ للشخص، Akkusativ للشيء؛ غالبًا الاسم في Dativ قبل اسم Akkusativ، والضمير المفعول Akkusativ قبل الاسم أو ضمير الداتيف.",
+    "words": [
+      {
+        "de": "die Ausdauer",
+        "ar": "قدرة التحمل"
+      },
+      {
+        "de": "die Leistung, -en",
+        "ar": "الأداء"
+      },
+      {
+        "de": "regelmäßig",
+        "ar": "بانتظام"
+      },
+      {
+        "de": "das Vorbild, -er",
+        "ar": "قدوة"
+      },
+      {
+        "de": "die Niederlage, -n",
+        "ar": "هزيمة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich bin müde, trotzdem gehe ich spazieren.",
+        "ar": "أنا متعب ومع ذلك أتمشى."
+      },
+      {
+        "de": "Ich zeige meinem Freund das Foto.",
+        "ar": "أري صديقي الصورة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Es regnet, ___ bleiben wir zu Hause.",
+        "correct": "deshalb",
+        "options": [
+          "deshalb",
+          "trotzdem",
+          "weil"
+        ],
+        "why": "النتيجة من المطر: deshalb."
+      },
+      {
+        "stem": "Ich gebe ___ Kind einen Ball.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "das",
+          "den"
+        ],
+        "why": "المتلقي Dativ: dem Kind."
+      }
+    ],
+    "speaking": "عبر عن رأيك في الرياضة مع سبب ونتيجة واعتراض.",
+    "writing": "اكتب دعوة لنشاط رياضي جماعي.",
+    "model": "Hallo, am Sonntag spiele ich Fußball. Möchtest du mitkommen? Wir treffen uns um zehn Uhr.",
+    "listening": "Tim hat heute wenig Zeit. Trotzdem geht er eine halbe Stunde laufen. Sport ist ihm wichtig.",
+    "listenQ": {
+      "stem": "Was macht Tim trotzdem?",
+      "correct": "Er geht laufen.",
+      "options": [
+        "Er geht laufen.",
+        "Er schläft.",
+        "Er liest ein Buch."
+      ],
+      "why": "يمارس الجري رغم ضيق الوقت."
+    },
+    "reading": {
+      "text": "Unser Team hat das Spiel verloren. Trotzdem sind wir zufrieden, denn wir haben gut zusammengearbeitet. Nächste Woche trainieren wir wieder.",
+      "q": {
+        "stem": "Warum ist das Team zufrieden?",
+        "correct": "Die Zusammenarbeit war gut.",
+        "options": [
+          "Die Zusammenarbeit war gut.",
+          "Es hat gewonnen.",
+          "Das Training fällt aus."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

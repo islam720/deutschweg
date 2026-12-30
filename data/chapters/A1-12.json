@@ -1,0 +1,3143 @@
+{
+  "chapter": {
+    "id": "A1-12",
+    "num": 12,
+    "level": "A1",
+    "title": "Ab in den Urlaub!",
+    "ar": "السفر والإجازة",
+    "topics": [
+      1,
+      11,
+      18,
+      9
+    ],
+    "rule": "اربط السبب بـ denn أو weil. بعد denn تظل الجملة الرئيسية وفعلها في المركز الثاني، وبعد weil يصبح الفعل المصرف في آخر الجملة. اسرد أحداث رحلة بالماضي باستخدام zuerst, dann, danach, später, zum Schluss. استعمل einsteigen (يصعد)، umsteigen (يبدّل)، aussteigen (ينزل) مع حروف الجر المناسبة. man ضمير عام يأخذ فعلًا مفردًا في الغائب؛ der Mann اسم يعني الرجل، وليس نفس المعنى.",
+    "words": [
+      {
+        "de": "ab",
+        "ar": "هيا / ابتداءً من"
+      },
+      {
+        "de": "der Badeurlaub",
+        "ar": "إجازة على البحر"
+      },
+      {
+        "de": "der Campingurlaub",
+        "ar": "إجازة تخييم"
+      },
+      {
+        "de": "der Skiurlaub",
+        "ar": "إجازة تزلج"
+      },
+      {
+        "de": "der Snowboardurlaub",
+        "ar": "إجازة تزلج بلوح"
+      },
+      {
+        "de": "der Stadturlaub",
+        "ar": "إجازة في مدينة"
+      },
+      {
+        "de": "der Badeanzug",
+        "ar": "مايوه قطعة واحدة"
+      },
+      {
+        "de": "die Badehose",
+        "ar": "مايوه رجالي"
+      },
+      {
+        "de": "der Bikini",
+        "ar": "مايوه قطعتان"
+      },
+      {
+        "de": "das Gepäck",
+        "ar": "أمتعة"
+      },
+      {
+        "de": "das Geschirr",
+        "ar": "أطباق وأوانٍ"
+      },
+      {
+        "de": "der Handschuh",
+        "ar": "قفاز"
+      },
+      {
+        "de": "die Handtasche",
+        "ar": "حقيبة يد"
+      },
+      {
+        "de": "der Helm",
+        "ar": "خوذة"
+      },
+      {
+        "de": "die Regenjacke",
+        "ar": "سترة مطر"
+      },
+      {
+        "de": "der Regenschirm",
+        "ar": "مظلة مطر"
+      },
+      {
+        "de": "der Reiseführer",
+        "ar": "دليل سياحي (كتاب أو شخص)"
+      },
+      {
+        "de": "die Reisetasche",
+        "ar": "حقيبة سفر"
+      },
+      {
+        "de": "der Schlafsack",
+        "ar": "كيس نوم"
+      },
+      {
+        "de": "die Seife",
+        "ar": "صابون"
+      },
+      {
+        "de": "die Sonnenbrille",
+        "ar": "نظارة شمس"
+      },
+      {
+        "de": "die Sonnencreme",
+        "ar": "واقي شمس"
+      },
+      {
+        "de": "die Winterjacke",
+        "ar": "جاكيت شتوي"
+      },
+      {
+        "de": "das Zelt",
+        "ar": "خيمة"
+      },
+      {
+        "de": "einpacken",
+        "ar": "يحزم الأمتعة"
+      },
+      {
+        "de": "das Kofferpacken",
+        "ar": "تحضير حقيبة السفر"
+      },
+      {
+        "de": "die Städtereise",
+        "ar": "رحلة لزيارة مدينة"
+      },
+      {
+        "de": "die Stadtführung",
+        "ar": "جولة إرشادية في المدينة"
+      },
+      {
+        "de": "die Anmeldung",
+        "ar": "تسجيل"
+      },
+      {
+        "de": "der Ausweis",
+        "ar": "بطاقة هوية"
+      },
+      {
+        "de": "da vorne",
+        "ar": "هناك في الأمام"
+      },
+      {
+        "de": "die Daten",
+        "ar": "بيانات"
+      },
+      {
+        "de": "das Doppelzimmer",
+        "ar": "غرفة لشخصين"
+      },
+      {
+        "de": "das Einzelzimmer",
+        "ar": "غرفة فردية"
+      },
+      {
+        "de": "die Karte (Zahlung)",
+        "ar": "بطاقة دفع"
+      },
+      {
+        "de": "die Papiere",
+        "ar": "الأوراق الرسمية"
+      },
+      {
+        "de": "der Pass",
+        "ar": "جواز السفر"
+      },
+      {
+        "de": "reservieren",
+        "ar": "يحجز"
+      },
+      {
+        "de": "die Rezeption",
+        "ar": "الاستقبال"
+      },
+      {
+        "de": "so",
+        "ar": "هكذا / حسنًا"
+      },
+      {
+        "de": "unten",
+        "ar": "بالأسفل"
+      },
+      {
+        "de": "wünschen",
+        "ar": "يتمنى / يرغب"
+      },
+      {
+        "de": "die Bergtour",
+        "ar": "جولة جبلية"
+      },
+      {
+        "de": "spazieren gehen",
+        "ar": "يتمشى"
+      },
+      {
+        "de": "die/das Tram",
+        "ar": "ترام"
+      },
+      {
+        "de": "der Vorschlag",
+        "ar": "اقتراح"
+      },
+      {
+        "de": "danach",
+        "ar": "بعد ذلك"
+      },
+      {
+        "de": "der Schluss",
+        "ar": "ختام / نهاية"
+      },
+      {
+        "de": "zum Schluss",
+        "ar": "في النهاية"
+      },
+      {
+        "de": "einsteigen",
+        "ar": "يركب وسيلة نقل"
+      },
+      {
+        "de": "die Haltestelle",
+        "ar": "موقف حافلة أو ترام"
+      },
+      {
+        "de": "die Route",
+        "ar": "مسار"
+      },
+      {
+        "de": "umsteigen",
+        "ar": "يبدل وسيلة النقل"
+      },
+      {
+        "de": "benutzen",
+        "ar": "يستخدم"
+      },
+      {
+        "de": "die Nummer",
+        "ar": "رقم"
+      },
+      {
+        "de": "der Platz",
+        "ar": "مكان / ميدان"
+      },
+      {
+        "de": "abfahren",
+        "ar": "يغادر / ينطلق"
+      },
+      {
+        "de": "die Abfahrt",
+        "ar": "المغادرة / موعد الانطلاق"
+      },
+      {
+        "de": "alle",
+        "ar": "كل / كل مدة"
+      },
+      {
+        "de": "die Ankunft",
+        "ar": "الوصول"
+      },
+      {
+        "de": "der Ausgang",
+        "ar": "مخرج"
+      },
+      {
+        "de": "aussteigen",
+        "ar": "ينزل من وسيلة نقل"
+      },
+      {
+        "de": "der Bahnsteig",
+        "ar": "رصيف محطة"
+      },
+      {
+        "de": "die Ecke",
+        "ar": "ناصية / ركن"
+      },
+      {
+        "de": "der Flughafen",
+        "ar": "مطار"
+      },
+      {
+        "de": "gegenüber",
+        "ar": "مقابل"
+      },
+      {
+        "de": "das Gleis",
+        "ar": "مسار القطار / رقم الرصيف"
+      },
+      {
+        "de": "nehmen",
+        "ar": "يأخذ"
+      },
+      {
+        "de": "denn",
+        "ar": "لأن"
+      },
+      {
+        "de": "die Postkarte",
+        "ar": "بطاقة بريدية"
+      },
+      {
+        "de": "shoppen gehen",
+        "ar": "يذهب للتسوق"
+      },
+      {
+        "de": "die Tante",
+        "ar": "عمة / خالة"
+      },
+      {
+        "de": "der Zoo",
+        "ar": "حديقة حيوان"
+      },
+      {
+        "de": "die Kunst",
+        "ar": "فن"
+      },
+      {
+        "de": "die Sehenswürdigkeit",
+        "ar": "معلم سياحي"
+      },
+      {
+        "de": "die Auskunft",
+        "ar": "معلومة / استعلامات"
+      },
+      {
+        "de": "außerhalb",
+        "ar": "خارج نطاق"
+      },
+      {
+        "de": "der/die Bekannte",
+        "ar": "شخص تعرفه"
+      },
+      {
+        "de": "erst",
+        "ar": "أولًا / فقط"
+      },
+      {
+        "de": "etwas",
+        "ar": "شيء / قليلًا"
+      },
+      {
+        "de": "froh",
+        "ar": "سعيد / مسرور"
+      },
+      {
+        "de": "der Handy-Akku",
+        "ar": "بطارية الهاتف"
+      },
+      {
+        "de": "die Jugendherberge",
+        "ar": "بيت شباب"
+      },
+      {
+        "de": "k.o.",
+        "ar": "منهك جدًا"
+      },
+      {
+        "de": "losfahren",
+        "ar": "ينطلق"
+      },
+      {
+        "de": "der Mann",
+        "ar": "الرجل / يا إلهي في التعجب"
+      },
+      {
+        "de": "die Pension",
+        "ar": "نُزل / بنسيون"
+      },
+      {
+        "de": "der Reisebericht",
+        "ar": "تقرير رحلة"
+      },
+      {
+        "de": "sauber",
+        "ar": "نظيف"
+      },
+      {
+        "de": "der Schaffner",
+        "ar": "مفتش تذاكر"
+      },
+      {
+        "de": "die Schaffnerin",
+        "ar": "مفتشة تذاكر"
+      },
+      {
+        "de": "tatsächlich",
+        "ar": "بالفعل / فعلاً"
+      },
+      {
+        "de": "übernachten",
+        "ar": "يبيت"
+      },
+      {
+        "de": "verpassen",
+        "ar": "يفوّت / لا يلحق"
+      },
+      {
+        "de": "wecken",
+        "ar": "يوقظ"
+      },
+      {
+        "de": "zurückfahren",
+        "ar": "يرجع بوسيلة نقل"
+      },
+      {
+        "de": "zurückfinden",
+        "ar": "يجد طريق العودة"
+      },
+      {
+        "de": "die Art",
+        "ar": "نوع / طريقة"
+      },
+      {
+        "de": "das Fragewort",
+        "ar": "أداة استفهام"
+      },
+      {
+        "de": "der Grund",
+        "ar": "سبب"
+      },
+      {
+        "de": "die Weise",
+        "ar": "كيفية / أسلوب"
+      },
+      {
+        "de": "chillen",
+        "ar": "يسترخي / يروّق"
+      },
+      {
+        "de": "gehören",
+        "ar": "يخص / ينتمي"
+      },
+      {
+        "de": "die Lieblingsfarbe",
+        "ar": "اللون المفضل"
+      },
+      {
+        "de": "die Reise",
+        "ar": "رحلة"
+      },
+      {
+        "de": "das Skifahren",
+        "ar": "التزلج"
+      },
+      {
+        "de": "das Video",
+        "ar": "فيديو"
+      },
+      {
+        "de": "wunderbar",
+        "ar": "رائع"
+      },
+      {
+        "de": "das Deutschbuch",
+        "ar": "كتاب ألماني لتعلم اللغة"
+      },
+      {
+        "de": "der Flug",
+        "ar": "رحلة طيران"
+      },
+      {
+        "de": "die Wortliste",
+        "ar": "قائمة كلمات"
+      },
+      {
+        "de": "die Himmelsrichtung",
+        "ar": "اتجاه جغرافي"
+      },
+      {
+        "de": "die Karte (Landkarte)",
+        "ar": "خريطة"
+      },
+      {
+        "de": "liegen",
+        "ar": "يقع / يرقد"
+      },
+      {
+        "de": "der Norden",
+        "ar": "الشمال"
+      },
+      {
+        "de": "der Osten",
+        "ar": "الشرق"
+      },
+      {
+        "de": "der Süden",
+        "ar": "الجنوب"
+      },
+      {
+        "de": "vorne",
+        "ar": "في المقدمة"
+      },
+      {
+        "de": "der Westen",
+        "ar": "الغرب"
+      },
+      {
+        "de": "der Berg",
+        "ar": "جبل"
+      },
+      {
+        "de": "bewölkt",
+        "ar": "غائم"
+      },
+      {
+        "de": "die Burg",
+        "ar": "قلعة"
+      },
+      {
+        "de": "der Grad",
+        "ar": "درجة"
+      },
+      {
+        "de": "das Pech",
+        "ar": "سوء الحظ"
+      },
+      {
+        "de": "schneien",
+        "ar": "تتساقط الثلوج"
+      },
+      {
+        "de": "sonnig",
+        "ar": "مشمس"
+      },
+      {
+        "de": "der Traum",
+        "ar": "حلم"
+      },
+      {
+        "de": "die Urlaubsnachricht",
+        "ar": "رسالة من الإجازة"
+      },
+      {
+        "de": "der Wetterbericht",
+        "ar": "نشرة الطقس"
+      },
+      {
+        "de": "der Wind",
+        "ar": "رياح"
+      },
+      {
+        "de": "die Wolke",
+        "ar": "سحابة"
+      },
+      {
+        "de": "zum Glück",
+        "ar": "لحسن الحظ"
+      },
+      {
+        "de": "der Schnee",
+        "ar": "ثلج"
+      },
+      {
+        "de": "windig",
+        "ar": "عاصف"
+      },
+      {
+        "de": "die Hitze",
+        "ar": "حر شديد"
+      },
+      {
+        "de": "das Mistwetter",
+        "ar": "طقس سيئ (دارج)"
+      },
+      {
+        "de": "schütten",
+        "ar": "يمطر بغزارة / يصب"
+      },
+      {
+        "de": "selten",
+        "ar": "نادرًا / نادر"
+      },
+      {
+        "de": "einmal",
+        "ar": "مرة واحدة"
+      },
+      {
+        "de": "das Reiseziel",
+        "ar": "وجهة سفر"
+      },
+      {
+        "de": "der Abschnitt",
+        "ar": "فقرة / مقطع"
+      },
+      {
+        "de": "das Angebot",
+        "ar": "عرض / خيارات متاحة"
+      },
+      {
+        "de": "die Bewegung",
+        "ar": "حركة"
+      },
+      {
+        "de": "der/die Deutsche",
+        "ar": "ألماني / ألمانية"
+      },
+      {
+        "de": "das Dorf",
+        "ar": "قرية"
+      },
+      {
+        "de": "die Insel",
+        "ar": "جزيرة"
+      },
+      {
+        "de": "die Kultur",
+        "ar": "ثقافة"
+      },
+      {
+        "de": "die Landschaft",
+        "ar": "منظر طبيعي"
+      },
+      {
+        "de": "populär",
+        "ar": "شائع / محبوب"
+      },
+      {
+        "de": "der Strand",
+        "ar": "شاطئ"
+      },
+      {
+        "de": "der Traumurlaub",
+        "ar": "إجازة الأحلام"
+      },
+      {
+        "de": "wunderschön",
+        "ar": "جميل جدًا"
+      },
+      {
+        "de": "der Urlaubsort",
+        "ar": "مكان الإجازة"
+      },
+      {
+        "de": "der Urlaub",
+        "ar": "إجازة"
+      },
+      {
+        "de": "der Koffer",
+        "ar": "حقيبة سفر"
+      },
+      {
+        "de": "der Rucksack",
+        "ar": "حقيبة ظهر"
+      },
+      {
+        "de": "die Fahrkarte",
+        "ar": "تذكرة مواصلات"
+      },
+      {
+        "de": "die Verspätung",
+        "ar": "تأخير"
+      },
+      {
+        "de": "pünktlich",
+        "ar": "في الموعد"
+      },
+      {
+        "de": "der Campingplatz",
+        "ar": "مكان تخييم"
+      },
+      {
+        "de": "der Wohnwagen",
+        "ar": "كرفان"
+      },
+      {
+        "de": "besichtigen",
+        "ar": "يزور معلمًا بغرض المشاهدة"
+      },
+      {
+        "de": "wandern",
+        "ar": "يسير في الطبيعة"
+      },
+      {
+        "de": "verschlafen",
+        "ar": "يفوّت الموعد بسبب النوم"
+      },
+      {
+        "de": "ausschlafen",
+        "ar": "ينام حتى يشبع نومًا"
+      },
+      {
+        "de": "sich verfahren",
+        "ar": "يضل الطريق بالقيادة"
+      },
+      {
+        "de": "man",
+        "ar": "المرء / الناس عمومًا"
+      },
+      {
+        "de": "weil",
+        "ar": "لأن، الفعل في الآخر"
+      },
+      {
+        "de": "der Zug",
+        "ar": "قطار"
+      },
+      {
+        "de": "die Straßenbahn",
+        "ar": "ترام"
+      },
+      {
+        "de": "das Hotel",
+        "ar": "فندق"
+      },
+      {
+        "de": "das Museum",
+        "ar": "متحف"
+      },
+      {
+        "de": "die Altstadt",
+        "ar": "المدينة القديمة"
+      },
+      {
+        "de": "die Buchung",
+        "ar": "حجز"
+      },
+      {
+        "de": "die Reservierung",
+        "ar": "حجز"
+      },
+      {
+        "de": "das Ziel",
+        "ar": "هدف / وجهة"
+      },
+      {
+        "de": "die Unterkunft",
+        "ar": "إقامة / سكن مؤقت"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich bleibe im Hotel, denn es regnet.",
+        "ar": "سأبقى في الفندق لأن الدنيا تمطر."
+      },
+      {
+        "de": "Ich bleibe im Hotel, weil es regnet.",
+        "ar": "سأبقى في الفندق لأن الدنيا تمطر."
+      },
+      {
+        "de": "Wir sind in München umgestiegen.",
+        "ar": "بدّلنا القطار في ميونخ."
+      },
+      {
+        "de": "Man kann hier viele Museen besuchen.",
+        "ar": "يمكن للمرء زيارة متاحف كثيرة هنا."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich fahre nicht, weil ich keine Zeit ___.",
+        "correct": "habe",
+        "options": [
+          "habe",
+          "hast",
+          "haben"
+        ],
+        "why": "بعد weil الفعل المصرف يأتي في النهاية ويطابق ich."
+      },
+      {
+        "stem": "Ich nehme den Bus, denn ___.",
+        "correct": "ich bin müde",
+        "options": [
+          "ich bin müde",
+          "ich müde bin",
+          "müde ich bin"
+        ],
+        "why": "denn لا يغير ترتيب الجملة الرئيسية."
+      },
+      {
+        "stem": "Wir ___ am Bahnhof in den Zug ein.",
+        "correct": "steigen",
+        "options": [
+          "steigen",
+          "steigt",
+          "steigen ein"
+        ],
+        "why": "einsteigen منفصل؛ البادئة ein موجودة بالفعل آخر الجملة."
+      },
+      {
+        "stem": "Gestern ___ wir nach Köln gefahren.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "haben",
+          "ist"
+        ],
+        "why": "fahren هنا انتقال مكاني؛ wir sind."
+      },
+      {
+        "stem": "___ kann in der Stadt viel sehen.",
+        "correct": "Man",
+        "options": [
+          "Man",
+          "Der Mannen",
+          "Viele Mensch"
+        ],
+        "why": "man ضمير عام وفعل مفرد."
+      },
+      {
+        "stem": "Was schreibt man am Ende einer Urlaubspostkarte?",
+        "correct": "Liebe Grüße aus Hamburg!",
+        "options": [
+          "Liebe Grüße aus Hamburg!",
+          "Sehr geehrte Rechnung!",
+          "Ich bin der Koffer."
+        ],
+        "why": "خاتمة مناسبة لبطاقة لصديق."
+      },
+      {
+        "stem": "Wir bleiben im Hotel, weil es ___.",
+        "correct": "regnet",
+        "options": [
+          "regnet",
+          "regnen",
+          "hat regnet"
+        ],
+        "why": "فعل regnet في آخر جملة weil."
+      },
+      {
+        "stem": "Wir bleiben im Hotel, denn ___.",
+        "correct": "es regnet",
+        "options": [
+          "es regnet",
+          "regnet es",
+          "es regnen"
+        ],
+        "why": "denn لا تغير ترتيب الجملة الرئيسية."
+      },
+      {
+        "stem": "Ich gehe früh ins Bett, weil ich morgen früh aufstehen ___.",
+        "correct": "muss",
+        "options": [
+          "muss",
+          "müssen",
+          "bin"
+        ],
+        "why": "الفعل المصرف muss آخر الجملة."
+      },
+      {
+        "stem": "Sie ist müde, weil sie wenig geschlafen ___.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "ist",
+          "haben"
+        ],
+        "why": "Perfekt مع schlafen: hat geschlafen، المساعد آخر الجملة."
+      },
+      {
+        "stem": "Warum kommt er spät? – Weil er ___ hat.",
+        "correct": "verschlafen",
+        "options": [
+          "verschlafen",
+          "verschläft",
+          "ist verschlafen"
+        ],
+        "why": "verschlafen (تجاوز وقت النوم) مع haben، دون ge."
+      },
+      {
+        "stem": "Zuerst ___ wir zum Bahnhof gefahren.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "wir sind",
+          "haben"
+        ],
+        "why": "الظرف zuerst في الأول، المساعد ثانيًا. fahren بمعنى الانتقال مع sein."
+      },
+      {
+        "stem": "Danach ___ sie einen Kaffee getrunken.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "ist",
+          "sie hat"
+        ],
+        "why": "trinken مع haben؛ الفعل ثانيًا."
+      },
+      {
+        "stem": "Wir wechseln den Zug. In Berlin steigen wir ___.",
+        "correct": "um",
+        "options": [
+          "um",
+          "ausge",
+          "geum"
+        ],
+        "why": "في سياق نقل بين قطارين umsteigen: um."
+      },
+      {
+        "stem": "Ich bin an der Haltestelle ___. (aussteigen)",
+        "correct": "ausgestiegen",
+        "options": [
+          "ausgestiegen",
+          "geausstiegen",
+          "ausgestiegt"
+        ],
+        "why": "فعل منفصل قوي مع sein."
+      },
+      {
+        "stem": "Der Zug ist um neun ___. (abfahren)",
+        "correct": "abgefahren",
+        "options": [
+          "abgefahren",
+          "geabfahren",
+          "abfährt"
+        ],
+        "why": "ab + gefahren."
+      },
+      {
+        "stem": "Wir fahren ___ Berlin.",
+        "correct": "nach",
+        "options": [
+          "nach",
+          "in die",
+          "aus"
+        ],
+        "why": "وجهة مدينة بدون أداة: nach."
+      },
+      {
+        "stem": "Wir fahren ___ Schweiz.",
+        "correct": "in die",
+        "options": [
+          "in die",
+          "in der",
+          "nach der"
+        ],
+        "why": "Schweiz اسم بلد مع die؛ وجهة Akkusativ."
+      },
+      {
+        "stem": "Ich bin ___ Schweiz.",
+        "correct": "in der",
+        "options": [
+          "in der",
+          "in die",
+          "nach"
+        ],
+        "why": "Wo? مكان ثابت؛ Dativ in der."
+      },
+      {
+        "stem": "Woher kommt sie? – ___ Köln.",
+        "correct": "Aus",
+        "options": [
+          "Aus",
+          "Nach",
+          "In die"
+        ],
+        "why": "Woher? مصدر الرحلة aus Köln."
+      },
+      {
+        "stem": "Wir fahren ___ Meer.",
+        "correct": "ans",
+        "options": [
+          "ans",
+          "am",
+          "im"
+        ],
+        "why": "إلى البحر: ans = an das."
+      },
+      {
+        "stem": "Das Hotel liegt ___ Bahnhof.",
+        "correct": "gegenüber dem",
+        "options": [
+          "gegenüber dem",
+          "gegenüber den",
+          "gegenüber der"
+        ],
+        "why": "gegenüber + Dativ؛ der Bahnhof → dem."
+      },
+      {
+        "stem": "___ kann hier gut wandern.",
+        "correct": "Man",
+        "options": [
+          "Man",
+          "Mann",
+          "Die Mann"
+        ],
+        "why": "man ضمير عام والفعل 3. Person Singular."
+      },
+      {
+        "stem": "___ besuchst du in Hamburg? – Meine Tante.",
+        "correct": "Wen",
+        "options": [
+          "Wen",
+          "Woher",
+          "Wohin"
+        ],
+        "why": "wen سؤال عن المفعول المباشر."
+      },
+      {
+        "stem": "___ fährst du? – Nach Bremen.",
+        "correct": "Wohin",
+        "options": [
+          "Wohin",
+          "Woher",
+          "Wer"
+        ],
+        "why": "وجهة الحركة: Wohin."
+      },
+      {
+        "stem": "Wir haben den Zug nicht erreicht. Wir haben ihn ___.",
+        "correct": "verpasst",
+        "options": [
+          "verpasst",
+          "gepasst",
+          "vergessen zu passen"
+        ],
+        "why": "verpassen يفوّت الموعد/وسيلة النقل."
+      },
+      {
+        "stem": "Ich habe am Sonntag lange geschlafen. Ich habe ___.",
+        "correct": "ausgeschlafen",
+        "options": [
+          "ausgeschlafen",
+          "verschlafen",
+          "angeschlafen"
+        ],
+        "why": "ausschlafen = نمت حتى كفايتي."
+      },
+      {
+        "stem": "Es gibt viele Wolken, aber keinen Regen. Es ist ___.",
+        "correct": "bewölkt",
+        "options": [
+          "bewölkt",
+          "schneit",
+          "Sonne"
+        ],
+        "why": "bewölkt = غائم."
+      },
+      {
+        "stem": "Es regnet sehr stark. Man sagt umgangssprachlich: ___.",
+        "correct": "Es schüttet.",
+        "options": [
+          "Es schüttet.",
+          "Es ist geschlossen.",
+          "Es passt mir."
+        ],
+        "why": "schütten في سياق الطقس = يمطر بغزارة."
+      },
+      {
+        "stem": "Was ist der Plural von der Flughafen?",
+        "correct": "die Flughäfen",
+        "options": [
+          "die Flughäfen",
+          "die Flughafen",
+          "die Flughafens"
+        ],
+        "why": "الجمع Umlaut دون لاحقة."
+      },
+      {
+        "stem": "Kann ich ___ Karte zahlen?",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "für",
+          "nach"
+        ],
+        "why": "الدفع بالبطاقة: mit Karte."
+      },
+      {
+        "stem": "Eine Person braucht ein Zimmer. Das ist ein ___.",
+        "correct": "Einzelzimmer",
+        "options": [
+          "Einzelzimmer",
+          "Doppelzimmer",
+          "Bahnsteig"
+        ],
+        "why": "Einzelzimmer = غرفة فردية."
+      },
+      {
+        "stem": "Was passt zu einer Urlaubspostkarte?",
+        "correct": "Liebe Grüße aus Wien!",
+        "options": [
+          "Liebe Grüße aus Wien!",
+          "Kann ich den Mantel umtauschen?",
+          "Bitte geben Sie mir Ihre Durchwahl."
+        ],
+        "why": "تحية ختامية لبطاقة سفر."
+      },
+      {
+        "stem": "Der Zug kommt nicht um 8 Uhr, sondern um 8:20 Uhr. Er hat ___.",
+        "correct": "Verspätung",
+        "options": [
+          "Verspätung",
+          "Öffnungszeiten",
+          "Feierabend"
+        ],
+        "why": "Verspätung تأخير عن الوقت المقرر."
+      }
+    ],
+    "speaking": "احكِ عن رحلة حقيقية أو متخيلة: أين ذهبت؟ ماذا فعلت؟ كيف كان الطقس؟ ماذا حدث؟ استخدم weil أو denn مرة على الأقل.",
+    "writing": "اكتب بطاقة بريدية من مدينة ألمانية: أين أنت، نشاطان فعلتهما، خطتك غدًا، وتحيات.",
+    "model": "Hallo Sara, ich bin in Leipzig. Gestern habe ich die Altstadt besucht und ein Museum besichtigt. Heute regnet es, deshalb bleibe ich im Café. Morgen möchte ich einen Ausflug machen. Liebe Grüße!",
+    "listening": "Meine Freundin Mia erzählt von ihrer Reise: Am Freitag bin ich mit meiner Schwester nach Bremen gefahren. Wir haben ein kleines Hotel im Zentrum gefunden. Am Samstag bin ich sehr früh aufgestanden, denn ich wollte möglichst viel sehen. Zuerst haben wir gemeinsam gefrühstückt. Dann haben wir ein Museum besucht. Das Museum war sehr interessant. Danach sind wir mit der Straßenbahn zum Hotel gefahren, weil meine Schwester ihre Kamera vergessen hat. Am Nachmittag haben wir eine Stadtführung gemacht. Das Wetter war sonnig, aber es war auch windig. Wir haben in der Altstadt viele Fotos gemacht. Am Abend waren wir müde, denn wir sind sehr früh aufgestanden. Wir haben in einem kleinen Restaurant gegessen. Am Sonntag sind wir nach Hause gefahren.",
+    "listenQ": {
+      "stem": "Warum war Mia müde?",
+      "correct": "Sie ist sehr früh aufgestanden.",
+      "options": [
+        "Sie ist sehr früh aufgestanden.",
+        "Sie hat den Koffer verloren.",
+        "Sie hat keinen Bus gefunden."
+      ],
+      "why": "استيقظت مبكرًا جدًا."
+    },
+    "reading": {
+      "text": "Wetter am Sonnabend: Am Vormittag regnet es, am Nachmittag scheint die Sonne. Eine Stadtführung beginnt um 14 Uhr am Rathaus.\n\nDie Führung dauert ungefähr zwei Stunden und kostet zwölf Euro pro Person. Kinder bezahlen nur sechs Euro. Wir besuchen zuerst die Altstadt und dann eine alte Kirche. Zum Schluss gehen wir an den Fluss. Dort gibt es viele Cafés. Bitte kommen Sie zehn Minuten vor dem Beginn zum Treffpunkt. Nehmen Sie am Vormittag eine Regenjacke mit. Das Rathaus liegt gegenüber dem großen Museum. Mit der Straßenbahn Linie 3 fahren Sie bis zur Haltestelle Rathaus. Bei Fragen hilft Ihnen die Tourist-Information am Bahnhof.",
+      "q": {
+        "stem": "Wo beginnt die Stadtführung?",
+        "correct": "Am Rathaus.",
+        "options": [
+          "Am Rathaus.",
+          "Am Bahnhof.",
+          "Am Hotel."
+        ],
+        "why": "Treffpunkt am Rathaus؛ المكان مذكور في أول فقرة."
+      },
+      "questions": [
+        {
+          "stem": "Wo beginnt die Stadtführung?",
+          "correct": "Am Rathaus.",
+          "options": [
+            "Am Rathaus.",
+            "Am Bahnhof.",
+            "Am Hotel."
+          ],
+          "why": "Treffpunkt am Rathaus؛ المكان مذكور في أول فقرة."
+        },
+        {
+          "stem": "Wann beginnt die Führung?",
+          "correct": "Um 14 Uhr.",
+          "options": [
+            "Um 14 Uhr.",
+            "Um 10 Uhr.",
+            "Um 16 Uhr."
+          ],
+          "why": "الساعة 14:00."
+        },
+        {
+          "stem": "Wie viel zahlt ein Kind?",
+          "correct": "Sechs Euro.",
+          "options": [
+            "Sechs Euro.",
+            "Zwölf Euro.",
+            "Zwei Euro."
+          ],
+          "why": "Kinder bezahlen sechs Euro."
+        },
+        {
+          "stem": "Welche Straßenbahn fährt zum Rathaus?",
+          "correct": "Linie 3.",
+          "options": [
+            "Linie 3.",
+            "Linie 2.",
+            "Linie 13."
+          ],
+          "why": "Linie 3."
+        },
+        {
+          "stem": "Was besuchen die Teilnehmer zuerst?",
+          "correct": "Die Altstadt.",
+          "options": [
+            "Die Altstadt.",
+            "Den Fluss.",
+            "Ein Café."
+          ],
+          "why": "zuerst die Altstadt."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "خطّط لرحلة واحجز سكنًا، افهم المواصلات والطقس، واحكِ ما حدث باستخدام Perfekt وweil/denn.",
+    "grammarSections": [
+      [
+        "denn: سبب في Hauptsatz",
+        "denn تربط جملتين رئيسيتين. لا تغير ترتيب الجملة الثانية: الفعل المصرف في الموقع الثاني، وdenn خارج العدّ (Position 0). استعمل فاصلة قبل denn.",
+        "Ich bleibe im Hotel, denn es regnet. | Wir nehmen den Zug, denn er ist schnell."
+      ],
+      [
+        "weil: سبب في Nebensatz",
+        "weil تبدأ جملة فرعية والفعل المصرف في النهاية. إذا يوجد Modalverb، يأتي الفعل الأصلي قبل المساعد المصرف في النهاية. في Perfekt يأتي Partizip II ثم المساعد في النهاية.",
+        "Ich bleibe im Hotel, weil es regnet. | Ich fahre nicht, weil ich arbeiten muss. | Ich bin müde, weil ich früh aufgestanden bin."
+      ],
+      [
+        "ترتيب الأحداث والـPerfekt",
+        "zuerst ثم dann/ danach ثم später ثم zum Schluss. عندما يبدأ الظرف الزمني الجملة الرئيسية يشغل الموقع الأول ويظل الفعل المصرف ثانيًا. أفعال الانتقال في هذا السياق تستعمل sein.",
+        "Zuerst sind wir losgefahren. | Danach haben wir gefrühstückt. | Später sind wir ins Hotel gegangen."
+      ],
+      [
+        "تنقّل: einsteigen · umsteigen · aussteigen",
+        "einsteigen = يصعد إلى وسيلة النقل (in + Akkusativ)، umsteigen = يغيرها (in Köln umsteigen)، aussteigen = ينزل منها (aus + Dativ). أفعال منفصلة وPerfekt مع sein.",
+        "Ich steige in den Bus ein. | In Köln steige ich um. | Wir sind am Bahnhof ausgestiegen."
+      ],
+      [
+        "Wo / Wohin / Woher ومكان السفر",
+        "Wo? مكان ثابت: in Berlin, im Hotel, in der Schweiz, am Meer. Wohin? وجهة: nach Berlin/Deutschland (بدون أداة)؛ in die Schweiz (مع أداة)، ans Meer؛ Woher? aus Berlin/aus der Schweiz, vom Bahnhof.",
+        "Wo bist du? – In Berlin. | Wohin fährst du? – In die Schweiz. | Woher kommst du? – Aus Köln."
+      ],
+      [
+        "man / der Mann وW-Fragen",
+        "man ضمير عام، الفعل معه في الشخص الثالث المفرد. der Mann اسم رجل وله جمع Männer. Fragewörter: Was? ماذا، Wo? أين، Wohin? إلى أين، Wann? متى، Wie? كيف، Wen? من (Akkusativ)، Warum? لماذا.",
+        "Man kann hier gut essen. | Der Mann wohnt in Berlin. | Wen besuchst du? | Warum fährst du nach Köln?"
+      ],
+      [
+        "التعبير عن الطقس والمشكلات",
+        "Es regnet، es schneit، es ist sonnig/bewölkt/windig، Es sind 20 Grad. verschlafen = لم تستيقظ في الموعد (haben)، ausschlafen = نمت حتى كفايتك (haben). sich verfahren = أخطأت الطريق أثناء القيادة (haben انعكاسي).",
+        "Es schüttet heute. | Ich habe verschlafen, deshalb bin ich spät. | Wir haben uns verfahren. | Zum Glück kam ein Taxi."
+      ]
+    ],
+    "verbTable": [
+      [
+        "reisen",
+        "ist gereist",
+        "يسافر"
+      ],
+      [
+        "fahren",
+        "ist gefahren",
+        "يسافر بوسيلة"
+      ],
+      [
+        "fliegen",
+        "ist geflogen",
+        "يطير"
+      ],
+      [
+        "abfahren",
+        "ist abgefahren",
+        "يغادر"
+      ],
+      [
+        "losfahren",
+        "ist losgefahren",
+        "ينطلق"
+      ],
+      [
+        "zurückfahren",
+        "ist zurückgefahren",
+        "يعود"
+      ],
+      [
+        "einsteigen",
+        "ist eingestiegen",
+        "يركب"
+      ],
+      [
+        "umsteigen",
+        "ist umgestiegen",
+        "يبدّل"
+      ],
+      [
+        "aussteigen",
+        "ist ausgestiegen",
+        "ينزل"
+      ],
+      [
+        "ankommen",
+        "ist angekommen",
+        "يصل"
+      ],
+      [
+        "reservieren",
+        "hat reserviert",
+        "يحجز"
+      ],
+      [
+        "buchen",
+        "hat gebucht",
+        "يحجز"
+      ],
+      [
+        "einpacken",
+        "hat eingepackt",
+        "يحزم"
+      ],
+      [
+        "mitnehmen",
+        "hat mitgenommen",
+        "يأخذ معه"
+      ],
+      [
+        "auspacken",
+        "hat ausgepackt",
+        "يفرغ الحقيبة"
+      ],
+      [
+        "übernachten",
+        "hat übernachtet",
+        "يبيت"
+      ],
+      [
+        "verpassen",
+        "hat verpasst",
+        "يفوّت"
+      ],
+      [
+        "besichtigen",
+        "hat besichtigt",
+        "يزور معلمًا"
+      ],
+      [
+        "besuchen",
+        "hat besucht",
+        "يزور"
+      ],
+      [
+        "wandern",
+        "ist gewandert",
+        "يمشي في الطبيعة"
+      ],
+      [
+        "spazieren gehen",
+        "ist spazieren gegangen",
+        "يتمشى"
+      ],
+      [
+        "shoppen gehen",
+        "ist shoppen gegangen",
+        "يذهب للتسوق"
+      ],
+      [
+        "schwimmen",
+        "ist/hat geschwommen",
+        "يسبح (بحسب السياق)"
+      ],
+      [
+        "liegen",
+        "hat gelegen",
+        "يقع / يرقد"
+      ],
+      [
+        "regnen",
+        "hat geregnet",
+        "تمطر"
+      ],
+      [
+        "schneien",
+        "hat geschneit",
+        "تثلج"
+      ],
+      [
+        "scheinen",
+        "hat geschienen",
+        "تسطع"
+      ],
+      [
+        "wehen",
+        "hat geweht",
+        "تهب"
+      ],
+      [
+        "schütten",
+        "hat geschüttet",
+        "تمطر بغزارة"
+      ],
+      [
+        "verschlafen",
+        "hat verschlafen",
+        "يتأخر بسبب النوم"
+      ],
+      [
+        "ausschlafen",
+        "hat ausgeschlafen",
+        "ينام حتى كفايته"
+      ],
+      [
+        "wecken",
+        "hat geweckt",
+        "يوقظ"
+      ],
+      [
+        "sich verfahren",
+        "hat sich verfahren",
+        "يضل الطريق بالقيادة"
+      ],
+      [
+        "zurückfinden",
+        "hat zurückgefunden",
+        "يجد طريق العودة"
+      ],
+      [
+        "benutzen",
+        "hat benutzt",
+        "يستخدم"
+      ],
+      [
+        "wünschen",
+        "hat gewünscht",
+        "يتمنى"
+      ],
+      [
+        "chillen",
+        "hat gechillt",
+        "يسترخي"
+      ],
+      [
+        "zahlen",
+        "hat gezahlt",
+        "يدفع"
+      ],
+      [
+        "sich anmelden",
+        "hat sich angemeldet",
+        "يسجل"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Ein Tag in Leipzig",
+        "text": "Sara und ihre Freundin Lina machen am Wochenende eine Städtereise nach Leipzig. Sie haben ein Doppelzimmer in einem kleinen Hotel reserviert. Am Samstag stehen sie um sieben Uhr auf, denn sie möchten viel sehen. Zuerst frühstücken sie im Hotel. Dann gehen sie zum Bahnhof und kaufen zwei Fahrkarten für die Straßenbahn.\n\nAm Vormittag besuchen sie ein Museum. Danach möchten sie im Park spazieren gehen, aber es beginnt zu regnen. Sara hat zum Glück einen Regenschirm dabei. Sie gehen in ein Café und trinken Tee. Um drei Uhr scheint die Sonne wieder. Jetzt können sie den Park besuchen. Am Abend essen sie in einem Restaurant. Lina ist müde, aber glücklich. Am Sonntag fahren beide nach Hause.",
+        "questions": [
+          {
+            "stem": "Was haben Sara und Lina reserviert?",
+            "correct": "Ein Doppelzimmer.",
+            "options": [
+              "Ein Doppelzimmer.",
+              "Zwei Einzelzimmer.",
+              "Ein Zelt."
+            ],
+            "why": "Doppelzimmer غرفة لشخصين."
+          },
+          {
+            "stem": "Warum stehen sie früh auf?",
+            "correct": "Sie möchten viel sehen.",
+            "options": [
+              "Sie möchten viel sehen.",
+              "Sie müssen arbeiten.",
+              "Der Zug fährt um sechs Uhr."
+            ],
+            "why": "denn sie möchten viel sehen."
+          },
+          {
+            "stem": "Warum gehen sie in ein Café?",
+            "correct": "Es beginnt zu regnen.",
+            "options": [
+              "Es beginnt zu regnen.",
+              "Das Museum ist geschlossen.",
+              "Sie haben keine Fahrkarten."
+            ],
+            "why": "بدأ المطر فغيّرن الخطة."
+          },
+          {
+            "stem": "Was hat Sara dabei?",
+            "correct": "Einen Regenschirm.",
+            "options": [
+              "Einen Regenschirm.",
+              "Einen Schlafsack.",
+              "Eine Badehose."
+            ],
+            "why": "Regenschirm."
+          },
+          {
+            "stem": "Wann fahren sie nach Hause?",
+            "correct": "Am Sonntag.",
+            "options": [
+              "Am Sonntag.",
+              "Am Samstagabend.",
+              "Am Montag."
+            ],
+            "why": "الأحد."
+          }
+        ]
+      },
+      {
+        "title": "Ein Zug zu spät",
+        "text": "Karim möchte seinen Freund in Hamburg besuchen. Sein Zug fährt am Freitag um 8 Uhr ab. Karim hat am Abend seinen Koffer gepackt. Der Pass, die Fahrkarte und sein Handy sind in seinem Rucksack. Aber am Morgen hat er verschlafen. Erst um halb acht ist er aufgestanden. Er zieht sich schnell an und nimmt ein Taxi zum Bahnhof.\n\nDort sieht er auf dem Schild: Der Zug hat 20 Minuten Verspätung. Karim ist froh. Er kauft ein Wasser und wartet auf Gleis 5. Um 8:20 Uhr fährt der Zug ab. In Hannover muss er umsteigen. Der nächste Zug kommt pünktlich. Am Mittag erreicht Karim Hamburg. Sein Freund wartet schon vor dem Bahnhof. Gemeinsam gehen sie zum Hotel und lassen das Gepäck dort. Danach besichtigen sie die Stadt.",
+        "questions": [
+          {
+            "stem": "Warum ist Karim spät?",
+            "correct": "Er hat verschlafen.",
+            "options": [
+              "Er hat verschlafen.",
+              "Sein Koffer ist kaputt.",
+              "Er hat keine Fahrkarte."
+            ],
+            "why": "verschlafen = لم يستيقظ في الموعد."
+          },
+          {
+            "stem": "Warum ist er am Bahnhof froh?",
+            "correct": "Der Zug hat Verspätung.",
+            "options": [
+              "Der Zug hat Verspätung.",
+              "Das Taxi ist kostenlos.",
+              "Sein Freund ist schon da."
+            ],
+            "why": "التأخير أنقذه من تفويت القطار."
+          },
+          {
+            "stem": "Von welchem Gleis fährt der Zug?",
+            "correct": "Gleis 5.",
+            "options": [
+              "Gleis 5.",
+              "Gleis 8.",
+              "Gleis 2."
+            ],
+            "why": "Gleis 5."
+          },
+          {
+            "stem": "Wo muss er umsteigen?",
+            "correct": "In Hannover.",
+            "options": [
+              "In Hannover.",
+              "In Hamburg.",
+              "In Leipzig."
+            ],
+            "why": "Hannover."
+          },
+          {
+            "stem": "Was machen sie nach dem Treffen zuerst?",
+            "correct": "Sie bringen das Gepäck ins Hotel.",
+            "options": [
+              "Sie bringen das Gepäck ins Hotel.",
+              "Sie fahren nach Hause.",
+              "Sie kaufen neue Fahrkarten."
+            ],
+            "why": "يتركان الحقائب في الفندق قبل مشاهدة المدينة."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Warum war Mia müde?",
+        "correct": "Sie ist sehr früh aufgestanden.",
+        "options": [
+          "Sie ist sehr früh aufgestanden.",
+          "Sie hat den Koffer verloren.",
+          "Sie hat keinen Bus gefunden."
+        ],
+        "why": "استيقظت مبكرًا جدًا."
+      },
+      {
+        "stem": "Wohin ist Mia am Freitag gefahren?",
+        "correct": "Nach Bremen.",
+        "options": [
+          "Nach Bremen.",
+          "Nach Berlin.",
+          "Nach Wien."
+        ],
+        "why": "nach Bremen."
+      },
+      {
+        "stem": "Mit wem ist sie gereist?",
+        "correct": "Mit ihrer Schwester.",
+        "options": [
+          "Mit ihrer Schwester.",
+          "Mit ihrem Chef.",
+          "Allein."
+        ],
+        "why": "mit ihrer Schwester."
+      },
+      {
+        "stem": "Warum sind sie nach dem Museum zurück zum Hotel gefahren?",
+        "correct": "Die Schwester hat die Kamera vergessen.",
+        "options": [
+          "Die Schwester hat die Kamera vergessen.",
+          "Das Museum war geschlossen.",
+          "Sie haben den Zug verpasst."
+        ],
+        "why": "الكاميرا منسية في الفندق."
+      },
+      {
+        "stem": "Wie war das Wetter am Nachmittag?",
+        "correct": "Sonnig und windig.",
+        "options": [
+          "Sonnig und windig.",
+          "Bewölkt und kalt.",
+          "Es hat geschneit."
+        ],
+        "why": "sonnig und windig."
+      },
+      {
+        "stem": "Was machen sie am Sonntag?",
+        "correct": "Sie fahren nach Hause.",
+        "options": [
+          "Sie fahren nach Hause.",
+          "Sie gehen in den Zoo.",
+          "Sie beginnen die Reise."
+        ],
+        "why": "العودة يوم الأحد."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Ein Zimmer reservieren",
+        "text": "Rezeption: Hotel Nord, guten Tag. Gast: Guten Tag! Ich möchte gerne ein Zimmer für zwei Nächte reservieren. Rezeption: Gerne. Wann möchten Sie anreisen? Gast: Am Freitag, den 10. Mai, gegen 18 Uhr. Ich reise allein und brauche ein Einzelzimmer. Rezeption: Wir haben noch ein Einzelzimmer frei. Es kostet 62 Euro pro Nacht, mit Frühstück. Gast: Das ist gut. Wann gibt es Frühstück? Rezeption: Von sieben bis zehn Uhr im Erdgeschoss. Gast: Und wie komme ich vom Bahnhof zum Hotel? Rezeption: Nehmen Sie den Bus Nummer 8 bis zur Haltestelle Parkstraße. Das Hotel liegt direkt gegenüber. Gast: Vielen Dank. Kann ich mit Karte zahlen? Rezeption: Ja, natürlich. Bringen Sie bitte Ihren Ausweis mit. Gast: Sehr gut, bis Freitag!",
+        "questions": [
+          {
+            "stem": "Wie lange bleibt der Gast?",
+            "correct": "Zwei Nächte.",
+            "options": [
+              "Zwei Nächte.",
+              "Eine Nacht.",
+              "Fünf Nächte."
+            ],
+            "why": "zwei Nächte."
+          },
+          {
+            "stem": "Welches Zimmer braucht er?",
+            "correct": "Ein Einzelzimmer.",
+            "options": [
+              "Ein Einzelzimmer.",
+              "Ein Doppelzimmer.",
+              "Ein Familienzimmer."
+            ],
+            "why": "يسافر بمفرده."
+          },
+          {
+            "stem": "Wie viel kostet eine Nacht?",
+            "correct": "62 Euro.",
+            "options": [
+              "62 Euro.",
+              "26 Euro.",
+              "72 Euro."
+            ],
+            "why": "62 Euro pro Nacht."
+          },
+          {
+            "stem": "Welche Buslinie nimmt er?",
+            "correct": "Nummer 8.",
+            "options": [
+              "Nummer 8.",
+              "Nummer 18.",
+              "Nummer 3."
+            ],
+            "why": "Bus Nummer 8."
+          },
+          {
+            "stem": "Was soll er mitbringen?",
+            "correct": "Den Ausweis.",
+            "options": [
+              "Den Ausweis.",
+              "Den Kassenbon.",
+              "Eine Regenjacke."
+            ],
+            "why": "Ausweis."
+          }
+        ]
+      },
+      {
+        "title": "Eine Änderung am Bahnhof",
+        "text": "Lautsprecher: Achtung, liebe Fahrgäste! Der Regionalexpress nach Bonn hat heute zehn Minuten Verspätung. Er fährt nicht wie geplant von Gleis zwei, sondern von Gleis sieben. Reisender: Entschuldigung, ich möchte nach Bonn fahren. Habe ich das richtig verstanden? Mitarbeiterin: Ja. Ihr Zug fährt erst um 11:10 Uhr von Gleis sieben. Reisender: Danke! Ich muss in Bonn umsteigen. Ich möchte nach Koblenz. Mitarbeiterin: Der Anschlusszug fährt um 12:05 Uhr. Sie haben genug Zeit. Reisender: Schön. Wo ist der Bahnsteig sieben? Mitarbeiterin: Gehen Sie die Treppe hinunter und dann geradeaus. Dort sehen Sie das Schild. Reisender: Vielen Dank. Ich habe noch eine Frage. Wo kann ich etwas trinken kaufen? Mitarbeiterin: Neben dem Eingang ist eine Bäckerei. Reisender: Super, ich hole mir ein Wasser.",
+        "questions": [
+          {
+            "stem": "Was ist das Ziel des ersten Zugs?",
+            "correct": "Bonn.",
+            "options": [
+              "Bonn.",
+              "Koblenz.",
+              "Berlin."
+            ],
+            "why": "الأول إلى Bonn، ثم Koblenz."
+          },
+          {
+            "stem": "Wie groß ist die Verspätung?",
+            "correct": "Zehn Minuten.",
+            "options": [
+              "Zehn Minuten.",
+              "Zwanzig Minuten.",
+              "Eine Stunde."
+            ],
+            "why": "zehn Minuten."
+          },
+          {
+            "stem": "Von welchem Gleis fährt er heute?",
+            "correct": "Gleis 7.",
+            "options": [
+              "Gleis 7.",
+              "Gleis 2.",
+              "Gleis 12."
+            ],
+            "why": "التغيير من 2 إلى 7."
+          },
+          {
+            "stem": "Wann fährt der Anschlusszug in Bonn?",
+            "correct": "Um 12:05 Uhr.",
+            "options": [
+              "Um 12:05 Uhr.",
+              "Um 11:10 Uhr.",
+              "Um 10:55 Uhr."
+            ],
+            "why": "12:05."
+          },
+          {
+            "stem": "Was kauft der Reisende?",
+            "correct": "Ein Wasser.",
+            "options": [
+              "Ein Wasser.",
+              "Eine Kamera.",
+              "Ein Souvenir."
+            ],
+            "why": "Wasser."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an ein Hotel",
+        "prompt": "اكتب 50–70 كلمة: احجز غرفة لشخصين، اذكر الوصول والمغادرة، اسأل عن السعر والفطور وكيف تصل من محطة القطار.",
+        "model": "Guten Tag, ich möchte ein Doppelzimmer für zwei Personen vom 10. bis zum 13. Juni reservieren. Wir kommen am Montag gegen 17 Uhr an. Wie viel kostet das Zimmer pro Nacht? Ist das Frühstück im Preis? Wie kommen wir vom Bahnhof zum Hotel? Vielen Dank für Ihre Antwort. Mit freundlichen Grüßen, Karim",
+        "check": "مدة الحجز · نوع الغرفة · الوصول · ثلاثة أسئلة · تحية وختام رسمي."
+      },
+      {
+        "title": "Mein Reisebericht",
+        "prompt": "اكتب قصة قصيرة 70–90 كلمة عن رحلة. أين؟ مع من؟ كيف سافرت؟ نشاطان + مشكلة وحل. استخدم zuerst/danach/zum Schluss وweil أو denn.",
+        "model": "Letzte Woche bin ich mit meinem Bruder nach Alexandria gefahren. Zuerst haben wir im Hotel unser Gepäck abgegeben. Danach sind wir zum Strand gegangen. Das Wetter war sonnig. Am nächsten Tag hat es geregnet. Wir sind in ein Museum gegangen, weil wir nicht am Strand bleiben konnten. Zum Glück war das Museum sehr schön. Zum Schluss haben wir ein Souvenir gekauft. Am Freitag sind wir nach Kairo zurückgefahren.",
+        "check": "تسلسل زمني · Perfekt مع المساعد الصحيح · سبب ونتيجة · تاريخ ومكان · خاتمة."
+      },
+      {
+        "title": "Fahrplan: Verbindung erklären",
+        "prompt": "جدول خيالي: Köln Hbf ab 09:15 Gleis 4 → Bonn Hbf an 09:45؛ Bonn ab 10:00 Gleis 2 → Koblenz an 10:50. اكتب 5 جمل لصديق تشرح فيها الطريق والتبديل وموعد الوصول.",
+        "model": "Nimm in Köln den Zug um neun Uhr fünfzehn von Gleis vier. Du kommst um neun Uhr fünfundvierzig in Bonn an. Dort musst du umsteigen. Der nächste Zug fährt um zehn Uhr von Gleis zwei ab. Du kommst um zehn Uhr fünfzig in Koblenz an.",
+        "check": "Abfahrt/Ankunft · Gleis · umsteigen · أوقات دقيقة · imperativ أو Modalverb. تطبيق أصلي لنمط G4 من Lesen & Schreiben A1."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Am Bahnhof: Nach dem Weg fragen",
+        "prompt": "موقف: ستسافر إلى مدينة أخرى، لا تعرف الرصيف، وتسأل عن موعد القطار والتأخير وهل تحتاج التبديل. قم بدوري المسافر والموظف.",
+        "model": "Entschuldigung, wie komme ich nach Bonn? – Nehmen Sie den Zug von Gleis 4. – Wann fährt er ab? – Um neun Uhr. – Muss ich umsteigen? – Nein, der Zug fährt direkt nach Bonn. – Vielen Dank! – Gute Reise!",
+        "check": "Wo/Wohin · Abfahrt/Gleis · umsteigen · سؤال واستماع · شكر."
+      },
+      {
+        "title": "Ferienplanung mit einem Freund",
+        "prompt": "تحدث مع صديق عن المكان والطقس والمواصلات والأنشطة. قدّم اختيارين وسببًا لكل واحد، ثم اتفق على خطة. تحدث 60–90 ثانية.",
+        "model": "Ich möchte am Wochenende nach Köln fahren, weil ich die Stadt besichtigen möchte. Wir können mit dem Zug fahren, denn das ist praktisch. Am Samstag soll es regnen. Zuerst gehen wir ins Museum. Am Sonntag scheint die Sonne. Dann können wir am Rhein spazieren gehen. Was meinst du?",
+        "check": "وجهة وحرف الجر · weil/denn بترتيب صحيح · خطة وأوقات · نشاطات وسبب."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "ab",
+      "form": "Ausdruck / Präposition",
+      "ar": "هيا / ابتداءً من",
+      "example": "Ab in die Ferien!",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Badeurlaub",
+      "form": "die Badeurlaube",
+      "ar": "إجازة على البحر",
+      "example": "Wir machen Badeurlaub am Meer.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Campingurlaub",
+      "form": "die Campingurlaube",
+      "ar": "إجازة تخييم",
+      "example": "Beim Campingurlaub schlafen wir im Zelt.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Skiurlaub",
+      "form": "die Skiurlaube",
+      "ar": "إجازة تزلج",
+      "example": "Im Januar machen wir Skiurlaub.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Snowboardurlaub",
+      "form": "die Snowboardurlaube",
+      "ar": "إجازة تزلج بلوح",
+      "example": "Sie plant einen Snowboardurlaub.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Stadturlaub",
+      "form": "die Stadturlaube",
+      "ar": "إجازة في مدينة",
+      "example": "Ein Stadturlaub ist oft interessant.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Badeanzug",
+      "form": "die Badeanzüge",
+      "ar": "مايوه قطعة واحدة",
+      "example": "Ich brauche einen Badeanzug.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Badehose",
+      "form": "die Badehosen",
+      "ar": "مايوه رجالي",
+      "example": "Die Badehose ist im Koffer.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Bikini",
+      "form": "die Bikinis",
+      "ar": "مايوه قطعتان",
+      "example": "Sie hat einen Bikini gekauft.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Gepäck",
+      "form": "Singular",
+      "ar": "أمتعة",
+      "example": "Wo ist mein Gepäck?",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Geschirr",
+      "form": "Singular",
+      "ar": "أطباق وأوانٍ",
+      "example": "Wir spülen das Geschirr.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Handschuh",
+      "form": "die Handschuhe",
+      "ar": "قفاز",
+      "example": "Im Schnee trage ich Handschuhe.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Handtasche",
+      "form": "die Handtaschen",
+      "ar": "حقيبة يد",
+      "example": "Der Pass ist in der Handtasche.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Helm",
+      "form": "die Helme",
+      "ar": "خوذة",
+      "example": "Er trägt einen Helm.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Regenjacke",
+      "form": "die Regenjacken",
+      "ar": "سترة مطر",
+      "example": "Nimm die Regenjacke mit!",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Regenschirm",
+      "form": "die Regenschirme",
+      "ar": "مظلة مطر",
+      "example": "Ich habe einen Regenschirm dabei.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Reiseführer",
+      "form": "die Reiseführer",
+      "ar": "دليل سياحي (كتاب أو شخص)",
+      "example": "Im Reiseführer steht die Adresse.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Reisetasche",
+      "form": "die Reisetaschen",
+      "ar": "حقيبة سفر",
+      "example": "Ich packe die Reisetasche.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Schlafsack",
+      "form": "die Schlafsäcke",
+      "ar": "كيس نوم",
+      "example": "Der Schlafsack ist warm.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Seife",
+      "form": "die Seifen",
+      "ar": "صابون",
+      "example": "Ich habe eine Seife eingepackt.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Sonnenbrille",
+      "form": "die Sonnenbrillen",
+      "ar": "نظارة شمس",
+      "example": "Wo ist meine Sonnenbrille?",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Sonnencreme",
+      "form": "die Sonnencremes",
+      "ar": "واقي شمس",
+      "example": "Wir nehmen Sonnencreme mit.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Winterjacke",
+      "form": "die Winterjacken",
+      "ar": "جاكيت شتوي",
+      "example": "Für die Berge brauche ich eine Winterjacke.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Zelt",
+      "form": "die Zelte",
+      "ar": "خيمة",
+      "example": "Das Zelt ist klein.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "einpacken",
+      "form": "hat eingepackt",
+      "ar": "يحزم الأمتعة",
+      "example": "Hast du den Pass eingepackt?",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Kofferpacken",
+      "form": "Singular",
+      "ar": "تحضير حقيبة السفر",
+      "example": "Das Kofferpacken dauert eine Stunde.",
+      "category": "Urlaub & Gepäck · أنواع الإجازة والأمتعة",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Städtereise",
+      "form": "die Städtereisen",
+      "ar": "رحلة لزيارة مدينة",
+      "example": "Wir machen eine Städtereise nach Wien.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Stadtführung",
+      "form": "die Stadtführungen",
+      "ar": "جولة إرشادية في المدينة",
+      "example": "Die Stadtführung beginnt um zehn.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Anmeldung",
+      "form": "die Anmeldungen",
+      "ar": "تسجيل",
+      "example": "Bitte füllen Sie die Anmeldung aus.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Ausweis",
+      "form": "die Ausweise",
+      "ar": "بطاقة هوية",
+      "example": "Zeigen Sie bitte Ihren Ausweis.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "da vorne",
+      "form": "Ausdruck",
+      "ar": "هناك في الأمام",
+      "example": "Die Rezeption ist da vorne.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Daten",
+      "form": "Plural",
+      "ar": "بيانات",
+      "example": "Schreiben Sie Ihre Daten hier.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Doppelzimmer",
+      "form": "die Doppelzimmer",
+      "ar": "غرفة لشخصين",
+      "example": "Wir haben ein Doppelzimmer reserviert.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Einzelzimmer",
+      "form": "die Einzelzimmer",
+      "ar": "غرفة فردية",
+      "example": "Ich möchte ein Einzelzimmer.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Karte (Zahlung)",
+      "form": "die Karten",
+      "ar": "بطاقة دفع",
+      "example": "Kann ich mit Karte bezahlen?",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Papiere",
+      "form": "Plural",
+      "ar": "الأوراق الرسمية",
+      "example": "Haben Sie Ihre Papiere dabei?",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Pass",
+      "form": "die Pässe",
+      "ar": "جواز السفر",
+      "example": "Mein Pass ist im Rucksack.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "reservieren",
+      "form": "hat reserviert",
+      "ar": "يحجز",
+      "example": "Ich habe ein Zimmer reserviert.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Rezeption",
+      "form": "die Rezeptionen",
+      "ar": "الاستقبال",
+      "example": "Fragen Sie an der Rezeption.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "so",
+      "form": "Adverb / Gesprächspartikel",
+      "ar": "هكذا / حسنًا",
+      "example": "So, jetzt sind wir da.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "unten",
+      "form": "Adverb",
+      "ar": "بالأسفل",
+      "example": "Das Frühstück ist unten.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "wünschen",
+      "form": "hat gewünscht",
+      "ar": "يتمنى / يرغب",
+      "example": "Ich wünsche Ihnen eine gute Reise.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Bergtour",
+      "form": "die Bergtouren",
+      "ar": "جولة جبلية",
+      "example": "Die Bergtour dauert drei Stunden.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "spazieren gehen",
+      "form": "ist spazieren gegangen",
+      "ar": "يتمشى",
+      "example": "Wir gehen am Fluss spazieren.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die/das Tram",
+      "form": "die Trams",
+      "ar": "ترام",
+      "example": "In Basel fahren wir mit dem Tram.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Vorschlag",
+      "form": "die Vorschläge",
+      "ar": "اقتراح",
+      "example": "Dein Vorschlag gefällt mir.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "danach",
+      "form": "Adverb",
+      "ar": "بعد ذلك",
+      "example": "Danach gehen wir zum Bahnhof.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Schluss",
+      "form": "die Schlüsse",
+      "ar": "ختام / نهاية",
+      "example": "Der Schluss der Geschichte ist schön.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "zum Schluss",
+      "form": "Ausdruck",
+      "ar": "في النهاية",
+      "example": "Zum Schluss kaufen wir Souvenirs.",
+      "category": "Städtereise & Hotel · رحلة مدينة وفندق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "einsteigen",
+      "form": "ist eingestiegen",
+      "ar": "يركب وسيلة نقل",
+      "example": "Steigen Sie bitte vorne ein.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Haltestelle",
+      "form": "die Haltestellen",
+      "ar": "موقف حافلة أو ترام",
+      "example": "Die Haltestelle ist gegenüber.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Route",
+      "form": "die Routen",
+      "ar": "مسار",
+      "example": "Welche Route nehmen wir?",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "umsteigen",
+      "form": "ist umgestiegen",
+      "ar": "يبدل وسيلة النقل",
+      "example": "In Köln müssen wir umsteigen.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "benutzen",
+      "form": "hat benutzt",
+      "ar": "يستخدم",
+      "example": "Benutzen Sie bitte den Eingang links.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Nummer",
+      "form": "die Nummern",
+      "ar": "رقم",
+      "example": "Wir nehmen den Bus Nummer 8.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Platz",
+      "form": "die Plätze",
+      "ar": "مكان / ميدان",
+      "example": "Der Bus hält am Platz.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "abfahren",
+      "form": "ist abgefahren",
+      "ar": "يغادر / ينطلق",
+      "example": "Wann fährt der Zug ab?",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Abfahrt",
+      "form": "die Abfahrten",
+      "ar": "المغادرة / موعد الانطلاق",
+      "example": "Die Abfahrt ist um 14 Uhr.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "alle",
+      "form": "Ausdruck",
+      "ar": "كل / كل مدة",
+      "example": "Der Bus kommt alle zehn Minuten.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Ankunft",
+      "form": "die Ankünfte",
+      "ar": "الوصول",
+      "example": "Die Ankunft ist um 18 Uhr.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Ausgang",
+      "form": "die Ausgänge",
+      "ar": "مخرج",
+      "example": "Gehen Sie zum Ausgang B.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "aussteigen",
+      "form": "ist ausgestiegen",
+      "ar": "ينزل من وسيلة نقل",
+      "example": "Wir steigen an der nächsten Station aus.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Bahnsteig",
+      "form": "die Bahnsteige",
+      "ar": "رصيف محطة",
+      "example": "Wir warten auf dem Bahnsteig.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Ecke",
+      "form": "die Ecken",
+      "ar": "ناصية / ركن",
+      "example": "Das Hotel liegt an der Ecke.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Flughafen",
+      "form": "die Flughäfen",
+      "ar": "مطار",
+      "example": "Wie komme ich zum Flughafen?",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "gegenüber",
+      "form": "+ Dativ",
+      "ar": "مقابل",
+      "example": "Das Hotel liegt gegenüber dem Bahnhof.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Gleis",
+      "form": "die Gleise",
+      "ar": "مسار القطار / رقم الرصيف",
+      "example": "Der Zug fährt von Gleis 4 ab.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "nehmen",
+      "form": "hat genommen · er nimmt",
+      "ar": "يأخذ",
+      "example": "Nehmen Sie den Bus Nummer 8.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "denn",
+      "form": "Konjunktion · Position 0",
+      "ar": "لأن",
+      "example": "Ich nehme den Bus, denn ich bin müde.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Postkarte",
+      "form": "die Postkarten",
+      "ar": "بطاقة بريدية",
+      "example": "Ich schreibe eine Postkarte.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "shoppen gehen",
+      "form": "ist shoppen gegangen",
+      "ar": "يذهب للتسوق",
+      "example": "Am Nachmittag gehen wir shoppen.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Tante",
+      "form": "die Tanten",
+      "ar": "عمة / خالة",
+      "example": "Ich besuche meine Tante.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Zoo",
+      "form": "die Zoos",
+      "ar": "حديقة حيوان",
+      "example": "Die Kinder möchten in den Zoo.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Kunst",
+      "form": "die Künste",
+      "ar": "فن",
+      "example": "Sie interessiert sich für Kunst.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Sehenswürdigkeit",
+      "form": "die Sehenswürdigkeiten",
+      "ar": "معلم سياحي",
+      "example": "Wir besuchen viele Sehenswürdigkeiten.",
+      "category": "Unterwegs · المواصلات والطريق",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Auskunft",
+      "form": "die Auskünfte",
+      "ar": "معلومة / استعلامات",
+      "example": "Ich frage an der Auskunft nach dem Zug.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "außerhalb",
+      "form": "+ Genitiv",
+      "ar": "خارج نطاق",
+      "example": "Das Hotel liegt außerhalb der Stadt.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der/die Bekannte",
+      "form": "die Bekannten",
+      "ar": "شخص تعرفه",
+      "example": "Ich besuche einen Bekannten in Wien.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "erst",
+      "form": "Adverb",
+      "ar": "أولًا / فقط",
+      "example": "Erst gehen wir zum Hotel.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "etwas",
+      "form": "Pronomen / Adverb",
+      "ar": "شيء / قليلًا",
+      "example": "Es ist etwas kalt.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "froh",
+      "form": "Adjektiv",
+      "ar": "سعيد / مسرور",
+      "example": "Ich bin froh, dass du da bist.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Handy-Akku",
+      "form": "die Handy-Akkus",
+      "ar": "بطارية الهاتف",
+      "example": "Mein Handy-Akku ist leer.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Jugendherberge",
+      "form": "die Jugendherbergen",
+      "ar": "بيت شباب",
+      "example": "Wir schlafen in einer Jugendherberge.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "k.o.",
+      "form": "Adjektiv · Umgangssprache",
+      "ar": "منهك جدًا",
+      "example": "Nach der Reise bin ich k.o.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "losfahren",
+      "form": "ist losgefahren",
+      "ar": "ينطلق",
+      "example": "Wir sind um sieben losgefahren.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Mann",
+      "form": "die Männer / Ausruf „Mann!“",
+      "ar": "الرجل / يا إلهي في التعجب",
+      "example": "Mann, bin ich müde!",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Pension",
+      "form": "die Pensionen",
+      "ar": "نُزل / بنسيون",
+      "example": "Die Pension kostet wenig.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Reisebericht",
+      "form": "die Reiseberichte",
+      "ar": "تقرير رحلة",
+      "example": "Ich schreibe einen Reisebericht.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "sauber",
+      "form": "Adjektiv",
+      "ar": "نظيف",
+      "example": "Das Zimmer ist sauber.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Schaffner",
+      "form": "die Schaffner",
+      "ar": "مفتش تذاكر",
+      "example": "Der Schaffner kontrolliert die Tickets.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Schaffnerin",
+      "form": "die Schaffnerinnen",
+      "ar": "مفتشة تذاكر",
+      "example": "Die Schaffnerin hilft mir.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "tatsächlich",
+      "form": "Adverb",
+      "ar": "بالفعل / فعلاً",
+      "example": "Der Zug ist tatsächlich pünktlich.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "übernachten",
+      "form": "hat übernachtet",
+      "ar": "يبيت",
+      "example": "Wir haben in einem Hotel übernachtet.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "verpassen",
+      "form": "hat verpasst",
+      "ar": "يفوّت / لا يلحق",
+      "example": "Ich habe den Zug verpasst.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "wecken",
+      "form": "hat geweckt",
+      "ar": "يوقظ",
+      "example": "Kannst du mich morgen wecken?",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "zurückfahren",
+      "form": "ist zurückgefahren",
+      "ar": "يرجع بوسيلة نقل",
+      "example": "Am Sonntag sind wir zurückgefahren.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "zurückfinden",
+      "form": "hat zurückgefunden",
+      "ar": "يجد طريق العودة",
+      "example": "Wir haben zum Hotel zurückgefunden.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Art",
+      "form": "die Arten",
+      "ar": "نوع / طريقة",
+      "example": "Welche Art von Urlaub magst du?",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Fragewort",
+      "form": "die Fragewörter",
+      "ar": "أداة استفهام",
+      "example": "„Warum“ ist ein Fragewort.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Grund",
+      "form": "die Gründe",
+      "ar": "سبب",
+      "example": "Was ist der Grund für die Reise?",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Weise",
+      "form": "die Weisen (Art und Weise غالبًا مفرد)",
+      "ar": "كيفية / أسلوب",
+      "example": "Auf diese Weise geht es schnell.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "chillen",
+      "form": "hat gechillt · Umgangssprache",
+      "ar": "يسترخي / يروّق",
+      "example": "Am Strand haben wir gechillt.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "gehören",
+      "form": "hat gehört · + Dativ",
+      "ar": "يخص / ينتمي",
+      "example": "Wem gehört diese Tasche?",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Lieblingsfarbe",
+      "form": "die Lieblingsfarben",
+      "ar": "اللون المفضل",
+      "example": "Blau ist meine Lieblingsfarbe.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Reise",
+      "form": "die Reisen",
+      "ar": "رحلة",
+      "example": "Die Reise war schön.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Skifahren",
+      "form": "Singular",
+      "ar": "التزلج",
+      "example": "Skifahren macht Spaß.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Video",
+      "form": "die Videos",
+      "ar": "فيديو",
+      "example": "Ich habe ein kurzes Video gemacht.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "wunderbar",
+      "form": "Adjektiv",
+      "ar": "رائع",
+      "example": "Das Wetter ist wunderbar.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Deutschbuch",
+      "form": "die Deutschbücher",
+      "ar": "كتاب ألماني لتعلم اللغة",
+      "example": "Mein Deutschbuch liegt im Koffer.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Flug",
+      "form": "die Flüge",
+      "ar": "رحلة طيران",
+      "example": "Der Flug dauert zwei Stunden.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Wortliste",
+      "form": "die Wortlisten",
+      "ar": "قائمة كلمات",
+      "example": "Lerne die Wortliste.",
+      "category": "Reisebericht & Probleme · تقرير ومشكلات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Himmelsrichtung",
+      "form": "die Himmelsrichtungen",
+      "ar": "اتجاه جغرافي",
+      "example": "Welche Himmelsrichtung ist das?",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Karte (Landkarte)",
+      "form": "die Karten",
+      "ar": "خريطة",
+      "example": "Schau auf die Karte.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "liegen",
+      "form": "hat gelegen · er liegt",
+      "ar": "يقع / يرقد",
+      "example": "Köln liegt im Westen Deutschlands.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Norden",
+      "form": "Singular",
+      "ar": "الشمال",
+      "example": "Im Norden regnet es.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Osten",
+      "form": "Singular",
+      "ar": "الشرق",
+      "example": "Im Osten ist es sonnig.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Süden",
+      "form": "Singular",
+      "ar": "الجنوب",
+      "example": "Wir fahren in den Süden.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "vorne",
+      "form": "Adverb",
+      "ar": "في المقدمة",
+      "example": "Der Eingang ist vorne.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Westen",
+      "form": "Singular",
+      "ar": "الغرب",
+      "example": "Im Westen gibt es Wolken.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Berg",
+      "form": "die Berge",
+      "ar": "جبل",
+      "example": "Der Berg ist sehr hoch.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "bewölkt",
+      "form": "Adjektiv",
+      "ar": "غائم",
+      "example": "Heute ist es bewölkt.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Burg",
+      "form": "die Burgen",
+      "ar": "قلعة",
+      "example": "Wir haben eine Burg besichtigt.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Grad",
+      "form": "die Grade (Temperatur meist ohne Endung)",
+      "ar": "درجة",
+      "example": "Heute sind es 20 Grad.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Pech",
+      "form": "Singular",
+      "ar": "سوء الحظ",
+      "example": "So ein Pech, der Zug ist weg!",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "schneien",
+      "form": "hat geschneit",
+      "ar": "تتساقط الثلوج",
+      "example": "Heute hat es geschneit.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "sonnig",
+      "form": "Adjektiv",
+      "ar": "مشمس",
+      "example": "Morgen wird es sonnig.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Traum",
+      "form": "die Träume",
+      "ar": "حلم",
+      "example": "Eine Reise nach Rom ist mein Traum.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Urlaubsnachricht",
+      "form": "die Urlaubsnachrichten",
+      "ar": "رسالة من الإجازة",
+      "example": "Ich schicke euch eine Urlaubsnachricht.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Wetterbericht",
+      "form": "die Wetterberichte",
+      "ar": "نشرة الطقس",
+      "example": "Wir hören den Wetterbericht.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Wind",
+      "form": "die Winde",
+      "ar": "رياح",
+      "example": "Der Wind ist stark.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Wolke",
+      "form": "die Wolken",
+      "ar": "سحابة",
+      "example": "Am Himmel sind viele Wolken.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "zum Glück",
+      "form": "Ausdruck",
+      "ar": "لحسن الحظ",
+      "example": "Zum Glück haben wir ein Taxi gefunden.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Schnee",
+      "form": "Singular",
+      "ar": "ثلج",
+      "example": "In den Bergen liegt Schnee.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "windig",
+      "form": "Adjektiv",
+      "ar": "عاصف",
+      "example": "An der Küste ist es windig.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Hitze",
+      "form": "Singular",
+      "ar": "حر شديد",
+      "example": "Die Hitze macht mich müde.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Mistwetter",
+      "form": "Singular · Umgangssprache",
+      "ar": "طقس سيئ (دارج)",
+      "example": "So ein Mistwetter!",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "schütten",
+      "form": "hat geschüttet",
+      "ar": "يمطر بغزارة / يصب",
+      "example": "Draußen schüttet es.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "selten",
+      "form": "Adverb / Adjektiv",
+      "ar": "نادرًا / نادر",
+      "example": "Hier schneit es selten.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "einmal",
+      "form": "Adverb",
+      "ar": "مرة واحدة",
+      "example": "Ich möchte einmal nach Berlin fahren.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Reiseziel",
+      "form": "die Reiseziele",
+      "ar": "وجهة سفر",
+      "example": "Was ist dein Reiseziel?",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Abschnitt",
+      "form": "die Abschnitte",
+      "ar": "فقرة / مقطع",
+      "example": "Lies den ersten Abschnitt.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Angebot",
+      "form": "die Angebote",
+      "ar": "عرض / خيارات متاحة",
+      "example": "Es gibt viele Angebote für Familien.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Bewegung",
+      "form": "die Bewegungen",
+      "ar": "حركة",
+      "example": "Beim Wandern habe ich viel Bewegung.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der/die Deutsche",
+      "form": "die Deutschen",
+      "ar": "ألماني / ألمانية",
+      "example": "Ein Deutscher hat uns geholfen.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "das Dorf",
+      "form": "die Dörfer",
+      "ar": "قرية",
+      "example": "Das Dorf liegt am See.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Insel",
+      "form": "die Inseln",
+      "ar": "جزيرة",
+      "example": "Wir fahren auf eine Insel.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Kultur",
+      "form": "die Kulturen",
+      "ar": "ثقافة",
+      "example": "Wir lernen die Kultur kennen.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "die Landschaft",
+      "form": "die Landschaften",
+      "ar": "منظر طبيعي",
+      "example": "Die Landschaft ist wunderschön.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "populär",
+      "form": "Adjektiv",
+      "ar": "شائع / محبوب",
+      "example": "Das Reiseziel ist sehr populär.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Strand",
+      "form": "die Strände",
+      "ar": "شاطئ",
+      "example": "Wir gehen zum Strand.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Traumurlaub",
+      "form": "die Traumurlaube",
+      "ar": "إجازة الأحلام",
+      "example": "Das war mein Traumurlaub.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "wunderschön",
+      "form": "Adjektiv",
+      "ar": "جميل جدًا",
+      "example": "Die Aussicht ist wunderschön.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Urlaubsort",
+      "form": "die Urlaubsorte",
+      "ar": "مكان الإجازة",
+      "example": "Der Urlaubsort liegt am Meer.",
+      "category": "Wetter & Reiseziele · الطقس ووجهات السفر",
+      "source": "Glossar Netzwerk neu A1 · 49–53"
+    },
+    {
+      "de": "der Urlaub",
+      "form": "die Urlaube",
+      "ar": "إجازة",
+      "example": "Wann hast du Urlaub?",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Koffer",
+      "form": "die Koffer",
+      "ar": "حقيبة سفر",
+      "example": "Mein Koffer ist schwer.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Rucksack",
+      "form": "die Rucksäcke",
+      "ar": "حقيبة ظهر",
+      "example": "Der Rucksack ist praktisch.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Fahrkarte",
+      "form": "die Fahrkarten",
+      "ar": "تذكرة مواصلات",
+      "example": "Ich kaufe eine Fahrkarte.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Verspätung",
+      "form": "die Verspätungen",
+      "ar": "تأخير",
+      "example": "Der Zug hat Verspätung.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "pünktlich",
+      "form": "Adjektiv",
+      "ar": "في الموعد",
+      "example": "Der Bus kommt pünktlich.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Campingplatz",
+      "form": "die Campingplätze",
+      "ar": "مكان تخييم",
+      "example": "Der Campingplatz liegt am Fluss.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Wohnwagen",
+      "form": "die Wohnwagen",
+      "ar": "كرفان",
+      "example": "Wir fahren mit dem Wohnwagen.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "besichtigen",
+      "form": "hat besichtigt",
+      "ar": "يزور معلمًا بغرض المشاهدة",
+      "example": "Wir haben das Museum besichtigt.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "wandern",
+      "form": "ist gewandert",
+      "ar": "يسير في الطبيعة",
+      "example": "Wir sind in den Bergen gewandert.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "verschlafen",
+      "form": "hat verschlafen",
+      "ar": "يفوّت الموعد بسبب النوم",
+      "example": "Ich habe gestern verschlafen.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "ausschlafen",
+      "form": "hat ausgeschlafen",
+      "ar": "ينام حتى يشبع نومًا",
+      "example": "Heute kann ich ausschlafen.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "sich verfahren",
+      "form": "hat sich verfahren",
+      "ar": "يضل الطريق بالقيادة",
+      "example": "Wir haben uns auf dem Weg verfahren.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "man",
+      "form": "Indefinitpronomen · Verb 3. Person Singular",
+      "ar": "المرء / الناس عمومًا",
+      "example": "Man kann hier gut essen.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "weil",
+      "form": "Konjunktion · Nebensatz",
+      "ar": "لأن، الفعل في الآخر",
+      "example": "Ich gehe nicht raus, weil es regnet.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Zug",
+      "form": "die Züge",
+      "ar": "قطار",
+      "example": "Der Zug ist voll.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Straßenbahn",
+      "form": "die Straßenbahnen",
+      "ar": "ترام",
+      "example": "Ich fahre mit der Straßenbahn.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Hotel",
+      "form": "die Hotels",
+      "ar": "فندق",
+      "example": "Unser Hotel hat einen Garten.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Museum",
+      "form": "die Museen",
+      "ar": "متحف",
+      "example": "Wir besuchen heute ein Museum.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Altstadt",
+      "form": "die Altstädte",
+      "ar": "المدينة القديمة",
+      "example": "Die Altstadt ist sehr schön.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Buchung",
+      "form": "die Buchungen",
+      "ar": "حجز",
+      "example": "Ich bestätige die Buchung.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Reservierung",
+      "form": "die Reservierungen",
+      "ar": "حجز",
+      "example": "Ich habe eine Reservierung.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "هدف / وجهة",
+      "example": "Unser Ziel ist Hamburg.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Unterkunft",
+      "form": "die Unterkünfte",
+      "ar": "إقامة / سكن مؤقت",
+      "example": "Wir suchen eine günstige Unterkunft.",
+      "category": "Erweiterung · تطبيقات الرحلة من مذكرة الفصل",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    }
+  ]
+}

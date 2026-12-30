@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "A2-6",
+    "num": 6,
+    "level": "A2.1",
+    "title": "Unterwegs und auf Reisen",
+    "ar": "السفر والمواعيد",
+    "topics": [
+      16,
+      17,
+      1
+    ],
+    "rule": "عند وصف الأشياء نغيّر نهاية الصفة حسب الأداة والحالة: der schnelle Zug / einen schnellen Zug / mit dem schnellen Zug؛ صفة بعد أداة نكرة: ein schneller Zug. في المحطة اسأل عن اتجاه الرحلة، الذهاب والعودة والمواعيد.",
+    "words": [
+      {
+        "de": "die Fahrkarte, -n",
+        "ar": "تذكرة"
+      },
+      {
+        "de": "die Rückfahrt, -en",
+        "ar": "رحلة العودة"
+      },
+      {
+        "de": "der Schalter, -",
+        "ar": "شباك"
+      },
+      {
+        "de": "die Durchsage, -n",
+        "ar": "إعلان صوتي"
+      },
+      {
+        "de": "den Zug verpassen",
+        "ar": "يفوته القطار"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich nehme einen frühen Zug.",
+        "ar": "سأستقل قطارًا مبكرًا."
+      },
+      {
+        "de": "Wir fahren mit dem nächsten Zug.",
+        "ar": "نسافر بالقطار التالي."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich möchte eine ___ Fahrkarte. (günstig)",
+        "correct": "günstige",
+        "options": [
+          "günstige",
+          "günstigen",
+          "günstiger"
+        ],
+        "why": "eine + اسم مؤنث في Akkusativ: -e."
+      },
+      {
+        "stem": "Wir fahren mit dem ___ Zug. (neu)",
+        "correct": "neuen",
+        "options": [
+          "neuen",
+          "neue",
+          "neues"
+        ],
+        "why": "في Dativ بعد dem: -en."
+      }
+    ],
+    "speaking": "احجز تذكرة ذهاب وعودة: الوجهة، التاريخ، الساعة، السعر.",
+    "writing": "اكتب رسالة لشخص ينتظرك واشرح تأخر القطار.",
+    "model": "Hallo, mein Zug hat Verspätung. Ich komme erst um 18 Uhr an. Bitte warte nicht am Bahnhof.",
+    "listening": "Der Zug nach Mainz fährt um zehn Uhr von Gleis vier. Er hat heute zwanzig Minuten Verspätung.",
+    "listenQ": {
+      "stem": "Wann fährt er regulär?",
+      "correct": "Um zehn Uhr.",
+      "options": [
+        "Um zehn Uhr.",
+        "Um vier Uhr.",
+        "Um zwanzig Uhr."
+      ],
+      "why": "موعده الأصلي العاشرة."
+    },
+    "reading": {
+      "text": "Ihre Fahrkarte gilt nur für den gebuchten Zug. Wenn dieser ausfällt, informieren Sie sich bitte am Schalter über die nächste Verbindung.",
+      "q": {
+        "stem": "Was soll man bei einem Ausfall tun?",
+        "correct": "Sich am Schalter informieren.",
+        "options": [
+          "Sich am Schalter informieren.",
+          "Eine neue Reise buchen ohne Rückfrage.",
+          "Zu Hause bleiben."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

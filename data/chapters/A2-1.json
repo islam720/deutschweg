@@ -1,0 +1,2660 @@
+{
+  "chapter": {
+    "id": "A2-1",
+    "num": 1,
+    "level": "A2.1",
+    "title": "Und was machst du?",
+    "ar": "الحياة والعمل والتجارب والتغييرات في الماضي والحاضر",
+    "topics": [
+      1,
+      2,
+      18,
+      28
+    ],
+    "rule": "للحديث عن تجاربك وتغييرات حياتك: استخدم Perfekt للأحداث المنتهية (مع التمييز الدقيق بين haben و sein، ومعرفة الأفعال المنفصلة وغير المنفصلة)، و war/hatte في الماضي البسيط. قدّم السبب بـ weil (الفعل في النهاية) أو denn (ترتيب عادي)، وقدّم النتيجة أو التناقض بـ deshalb و trotzdem (الفعل في الموضع الثاني مباشرة بعدهما).",
+    "words": [
+      {
+        "de": "die Erfahrung",
+        "form": "die Erfahrungen",
+        "ar": "الخبرة / التجربة",
+        "example": "In meinem letzten Job habe ich viele wichtige Erfahrungen gesammelt.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Veränderung",
+        "form": "die Veränderungen",
+        "ar": "التغيير",
+        "example": "Der Umzug in eine neue Stadt war eine große Veränderung.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Lebenslauf",
+        "form": "die Lebensläufe",
+        "ar": "السيرة الذاتية",
+        "example": "Für die Bewerbung schreibe ich meinen Lebenslauf neu.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Biografie",
+        "form": "die Biografien",
+        "ar": "السيرة الحياتية",
+        "example": "Im Kurs lesen wir kurze Biografien aus verschiedenen Ländern.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Heimat",
+        "form": "Singular",
+        "ar": "الوطن",
+        "example": "Ich telefoniere jeden Sonntag mit meiner Familie in der Heimat.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Ausland",
+        "form": "im Ausland / ins Ausland",
+        "ar": "الخارج (خارج البلاد)",
+        "example": "Viele Pflegekräfte möchten Erfahrungen im Ausland sammeln.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Anfang",
+        "form": "die Anfänge (am Anfang)",
+        "ar": "البداية",
+        "example": "Am Anfang war die neue Sprache schwierig, aber jetzt geht es besser.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Ziel",
+        "form": "die Ziele",
+        "ar": "الهدف",
+        "example": "Mein Ziel ist es, nächstes Jahr die B2-Prüfung zu bestehen.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Plan",
+        "form": "die Pläne",
+        "ar": "الخطة",
+        "example": "Hast du schon Pläne für das nächste Jahr?",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Entscheidung",
+        "form": "die Entscheidungen",
+        "ar": "القرار",
+        "example": "Der Wechsel in eine andere Abteilung war eine gute Entscheidung.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Chance",
+        "form": "die Chancen",
+        "ar": "الفرصة",
+        "example": "Dieser Kurs ist eine tolle Chance für meine berufliche Zukunft.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Erfolg",
+        "form": "die Erfolge",
+        "ar": "النجاح",
+        "example": "Nach viel Arbeit feiern wir heute unseren ersten Erfolg.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Problem",
+        "form": "die Probleme",
+        "ar": "المشكلة",
+        "example": "Im Team lösen wir Probleme immer gemeinsam.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Lösung",
+        "form": "die Lösungen",
+        "ar": "الحل",
+        "example": "Wir haben schnell eine praktische Lösung gefunden.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Zukunft",
+        "form": "in Zukunft",
+        "ar": "المستقبل",
+        "example": "In Zukunft möchte ich auf einer Intensivstation arbeiten.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Vergangenheit",
+        "form": "in der Vergangenheit",
+        "ar": "الماضي",
+        "example": "In der Vergangenheit habe ich oft Nachtdienste übernommen.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Umzug",
+        "form": "die Umzüge",
+        "ar": "الانتقال لسكن جديد",
+        "example": "Nach dem Umzug nach Köln musste ich mich erst orientieren.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Eingewöhnung",
+        "form": "Singular",
+        "ar": "التأقلم / التعود",
+        "example": "Die Eingewöhnung im neuen Team hat nur wenige Wochen gedauert.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Alltag",
+        "form": "im Alltag",
+        "ar": "الحياة اليومية / الروتين",
+        "example": "Im Alltag versuche ich, möglichst viel Deutsch zu sprechen.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Gewohnheit",
+        "form": "die Gewohnheiten",
+        "ar": "العادة",
+        "example": "Jeden Morgen zwanzig Minuten zu lesen ist eine gute Gewohnheit.",
+        "category": "Biografie & Veränderungen · السيرة والتغييرات",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Stelle",
+        "form": "die Stellen (Arbeitsstelle)",
+        "ar": "الوظيفة / المنصب",
+        "example": "Letztes Jahr habe ich eine neue Stelle in einer Klinik angefangen.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Dienst",
+        "form": "die Dienste (Früh-/Spät-/Nachtdienst)",
+        "ar": "الوردية / الشيفت",
+        "example": "Diese Woche habe ich Frühdienst von sechs bis vierzehn Uhr.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Team",
+        "form": "die Teams",
+        "ar": "الفريق",
+        "example": "Ich arbeite gern in einem hilfsbereiten Team.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Kollege",
+        "form": "die Kollegen",
+        "ar": "الزميل",
+        "example": "Mein Kollege erklärt mir immer geduldig neue Abläufe.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Kollegin",
+        "form": "die Kolleginnen",
+        "ar": "الزميلة",
+        "example": "Mit meiner Kollegin tausche ich manchmal eine Schicht.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Arbeitgeber",
+        "form": "die Arbeitgeber",
+        "ar": "صاحب العمل / جهة العمل",
+        "example": "Mein Arbeitgeber unterstützt unseren Deutschkurs.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Abteilung",
+        "form": "die Abteilungen",
+        "ar": "القسم (في مستشفى أو شركة)",
+        "example": "Seit März arbeite ich in der chirurgischen Abteilung.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Aufgabe",
+        "form": "die Aufgaben",
+        "ar": "المهمة / الواجب",
+        "example": "Zu meinen Aufgaben gehört die Dokumentation am Computer.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Verantwortung",
+        "form": "Singular",
+        "ar": "المسؤولية",
+        "example": "In der Pflege trägt man jeden Tag viel Verantwortung.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Arbeitszeit",
+        "form": "die Arbeitszeiten",
+        "ar": "وقت العمل / ساعات الدوام",
+        "example": "Flexible Arbeitszeiten helfen mir beim Lernen.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Überstunde",
+        "form": "die Überstunden",
+        "ar": "ساعات العمل الإضافية",
+        "example": "Manchmal mache ich Überstunden, wenn jemand krank ist.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Pause",
+        "form": "die Pausen",
+        "ar": "الاستراحة",
+        "example": "In der Pause essen wir zusammen in der Kantine.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Urlaub",
+        "form": "die Urlaube",
+        "ar": "الإجازة",
+        "example": "Im August nehme ich zwei Wochen Urlaub und besuche meine Familie.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Gehalt",
+        "form": "die Gehälter",
+        "ar": "الراتب",
+        "example": "Am Ende des Monats kommt das Gehalt auf mein Konto.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Kündigung",
+        "form": "die Kündigungen",
+        "ar": "الاستقالة / إنهاء العقد",
+        "example": "Vor einem Jobwechsel muss man die Frist für die Kündigung prüfen.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Verein",
+        "form": "die Vereine",
+        "ar": "النادي / الجمعية",
+        "example": "Im Sportverein habe ich schnell nette Leute kennengelernt.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Mitglied",
+        "form": "die Mitglieder",
+        "ar": "العضو (في نادٍ/جمعية)",
+        "example": "Seit Januar bin ich Mitglied in einem Schwimmverein.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Bekanntschaft",
+        "form": "die Bekanntschaften",
+        "ar": "المعرفة / التعارف",
+        "example": "Im Sprachkurs macht man viele neue Bekanntschaften.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Nachbar",
+        "form": "die Nachbarn",
+        "ar": "الجار",
+        "example": "Unser Nachbar hat uns am ersten Tag freundlich begrüßt.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Einladung",
+        "form": "die Einladungen",
+        "ar": "الدعوة",
+        "example": "Vielen Dank für deine Einladung zum Abendessen!",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Hobby",
+        "form": "die Hobbys",
+        "ar": "الهواية",
+        "example": "Mein liebstes Hobby ist Fotografieren in der Natur.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Freizeit",
+        "form": "in der Freizeit",
+        "ar": "وقت الفراغ",
+        "example": "In meiner Freizeit fahre ich gern Fahrrad oder lese.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Veranstaltung",
+        "form": "die Veranstaltungen",
+        "ar": "الفعالية / الحدث",
+        "example": "Am Wochenende gibt es eine kulturelle Veranstaltung im Park.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Gemeinschaft",
+        "form": "die Gemeinschaften",
+        "ar": "المجتمع المصغّر / الجماعة",
+        "example": "In einer guten Gemeinschaft hilft jeder dem anderen.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Kontakt",
+        "form": "die Kontakte",
+        "ar": "التواصل / العلاقة",
+        "example": "Ich halte engen Kontakt zu meinen alten Studienfreunden.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Unterstützung",
+        "form": "Singular",
+        "ar": "الدعم / المساندة",
+        "example": "Ohne die Unterstützung meiner Familie wäre der Start schwerer gewesen.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Stimmung",
+        "form": "Singular",
+        "ar": "المزاج / الجو العام",
+        "example": "Die Stimmung auf unserer Station ist trotz Stress sehr positiv.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "umziehen",
+        "form": "zog um · ist umgezogen",
+        "ar": "ينتقل إلى سكن أو مدينة جديدة",
+        "example": "Vor zwei Jahren bin ich für die Arbeit nach München umgezogen.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "abschließen",
+        "form": "schloss ab · hat abgeschlossen",
+        "ar": "يُنهي / يُكمل (دراسة أو عقدًا)",
+        "example": "2022 habe ich mein Studium erfolgreich abgeschlossen.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "kennenlernen",
+        "form": "lernte kennen · hat kennengelernt",
+        "ar": "يتعرف على",
+        "example": "Im neuen Verein habe ich viele freundliche Menschen kennengelernt.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "anfangen",
+        "form": "fing an · hat angefangen",
+        "ar": "يبدأ",
+        "example": "Im Oktober fange ich einen Intensivkurs für B1 an.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "aufhören",
+        "form": "hörte auf · hat aufgehört (mit + Dat.)",
+        "ar": "يتوقف عن",
+        "example": "Er hat mit dem Rauchen aufgehört und treibt jetzt Sport.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "weiterlernen",
+        "form": "lernte weiter · hat weitergelernt",
+        "ar": "يواصل التعلم",
+        "example": "Trotz Schichtdienst möchte ich jeden Tag weiterlernen.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "sich eingewöhnen",
+        "form": "gewöhnte sich ein · hat sich eingewöhnt",
+        "ar": "يتأقلم / يعتاد على المكان",
+        "example": "Nach drei Monaten habe ich mich in der neuen Stadt gut eingewöhnt.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "sich entscheiden",
+        "form": "entschied sich · hat sich entschieden (für + Akk.)",
+        "ar": "يقرر / يختار",
+        "example": "Ich habe mich für eine Stelle in einem großen Krankenhaus entschieden.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "sich freuen",
+        "form": "freute sich · hat sich gefreut (auf/über + Akk.)",
+        "ar": "يفرح / يتشوق",
+        "example": "Ich freue mich sehr auf das Wiedersehen mit meinen Freunden.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "sich interessieren",
+        "form": "interessierte sich · hat sich interessiert (für + Akk.)",
+        "ar": "يهتم بـ",
+        "example": "Sie interessiert sich besonders für Notfallmedizin.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "sich treffen",
+        "form": "traf sich · hat sich getroffen (mit + Dat.)",
+        "ar": "يلتقي بـ",
+        "example": "Am Freitag treffe ich mich mit zwei Kollegen im Café.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "erzählen",
+        "form": "erzählte · hat erzählt (von + Dat.)",
+        "ar": "يحكي / يروي",
+        "example": "Erzähl mir doch von deinem ersten Arbeitstag!",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "berichten",
+        "form": "berichtete · hat berichtet (über + Akk.)",
+        "ar": "يروي / يقدم تقريرًا عن",
+        "example": "Die Teilnehmerin berichtet über ihre Erfahrungen im Praktikum.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "sammeln",
+        "form": "sammelte · hat gesammelt",
+        "ar": "يجمع (خبرات/معلومات)",
+        "example": "Im ersten Jahr sammelt man wertvolle Praxiserfahrung.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "wechseln",
+        "form": "wechselte · hat gewechselt",
+        "ar": "يغيّر / يبدّل (وظيفة/قسمًا)",
+        "example": "Nach zwei Jahren hat sie die Abteilung gewechselt.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "kündigen",
+        "form": "kündigte · hat gekündigt",
+        "ar": "يستقيل / ينهي العقد",
+        "example": "Er hat seinen alten Job gekündigt, weil er umzieht.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "unterstützen",
+        "form": "unterstützte · hat unterstützt",
+        "ar": "يدعم / يساند",
+        "example": "Meine Kollegen unterstützen mich beim Deutschsprechen.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "vermissen",
+        "form": "vermisste · hat vermisst",
+        "ar": "يفتقد / يشتاق إلى",
+        "example": "Manchmal vermisse ich das Essen meiner Mutter.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "erreichen",
+        "form": "erreichte · hat erreicht",
+        "ar": "يصل إلى / يحقق (هدفًا)",
+        "example": "Mit täglicher Übung erreichst du dein Ziel Schritt für Schritt.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "teilnehmen",
+        "form": "nahm teil · hat teilgenommen (an + Dat.)",
+        "ar": "يشارك في",
+        "example": "Jeden Dienstag nehme ich an einer Lerngruppe teil.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "organisieren",
+        "form": "organisierte · hat organisiert",
+        "ar": "ينظم",
+        "example": "Wir organisieren am Wochenende ein kleines Treffen.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "vergleichen",
+        "form": "verglich · hat verglichen",
+        "ar": "يقارن",
+        "example": "Ich vergleiche mein Leben heute mit dem Leben vor fünf Jahren.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "erleben",
+        "form": "erlebte · hat erlebt",
+        "ar": "يعيش تجربة / يمر بحدث",
+        "example": "Auf der Reise haben wir viele spannende Momente erlebt.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "genießen",
+        "form": "genoss · hat genossen",
+        "ar": "يستمتع بـ",
+        "example": "Am Sonntag genieße ich die Ruhe auf dem Balkon.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "ausprobieren",
+        "form": "probierte aus · hat ausprobiert",
+        "ar": "يجرّب",
+        "example": "Ich probiere gern neue Rezepte aus.",
+        "category": "Wichtige Verben (A2) · أفعال مهمة",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "weil",
+        "form": "Nebensatz (Verb am Ende)",
+        "ar": "لأن (الفعل في نهاية الجملة)",
+        "example": "Ich lerne Deutsch, weil ich im Krankenhaus arbeiten möchte.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "denn",
+        "form": "Hauptsatz (Position 0)",
+        "ar": "لأن (لا يغيّر ترتيب الجملة)",
+        "example": "Ich bleibe heute zu Hause, denn ich bin sehr müde.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "deshalb",
+        "form": "Hauptsatz (Position 1 → Verb Pos. 2)",
+        "ar": "لذلك / لهذا السبب",
+        "example": "Ich habe morgen frei, deshalb besuche ich meine Freunde.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "trotzdem",
+        "form": "Hauptsatz (Position 1 → Verb Pos. 2)",
+        "ar": "مع ذلك / رغم ذلك",
+        "example": "Der Dienst war lang, trotzdem lerne ich noch 20 Minuten.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "inzwischen",
+        "form": "Adverb",
+        "ar": "في هذه الأثناء / الآن (بعد فترة)",
+        "example": "Am Anfang war ich nervös, aber inzwischen bin ich sicher.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "anfangs",
+        "form": "Adverb",
+        "ar": "في البداية",
+        "example": "Anfangs habe ich nur wenig verstanden.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "früher",
+        "form": "Adverb",
+        "ar": "سابقًا / في الماضي",
+        "example": "Früher habe ich in einer kleinen Stadt gewohnt.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "heutzutage",
+        "form": "Adverb",
+        "ar": "في أيامنا هذه",
+        "example": "Heutzutage lernt man oft mit Apps und Online-Kursen.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "seit",
+        "form": "Präposition (+ Dativ, Dauer bis heute)",
+        "ar": "منذ (وما زال مستمرًا)",
+        "example": "Ich wohne seit zwei Jahren in Deutschland.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "vor",
+        "form": "Präposition (+ Dativ, Zeitpunkt in der Vergangenheit)",
+        "ar": "قبل (في الماضي)",
+        "example": "Vor einem Jahr habe ich meinen neuen Job begonnen.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "während",
+        "form": "Präposition / Konjunktion",
+        "ar": "أثناء / بينما",
+        "example": "Während der Pause spreche ich Deutsch mit meinen Kollegen.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "dabei",
+        "form": "Adverb",
+        "ar": "أثناء ذلك / وخلال هذا",
+        "example": "Ich besuche einen Sportverein und lerne dabei neue Leute kennen.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "schwierig",
+        "form": "Adjektiv",
+        "ar": "صعب",
+        "example": "Die Fachsprache war am Anfang schwierig.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "spannend",
+        "form": "Adjektiv",
+        "ar": "مشوّق / مثير للاهتمام",
+        "example": "Die Arbeit in der Notaufnahme ist sehr spannend.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "hilfsbereit",
+        "form": "Adjektiv",
+        "ar": "متعاون / محب للمساعدة",
+        "example": "Alle Kolleginnen im Team sind ausgesprochen hilfsbereit.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "geduldig",
+        "form": "Adjektiv",
+        "ar": "صبور",
+        "example": "Unsere Lehrerin erklärt jede Regel sehr geduldig.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "zufrieden",
+        "form": "Adjektiv (zufrieden mit + Dat.)",
+        "ar": "راضٍ",
+        "example": "Ich bin mit meiner Entscheidung sehr zufrieden.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "nervös",
+        "form": "Adjektiv",
+        "ar": "متوتر",
+        "example": "Vor meinem ersten Dienst war ich ziemlich nervös.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "stolz",
+        "form": "Adjektiv (stolz auf + Akk.)",
+        "ar": "فخور بـ",
+        "example": "Du kannst wirklich stolz auf deinen Fortschritt sein!",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "selbstständig",
+        "form": "Adjektiv",
+        "ar": "مستقل / يعتمد على نفسه",
+        "example": "Nach der Einarbeitung arbeite ich jetzt selbstständig.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "wertvoll",
+        "form": "Adjektiv",
+        "ar": "قيّم / ذو قيمة كبيرة",
+        "example": "Jede praktische Erfahrung im Alltag ist sehr wertvoll.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "erfolgreich",
+        "form": "Adjektiv",
+        "ar": "ناجح",
+        "example": "Sie hat die Prüfung erfolgreich bestanden.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "neugierig",
+        "form": "Adjektiv (neugierig auf + Akk.)",
+        "ar": "فضولي / متطلع إلى",
+        "example": "Ich bin neugierig auf die neue Stadt und meine Kollegen.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "abwechslungsreich",
+        "form": "Adjektiv",
+        "ar": "متنوع (غير ممل)",
+        "example": "Kein Tag ist gleich – mein Beruf ist sehr abwechslungsreich.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "anstrengend",
+        "form": "Adjektiv",
+        "ar": "مرهق / شاق",
+        "example": "Zwölf Stunden Dienst können sehr anstrengend sein.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "motiviert",
+        "form": "Adjektiv",
+        "ar": "متحمس / لديه دافع",
+        "example": "Wenn ich Fortschritte sehe, bin ich noch motivierter.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "plötzlich",
+        "form": "Adverb",
+        "ar": "فجأة",
+        "example": "Plötzlich verstand ich das ganze Gespräch ohne Übersetzung.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "endlich",
+        "form": "Adverb",
+        "ar": "أخيرًا",
+        "example": "Nach drei Monaten Wohnungssuche habe ich endlich ein Zimmer gefunden.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "regelmäßig",
+        "form": "Adjektiv / Adverb",
+        "ar": "بانتظام",
+        "example": "Ich wiederhole meine Vokabeln regelmäßig am Abend.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "gemeinsam",
+        "form": "Adjektiv / Adverb",
+        "ar": "معًا / بشكل مشترك",
+        "example": "Wir lernen gemeinsam für die nächste Prüfung.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "persönlich",
+        "form": "Adjektiv",
+        "ar": "شخصي",
+        "example": "Ein persönliches Gespräch klärt Missverständnisse am schnellsten.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "beruflich",
+        "form": "Adjektiv",
+        "ar": "مهني / وظيفي",
+        "example": "Beruflich möchte ich mich im Bereich Intensivpflege weiterentwickeln.",
+        "category": "Verbindungen & Zeit · الروابط والزمن",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Einarbeitung",
+        "form": "die Einarbeitungen",
+        "ar": "فترة التدريب والتعريف بالعمل الجديد",
+        "example": "Die Einarbeitung auf der Station dauerte vier Wochen.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "der Schichtdienst",
+        "form": "Singular",
+        "ar": "نظام الورديات",
+        "example": "Im Schichtdienst muss man Schlaf und Lernzeiten gut planen.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Weiterbildung",
+        "form": "die Weiterbildungen",
+        "ar": "التدريب المستمر / التطوير المهني",
+        "example": "Nächstes Jahr plane ich eine Weiterbildung in der Pflege.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "das Vorstellungsgespräch",
+        "form": "die Vorstellungsgespräche",
+        "ar": "مقابلة العمل",
+        "example": "Vor dem Vorstellungsgespräch habe ich typische Fragen geübt.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Bewerbung",
+        "form": "die Bewerbungen",
+        "ar": "طلب التوظيف",
+        "example": "Ich habe gestern drei Bewerbungen an Kliniken geschickt.",
+        "category": "Arbeit & Alltag · العمل والحياة اليومية",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      },
+      {
+        "de": "die Lerngruppe",
+        "form": "die Lerngruppen",
+        "ar": "مجموعة المذاكرة",
+        "example": "In unserer Lerngruppe sprechen wir dreißig Minuten nur Deutsch.",
+        "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+        "source": "Spektrum/A2-Themen · Kapitel 1"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Letztes Jahr bin ich nach Köln umgezogen, weil ich dort eine neue Stelle gefunden habe.",
+        "ar": "انتقلت العام الماضي إلى كولونيا لأنني وجدت وظيفة جديدة هناك."
+      },
+      {
+        "de": "Anfangs war die Arbeit schwierig, aber inzwischen habe ich mich gut eingewöhnt.",
+        "ar": "في البداية كان العمل صعبًا، لكنني تأقلمت الآن جيدًا."
+      },
+      {
+        "de": "Der Dienst war lang, trotzdem lerne ich abends noch zwanzig Minuten Deutsch.",
+        "ar": "كانت الوردية طويلة، ومع ذلك أذاكر في المساء عشرين دقيقة ألماني."
+      },
+      {
+        "de": "Ich habe morgen frei, deshalb treffe ich mich mit meinen Kollegen im Café.",
+        "ar": "لديّ إجازة غدًا، لذلك سألتقي بزملائي في المقهى."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Letztes Jahr ___ ich nach Köln umgezogen.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "habe",
+          "war"
+        ],
+        "whyDe": "„umziehen“ (Wohnortwechsel) bildet das Perfekt mit „sein“: ich bin umgezogen.",
+        "why": "الفعل umziehen (انتقال السكن) يأخذ sein في Perfekt ← bin."
+      },
+      {
+        "stem": "Ich lerne jeden Tag Deutsch, weil ich bald in einer Klinik arbeiten ___.",
+        "correct": "möchte",
+        "options": [
+          "möchte",
+          "ich möchte",
+          "möchten"
+        ],
+        "whyDe": "„weil“ leitet einen Nebensatz ein → das konjugierte Verb steht ganz am Ende.",
+        "why": "أداة weil تبدأ جملة فرعية فيأتي الفعل المصرف في النهاية."
+      },
+      {
+        "stem": "Ich habe morgen frei, deshalb ___ ich meine Freunde.",
+        "correct": "besuche",
+        "options": [
+          "besuche",
+          "ich besuche",
+          "besuchen"
+        ],
+        "whyDe": "„deshalb“ besetzt Position 1 → sofort danach folgt das Verb auf Position 2.",
+        "why": "deshalb تشغل الموضع الأول فيأتي الفعل المصرف فورًا بعدها في الموضع الثاني."
+      },
+      {
+        "stem": "Der Tag war sehr anstrengend, trotzdem ___ wir noch Vokabeln.",
+        "correct": "lernen",
+        "options": [
+          "lernen",
+          "wir lernen",
+          "gelernt"
+        ],
+        "whyDe": "Auch nach „trotzdem“ auf Position 1 steht das konjugierte Verb direkt auf Position 2.",
+        "why": "بعد trotzdem يأتي الفعل المصرف مباشرة في الموضع الثاني."
+      },
+      {
+        "stem": "Ich bleibe heute zu Hause, denn ___ bin wirklich müde.",
+        "correct": "ich",
+        "options": [
+          "ich",
+          "bin ich",
+          "weil ich"
+        ],
+        "whyDe": "„denn“ steht auf Position 0; danach folgt ein normaler Hauptsatz (Subjekt + Verb).",
+        "why": "denn لا تغير ترتيب الجملة (موضع 0)، فيأتي بعدها الفاعل ثم الفعل."
+      },
+      {
+        "stem": "2022 habe ich mein Studium erfolgreich ___.",
+        "correct": "abgeschlossen",
+        "options": [
+          "abgeschlossen",
+          "geabschlossen",
+          "abschließen"
+        ],
+        "whyDe": "„abschließen“ ist trennbar: -ge- steht zwischen Vorsilbe und Stamm (ab-ge-schlossen).",
+        "why": "الفعل abschließen منفصل، فتدخل ge بين البادئة والجذر: abgeschlossen."
+      },
+      {
+        "stem": "Im Sportverein habe ich viele nette Menschen ___.",
+        "correct": "kennengelernt",
+        "options": [
+          "kennengelernt",
+          "gekennenlernt",
+          "kennenlernen"
+        ],
+        "whyDe": "„kennenlernen“ ist trennbar → Partizip II: kennengelernt.",
+        "why": "التصريف الثالث من kennenlernen هو kennengelernt."
+      },
+      {
+        "stem": "Vor zwei Jahren ___ ich noch nicht viel Berufserfahrung.",
+        "correct": "hatte",
+        "options": [
+          "hatte",
+          "habe",
+          "war"
+        ],
+        "whyDe": "Für „haben“ nutzt man in der Vergangenheit meist das Präteritum „hatte“.",
+        "why": "في الماضي نستخدم Präteritum للفعل haben ← hatte."
+      },
+      {
+        "stem": "Am Anfang ___ die neue Abteilung sehr ungewohnt für mich.",
+        "correct": "war",
+        "options": [
+          "war",
+          "hatte",
+          "bin"
+        ],
+        "whyDe": "Für „sein“ nutzt man in der Vergangenheit das Präteritum „war“.",
+        "why": "في الماضي نستخدم Präteritum للفعل sein ← war."
+      },
+      {
+        "stem": "Ich wohne ___ drei Jahren in dieser Stadt (und wohne noch heute hier).",
+        "correct": "seit",
+        "options": [
+          "seit",
+          "vor",
+          "über"
+        ],
+        "whyDe": "„seit + Dativ“ beschreibt eine Dauer, die in der Vergangenheit begann und bis heute andauert.",
+        "why": "seit + Dativ تعبر عن مدة بدأت في الماضي وما زالت مستمرة حتى الآن."
+      },
+      {
+        "stem": "___ einem Jahr habe ich meine erste Stelle angefangen.",
+        "correct": "Vor",
+        "options": [
+          "Vor",
+          "Seit",
+          "Nach"
+        ],
+        "whyDe": "„vor + Dativ“ nennt einen abgeschlossenen Zeitpunkt in der Vergangenheit.",
+        "why": "vor + Dativ تحدد نقطة زمنية منتهية في الماضي (قبل سنة)."
+      },
+      {
+        "stem": "Ich habe mich schnell im neuen Team ___.",
+        "correct": "eingewöhnt",
+        "options": [
+          "eingewöhnt",
+          "geeingewöhnt",
+          "einwöhnen"
+        ],
+        "whyDe": "„sich eingewöhnen“ ist trennbar und regelmäßig → eingewöhnt.",
+        "why": "الفعل sich eingewöhnen منفصل قياسي ← eingewöhnt."
+      },
+      {
+        "stem": "Wir haben uns ___ die Stelle in Hamburg entschieden.",
+        "correct": "für",
+        "options": [
+          "für",
+          "über",
+          "mit"
+        ],
+        "whyDe": "Die feste Verbverbindung heißt „sich entscheiden für + Akkusativ“.",
+        "why": "الفعل sich entscheiden يرتبط دائمًا بحرف الجر für + Akk."
+      },
+      {
+        "stem": "Sie interessiert sich besonders ___ Notfallpflege.",
+        "correct": "für",
+        "options": [
+          "für",
+          "auf",
+          "an"
+        ],
+        "whyDe": "„sich interessieren für + Akkusativ“ ist eine feste Verbindung.",
+        "why": "التركيب الثابت هو sich interessieren für + Akk."
+      },
+      {
+        "stem": "Jeden Dienstag nehme ich ___ einer Lerngruppe teil.",
+        "correct": "an",
+        "options": [
+          "an",
+          "in",
+          "mit"
+        ],
+        "whyDe": "„teilnehmen an + Dativ“ → an einer Lerngruppe.",
+        "why": "الفعل teilnehmen يأخذ دائمًا حرف الجر an + Dativ."
+      },
+      {
+        "stem": "Ich bin wirklich stolz ___ meinen Fortschritt.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "über",
+          "mit"
+        ],
+        "whyDe": "„stolz sein auf + Akkusativ“ (auf meinen Fortschritt).",
+        "why": "الصفة stolz تأخذ حرف الجر auf + Akkusativ."
+      },
+      {
+        "stem": "Ich freue mich schon sehr ___ den Urlaub im Sommer.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "über",
+          "an"
+        ],
+        "whyDe": "„sich freuen auf + Akk.“ = Vorfreude auf etwas Zukünftiges.",
+        "why": "عند التشوّق لشيء مستقبلي نستخدم sich freuen auf + Akk."
+      },
+      {
+        "stem": "Gestern habe ich mich sehr ___ deine Nachricht gefreut.",
+        "correct": "über",
+        "options": [
+          "über",
+          "auf",
+          "für"
+        ],
+        "whyDe": "„sich freuen über + Akk.“ = Freude über etwas Gegenwärtiges oder Vergangenes.",
+        "why": "للفرح بشيء حدث بالفعل أو حالي نستخدم sich freuen über + Akk."
+      },
+      {
+        "stem": "Meine Kollegen haben mich am Anfang sehr gut ___.",
+        "correct": "unterstützt",
+        "options": [
+          "unterstützt",
+          "geunterstützt",
+          "untergestützt"
+        ],
+        "whyDe": "„unterstützen“ ist untrennbar → kein ge- im Partizip II (unterstützt).",
+        "why": "الفعل unterstützen غير منفصل فلا يأخذ ge- في Perfekt."
+      },
+      {
+        "stem": "Er hat seinen alten Job gekündigt, ___ er eine bessere Stelle gefunden hat.",
+        "correct": "weil",
+        "options": [
+          "weil",
+          "deshalb",
+          "trotzdem"
+        ],
+        "whyDe": "Das Verb „hat“ steht am Satzende → Nebensatzkonjunktion „weil“.",
+        "why": "وجود الفعل hat في نهاية الجملة يتطلب أداة جملة فرعية وهي weil."
+      },
+      {
+        "stem": "Am Anfang war ich nervös, aber ___ fühle ich mich sicher.",
+        "correct": "inzwischen",
+        "options": [
+          "inzwischen",
+          "anfangs",
+          "früher"
+        ],
+        "whyDe": "„inzwischen“ zeigt den heutigen Zustand nach einer Entwicklungszeit.",
+        "why": "كلمة inzwischen تعني «الآن / في هذه الأثناء» بعد مرور فترة."
+      },
+      {
+        "stem": "Welches Verb bildet das Partizip II OHNE „ge-“?",
+        "correct": "organisieren",
+        "options": [
+          "organisieren",
+          "sammeln",
+          "wechseln"
+        ],
+        "whyDe": "Verben auf „-ieren“ erhalten im Partizip II kein ge- (organisiert).",
+        "why": "الأفعال المنتهية بـ -ieren لا تأخذ ge- في التصريف الثالث (organisiert)."
+      },
+      {
+        "stem": "Mein Kollege hat mir von seinem ersten Arbeitstag ___.",
+        "correct": "erzählt",
+        "options": [
+          "erzählt",
+          "geerzählt",
+          "erzählen"
+        ],
+        "whyDe": "Untrennbare Vorsilbe er- → kein ge-: erzählt.",
+        "why": "البادئة er- غير منفصلة فلا نضيف ge- ← erzählt."
+      },
+      {
+        "stem": "Ich habe eine neue Sprache gelernt und ___ viele Freunde gefunden.",
+        "correct": "dabei",
+        "options": [
+          "dabei",
+          "deshalb",
+          "trotzdem"
+        ],
+        "whyDe": "„dabei“ bedeutet „während dieser Tätigkeit / gleichzeitig“.",
+        "why": "كلمة dabei تعني «وأثناء ذلك / خلال هذا النشاط»."
+      },
+      {
+        "stem": "Die Einarbeitung hat vier Wochen ___.",
+        "correct": "gedauert",
+        "options": [
+          "gedauert",
+          "geworden",
+          "geblieben"
+        ],
+        "whyDe": "„dauern“ beschreibt die zeitliche Länge (hat gedauert).",
+        "why": "فعل الاستغراق الزمني هو dauern (hat gedauert)."
+      },
+      {
+        "stem": "Welche Kombination ist im Deutschen grammatisch richtig?",
+        "correct": "seit zwei Monaten",
+        "options": [
+          "seit zwei Monaten",
+          "seit zwei Monate",
+          "vor zwei Monate"
+        ],
+        "whyDe": "„seit“ und „vor“ verlangen den Dativ → im Plural erhalten Nomen meist -n (Monaten).",
+        "why": "حرفا الجر seit و vor يأخذان Dativ، وفي الجمع يُضاف -n ← Monaten."
+      },
+      {
+        "stem": "Nach zwei Jahren hat sie die Abteilung ___.",
+        "correct": "gewechselt",
+        "options": [
+          "gewechselt",
+          "gewechseln",
+          "wechselt"
+        ],
+        "whyDe": "„wechseln“ ist regelmäßig → Partizip II: gewechselt.",
+        "why": "الفعل wechseln قياسي وتصريفه الثالث gewechselt."
+      },
+      {
+        "stem": "Ich bin mit meiner neuen Stelle sehr ___.",
+        "correct": "zufrieden",
+        "options": [
+          "zufrieden",
+          "stolz",
+          "neugierig"
+        ],
+        "whyDe": "„zufrieden sein mit + Dativ“ (stolz auf, neugierig auf).",
+        "why": "حرف الجر mit يتناسب مع الصفة zufrieden."
+      }
+    ],
+    "speaking": "تحدث لمدة 90 ثانية عن أهم تغيير حدث في حياتك أو عملك خلال السنتين الماضيتين: كيف كانت البداية (`anfangs`)، ما الصعوبات التي واجهتها، كيف تأقلمت (`sich eingewöhnen`)، وما خطتك القادمة باستخدام `weil` و`deshalb` و`trotzdem`.",
+    "writing": "اكتب نصًا (70–95 كلمة) لصديق عن انتقالك لعمل أو مرحلة جديدة: اذكر ماذا فعلت في الماضي (`Perfekt` و`war/hatte`)، وكيف تشعر الآن (`inzwischen`)، وسبب رضاك أو خطتك القادمة (`weil`, `deshalb`, `trotzdem`).",
+    "model": "Hallo Sami, wie geht es dir? Bei mir hat sich im letzten Jahr viel verändert. Vor acht Monaten habe ich eine neue Stelle in einer Klinik angefangen und bin in eine andere Stadt umgezogen. Anfangs war alles ziemlich anstrengend, weil ich das Team und die Abläufe noch nicht kannte. Trotzdem habe ich jeden Tag weiter Deutsch gelernt. Inzwischen habe ich mich super eingewöhnt und im Sportverein nette Freunde kennengelernt. Deshalb bin ich mit meiner Entscheidung sehr zufrieden. Liebe Grüße, Omar",
+    "listening": "Moderatorin: Willkommen zu unserem Podcast „Neustart im Alltag“! Heute spreche ich mit Nadia. Nadia, du bist vor einem Jahr nach Köln gezogen. Wie war dein Anfang?\nNadia: Hallo! Ehrlich gesagt war der erste Monat ganz schön aufregend und auch etwas schwierig. Ich hatte eine neue Wohnung und eine neue Stelle im Krankenhaus, aber ich kannte noch niemanden.\nModeratorin: Was hat dir bei der Eingewöhnung am meisten geholfen?\nNadia: Erstens hatte ich sehr geduldige Kolleginnen, die mich im Schichtdienst unterstützt haben. Zweitens bin ich einem Laufverein beigetreten und habe dort sofort Kontakte geknüpft. Am Anfang war ich nervös, wenn ich schnell Deutsch sprechen musste, deshalb habe ich abends zwanzig Minuten Hörtexte geübt. Inzwischen fühle ich mich in Köln richtig zu Hause und plane schon meine nächste Weiterbildung.",
+    "listenQ": {
+      "stem": "Wann ist Nadia nach Köln gezogen?",
+      "correct": "Vor einem Jahr.",
+      "options": [
+        "Vor einem Jahr.",
+        "Vor drei Jahren.",
+        "Vor einem Monat."
+      ],
+      "whyDe": "Die Moderatorin sagt: „du bist vor einem Jahr nach Köln gezogen.“",
+      "why": "انتقلت نادية إلى كولونيا قبل سنة."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Wann ist Nadia nach Köln gezogen?",
+        "correct": "Vor einem Jahr.",
+        "options": [
+          "Vor einem Jahr.",
+          "Vor drei Jahren.",
+          "Vor einem Monat."
+        ],
+        "whyDe": "„du bist vor einem Jahr nach Köln gezogen.“",
+        "why": "قبل عام واحد (vor einem Jahr)."
+      },
+      {
+        "stem": "Warum war der erste Monat für Nadia schwierig?",
+        "correct": "Sie kannte noch niemanden in der neuen Stadt.",
+        "options": [
+          "Sie kannte noch niemanden in der neuen Stadt.",
+          "Sie hatte keine Wohnung gefunden.",
+          "Sie mochte ihre Kolleginnen nicht."
+        ],
+        "whyDe": "„Ich hatte eine neue Wohnung und eine neue Stelle …, aber ich kannte noch niemanden.“",
+        "why": "لم تكن تعرف أحدًا بعد في المدينة الجديدة."
+      },
+      {
+        "stem": "Wo hat Nadia außerhalb der Arbeit Kontakte geknüpft?",
+        "correct": "In einem Laufverein.",
+        "options": [
+          "In einem Laufverein.",
+          "In einer Bibliothek.",
+          "In einer Musikschule."
+        ],
+        "whyDe": "„bin ich einem Laufverein beigetreten und habe dort sofort Kontakte geknüpft.“",
+        "why": "انضمت إلى نادٍ للجري وتعرفت على أصدقاء."
+      },
+      {
+        "stem": "Wie hat sie ihr Deutsch nach dem Dienst verbessert?",
+        "correct": "Sie hat abends zwanzig Minuten Hörtexte geübt.",
+        "options": [
+          "Sie hat abends zwanzig Minuten Hörtexte geübt.",
+          "Sie hat den Job gekündigt.",
+          "Sie hat nur Grammatiklisten auswendig gelernt."
+        ],
+        "whyDe": "„deshalb habe ich abends zwanzig Minuten Hörtexte geübt.“",
+        "why": "كانت تتدرب مساءً 20 دقيقة على نصوص الاستماع."
+      },
+      {
+        "stem": "Was plant Nadia als Nächstes?",
+        "correct": "Eine Weiterbildung.",
+        "options": [
+          "Eine Weiterbildung.",
+          "Einen Umzug zurück.",
+          "Einen Berufswechsel ins Büro."
+        ],
+        "whyDe": "„und plane schon meine nächste Weiterbildung.“",
+        "why": "تخطط لدورة تطوير مهني (Weiterbildung)."
+      }
+    ],
+    "reading": {
+      "text": "Vor zwei Jahren hat Karim eine große Entscheidung getroffen: Er hat seine alte Stelle in einer kleinen Praxis gekündigt und ist für eine Arbeit in einem Universitätsklinikum nach Frankfurt umgezogen. Anfangs war die Veränderung nicht leicht, denn im Schichtdienst musste er viel Neues lernen und gleichzeitig seine Deutschkenntnisse verbessern. Seine Kollegen waren zum Glück sehr hilfsbereit, und während der vierwöchigen Einarbeitung hat er jeden Tag wertvolle Erfahrungen gesammelt. Weil er auch außerhalb der Klinik Kontakte suchte, ist er Mitglied in einer kleinen Lerngruppe und einem Fußballverein geworden. Trotzdem vermisst er manchmal seine Familie in der Heimat und telefoniert jeden Sonntag lange mit ihr. Inzwischen arbeitet Karim selbstständig auf der Station und ist stolz auf seinen Weg.",
+      "questions": [
+        {
+          "stem": "Warum ist Karim nach Frankfurt umgezogen?",
+          "correct": "Für eine Stelle in einem Universitätsklinikum.",
+          "options": [
+            "Für eine Stelle in einem Universitätsklinikum.",
+            "Für ein Kunststudium.",
+            "Weil seine ganze Familie dort wohnt."
+          ],
+          "whyDe": "„ist für eine Arbeit in einem Universitätsklinikum nach Frankfurt umgezogen.“",
+          "why": "انتقل إلى فرانكفورت للعمل في مستشفى جامعي."
+        },
+        {
+          "stem": "Wie lange dauerte Karims Einarbeitung?",
+          "correct": "Vier Wochen.",
+          "options": [
+            "Vier Wochen.",
+            "Zwei Jahre.",
+            "Vier Monate."
+          ],
+          "whyDe": "„während der vierwöchigen Einarbeitung“.",
+          "why": "استغرقت فترة التعريف بالعمل أربعة أسابيع."
+        },
+        {
+          "stem": "Was hat Karim gemacht, um außerhalb der Klinik Leute kennenzulernen?",
+          "correct": "Er ist einer Lerngruppe und einem Fußballverein beigetreten.",
+          "options": [
+            "Er ist einer Lerngruppe und einem Fußballverein beigetreten.",
+            "Er hat nur online gechattet.",
+            "Er hat eine zweite Arbeit begonnen."
+          ],
+          "whyDe": "„ist er Mitglied in einer kleinen Lerngruppe und einem Fußballverein geworden.“",
+          "why": "انضم لمجموعة مذاكرة ونادٍ لكرة القدم."
+        },
+        {
+          "stem": "Wie hält Karim Kontakt zu seiner Familie?",
+          "correct": "Er telefoniert jeden Sonntag lange mit ihr.",
+          "options": [
+            "Er telefoniert jeden Sonntag lange mit ihr.",
+            "Er besucht sie jedes Wochenende.",
+            "Er schreibt nur einmal im Jahr."
+          ],
+          "whyDe": "„telefoniert jeden Sonntag lange mit ihr.“",
+          "why": "يتصل بعائلته طويلًا كل يوم أحد."
+        },
+        {
+          "stem": "Wie arbeitet Karim inzwischen auf der Station?",
+          "correct": "Selbstständig.",
+          "options": [
+            "Selbstständig.",
+            "Nur noch in Teilzeit.",
+            "Gar nicht mehr, er hat gekündigt."
+          ],
+          "whyDe": "„Inzwischen arbeitet Karim selbstständig auf der Station.“",
+          "why": "يعمل الآن باستقلالية وثقة في القسم."
+        }
+      ]
+    },
+    "rich": true,
+    "vocabularyExpanded": true,
+    "grammarSections": [
+      [
+        "Perfekt: Trennbare, untrennbare & -ieren-Verben",
+        "في مستوى A2 نحتاج دقة كاملة في Partizip II: الأفعال المنفصلة تأخذ -ge- في الوسط (abgeschlossen, eingewöhnt, umgezogen)، والأفعال غير المنفصلة (be-, ver-, er-, ent-, unter- غير المنفصلة) وأفعال -ieren لا تأخذ ge- أبدًا (unterstützt, entschieden, organisiert).",
+        "abgeschlossen · eingewöhnt · kennengelernt | unterstützt · entschieden · erzählt · organisiert"
+      ],
+      [
+        "Präteritum von „sein“ und „haben“",
+        "في الحديث عن الماضي نستخدم عادةً Präteritum مع sein و haben بدل Perfekt لأنه أقصر وأكثر طبيعية في الألمانية اليومية: ich war, du warst, wir waren | ich hatte, du hattest, wir hatten.",
+        "Anfangs war alles neu. | Ich hatte viele Fragen. | Wir waren nach dem Dienst müde."
+      ],
+      [
+        "Nebensätze mit „weil“ (Grund) vs. „denn“",
+        "كلاهما يعني «لأن»، لكن الفرق في الترتيب حاسم: مع weil يذهب الفعل المصرف إلى آخر الجملة تمامًا، بينما مع denn يبقى الترتيب عاديًا (فاعل + فعل في الموضع الثاني).",
+        "Ich lerne Deutsch, weil ich im Krankenhaus arbeiten möchte. | Ich bleibe zu Hause, denn ich bin müde."
+      ],
+      [
+        "Hauptsatzkonnektoren: „deshalb“ & „trotzdem“",
+        "تُستخدم deshalb للنتيجة و trotzdem للتناقض. عندما تأتيان في الموضع الأول (بعد الفاصلة)، يجب أن يأتي الفعل المصرف مباشرة في الموضع الثاني ثم الفاعل (Inversion).",
+        "Ich habe morgen frei, deshalb besuche ich meine Freunde. | Der Dienst war lang, trotzdem lerne ich weiter."
+      ],
+      [
+        "Zeitangaben mit „seit“ vs. „vor“ (+ Dativ)",
+        "استخدم seit + Dativ لحدث بدأ في الماضي وما زال مستمرًا اليوم (مع المضارع)، واستخدم vor + Dativ لنقطة زمنية منتهية في الماضي (مع Perfekt/Präteritum). وتذكّر إضافة -n للجمع في Dativ.",
+        "Ich wohne seit zwei Jahren hier. | Vor einem Jahr habe ich die Stelle angefangen."
+      ],
+      [
+        "Reflexive Verben & feste Präpositionen",
+        "كثير من أفعال التغيير والمشاعر في A2 انعكاسية ومرتبطة بحرف جر ثابت: sich freuen auf (مستقبل) / über (حاضر أو ماضٍ)، sich interessieren für + Akk.، sich entscheiden für + Akk.، sich eingewöhnen in + Dat.",
+        "Ich freue mich auf den Urlaub. | Ich interessiere mich für Medizin. | Sie hat sich für Köln entschieden."
+      ],
+      [
+        "Struktur für biografisches Erzählen",
+        "لسرد تجربة بشكل متماسك في امتحان A2، رتّب كلامك بأربع محطات زمنية: früher / vor einem Jahr → anfangs → dabei / trotzdem → inzwischen / in Zukunft.",
+        "Früher habe ich … | Anfangs war es … | Trotzdem habe ich … | Inzwischen bin ich …"
+      ]
+    ],
+    "verbTable": [
+      [
+        "umziehen",
+        "zog um · ist umgezogen",
+        "ينتقل سكنًا"
+      ],
+      [
+        "abschließen",
+        "schloss ab · hat abgeschlossen",
+        "ينهي / يكمل"
+      ],
+      [
+        "kennenlernen",
+        "lernte kennen · hat kennengelernt",
+        "يتعرف على"
+      ],
+      [
+        "anfangen",
+        "fing an · hat angefangen",
+        "يبدأ"
+      ],
+      [
+        "aufhören",
+        "hörte auf · hat aufgehört",
+        "يتوقف عن"
+      ],
+      [
+        "weiterlernen",
+        "lernte weiter · hat weitergelernt",
+        "يواصل التعلم"
+      ],
+      [
+        "sich eingewöhnen",
+        "gewöhnte sich ein · hat sich eingewöhnt",
+        "يتأقلم"
+      ],
+      [
+        "sich entscheiden",
+        "entschied sich · hat sich entschieden",
+        "يقرر"
+      ],
+      [
+        "sich freuen",
+        "freute sich · hat sich gefreut",
+        "يفرح / يتشوق"
+      ],
+      [
+        "sich interessieren",
+        "interessierte sich · hat sich interessiert",
+        "يهتم بـ"
+      ],
+      [
+        "sich treffen",
+        "traf sich · hat sich getroffen",
+        "يلتقي"
+      ],
+      [
+        "teilnehmen",
+        "nahm teil · hat teilgenommen",
+        "يشارك في"
+      ],
+      [
+        "erzählen",
+        "erzählte · hat erzählt",
+        "يحكي"
+      ],
+      [
+        "berichten",
+        "berichtete · hat berichtet",
+        "يقدم تقريرًا / يروي"
+      ],
+      [
+        "sammeln",
+        "sammelte · hat gesammelt",
+        "يجمع (خبرات)"
+      ],
+      [
+        "wechseln",
+        "wechselte · hat gewechselt",
+        "يغيّر / يبدّل"
+      ],
+      [
+        "kündigen",
+        "kündigte · hat gekündigt",
+        "يستقيل"
+      ],
+      [
+        "unterstützen",
+        "unterstützte · hat unterstützt",
+        "يدعم"
+      ],
+      [
+        "vermissen",
+        "vermisste · hat vermisst",
+        "يفتقد"
+      ],
+      [
+        "erreichen",
+        "erreichte · hat erreicht",
+        "يحقق / يصل إلى"
+      ],
+      [
+        "organisieren",
+        "organisierte · hat organisiert",
+        "ينظم"
+      ],
+      [
+        "vergleichen",
+        "verglich · hat verglichen",
+        "يقارن"
+      ],
+      [
+        "erleben",
+        "erlebte · hat erlebt",
+        "يمر بتجربة"
+      ],
+      [
+        "genießen",
+        "genoss · hat genossen",
+        "يستمتع"
+      ],
+      [
+        "ausprobieren",
+        "probierte aus · hat ausprobiert",
+        "يجرّب"
+      ],
+      [
+        "sein",
+        "war · ist gewesen",
+        "يكون"
+      ],
+      [
+        "haben",
+        "hatte · hat gehabt",
+        "يمتلك"
+      ],
+      [
+        "bleiben",
+        "blieb · ist geblieben",
+        "يبقى"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Drei kurze Porträts: Neustart im Alltag",
+        "text": "1. Lara (29, Physiotherapeutin): „Vor drei Jahren habe ich meinen Job gewechselt, weil ich mehr Zeit für Fortbildungen haben wollte. Heute arbeite ich in einer Rehaklinik und bin sehr zufrieden.“\n2. Youssef (27, Krankenpfleger): „Seit acht Monaten bin ich in Hamburg. Der Schichtdienst war am Anfang ungewohnt, trotzdem habe ich mich schnell eingewöhnt. Meine Kollegin hat mir jeden Tag neue Wörter erklärt.“\n3. Elena (34, Informatikerin): „Nach meinem Umzug habe ich mich bei einem Fotoverein angemeldet. Dabei habe ich nicht nur tolle Fotos gemacht, sondern auch meine besten Freunde kennengelernt.“",
+        "questions": [
+          {
+            "stem": "Warum hat Lara ihren Job gewechselt?",
+            "correct": "Sie wollte mehr Zeit für Fortbildungen haben.",
+            "options": [
+              "Sie wollte mehr Zeit für Fortbildungen haben.",
+              "Sie wollte weniger Geld verdienen.",
+              "Sie ist nach Hamburg umgezogen."
+            ],
+            "whyDe": "„weil ich mehr Zeit für Fortbildungen haben wollte.“",
+            "why": "أرادت وقتًا أكبر للتدريب والتطوير المهني."
+          },
+          {
+            "stem": "Seit wann ist Youssef in Hamburg?",
+            "correct": "Seit acht Monaten.",
+            "options": [
+              "Seit acht Monaten.",
+              "Seit drei Jahren.",
+              "Seit acht Wochen."
+            ],
+            "whyDe": "„Seit acht Monaten bin ich in Hamburg.“",
+            "why": "منذ ثمانية أشهر."
+          },
+          {
+            "stem": "Wer hat Youssef beim Deutschlernen im Alltag geholfen?",
+            "correct": "Seine Kollegin.",
+            "options": [
+              "Seine Kollegin.",
+              "Ein Fotoverein.",
+              "Seine Nachbarin."
+            ],
+            "whyDe": "„Meine Kollegin hat mir jeden Tag neue Wörter erklärt.“",
+            "why": "زميلته كانت تشرح له كلمات جديدة كل يوم."
+          },
+          {
+            "stem": "Wie hat Elena nach ihrem Umzug Freunde gefunden?",
+            "correct": "In einem Fotoverein.",
+            "options": [
+              "In einem Fotoverein.",
+              "In einer Rehaklinik.",
+              "Im Schichtdienst."
+            ],
+            "whyDe": "„habe ich mich bei einem Fotoverein angemeldet. Dabei habe ich … meine besten Freunde kennengelernt.“",
+            "why": "من خلال الاشتراك في نادٍ للتصوير."
+          }
+        ]
+      },
+      {
+        "title": "Tagebucheintrag nach der ersten Arbeitswoche",
+        "text": "Freitagabend, endlich Wochenende! Meine erste Woche in der neuen Abteilung ist vorbei. Am Montagmorgen war ich noch ziemlich nervös, weil ich fast niemanden kannte und Angst vor Missverständnissen hatte. Aber mein Team hat mich herzlich empfangen. Eine erfahrene Kollegin hat mir alle Räume gezeigt und mir bei der Dokumentation geholfen. Am Mittwoch habe ich zum ersten Mal selbstständig ein Übergabegespräch vorbereitet – es hat super geklappt! Ich bin zwar müde, deshalb gehe ich heute früh schlafen, aber ich bin auch stolz auf mich. Nächste Woche nehme ich zusätzlich an einer kleinen Lerngruppe teil.",
+        "questions": [
+          {
+            "stem": "Wie fühlte sich die Person am Montagmorgen?",
+            "correct": "Ziemlich nervös.",
+            "options": [
+              "Ziemlich nervös.",
+              "Gelangweilt.",
+              "Wütend."
+            ],
+            "whyDe": "„Am Montagmorgen war ich noch ziemlich nervös.“",
+            "why": "كانت متوترة إلى حد ما صباح الاثنين."
+          },
+          {
+            "stem": "Was hat am Mittwoch besonders gut geklappt?",
+            "correct": "Die selbstständige Vorbereitung eines Übergabegesprächs.",
+            "options": [
+              "Die selbstständige Vorbereitung eines Übergabegesprächs.",
+              "Ein Umzug in eine neue Wohnung.",
+              "Eine lange Reise am Wochenende."
+            ],
+            "whyDe": "„habe ich zum ersten Mal selbstständig ein Übergabegespräch vorbereitet – es hat super geklappt!“",
+            "why": "أعدّت محادثة تسليم الشيفت بنفسها بنجاح."
+          },
+          {
+            "stem": "Warum geht die Person am Freitagabend früh schlafen?",
+            "correct": "Weil sie müde ist.",
+            "options": [
+              "Weil sie müde ist.",
+              "Weil sie am Samstag um vier Uhr fliegen muss.",
+              "Weil sie krank ist."
+            ],
+            "whyDe": "„Ich bin zwar müde, deshalb gehe ich heute früh schlafen.“",
+            "why": "لأنها متعبة بعد أول أسبوع عمل."
+          },
+          {
+            "stem": "Was macht sie ab nächster Woche zusätzlich?",
+            "correct": "Sie nimmt an einer Lerngruppe teil.",
+            "options": [
+              "Sie nimmt an einer Lerngruppe teil.",
+              "Sie wechselt wieder die Abteilung.",
+              "Sie macht zwei Wochen Urlaub."
+            ],
+            "whyDe": "„Nächste Woche nehme ich zusätzlich an einer kleinen Lerngruppe teil.“",
+            "why": "ستشارك في مجموعة مذاكرة صغيرة."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Gespräch in der Kantine: Neue Kollegen kennenlernen",
+        "text": "Samir: Hallo! Ist hier noch frei?\nKatja: Ja, klar, setz dich gern dazu! Du bist neu auf Station 3, oder?\nSamir: Genau, ich heiße Samir und habe erst vor zwei Wochen hier angefangen.\nKatja: Willkommen im Team! Ich bin Katja und arbeite schon seit sechs Jahren hier. Wo hast du vorher gearbeitet?\nSamir: Vorher habe ich drei Jahre in Kairo in einer Klinik gearbeitet. Vor einem halben Jahr bin ich nach Deutschland gekommen, weil ich hier meine Anerkennung machen möchte.\nKatja: Das ist toll! Wie läuft die Einarbeitung bis jetzt?\nSamir: Sehr gut! Die Fachbegriffe sind manchmal noch anstrengend, trotzdem lerne ich jeden Tag viel dazu. Und alle hier sind sehr geduldig.\nKatja: Wenn du Fragen hast, frag mich jederzeit. Am Donnerstag treffen sich ein paar Kollegen nach dem Spätdienst – kommst du mit?",
+        "questions": [
+          {
+            "stem": "Seit wann arbeitet Samir auf Station 3?",
+            "correct": "Seit zwei Wochen.",
+            "options": [
+              "Seit zwei Wochen.",
+              "Seit sechs Jahren.",
+              "Seit sechs Monaten."
+            ],
+            "whyDe": "„habe erst vor zwei Wochen hier angefangen.“",
+            "why": "بدأ العمل منذ أسبوعين فقط."
+          },
+          {
+            "stem": "Wie lange arbeitet Katja schon dort?",
+            "correct": "Seit sechs Jahren.",
+            "options": [
+              "Seit sechs Jahren.",
+              "Seit drei Jahren.",
+              "Seit zwei Wochen."
+            ],
+            "whyDe": "„arbeite schon seit sechs Jahren hier.“",
+            "why": "تعمل كاتيا هناك منذ ست سنوات."
+          },
+          {
+            "stem": "Warum ist Samir nach Deutschland gekommen?",
+            "correct": "Er möchte dort seine Anerkennung machen.",
+            "options": [
+              "Er möchte dort seine Anerkennung machen.",
+              "Er möchte nur Urlaub machen.",
+              "Er studiert Informatik."
+            ],
+            "whyDe": "„weil ich hier meine Anerkennung machen möchte.“",
+            "why": "جاء لإتمام معادلة شهادته المهنية (Anerkennung)."
+          },
+          {
+            "stem": "Wann treffen sich ein paar Kollegen?",
+            "correct": "Am Donnerstag nach dem Spätdienst.",
+            "options": [
+              "Am Donnerstag nach dem Spätdienst.",
+              "Am Sonntagmorgen.",
+              "Am Montag vor dem Frühdienst."
+            ],
+            "whyDe": "„Am Donnerstag treffen sich ein paar Kollegen nach dem Spätdienst.“",
+            "why": "يوم الخميس بعد الوردية المسائية."
+          }
+        ]
+      },
+      {
+        "title": "Erfahrungen im Sportverein",
+        "text": "Ich heiße Rami und möchte kurz erzählen, warum ein Verein beim Deutschlernen so hilfreich ist. Als ich vor einem Jahr in eine neue Stadt umgezogen bin, habe ich abends oft allein gelernt. Das war zwar gut für die Grammatik, aber ich hatte kaum Gelegenheit zum Sprechen. Deshalb habe ich mich bei einem Volleyballverein angemeldet. Am Anfang war ich schüchtern, weil alle sehr schnell gesprochen haben. Trotzdem bin ich regelmäßig zum Training gegangen. Inzwischen verstehe ich sogar viele Witze und habe drei gute Freunde gefunden. Ein Verein verbindet Sport, Spaß und echtes Alltagsdeutsch!",
+        "questions": [
+          {
+            "stem": "Was fehlte Rami, als er nur allein gelernt hat?",
+            "correct": "Gelegenheit zum Sprechen.",
+            "options": [
+              "Gelegenheit zum Sprechen.",
+              "Ein Grammatikbuch.",
+              "Internet zu Hause."
+            ],
+            "whyDe": "„ich hatte kaum Gelegenheit zum Sprechen.“",
+            "why": "لم تكن لديه فرصة كافية لممارسة التحدث."
+          },
+          {
+            "stem": "Bei welchem Verein hat Rami sich angemeldet?",
+            "correct": "Bei einem Volleyballverein.",
+            "options": [
+              "Bei einem Volleyballverein.",
+              "Bei einem Musikverein.",
+              "Bei einem Schachverein."
+            ],
+            "whyDe": "„habe ich mich bei einem Volleyballverein angemeldet.“",
+            "why": "في نادٍ للكرة الطائرة."
+          },
+          {
+            "stem": "Warum war er am Anfang schüchtern?",
+            "correct": "Weil alle sehr schnell gesprochen haben.",
+            "options": [
+              "Weil alle sehr schnell gesprochen haben.",
+              "Weil er keinen Ball hatte.",
+              "Weil das Training zu teuer war."
+            ],
+            "whyDe": "„weil alle sehr schnell gesprochen haben.“",
+            "why": "لأن الجميع كانوا يتحدثون بسرعة."
+          },
+          {
+            "stem": "Was hat sich inzwischen verändert?",
+            "correct": "Er versteht sogar Witze und hat drei gute Freunde gefunden.",
+            "options": [
+              "Er versteht sogar Witze und hat drei gute Freunde gefunden.",
+              "Er hat mit dem Verein aufgehört.",
+              "Er lernt kein Deutsch mehr."
+            ],
+            "whyDe": "„Inzwischen verstehe ich sogar viele Witze und habe drei gute Freunde gefunden.“",
+            "why": "أصبح يفهم النكات وكون ثلاثة أصدقاء مقربين."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an einen alten Kollegen",
+        "prompt": "اكتب بريدًا إلكترونيًا (65–85 كلمة) لزميل قديم تحكي له فيه عن انتقالك لمكان جديد أو بدء عمل/دورة جديدة. استخدم `vor + Dativ` و`seit + Dativ` و`weil` و`trotzdem`.",
+        "model": "Lieber Tarek, lange nichts gehört! Wie geht es dir? Vor drei Monaten habe ich eine neue Stelle in einer Klinik in Bonn angefangen. Seit acht Wochen wohne ich jetzt auch in der Nähe der Arbeit. Anfangs war der Schichtdienst anstrengend, weil viele Abläufe neu für mich waren. Trotzdem fühle ich mich inzwischen sehr wohl, denn das Team ist unglaublich hilfsbereit. Wann hast du mal Zeit für ein Telefonat? Viele Grüße, Karim",
+        "check": "استخدام vor و seit مع Dativ بشكل صحيح · جملة weil (الفعل آخرًا) · جملة trotzdem (الفعل ثانيًا) · أسلوب ودي مترابط."
+      },
+      {
+        "title": "Mein persönliches Lernziel für die nächsten 6 Monate",
+        "prompt": "اكتب 6–8 جمل عن هدفك الشخصي والمهني خلال الستة أشهر القادمة: ما هو هدفك؟ لماذا هو مهم (`weil`)؟ وماذا تفعل كل أسبوع لتحقيقه (`deshalb`, `regelmäßig`)؟",
+        "model": "Mein wichtigstes Ziel für die nächsten sechs Monate ist das Niveau B1. Ich lerne jeden Abend mindestens dreißig Minuten, weil ich mich beruflich weiterentwickeln möchte. Manchmal bin ich nach dem Dienst müde, trotzdem wiederhole ich meine Vokabeln regelmäßig im Wortlabor. Außerdem nehme ich an einer Lerngruppe teil, deshalb spreche ich schon viel sicherer. Ich bin stolz auf jeden kleinen Schritt.",
+        "check": "هدف واضح · استخدام weil و trotzdem و deshalb بترتيب سليم · مفردات الفصل (Ziel, regelmäßig, teilnehmen)."
+      },
+      {
+        "title": "Vergleich: Früher vs. Heute",
+        "prompt": "قارن في 6–8 جمل بين حياتك قبل سنتين وحياتك اليوم باستخدام `früher`, `anfangs`, `inzwischen`, `war/hatte`, `Perfekt`.",
+        "model": "Vor zwei Jahren hatte ich noch keinen festen Lernplan und war oft unsicher beim Sprechen. Früher habe ich nur einzelne Wörter auswendig gelernt. Anfangs war es schwer, ganze Texte zu verstehen. Inzwischen habe ich meine Lerngewohnheiten geändert: Ich höre jeden Tag kurze Dialoge und schreibe kleine Texte. Dabei habe ich große Fortschritte gemacht und bin heute viel zufriedener.",
+        "check": "توظيف war/hatte + Perfekt · تدرّج زمني واضح (früher → anfangs → inzwischen)."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Vorstellungsgespräch: Über bisherige Erfahrungen sprechen",
+        "prompt": "تخيّل أنك في مقابلة عمل وسُئلت: „Erzählen Sie bitte kurz von Ihren bisherigen Erfahrungen und warum Sie sich für diese Stelle entschieden haben.“ تحدث 60–90 ثانية.",
+        "model": "Guten Tag! Ich habe vor drei Jahren mein Studium abgeschlossen und danach zwei Jahre in einem Krankenhaus gearbeitet. Dort habe ich viele Erfahrungen in der Patientenbetreuung und im Team gesammelt. Ich habe mich für Ihre Klinik entschieden, weil Sie eine gute Einarbeitung und Weiterbildungen anbieten. Ich bin motiviert, zuverlässig und freue mich darauf, mich schnell einzugewöhnen.",
+        "check": "استخدام Perfekt بدقة · جملة weil صحيحة · ذكر الخبرة وسبب اختيار الوظيفة بثقة."
+      },
+      {
+        "title": "Ratschlag für eine neue Kollegin / einen neuen Kollegen",
+        "prompt": "زميل جديد يشعر بالتوتر في أسبوعه الأول. شجّعه في 60 ثانية واحكِ له كيف كانت بدايتك أنت، وقدّم له نصيحتين للتأقلم.",
+        "model": "Keine Sorge, das ist am Anfang ganz normal! Als ich vor einem Jahr angefangen habe, war ich auch ziemlich nervös. Trotzdem hat sich alles nach ein paar Wochen eingespielt. Mein Tipp: Frag bei Unklarheiten sofort nach, denn unsere Kollegen sind sehr hilfsbereit. Und such dir in der Freizeit einen Verein oder eine Lerngruppe – dabei lernst du schnell nette Leute kennen.",
+        "check": "نبرة مشجعة · ذكر تجربة شخصية · نصيحتان واضحتان مع denn / dabei."
+      }
+    ],
+    "studyGoal": "تحدث واكتب بطلاقة في مستوى A2 عن تجاربك وتغييرات حياتك وعملك باستخدام Perfekt و war/hatte والروابط (weil, denn, deshalb, trotzdem) وحروف الجر الزمنية (seit, vor)."
+  },
+  "glossary": [
+    {
+      "de": "die Erfahrung",
+      "form": "die Erfahrungen",
+      "ar": "الخبرة / التجربة",
+      "example": "In meinem letzten Job habe ich viele wichtige Erfahrungen gesammelt.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Veränderung",
+      "form": "die Veränderungen",
+      "ar": "التغيير",
+      "example": "Der Umzug in eine neue Stadt war eine große Veränderung.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Lebenslauf",
+      "form": "die Lebensläufe",
+      "ar": "السيرة الذاتية",
+      "example": "Für die Bewerbung schreibe ich meinen Lebenslauf neu.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Biografie",
+      "form": "die Biografien",
+      "ar": "السيرة الحياتية",
+      "example": "Im Kurs lesen wir kurze Biografien aus verschiedenen Ländern.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Heimat",
+      "form": "Singular",
+      "ar": "الوطن",
+      "example": "Ich telefoniere jeden Sonntag mit meiner Familie in der Heimat.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Ausland",
+      "form": "im Ausland / ins Ausland",
+      "ar": "الخارج (خارج البلاد)",
+      "example": "Viele Pflegekräfte möchten Erfahrungen im Ausland sammeln.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Anfang",
+      "form": "die Anfänge (am Anfang)",
+      "ar": "البداية",
+      "example": "Am Anfang war die neue Sprache schwierig, aber jetzt geht es besser.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "الهدف",
+      "example": "Mein Ziel ist es, nächstes Jahr die B2-Prüfung zu bestehen.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Plan",
+      "form": "die Pläne",
+      "ar": "الخطة",
+      "example": "Hast du schon Pläne für das nächste Jahr?",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Entscheidung",
+      "form": "die Entscheidungen",
+      "ar": "القرار",
+      "example": "Der Wechsel in eine andere Abteilung war eine gute Entscheidung.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Chance",
+      "form": "die Chancen",
+      "ar": "الفرصة",
+      "example": "Dieser Kurs ist eine tolle Chance für meine berufliche Zukunft.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Erfolg",
+      "form": "die Erfolge",
+      "ar": "النجاح",
+      "example": "Nach viel Arbeit feiern wir heute unseren ersten Erfolg.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Problem",
+      "form": "die Probleme",
+      "ar": "المشكلة",
+      "example": "Im Team lösen wir Probleme immer gemeinsam.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Lösung",
+      "form": "die Lösungen",
+      "ar": "الحل",
+      "example": "Wir haben schnell eine praktische Lösung gefunden.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Zukunft",
+      "form": "in Zukunft",
+      "ar": "المستقبل",
+      "example": "In Zukunft möchte ich auf einer Intensivstation arbeiten.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Vergangenheit",
+      "form": "in der Vergangenheit",
+      "ar": "الماضي",
+      "example": "In der Vergangenheit habe ich oft Nachtdienste übernommen.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Umzug",
+      "form": "die Umzüge",
+      "ar": "الانتقال لسكن جديد",
+      "example": "Nach dem Umzug nach Köln musste ich mich erst orientieren.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Eingewöhnung",
+      "form": "Singular",
+      "ar": "التأقلم / التعود",
+      "example": "Die Eingewöhnung im neuen Team hat nur wenige Wochen gedauert.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Alltag",
+      "form": "im Alltag",
+      "ar": "الحياة اليومية / الروتين",
+      "example": "Im Alltag versuche ich, möglichst viel Deutsch zu sprechen.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Gewohnheit",
+      "form": "die Gewohnheiten",
+      "ar": "العادة",
+      "example": "Jeden Morgen zwanzig Minuten zu lesen ist eine gute Gewohnheit.",
+      "category": "Biografie & Veränderungen · السيرة والتغييرات",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Stelle",
+      "form": "die Stellen (Arbeitsstelle)",
+      "ar": "الوظيفة / المنصب",
+      "example": "Letztes Jahr habe ich eine neue Stelle in einer Klinik angefangen.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Dienst",
+      "form": "die Dienste (Früh-/Spät-/Nachtdienst)",
+      "ar": "الوردية / الشيفت",
+      "example": "Diese Woche habe ich Frühdienst von sechs bis vierzehn Uhr.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Team",
+      "form": "die Teams",
+      "ar": "الفريق",
+      "example": "Ich arbeite gern in einem hilfsbereiten Team.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Kollege",
+      "form": "die Kollegen",
+      "ar": "الزميل",
+      "example": "Mein Kollege erklärt mir immer geduldig neue Abläufe.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Kollegin",
+      "form": "die Kolleginnen",
+      "ar": "الزميلة",
+      "example": "Mit meiner Kollegin tausche ich manchmal eine Schicht.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Arbeitgeber",
+      "form": "die Arbeitgeber",
+      "ar": "صاحب العمل / جهة العمل",
+      "example": "Mein Arbeitgeber unterstützt unseren Deutschkurs.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Abteilung",
+      "form": "die Abteilungen",
+      "ar": "القسم (في مستشفى أو شركة)",
+      "example": "Seit März arbeite ich in der chirurgischen Abteilung.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Aufgabe",
+      "form": "die Aufgaben",
+      "ar": "المهمة / الواجب",
+      "example": "Zu meinen Aufgaben gehört die Dokumentation am Computer.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Verantwortung",
+      "form": "Singular",
+      "ar": "المسؤولية",
+      "example": "In der Pflege trägt man jeden Tag viel Verantwortung.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Arbeitszeit",
+      "form": "die Arbeitszeiten",
+      "ar": "وقت العمل / ساعات الدوام",
+      "example": "Flexible Arbeitszeiten helfen mir beim Lernen.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Überstunde",
+      "form": "die Überstunden",
+      "ar": "ساعات العمل الإضافية",
+      "example": "Manchmal mache ich Überstunden, wenn jemand krank ist.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Pause",
+      "form": "die Pausen",
+      "ar": "الاستراحة",
+      "example": "In der Pause essen wir zusammen in der Kantine.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Urlaub",
+      "form": "die Urlaube",
+      "ar": "الإجازة",
+      "example": "Im August nehme ich zwei Wochen Urlaub und besuche meine Familie.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Gehalt",
+      "form": "die Gehälter",
+      "ar": "الراتب",
+      "example": "Am Ende des Monats kommt das Gehalt auf mein Konto.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Kündigung",
+      "form": "die Kündigungen",
+      "ar": "الاستقالة / إنهاء العقد",
+      "example": "Vor einem Jobwechsel muss man die Frist für die Kündigung prüfen.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Verein",
+      "form": "die Vereine",
+      "ar": "النادي / الجمعية",
+      "example": "Im Sportverein habe ich schnell nette Leute kennengelernt.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Mitglied",
+      "form": "die Mitglieder",
+      "ar": "العضو (في نادٍ/جمعية)",
+      "example": "Seit Januar bin ich Mitglied in einem Schwimmverein.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Bekanntschaft",
+      "form": "die Bekanntschaften",
+      "ar": "المعرفة / التعارف",
+      "example": "Im Sprachkurs macht man viele neue Bekanntschaften.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Nachbar",
+      "form": "die Nachbarn",
+      "ar": "الجار",
+      "example": "Unser Nachbar hat uns am ersten Tag freundlich begrüßt.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Einladung",
+      "form": "die Einladungen",
+      "ar": "الدعوة",
+      "example": "Vielen Dank für deine Einladung zum Abendessen!",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Hobby",
+      "form": "die Hobbys",
+      "ar": "الهواية",
+      "example": "Mein liebstes Hobby ist Fotografieren in der Natur.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "in der Freizeit",
+      "ar": "وقت الفراغ",
+      "example": "In meiner Freizeit fahre ich gern Fahrrad oder lese.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Veranstaltung",
+      "form": "die Veranstaltungen",
+      "ar": "الفعالية / الحدث",
+      "example": "Am Wochenende gibt es eine kulturelle Veranstaltung im Park.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Gemeinschaft",
+      "form": "die Gemeinschaften",
+      "ar": "المجتمع المصغّر / الجماعة",
+      "example": "In einer guten Gemeinschaft hilft jeder dem anderen.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Kontakt",
+      "form": "die Kontakte",
+      "ar": "التواصل / العلاقة",
+      "example": "Ich halte engen Kontakt zu meinen alten Studienfreunden.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Unterstützung",
+      "form": "Singular",
+      "ar": "الدعم / المساندة",
+      "example": "Ohne die Unterstützung meiner Familie wäre der Start schwerer gewesen.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Stimmung",
+      "form": "Singular",
+      "ar": "المزاج / الجو العام",
+      "example": "Die Stimmung auf unserer Station ist trotz Stress sehr positiv.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "umziehen",
+      "form": "zog um · ist umgezogen",
+      "ar": "ينتقل إلى سكن أو مدينة جديدة",
+      "example": "Vor zwei Jahren bin ich für die Arbeit nach München umgezogen.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "abschließen",
+      "form": "schloss ab · hat abgeschlossen",
+      "ar": "يُنهي / يُكمل (دراسة أو عقدًا)",
+      "example": "2022 habe ich mein Studium erfolgreich abgeschlossen.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "kennenlernen",
+      "form": "lernte kennen · hat kennengelernt",
+      "ar": "يتعرف على",
+      "example": "Im neuen Verein habe ich viele freundliche Menschen kennengelernt.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "anfangen",
+      "form": "fing an · hat angefangen",
+      "ar": "يبدأ",
+      "example": "Im Oktober fange ich einen Intensivkurs für B1 an.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "aufhören",
+      "form": "hörte auf · hat aufgehört (mit + Dat.)",
+      "ar": "يتوقف عن",
+      "example": "Er hat mit dem Rauchen aufgehört und treibt jetzt Sport.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "weiterlernen",
+      "form": "lernte weiter · hat weitergelernt",
+      "ar": "يواصل التعلم",
+      "example": "Trotz Schichtdienst möchte ich jeden Tag weiterlernen.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "sich eingewöhnen",
+      "form": "gewöhnte sich ein · hat sich eingewöhnt",
+      "ar": "يتأقلم / يعتاد على المكان",
+      "example": "Nach drei Monaten habe ich mich in der neuen Stadt gut eingewöhnt.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "sich entscheiden",
+      "form": "entschied sich · hat sich entschieden (für + Akk.)",
+      "ar": "يقرر / يختار",
+      "example": "Ich habe mich für eine Stelle in einem großen Krankenhaus entschieden.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "sich freuen",
+      "form": "freute sich · hat sich gefreut (auf/über + Akk.)",
+      "ar": "يفرح / يتشوق",
+      "example": "Ich freue mich sehr auf das Wiedersehen mit meinen Freunden.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "sich interessieren",
+      "form": "interessierte sich · hat sich interessiert (für + Akk.)",
+      "ar": "يهتم بـ",
+      "example": "Sie interessiert sich besonders für Notfallmedizin.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "sich treffen",
+      "form": "traf sich · hat sich getroffen (mit + Dat.)",
+      "ar": "يلتقي بـ",
+      "example": "Am Freitag treffe ich mich mit zwei Kollegen im Café.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "erzählen",
+      "form": "erzählte · hat erzählt (von + Dat.)",
+      "ar": "يحكي / يروي",
+      "example": "Erzähl mir doch von deinem ersten Arbeitstag!",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "berichten",
+      "form": "berichtete · hat berichtet (über + Akk.)",
+      "ar": "يروي / يقدم تقريرًا عن",
+      "example": "Die Teilnehmerin berichtet über ihre Erfahrungen im Praktikum.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "sammeln",
+      "form": "sammelte · hat gesammelt",
+      "ar": "يجمع (خبرات/معلومات)",
+      "example": "Im ersten Jahr sammelt man wertvolle Praxiserfahrung.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "wechseln",
+      "form": "wechselte · hat gewechselt",
+      "ar": "يغيّر / يبدّل (وظيفة/قسمًا)",
+      "example": "Nach zwei Jahren hat sie die Abteilung gewechselt.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "kündigen",
+      "form": "kündigte · hat gekündigt",
+      "ar": "يستقيل / ينهي العقد",
+      "example": "Er hat seinen alten Job gekündigt, weil er umzieht.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "unterstützen",
+      "form": "unterstützte · hat unterstützt",
+      "ar": "يدعم / يساند",
+      "example": "Meine Kollegen unterstützen mich beim Deutschsprechen.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "vermissen",
+      "form": "vermisste · hat vermisst",
+      "ar": "يفتقد / يشتاق إلى",
+      "example": "Manchmal vermisse ich das Essen meiner Mutter.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "erreichen",
+      "form": "erreichte · hat erreicht",
+      "ar": "يصل إلى / يحقق (هدفًا)",
+      "example": "Mit täglicher Übung erreichst du dein Ziel Schritt für Schritt.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "teilnehmen",
+      "form": "nahm teil · hat teilgenommen (an + Dat.)",
+      "ar": "يشارك في",
+      "example": "Jeden Dienstag nehme ich an einer Lerngruppe teil.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "organisieren",
+      "form": "organisierte · hat organisiert",
+      "ar": "ينظم",
+      "example": "Wir organisieren am Wochenende ein kleines Treffen.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "vergleichen",
+      "form": "verglich · hat verglichen",
+      "ar": "يقارن",
+      "example": "Ich vergleiche mein Leben heute mit dem Leben vor fünf Jahren.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "erleben",
+      "form": "erlebte · hat erlebt",
+      "ar": "يعيش تجربة / يمر بحدث",
+      "example": "Auf der Reise haben wir viele spannende Momente erlebt.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "genießen",
+      "form": "genoss · hat genossen",
+      "ar": "يستمتع بـ",
+      "example": "Am Sonntag genieße ich die Ruhe auf dem Balkon.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "ausprobieren",
+      "form": "probierte aus · hat ausprobiert",
+      "ar": "يجرّب",
+      "example": "Ich probiere gern neue Rezepte aus.",
+      "category": "Wichtige Verben (A2) · أفعال مهمة",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "weil",
+      "form": "Nebensatz (Verb am Ende)",
+      "ar": "لأن (الفعل في نهاية الجملة)",
+      "example": "Ich lerne Deutsch, weil ich im Krankenhaus arbeiten möchte.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "denn",
+      "form": "Hauptsatz (Position 0)",
+      "ar": "لأن (لا يغيّر ترتيب الجملة)",
+      "example": "Ich bleibe heute zu Hause, denn ich bin sehr müde.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "deshalb",
+      "form": "Hauptsatz (Position 1 → Verb Pos. 2)",
+      "ar": "لذلك / لهذا السبب",
+      "example": "Ich habe morgen frei, deshalb besuche ich meine Freunde.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "trotzdem",
+      "form": "Hauptsatz (Position 1 → Verb Pos. 2)",
+      "ar": "مع ذلك / رغم ذلك",
+      "example": "Der Dienst war lang, trotzdem lerne ich noch 20 Minuten.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "inzwischen",
+      "form": "Adverb",
+      "ar": "في هذه الأثناء / الآن (بعد فترة)",
+      "example": "Am Anfang war ich nervös, aber inzwischen bin ich sicher.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "anfangs",
+      "form": "Adverb",
+      "ar": "في البداية",
+      "example": "Anfangs habe ich nur wenig verstanden.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "früher",
+      "form": "Adverb",
+      "ar": "سابقًا / في الماضي",
+      "example": "Früher habe ich in einer kleinen Stadt gewohnt.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "heutzutage",
+      "form": "Adverb",
+      "ar": "في أيامنا هذه",
+      "example": "Heutzutage lernt man oft mit Apps und Online-Kursen.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "seit",
+      "form": "Präposition (+ Dativ, Dauer bis heute)",
+      "ar": "منذ (وما زال مستمرًا)",
+      "example": "Ich wohne seit zwei Jahren in Deutschland.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "vor",
+      "form": "Präposition (+ Dativ, Zeitpunkt in der Vergangenheit)",
+      "ar": "قبل (في الماضي)",
+      "example": "Vor einem Jahr habe ich meinen neuen Job begonnen.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "während",
+      "form": "Präposition / Konjunktion",
+      "ar": "أثناء / بينما",
+      "example": "Während der Pause spreche ich Deutsch mit meinen Kollegen.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "dabei",
+      "form": "Adverb",
+      "ar": "أثناء ذلك / وخلال هذا",
+      "example": "Ich besuche einen Sportverein und lerne dabei neue Leute kennen.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "schwierig",
+      "form": "Adjektiv",
+      "ar": "صعب",
+      "example": "Die Fachsprache war am Anfang schwierig.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "spannend",
+      "form": "Adjektiv",
+      "ar": "مشوّق / مثير للاهتمام",
+      "example": "Die Arbeit in der Notaufnahme ist sehr spannend.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "hilfsbereit",
+      "form": "Adjektiv",
+      "ar": "متعاون / محب للمساعدة",
+      "example": "Alle Kolleginnen im Team sind ausgesprochen hilfsbereit.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "geduldig",
+      "form": "Adjektiv",
+      "ar": "صبور",
+      "example": "Unsere Lehrerin erklärt jede Regel sehr geduldig.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "zufrieden",
+      "form": "Adjektiv (zufrieden mit + Dat.)",
+      "ar": "راضٍ",
+      "example": "Ich bin mit meiner Entscheidung sehr zufrieden.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "nervös",
+      "form": "Adjektiv",
+      "ar": "متوتر",
+      "example": "Vor meinem ersten Dienst war ich ziemlich nervös.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "stolz",
+      "form": "Adjektiv (stolz auf + Akk.)",
+      "ar": "فخور بـ",
+      "example": "Du kannst wirklich stolz auf deinen Fortschritt sein!",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "selbstständig",
+      "form": "Adjektiv",
+      "ar": "مستقل / يعتمد على نفسه",
+      "example": "Nach der Einarbeitung arbeite ich jetzt selbstständig.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "wertvoll",
+      "form": "Adjektiv",
+      "ar": "قيّم / ذو قيمة كبيرة",
+      "example": "Jede praktische Erfahrung im Alltag ist sehr wertvoll.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "erfolgreich",
+      "form": "Adjektiv",
+      "ar": "ناجح",
+      "example": "Sie hat die Prüfung erfolgreich bestanden.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "neugierig",
+      "form": "Adjektiv (neugierig auf + Akk.)",
+      "ar": "فضولي / متطلع إلى",
+      "example": "Ich bin neugierig auf die neue Stadt und meine Kollegen.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "abwechslungsreich",
+      "form": "Adjektiv",
+      "ar": "متنوع (غير ممل)",
+      "example": "Kein Tag ist gleich – mein Beruf ist sehr abwechslungsreich.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "anstrengend",
+      "form": "Adjektiv",
+      "ar": "مرهق / شاق",
+      "example": "Zwölf Stunden Dienst können sehr anstrengend sein.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "motiviert",
+      "form": "Adjektiv",
+      "ar": "متحمس / لديه دافع",
+      "example": "Wenn ich Fortschritte sehe, bin ich noch motivierter.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "plötzlich",
+      "form": "Adverb",
+      "ar": "فجأة",
+      "example": "Plötzlich verstand ich das ganze Gespräch ohne Übersetzung.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "endlich",
+      "form": "Adverb",
+      "ar": "أخيرًا",
+      "example": "Nach drei Monaten Wohnungssuche habe ich endlich ein Zimmer gefunden.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "regelmäßig",
+      "form": "Adjektiv / Adverb",
+      "ar": "بانتظام",
+      "example": "Ich wiederhole meine Vokabeln regelmäßig am Abend.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "gemeinsam",
+      "form": "Adjektiv / Adverb",
+      "ar": "معًا / بشكل مشترك",
+      "example": "Wir lernen gemeinsam für die nächste Prüfung.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "persönlich",
+      "form": "Adjektiv",
+      "ar": "شخصي",
+      "example": "Ein persönliches Gespräch klärt Missverständnisse am schnellsten.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "beruflich",
+      "form": "Adjektiv",
+      "ar": "مهني / وظيفي",
+      "example": "Beruflich möchte ich mich im Bereich Intensivpflege weiterentwickeln.",
+      "category": "Verbindungen & Zeit · الروابط والزمن",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Einarbeitung",
+      "form": "die Einarbeitungen",
+      "ar": "فترة التدريب والتعريف بالعمل الجديد",
+      "example": "Die Einarbeitung auf der Station dauerte vier Wochen.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "der Schichtdienst",
+      "form": "Singular",
+      "ar": "نظام الورديات",
+      "example": "Im Schichtdienst muss man Schlaf und Lernzeiten gut planen.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Weiterbildung",
+      "form": "die Weiterbildungen",
+      "ar": "التدريب المستمر / التطوير المهني",
+      "example": "Nächstes Jahr plane ich eine Weiterbildung in der Pflege.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "das Vorstellungsgespräch",
+      "form": "die Vorstellungsgespräche",
+      "ar": "مقابلة العمل",
+      "example": "Vor dem Vorstellungsgespräch habe ich typische Fragen geübt.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Bewerbung",
+      "form": "die Bewerbungen",
+      "ar": "طلب التوظيف",
+      "example": "Ich habe gestern drei Bewerbungen an Kliniken geschickt.",
+      "category": "Arbeit & Alltag · العمل والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    },
+    {
+      "de": "die Lerngruppe",
+      "form": "die Lerngruppen",
+      "ar": "مجموعة المذاكرة",
+      "example": "In unserer Lerngruppe sprechen wir dreißig Minuten nur Deutsch.",
+      "category": "Kontakte & Freizeit · العلاقات وأوقات الفراغ",
+      "source": "Spektrum/A2-Themen · Kapitel 1"
+    }
+  ]
+}

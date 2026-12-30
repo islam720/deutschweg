@@ -1,0 +1,3420 @@
+{
+  "chapter": {
+    "id": "A1-4",
+    "num": 4,
+    "level": "A1",
+    "title": "Guten Appetit!",
+    "ar": "الأكل والشرب",
+    "topics": [],
+    "rule": "في Akkusativ يتغير المذكر: der → den، ein → einen، kein → keinen؛ المؤنث والمحايد والجمع يبقون كما في Nominativ. kaufen, essen, nehmen, brauchen, haben تستعمل عادة مفعولًا مباشرًا. möchten يأتي معه المصدر في آخر الجملة.",
+    "words": [
+      {
+        "de": "der Apfelsaft",
+        "ar": "عصير تفاح"
+      },
+      {
+        "de": "die Banane",
+        "ar": "موزة"
+      },
+      {
+        "de": "das Brötchen",
+        "ar": "خبز صغير"
+      },
+      {
+        "de": "die Butter",
+        "ar": "زبدة"
+      },
+      {
+        "de": "die/das Cola",
+        "ar": "كولا · جنس إقليمي"
+      },
+      {
+        "de": "das Ei",
+        "ar": "بيضة"
+      },
+      {
+        "de": "der Essig",
+        "ar": "خل"
+      },
+      {
+        "de": "das Fleisch",
+        "ar": "لحم"
+      },
+      {
+        "de": "das Frühstück",
+        "ar": "فطور"
+      },
+      {
+        "de": "das Gemüse",
+        "ar": "خضار"
+      },
+      {
+        "de": "Guten Appetit!",
+        "ar": "بالهناء والشفاء"
+      },
+      {
+        "de": "der/das Joghurt",
+        "ar": "زبادي · جنس إقليمي"
+      },
+      {
+        "de": "die Kartoffel",
+        "ar": "بطاطس"
+      },
+      {
+        "de": "der Käse",
+        "ar": "جبنة"
+      },
+      {
+        "de": "das Lebensmittel",
+        "ar": "مادة غذائية"
+      },
+      {
+        "de": "die Marmelade",
+        "ar": "مربى"
+      },
+      {
+        "de": "die Milch",
+        "ar": "لبن"
+      },
+      {
+        "de": "das Mittagessen",
+        "ar": "غداء"
+      },
+      {
+        "de": "das Müsli",
+        "ar": "مزيج حبوب للفطور"
+      },
+      {
+        "de": "das Öl",
+        "ar": "زيت"
+      },
+      {
+        "de": "der Orangensaft",
+        "ar": "عصير برتقال"
+      },
+      {
+        "de": "der Pfeffer",
+        "ar": "فلفل أسود"
+      },
+      {
+        "de": "das Salz",
+        "ar": "ملح"
+      },
+      {
+        "de": "der Tee",
+        "ar": "شاي"
+      },
+      {
+        "de": "verbinden",
+        "ar": "يربط"
+      },
+      {
+        "de": "das Wasser",
+        "ar": "ماء"
+      },
+      {
+        "de": "die Muttersprache",
+        "ar": "اللغة الأم"
+      },
+      {
+        "de": "die Bäckerei",
+        "ar": "مخبز"
+      },
+      {
+        "de": "einkaufen",
+        "ar": "يتسوق"
+      },
+      {
+        "de": "die Metzgerei",
+        "ar": "محل لحوم"
+      },
+      {
+        "de": "der Supermarkt",
+        "ar": "سوبر ماركت"
+      },
+      {
+        "de": "das Abendessen",
+        "ar": "عشاء"
+      },
+      {
+        "de": "das Brot",
+        "ar": "خبز"
+      },
+      {
+        "de": "die Gurke",
+        "ar": "خيار"
+      },
+      {
+        "de": "der Kaffee",
+        "ar": "قهوة"
+      },
+      {
+        "de": "der/das Keks",
+        "ar": "بسكويت · جنس إقليمي"
+      },
+      {
+        "de": "der Kuchen",
+        "ar": "كيك"
+      },
+      {
+        "de": "die Sahne",
+        "ar": "كريمة"
+      },
+      {
+        "de": "der Salat",
+        "ar": "سلطة"
+      },
+      {
+        "de": "der Schinken",
+        "ar": "لحم مدخن/مقدد"
+      },
+      {
+        "de": "die Schokolade",
+        "ar": "شوكولاتة"
+      },
+      {
+        "de": "die Suppe",
+        "ar": "شوربة"
+      },
+      {
+        "de": "die Tomate",
+        "ar": "طماطم"
+      },
+      {
+        "de": "die Wurst",
+        "ar": "نقانق"
+      },
+      {
+        "de": "der Zucker",
+        "ar": "سكر"
+      },
+      {
+        "de": "der Apfel",
+        "ar": "تفاحة"
+      },
+      {
+        "de": "das Geschäft",
+        "ar": "متجر"
+      },
+      {
+        "de": "kaufen",
+        "ar": "يشتري"
+      },
+      {
+        "de": "bis später",
+        "ar": "أراك لاحقًا"
+      },
+      {
+        "de": "die Einladung",
+        "ar": "دعوة"
+      },
+      {
+        "de": "das Essen",
+        "ar": "طعام / وجبة"
+      },
+      {
+        "de": "fertig",
+        "ar": "جاهز"
+      },
+      {
+        "de": "gleich",
+        "ar": "حالًا"
+      },
+      {
+        "de": "grillen",
+        "ar": "يشوي"
+      },
+      {
+        "de": "die Nachricht",
+        "ar": "رسالة / خبر"
+      },
+      {
+        "de": "uns",
+        "ar": "نحن في حالة المفعول"
+      },
+      {
+        "de": "vielleicht",
+        "ar": "ربما"
+      },
+      {
+        "de": "die Zeit",
+        "ar": "وقت"
+      },
+      {
+        "de": "alles",
+        "ar": "كل شيء"
+      },
+      {
+        "de": "brauchen",
+        "ar": "يحتاج"
+      },
+      {
+        "de": "der Einkaufszettel",
+        "ar": "قائمة مشتريات"
+      },
+      {
+        "de": "das Getränk",
+        "ar": "مشروب"
+      },
+      {
+        "de": "die Grillparty",
+        "ar": "حفلة شواء"
+      },
+      {
+        "de": "mehr",
+        "ar": "أكثر / لم يعد مع النفي"
+      },
+      {
+        "de": "planen",
+        "ar": "يخطط"
+      },
+      {
+        "de": "stimmen",
+        "ar": "يكون صحيحًا"
+      },
+      {
+        "de": "teuer",
+        "ar": "غالي"
+      },
+      {
+        "de": "der Einkauf",
+        "ar": "تسوق / مشتريات"
+      },
+      {
+        "de": "die Birne",
+        "ar": "كمثرى"
+      },
+      {
+        "de": "der Fisch",
+        "ar": "سمك"
+      },
+      {
+        "de": "das Hähnchen",
+        "ar": "دجاج"
+      },
+      {
+        "de": "die Olive",
+        "ar": "زيتونة"
+      },
+      {
+        "de": "die Pommes frites",
+        "ar": "بطاطس مقلية"
+      },
+      {
+        "de": "der Reis",
+        "ar": "أرز"
+      },
+      {
+        "de": "schmecken",
+        "ar": "طعمه يعجب"
+      },
+      {
+        "de": "süß",
+        "ar": "حلو"
+      },
+      {
+        "de": "der Akkusativ",
+        "ar": "حالة النصب"
+      },
+      {
+        "de": "der Nominativ",
+        "ar": "حالة الفاعل"
+      },
+      {
+        "de": "essen",
+        "ar": "يأكل"
+      },
+      {
+        "de": "zusammen",
+        "ar": "معًا"
+      },
+      {
+        "de": "der Saft",
+        "ar": "عصير"
+      },
+      {
+        "de": "der Umlaut",
+        "ar": "تغيير حركة ä/ö/ü"
+      },
+      {
+        "de": "der Cent",
+        "ar": "سنت"
+      },
+      {
+        "de": "dort",
+        "ar": "هناك"
+      },
+      {
+        "de": "drankommen",
+        "ar": "يأتي دوره"
+      },
+      {
+        "de": "der Einkaufswagen",
+        "ar": "عربة تسوق"
+      },
+      {
+        "de": "der Emmentaler",
+        "ar": "نوع جبن سويسري"
+      },
+      {
+        "de": "etwas",
+        "ar": "شيء / بعض"
+      },
+      {
+        "de": "finden",
+        "ar": "يجد"
+      },
+      {
+        "de": "das Gramm",
+        "ar": "جرام"
+      },
+      {
+        "de": "gut",
+        "ar": "جيد"
+      },
+      {
+        "de": "der Kassenzettel",
+        "ar": "إيصال شراء"
+      },
+      {
+        "de": "kosten",
+        "ar": "يكلف"
+      },
+      {
+        "de": "machen",
+        "ar": "يفعل / المجموع في السعر"
+      },
+      {
+        "de": "möchten",
+        "ar": "يود"
+      },
+      {
+        "de": "nehmen",
+        "ar": "يأخذ"
+      },
+      {
+        "de": "der Preis",
+        "ar": "سعر"
+      },
+      {
+        "de": "sonst",
+        "ar": "غير ذلك"
+      },
+      {
+        "de": "das Stück",
+        "ar": "قطعة"
+      },
+      {
+        "de": "die Tüte",
+        "ar": "كيس"
+      },
+      {
+        "de": "wechseln",
+        "ar": "يغير / يصرف"
+      },
+      {
+        "de": "wie viel / wie viele",
+        "ar": "كم"
+      },
+      {
+        "de": "die Limonade",
+        "ar": "ليمونادة"
+      },
+      {
+        "de": "recherchieren",
+        "ar": "يبحث عن معلومات"
+      },
+      {
+        "de": "der Becher",
+        "ar": "كوب"
+      },
+      {
+        "de": "die Dose",
+        "ar": "علبة"
+      },
+      {
+        "de": "das Fett",
+        "ar": "دهن"
+      },
+      {
+        "de": "das Kilo",
+        "ar": "كيلو"
+      },
+      {
+        "de": "das Kilogramm",
+        "ar": "كيلوجرام"
+      },
+      {
+        "de": "der Liter",
+        "ar": "لتر"
+      },
+      {
+        "de": "das Maß",
+        "ar": "مقدار / مقياس"
+      },
+      {
+        "de": "die Packung",
+        "ar": "عبوة"
+      },
+      {
+        "de": "die Verpackung",
+        "ar": "تغليف / عبوة"
+      },
+      {
+        "de": "gerne",
+        "ar": "بكل سرور"
+      },
+      {
+        "de": "gleichfalls",
+        "ar": "وأنت كذلك"
+      },
+      {
+        "de": "lecker",
+        "ar": "لذيذ"
+      },
+      {
+        "de": "satt",
+        "ar": "شبعان"
+      },
+      {
+        "de": "die Mahlzeit",
+        "ar": "وجبة"
+      },
+      {
+        "de": "Prost!",
+        "ar": "في صحتك"
+      },
+      {
+        "de": "Zum Wohl!",
+        "ar": "في صحتكم"
+      },
+      {
+        "de": "die Frau",
+        "ar": "امرأة / زوجة"
+      },
+      {
+        "de": "der Mann",
+        "ar": "رجل / زوج"
+      },
+      {
+        "de": "trinken",
+        "ar": "يشرب"
+      },
+      {
+        "de": "abends",
+        "ar": "مساءً عادة"
+      },
+      {
+        "de": "allein",
+        "ar": "بمفرده"
+      },
+      {
+        "de": "die Arbeit",
+        "ar": "عمل"
+      },
+      {
+        "de": "asiatisch",
+        "ar": "آسيوي"
+      },
+      {
+        "de": "der Döner",
+        "ar": "دونر"
+      },
+      {
+        "de": "frühstücken",
+        "ar": "يفطر"
+      },
+      {
+        "de": "gesund",
+        "ar": "صحي"
+      },
+      {
+        "de": "halb",
+        "ar": "نصف"
+      },
+      {
+        "de": "die Kantine",
+        "ar": "مطعم العمل"
+      },
+      {
+        "de": "manchmal",
+        "ar": "أحيانًا"
+      },
+      {
+        "de": "der Mittag",
+        "ar": "الظهر"
+      },
+      {
+        "de": "mittags",
+        "ar": "وقت الظهر عادة"
+      },
+      {
+        "de": "mögen",
+        "ar": "يحب"
+      },
+      {
+        "de": "der Morgen",
+        "ar": "الصباح"
+      },
+      {
+        "de": "morgens",
+        "ar": "صباحًا عادة"
+      },
+      {
+        "de": "nachmittags",
+        "ar": "بعد الظهر عادة"
+      },
+      {
+        "de": "nichts",
+        "ar": "لا شيء"
+      },
+      {
+        "de": "nur",
+        "ar": "فقط"
+      },
+      {
+        "de": "das Obst",
+        "ar": "فاكهة"
+      },
+      {
+        "de": "die Pizza",
+        "ar": "بيتزا"
+      },
+      {
+        "de": "schlafen",
+        "ar": "ينام"
+      },
+      {
+        "de": "das Sushi",
+        "ar": "سوشي"
+      },
+      {
+        "de": "um",
+        "ar": "الساعة (وقت)"
+      },
+      {
+        "de": "vormittags",
+        "ar": "قبل الظهر"
+      },
+      {
+        "de": "wach",
+        "ar": "مستيقظ"
+      },
+      {
+        "de": "wenig",
+        "ar": "قليل"
+      },
+      {
+        "de": "erzählen",
+        "ar": "يحكي"
+      },
+      {
+        "de": "der Vormittag",
+        "ar": "قبل الظهر"
+      },
+      {
+        "de": "die Mindmap",
+        "ar": "خريطة ذهنية"
+      },
+      {
+        "de": "das Paar",
+        "ar": "زوج / ثنائي"
+      },
+      {
+        "de": "das Thema",
+        "ar": "موضوع"
+      },
+      {
+        "de": "die Assoziation",
+        "ar": "ارتباط أفكار"
+      },
+      {
+        "de": "einfallen",
+        "ar": "يخطر بالبال"
+      },
+      {
+        "de": "frei",
+        "ar": "حر / خال"
+      },
+      {
+        "de": "die Methode",
+        "ar": "طريقة"
+      },
+      {
+        "de": "thematisch",
+        "ar": "حسب الموضوع"
+      },
+      {
+        "de": "die Wortgruppe",
+        "ar": "مجموعة كلمات"
+      },
+      {
+        "de": "rund um",
+        "ar": "حول موضوع"
+      },
+      {
+        "de": "als",
+        "ar": "بصفته"
+      },
+      {
+        "de": "die Altstadt",
+        "ar": "المدينة القديمة"
+      },
+      {
+        "de": "am",
+        "ar": "عند / في"
+      },
+      {
+        "de": "die Arbeitszeit",
+        "ar": "وقت العمل"
+      },
+      {
+        "de": "beantworten",
+        "ar": "يجيب عن"
+      },
+      {
+        "de": "der Champignon",
+        "ar": "مشروم"
+      },
+      {
+        "de": "der Chef",
+        "ar": "مدير / رئيس"
+      },
+      {
+        "de": "die Chefin",
+        "ar": "مديرة"
+      },
+      {
+        "de": "das Dessert",
+        "ar": "حلوى بعد الوجبة"
+      },
+      {
+        "de": "echt",
+        "ar": "حقيقي / جدًا"
+      },
+      {
+        "de": "das Fischgericht",
+        "ar": "طبق سمك"
+      },
+      {
+        "de": "frisch",
+        "ar": "طازج"
+      },
+      {
+        "de": "das Gericht",
+        "ar": "طبق طعام / محكمة"
+      },
+      {
+        "de": "helfen",
+        "ar": "يساعد"
+      },
+      {
+        "de": "klein",
+        "ar": "صغير"
+      },
+      {
+        "de": "kreativ",
+        "ar": "مبدع"
+      },
+      {
+        "de": "länger",
+        "ar": "أطول"
+      },
+      {
+        "de": "natürlich",
+        "ar": "طبعًا / طبيعي"
+      },
+      {
+        "de": "nett",
+        "ar": "لطيف"
+      },
+      {
+        "de": "normalerweise",
+        "ar": "عادةً"
+      },
+      {
+        "de": "probieren",
+        "ar": "يجرب / يتذوق"
+      },
+      {
+        "de": "schälen",
+        "ar": "يقشر"
+      },
+      {
+        "de": "schneiden",
+        "ar": "يقطع"
+      },
+      {
+        "de": "seit",
+        "ar": "منذ"
+      },
+      {
+        "de": "der Spaß",
+        "ar": "متعة"
+      },
+      {
+        "de": "stressig",
+        "ar": "مرهق"
+      },
+      {
+        "de": "das Team",
+        "ar": "فريق"
+      },
+      {
+        "de": "Uhr",
+        "ar": "الساعة"
+      },
+      {
+        "de": "waschen",
+        "ar": "يغسل"
+      },
+      {
+        "de": "wichtig",
+        "ar": "مهم"
+      },
+      {
+        "de": "zubereiten",
+        "ar": "يجهز طعامًا"
+      },
+      {
+        "de": "zurück",
+        "ar": "عودة للخلف"
+      },
+      {
+        "de": "die Zwiebel",
+        "ar": "بصلة"
+      },
+      {
+        "de": "führen",
+        "ar": "يقود / يجري"
+      },
+      {
+        "de": "unregelmäßig",
+        "ar": "غير منتظم"
+      },
+      {
+        "de": "die Vorliebe",
+        "ar": "تفضيل"
+      },
+      {
+        "de": "die Speisekarte",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "فاتورة"
+      },
+      {
+        "de": "die Zutat",
+        "ar": "مكوّن"
+      },
+      {
+        "de": "die Portion",
+        "ar": "حصة طعام"
+      },
+      {
+        "de": "die Flasche",
+        "ar": "زجاجة"
+      },
+      {
+        "de": "das Trinkgeld",
+        "ar": "بقشيش"
+      },
+      {
+        "de": "bestellen",
+        "ar": "يطلب"
+      },
+      {
+        "de": "bezahlen",
+        "ar": "يدفع"
+      },
+      {
+        "de": "günstig",
+        "ar": "بسعر مناسب"
+      },
+      {
+        "de": "ohne",
+        "ar": "بدون"
+      },
+      {
+        "de": "mit",
+        "ar": "مع"
+      },
+      {
+        "de": "vegetarisch",
+        "ar": "نباتي"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich esse einen Apfel.",
+        "ar": "آكل تفاحة."
+      },
+      {
+        "de": "Wir trinken einen Tee.",
+        "ar": "نشرب كوب شاي."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich kaufe ___ Apfel.",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "why": "der Apfel في Akkusativ = einen."
+      },
+      {
+        "stem": "Er ___ Brot.",
+        "correct": "isst",
+        "options": [
+          "isst",
+          "essen",
+          "esse"
+        ],
+        "why": "essen يتغير في er إلى isst."
+      },
+      {
+        "stem": "Ich kaufe ___ Fisch.",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "why": "der Fisch: Akkusativ einen."
+      },
+      {
+        "stem": "Wir essen ___ Suppe.",
+        "correct": "eine",
+        "options": [
+          "eine",
+          "einen",
+          "ein"
+        ],
+        "why": "die Suppe مؤنث."
+      },
+      {
+        "stem": "Er nimmt ___ Brötchen.",
+        "correct": "ein",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "why": "das Brötchen محايد."
+      },
+      {
+        "stem": "Die Frau kauft ___ Käse.",
+        "correct": "den",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "why": "مفعول مباشر من der Käse."
+      },
+      {
+        "stem": "Ich trinke ___ Milch.",
+        "correct": "die",
+        "options": [
+          "die",
+          "den",
+          "der"
+        ],
+        "why": "مؤنث Akkusativ die."
+      },
+      {
+        "stem": "Wir brauchen ___ Eier.",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "why": "الجمع Akkusativ die."
+      },
+      {
+        "stem": "Wir haben ___ Käse mehr.",
+        "correct": "keinen",
+        "options": [
+          "keinen",
+          "kein",
+          "keine"
+        ],
+        "why": "مذكر Akkusativ keinen."
+      },
+      {
+        "stem": "Ich esse ___ Fleisch.",
+        "correct": "kein",
+        "options": [
+          "kein",
+          "keine",
+          "keinen"
+        ],
+        "why": "محايد بلا أداة → kein."
+      },
+      {
+        "stem": "Du ___ einen Apfel.",
+        "correct": "isst",
+        "options": [
+          "isst",
+          "esst",
+          "essen"
+        ],
+        "why": "du isst."
+      },
+      {
+        "stem": "Ihr ___ Brot.",
+        "correct": "esst",
+        "options": [
+          "esst",
+          "isst",
+          "esse"
+        ],
+        "why": "ihr esst."
+      },
+      {
+        "stem": "Er ___ einen Kaffee.",
+        "correct": "nimmt",
+        "options": [
+          "nimmt",
+          "nehmt",
+          "nehme"
+        ],
+        "why": "er nimmt."
+      },
+      {
+        "stem": "Ich ___ Tee.",
+        "correct": "trinke",
+        "options": [
+          "trinke",
+          "trinkt",
+          "trinkst"
+        ],
+        "why": "ich trinke."
+      },
+      {
+        "stem": "Sie (Singular) ___ Fisch.",
+        "correct": "mag",
+        "options": [
+          "mag",
+          "mögen",
+          "magst"
+        ],
+        "why": "sie mag."
+      },
+      {
+        "stem": "Wir ___ Gemüse.",
+        "correct": "mögen",
+        "options": [
+          "mögen",
+          "mag",
+          "magst"
+        ],
+        "why": "wir mögen."
+      },
+      {
+        "stem": "Ich ___ einen Tee, bitte.",
+        "correct": "möchte",
+        "options": [
+          "möchte",
+          "möchtest",
+          "möchtet"
+        ],
+        "why": "ich möchte."
+      },
+      {
+        "stem": "Was möchtest du heute ___?",
+        "correct": "essen",
+        "options": [
+          "essen",
+          "isst",
+          "esse"
+        ],
+        "why": "مصدر في آخر الجملة."
+      },
+      {
+        "stem": "Er möchte im Supermarkt ___.",
+        "correct": "einkaufen",
+        "options": [
+          "einkaufen",
+          "kauft ein",
+          "einkauft"
+        ],
+        "why": "المصدر لا ينفصل."
+      },
+      {
+        "stem": "Heute ___ ich im Supermarkt ___.",
+        "correct": "kaufe / ein",
+        "options": [
+          "kaufe / ein",
+          "einkaufe / —",
+          "kauft / ein"
+        ],
+        "why": "في الجملة الرئيسية تنفصل ein."
+      },
+      {
+        "stem": "___ kostet der Käse?",
+        "correct": "Wie viel",
+        "options": [
+          "Wie viel",
+          "Wie viele",
+          "Wie oft"
+        ],
+        "why": "السؤال عن السعر."
+      },
+      {
+        "stem": "___ Eier brauchst du?",
+        "correct": "Wie viele",
+        "options": [
+          "Wie viele",
+          "Wie viel",
+          "Wie lange"
+        ],
+        "why": "عدد البيض."
+      },
+      {
+        "stem": "Zwei ___ Wasser, bitte.",
+        "correct": "Liter",
+        "options": [
+          "Liter",
+          "Liters",
+          "Litern"
+        ],
+        "why": "وحدة قياس بعد العدد."
+      },
+      {
+        "stem": "Um halb acht ist …",
+        "correct": "7:30",
+        "options": [
+          "7:30",
+          "8:30",
+          "8:00"
+        ],
+        "why": "نصف الطريق إلى الثامنة."
+      },
+      {
+        "stem": "Morgens ___ ich Tee.",
+        "correct": "trinke",
+        "options": [
+          "trinke",
+          "ich trinke",
+          "trinken"
+        ],
+        "why": "الفعل في الموضع الثاني."
+      },
+      {
+        "stem": "Ich trinke Kaffee ohne ___ Zucker.",
+        "correct": "—",
+        "options": [
+          "—",
+          "dem",
+          "der"
+        ],
+        "why": "اسم مادة بلا أداة؛ ohne + Akk."
+      },
+      {
+        "stem": "Wir essen Fisch mit ___ Reis.",
+        "correct": "—",
+        "options": [
+          "—",
+          "den",
+          "der"
+        ],
+        "why": "Reis هنا مهمل الأداة؛ mit + Dat."
+      },
+      {
+        "stem": "Die Suppe schmeckt ___.",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "why": "schmecken + Dativ."
+      },
+      {
+        "stem": "Was ist die Mehrzahl von Apfel?",
+        "correct": "Äpfel",
+        "options": [
+          "Äpfel",
+          "Apfeln",
+          "Apfels"
+        ],
+        "why": "الجمع Umlaut."
+      },
+      {
+        "stem": "Artikel von Mittagessen?",
+        "correct": "das",
+        "options": [
+          "das",
+          "der",
+          "die"
+        ],
+        "why": "الجزء الأخير Essen محايد."
+      },
+      {
+        "stem": "„Stimmt so“ beim Bezahlen bedeutet …",
+        "correct": "لا أحتاج الباقي",
+        "options": [
+          "لا أحتاج الباقي",
+          "أريد فاتورة جديدة",
+          "الطعام بارد"
+        ],
+        "why": "عبارة عند الاكتفاء بالباقي كبقشيش."
+      },
+      {
+        "stem": "„Was darf’s denn sein?“ bedeutet …",
+        "correct": "Was möchten Sie?",
+        "options": [
+          "Was möchten Sie?",
+          "Wo wohnen Sie?",
+          "Wie heißen Sie?"
+        ],
+        "why": "سؤال مهذب عما تريد."
+      }
+    ],
+    "speaking": "اطلب وجبة وقارن سعرين، ثم خطط لمشتريات مع شريك. استعمل Redemittel مع النطق ولا تقرأ النموذج أولًا.",
+    "writing": "اكتب رسالة لصديق لدعوته إلى وجبة، حدد الموعد وما ستشتريه وما يحتاج إحضاره، واسأل عن تفضيله.",
+    "model": "Hallo Karim, hast du am Samstag Zeit? Wir grillen um halb sieben. Ich kaufe Gemüse und Brot. Bring bitte zwei Flaschen Wasser mit. Magst du Reis oder Kartoffeln? Bis Samstag!",
+    "listening": "Im Café bestellt Max eine Suppe und einen Tee. Er bezahlt neun Euro. Seine Freundin Sara kommt später. Sie möchte keinen Kaffee, denn sie hat schon Kaffee getrunken. Sie bestellt einen Orangensaft und ein Stück Kuchen. Der Orangensaft kostet drei Euro und der Kuchen vier Euro. Der Kellner fragt: Möchten Sie noch etwas? Sara sagt: Nein, danke. Am Nachmittag gehen sie zusammen einkaufen. Sie brauchen Reis, Gemüse und eine Flasche Öl. Zu Hause kochen sie gemeinsam.",
+    "listenQ": {
+      "stem": "Was trinkt Max?",
+      "correct": "Tee.",
+      "options": [
+        "Tee.",
+        "Kaffee.",
+        "Wasser."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Heute gibt es im Bistro Suppe, Salat und Nudeln. Die Suppe kostet vier Euro, der Salat sechs. Die Nudeln kosten acht Euro. Zum Essen gibt es Wasser, Tee oder Saft. Max kommt um zwölf Uhr mit seiner Kollegin Nora ins Bistro. Max möchte einen Salat und Wasser. Nora nimmt die Suppe und einen Tee. Sie haben nur eine halbe Stunde Pause. Nach dem Essen kaufen sie noch Brot in der Bäckerei neben dem Bistro. Am Abend kochen sie zu Hause mit Freunden.",
+      "q": {
+        "stem": "Wie viel kostet der Salat?",
+        "correct": "Sechs Euro.",
+        "options": [
+          "Sechs Euro.",
+          "Vier Euro.",
+          "Zehn Euro."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Wie viel kostet der Salat?",
+          "correct": "Sechs Euro.",
+          "options": [
+            "Sechs Euro.",
+            "Vier Euro.",
+            "Zehn Euro."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Was bestellt Max?",
+          "correct": "Salat und Wasser.",
+          "options": [
+            "Salat und Wasser.",
+            "Nudeln und Tee.",
+            "Suppe und Saft."
+          ],
+          "why": "طلب ماكس."
+        },
+        {
+          "stem": "Was nimmt Nora?",
+          "correct": "Suppe und Tee.",
+          "options": [
+            "Suppe und Tee.",
+            "Salat und Wasser.",
+            "Kuchen und Kaffee."
+          ],
+          "why": "طلب نورا."
+        },
+        {
+          "stem": "Wie lange haben sie Pause?",
+          "correct": "Eine halbe Stunde.",
+          "options": [
+            "Eine halbe Stunde.",
+            "Eine Stunde.",
+            "Zwei Stunden."
+          ],
+          "why": "نصف ساعة."
+        },
+        {
+          "stem": "Wo kaufen sie Brot?",
+          "correct": "In der Bäckerei.",
+          "options": [
+            "In der Bäckerei.",
+            "Im Bistro.",
+            "Am Bahnhof."
+          ],
+          "why": "المخبز."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "تسوّق بالكميات والأسعار، اطلب في مطعم، خطط لوجبة مع صديق، وصف عادات الأكل والعمل. فرّق بين Nominativ وAkkusativ، واستعمل möchten بصيغة مهذبة، وتدرّب على تصريف essen/nehmen/mögen.",
+    "grammarSections": [
+      [
+        "Wer? Wen? Was?",
+        "Nominativ يحدد الفاعل، Akkusativ المفعول المباشر في أفعال هذا الدرس؛ لا تخمّن من ترتيب الكلمات وحده.",
+        "Der Koch kauft einen Fisch. | Einen Fisch kauft der Koch. | Ich esse das Brot."
+      ],
+      [
+        "Artikel · Nominativ → Akkusativ",
+        "المذكر وحده يتغير في الأدوات المحددة والنكرة هنا: der/den، ein/einen، kein/keinen. المؤنث die/eine/keine، المحايد das/ein/kein، الجمع die/keine.",
+        "Ich kaufe den Apfel. | Ich kaufe eine Tomate. | Ich brauche ein Ei. | Wir haben keine Kartoffeln."
+      ],
+      [
+        "Essen, trinken, nehmen",
+        "essen: ich esse, du isst, er isst, wir essen, ihr esst, sie essen. trinken منتظم في Präsens؛ nehmen: du nimmst, er nimmt.",
+        "Du isst Reis. | Ihr esst Brot. | Er trinkt Tee. | Sie nimmt eine Suppe."
+      ],
+      [
+        "Mögen vs. möchten",
+        "mögen يعبر عن التفضيل، möchten عن الرغبة المهذبة. ich mag / du magst / er mag / wir mögen؛ ich möchte / du möchtest / er möchte / wir möchten. عند الجمع مع فعل، يأتي المصدر في النهاية.",
+        "Ich mag Kaffee. | Ich möchte einen Kaffee. | Wir möchten heute Gemüse kaufen."
+      ],
+      [
+        "Kaufen vs. einkaufen",
+        "kaufen يحدد ما تشتريه، einkaufen فعل منفصل يعني التسوق. في السؤال ماذا أو أين: Was kaufen Sie? Wo kaufen Sie ein?",
+        "Ich kaufe Brot. | Ich kaufe im Supermarkt ein. | Ich möchte heute einkaufen."
+      ],
+      [
+        "Mengen, Preise, Uhrzeit",
+        "بعد العدد تستعمل وحدات مثل Gramm/Liter/Kilo غالبًا بلا علامة جمع. wie viele للأشياء المعدودة، wie viel للسعر أو الكمية. halb acht = 7:30 وليس 8:30.",
+        "200 Gramm Käse | zwei Liter Wasser | Wie viel kostet das? | Wie viele Äpfel? | um halb acht"
+      ],
+      [
+        "Routine & Satzstellung",
+        "الظروف morgens/mittags/abends تعبّر عادةً عن التكرار. إذا بدأت بها الجملة يبقى الفعل المصرف في الموضع الثاني.",
+        "Morgens trinke ich Tee. | Abends kochen wir zusammen. | Am Samstag esse ich zu Hause."
+      ],
+      [
+        "Alltagsdeutsch & Aussprache",
+        "Was darf’s denn sein? عبارة خدمة دارجة ومهذبة = Was möchten Sie? Und sonst noch was? = Möchten Sie noch etwas? Stimmt so عند الدفع يعني أن الباقي غير مطلوب. انطق Brötchen مع ö وch في اللاحقة -chen (صوت ich، لا خ العربية).",
+        "Was möchten Sie bitte? | Was darf’s denn sein? | Das ist echt lecker. | Stimmt so, danke."
+      ]
+    ],
+    "verbTable": [
+      [
+        "verbinden",
+        "hat verbunden",
+        "يربط"
+      ],
+      [
+        "einkaufen",
+        "hat eingekauft",
+        "يتسوق"
+      ],
+      [
+        "kaufen",
+        "hat gekauft",
+        "يشتري"
+      ],
+      [
+        "grillen",
+        "hat gegrillt",
+        "يشوي"
+      ],
+      [
+        "brauchen",
+        "hat gebraucht",
+        "يحتاج"
+      ],
+      [
+        "planen",
+        "hat geplant",
+        "يخطط"
+      ],
+      [
+        "stimmen",
+        "hat gestimmt",
+        "يكون صحيحًا"
+      ],
+      [
+        "schmecken",
+        "hat geschmeckt",
+        "طعمه يعجب"
+      ],
+      [
+        "essen",
+        "hat gegessen",
+        "يأكل"
+      ],
+      [
+        "drankommen",
+        "ist drangekommen",
+        "يأتي دوره"
+      ],
+      [
+        "finden",
+        "hat gefunden",
+        "يجد"
+      ],
+      [
+        "kosten",
+        "hat gekostet",
+        "يكلف"
+      ],
+      [
+        "machen",
+        "hat gemacht",
+        "يفعل / المجموع في السعر"
+      ],
+      [
+        "nehmen",
+        "hat genommen",
+        "يأخذ"
+      ],
+      [
+        "wechseln",
+        "hat gewechselt",
+        "يغير / يصرف"
+      ],
+      [
+        "recherchieren",
+        "hat recherchiert",
+        "يبحث عن معلومات"
+      ],
+      [
+        "trinken",
+        "hat getrunken",
+        "يشرب"
+      ],
+      [
+        "frühstücken",
+        "hat gefrühstückt",
+        "يفطر"
+      ],
+      [
+        "mögen",
+        "hat gemocht",
+        "يحب"
+      ],
+      [
+        "schlafen",
+        "hat geschlafen",
+        "ينام"
+      ],
+      [
+        "erzählen",
+        "hat erzählt",
+        "يحكي"
+      ],
+      [
+        "einfallen",
+        "ist eingefallen",
+        "يخطر بالبال"
+      ],
+      [
+        "beantworten",
+        "hat beantwortet",
+        "يجيب عن"
+      ],
+      [
+        "helfen",
+        "hat geholfen",
+        "يساعد"
+      ],
+      [
+        "probieren",
+        "hat probiert",
+        "يجرب / يتذوق"
+      ],
+      [
+        "schälen",
+        "hat geschält",
+        "يقشر"
+      ],
+      [
+        "schneiden",
+        "hat geschnitten",
+        "يقطع"
+      ],
+      [
+        "waschen",
+        "hat gewaschen",
+        "يغسل"
+      ],
+      [
+        "zubereiten",
+        "hat zubereitet",
+        "يجهز طعامًا"
+      ],
+      [
+        "führen",
+        "hat geführt",
+        "يقود / يجري"
+      ],
+      [
+        "bestellen",
+        "hat bestellt",
+        "يطلب"
+      ],
+      [
+        "bezahlen",
+        "hat bezahlt",
+        "يدفع"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Einkauf für vier Freunde",
+        "text": "Am Samstag machen Yasmin und ihre Freunde einen Grillabend. Sie sind zu viert. Yasmin kauft ein Kilo Kartoffeln, vier Tomaten und zwei Gurken auf dem Markt. Karim geht in den Supermarkt. Er kauft zwei Flaschen Wasser, eine Packung Reis und 500 Gramm Käse. Mona bringt Brot aus der Bäckerei. Paul isst kein Fleisch, deshalb machen sie auch einen großen Gemüsesalat. Um halb sieben kommen alle zu Yasmin. Sie waschen und schneiden das Gemüse zusammen. Karim macht den Reis. Um halb acht ist das Essen fertig.",
+        "questions": [
+          {
+            "stem": "Wie viele Personen essen zusammen?",
+            "correct": "Vier.",
+            "options": [
+              "Vier.",
+              "Drei.",
+              "Fünf."
+            ],
+            "why": "zu viert."
+          },
+          {
+            "stem": "Wer kauft Käse?",
+            "correct": "Karim.",
+            "options": [
+              "Karim.",
+              "Mona.",
+              "Paul."
+            ],
+            "why": "كريم."
+          },
+          {
+            "stem": "Warum machen sie auch einen Gemüsesalat?",
+            "correct": "Paul isst kein Fleisch.",
+            "options": [
+              "Paul isst kein Fleisch.",
+              "Mona mag keinen Reis.",
+              "Es gibt kein Brot."
+            ],
+            "why": "بول لا يأكل لحمًا."
+          },
+          {
+            "stem": "Wann ist das Essen fertig?",
+            "correct": "Um 7:30 Uhr.",
+            "options": [
+              "Um 7:30 Uhr.",
+              "Um 6:30 Uhr.",
+              "Um 8:30 Uhr."
+            ],
+            "why": "halb acht."
+          }
+        ]
+      },
+      {
+        "title": "Eine Arbeit in der Küche",
+        "text": "Mira arbeitet seit einem Jahr in einem kleinen Restaurant. Normalerweise beginnt ihre Arbeit morgens um acht. Zuerst prüft sie die Lebensmittel. Sie wäscht das Gemüse, schält Kartoffeln und schneidet Zwiebeln. Ihr Kollege Omar bereitet die Suppe zu. Die Chefin plant das Mittagessen. Heute gibt es ein Fischgericht mit Reis, aber auch ein vegetarisches Gericht. Viele Gäste kommen mittags zwischen zwölf und zwei. Danach ist die Küche ruhiger. Mira hat um vier Uhr Feierabend. Sie mag ihre Arbeit, weil das Team nett ist. Zu Hause möchte sie heute nicht mehr kochen.",
+        "questions": [
+          {
+            "stem": "Seit wann arbeitet Mira dort?",
+            "correct": "Seit einem Jahr.",
+            "options": [
+              "Seit einem Jahr.",
+              "Seit zwei Wochen.",
+              "Seit drei Jahren."
+            ],
+            "why": "من سنة."
+          },
+          {
+            "stem": "Wer bereitet die Suppe zu?",
+            "correct": "Omar.",
+            "options": [
+              "Omar.",
+              "Mira.",
+              "Die Chefin."
+            ],
+            "why": "عمر."
+          },
+          {
+            "stem": "Wann kommen viele Gäste?",
+            "correct": "Zwischen zwölf und zwei.",
+            "options": [
+              "Zwischen zwölf und zwei.",
+              "Um acht.",
+              "Um vier."
+            ],
+            "why": "من 12 إلى 2."
+          },
+          {
+            "stem": "Warum mag Mira ihre Arbeit?",
+            "correct": "Das Team ist nett.",
+            "options": [
+              "Das Team ist nett.",
+              "Sie arbeitet nie.",
+              "Das Restaurant ist zu."
+            ],
+            "why": "الفريق لطيف."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Was trinkt Max?",
+        "correct": "Tee.",
+        "options": [
+          "Tee.",
+          "Kaffee.",
+          "Wasser."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Wie viel bezahlt Max?",
+        "correct": "Neun Euro.",
+        "options": [
+          "Neun Euro.",
+          "Sieben Euro.",
+          "Vier Euro."
+        ],
+        "why": "تسعة يورو."
+      },
+      {
+        "stem": "Was bestellt Sara?",
+        "correct": "Orangensaft und Kuchen.",
+        "options": [
+          "Orangensaft und Kuchen.",
+          "Kaffee und Suppe.",
+          "Wasser und Brot."
+        ],
+        "why": "عصير وكعك."
+      },
+      {
+        "stem": "Wie viel bezahlt Sara für beides?",
+        "correct": "Sieben Euro.",
+        "options": [
+          "Sieben Euro.",
+          "Neun Euro.",
+          "Drei Euro."
+        ],
+        "why": "3+4."
+      },
+      {
+        "stem": "Was machen sie am Nachmittag?",
+        "correct": "Sie gehen einkaufen.",
+        "options": [
+          "Sie gehen einkaufen.",
+          "Sie fahren zum Flughafen.",
+          "Sie schlafen."
+        ],
+        "why": "يتسوقان."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "An der Käsetheke",
+        "text": "V: Guten Morgen. Was darf es denn sein?\nK: Guten Morgen. Ich hätte gern Käse. Was kostet der Bergkäse?\nV: Drei Euro für hundert Gramm.\nK: Gut, dann nehme ich zweihundert Gramm. Haben Sie auch Oliven?\nV: Ja, dort neben dem Käse. Hundert Gramm kosten zwei Euro.\nK: Dann bitte noch hundert Gramm Oliven.\nV: Gerne. Sonst noch etwas?\nK: Nein, das ist alles. Was macht das zusammen?\nV: Acht Euro, bitte. Brauchen Sie eine Tüte?\nK: Nein, danke. Ich habe eine Tasche dabei.\nV: Vielen Dank und einen schönen Tag!\nK: Danke, gleichfalls!",
+        "questions": [
+          {
+            "stem": "Wie viel Käse kauft der Kunde?",
+            "correct": "200 Gramm.",
+            "options": [
+              "200 Gramm.",
+              "100 Gramm.",
+              "500 Gramm."
+            ],
+            "why": "200 جرام."
+          },
+          {
+            "stem": "Was kosten 100 Gramm Oliven?",
+            "correct": "Zwei Euro.",
+            "options": [
+              "Zwei Euro.",
+              "Drei Euro.",
+              "Acht Euro."
+            ],
+            "why": "2 يورو."
+          },
+          {
+            "stem": "Was bezahlt er insgesamt?",
+            "correct": "Acht Euro.",
+            "options": [
+              "Acht Euro.",
+              "Fünf Euro.",
+              "Sechs Euro."
+            ],
+            "why": "6+2."
+          },
+          {
+            "stem": "Braucht er eine Tüte?",
+            "correct": "Nein, er hat eine Tasche.",
+            "options": [
+              "Nein, er hat eine Tasche.",
+              "Ja, zwei Tüten.",
+              "Ja, eine große."
+            ],
+            "why": "عنده حقيبة."
+          }
+        ]
+      },
+      {
+        "title": "Die Einladung",
+        "text": "A: Hallo Nora, hast du am Sonntag Zeit? Wir möchten bei uns frühstücken.\nB: Ja, gern. Wann beginnt das Frühstück?\nA: Um halb zehn. Wir haben Brot, Butter und Marmelade. Möchtest du Kaffee oder Tee?\nB: Tee, bitte. Ich trinke keinen Kaffee. Was soll ich mitbringen?\nA: Vielleicht Obst? Wir haben keine Äpfel und keine Bananen mehr.\nB: Kein Problem. Ich gehe morgen einkaufen und bringe Obst mit.\nA: Super! Kommt dein Bruder auch?\nB: Nein, er arbeitet am Sonntag.\nA: Schade. Also bis Sonntag!\nB: Bis dann!",
+        "questions": [
+          {
+            "stem": "Was planen sie?",
+            "correct": "Ein Frühstück.",
+            "options": [
+              "Ein Frühstück.",
+              "Ein Konzert.",
+              "Eine Reise."
+            ],
+            "why": "فطور."
+          },
+          {
+            "stem": "Wann beginnt es?",
+            "correct": "9:30 Uhr.",
+            "options": [
+              "9:30 Uhr.",
+              "10:30 Uhr.",
+              "9 Uhr."
+            ],
+            "why": "halb zehn."
+          },
+          {
+            "stem": "Was bringt Nora mit?",
+            "correct": "Obst.",
+            "options": [
+              "Obst.",
+              "Käse.",
+              "Kaffee."
+            ],
+            "why": "فاكهة."
+          },
+          {
+            "stem": "Warum kommt der Bruder nicht?",
+            "correct": "Er arbeitet.",
+            "options": [
+              "Er arbeitet.",
+              "Er reist.",
+              "Er mag kein Brot."
+            ],
+            "why": "يعمل الأحد."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Einkaufszettel",
+        "prompt": "اكتب قائمة مشتريات بثمانية أشياء مع الكمية. أضف جملتين عما لديك وما ينقصك.",
+        "model": "1 Kilo Reis, 4 Tomaten, 2 Gurken, 200 Gramm Käse, 1 Liter Milch, 3 Äpfel, 1 Brot, 1 Flasche Öl. Wir haben Tee. Wir brauchen noch Reis.",
+        "check": "الكميات · Akkusativ · brauchen/haben."
+      },
+      {
+        "title": "Im Restaurant",
+        "prompt": "اكتب حوارًا من ستة أسطر بين زبون ونادل: طلب، سؤال عن المشروب، السعر والحساب.",
+        "model": "Guten Tag. Ich möchte eine Suppe. – Gerne. Und zu trinken? – Einen Tee, bitte. – Sonst noch etwas? – Nein, danke. Die Rechnung, bitte.",
+        "check": "möchten · Akkusativ · bitte/danke."
+      },
+      {
+        "title": "Mein Essen",
+        "prompt": "صف فطورك وغداءك وعشاءك أيام العمل وفي العطلة، مع الأوقات والتفضيلات.",
+        "model": "Morgens frühstücke ich um sieben. Mittags esse ich in der Kantine. Abends koche ich zu Hause. Am Wochenende esse ich gern mit Freunden. Ich mag Gemüse, aber keinen Fisch.",
+        "check": "الوقت · V2 · mögen · النفي."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Am Supermarkt",
+        "prompt": "اطلب 200 Gramm Käse، اسأل عن السعر، وأجب عن Sonst noch etwas?",
+        "model": "Ich hätte gern zweihundert Gramm Käse. Was kostet das? Ja, noch ein Brötchen, bitte.",
+        "check": "الكمية · سعر · طلب مهذب."
+      },
+      {
+        "title": "Essgewohnheiten",
+        "prompt": "اعمل مقابلة عن الأكل: تفضيلات ثلاثة، موعد وجبة، وما لا يأكله شريكك.",
+        "model": "Was isst du zum Frühstück? Wann frühstückst du? Magst du Fisch? Was trinkst du gern?",
+        "check": "isst/magst · gern · مفردات وجبات."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Was darf es denn sein? Ich möchte das Brot, bitte. Sonst noch etwas? Nein, danke.",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "der Apfelsaft",
+      "form": "die Apfelsäfte",
+      "ar": "عصير تفاح",
+      "example": "Ich trinke Apfelsaft.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Banane",
+      "form": "die Bananen",
+      "ar": "موزة",
+      "example": "Eine Banane kostet wenig.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Brötchen",
+      "form": "die Brötchen",
+      "ar": "خبز صغير",
+      "example": "Ich esse ein Brötchen.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Butter",
+      "form": "Singular",
+      "ar": "زبدة",
+      "example": "Wir brauchen Butter.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die/das Cola",
+      "form": "die Colas",
+      "ar": "كولا · جنس إقليمي",
+      "example": "Eine Cola, bitte.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Ei",
+      "form": "die Eier",
+      "ar": "بيضة",
+      "example": "Ich koche zwei Eier.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Essig",
+      "form": "die Essige · oft Sg.",
+      "ar": "خل",
+      "example": "Wir brauchen Essig für den Salat.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Fleisch",
+      "form": "Singular",
+      "ar": "لحم",
+      "example": "Ich esse wenig Fleisch.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Frühstück",
+      "form": "die Frühstücke · oft Sg.",
+      "ar": "فطور",
+      "example": "Das Frühstück ist fertig.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Gemüse",
+      "form": "die Gemüse · oft Sg.",
+      "ar": "خضار",
+      "example": "Wir kaufen frisches Gemüse.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "Guten Appetit!",
+      "form": "Redemittel",
+      "ar": "بالهناء والشفاء",
+      "example": "Guten Appetit, zusammen!",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der/das Joghurt",
+      "form": "die Joghurts",
+      "ar": "زبادي · جنس إقليمي",
+      "example": "Ich esse Joghurt mit Obst.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Kartoffel",
+      "form": "die Kartoffeln",
+      "ar": "بطاطس",
+      "example": "Ich koche Kartoffeln.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Käse",
+      "form": "Singular",
+      "ar": "جبنة",
+      "example": "Der Käse kostet fünf Euro.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Lebensmittel",
+      "form": "die Lebensmittel",
+      "ar": "مادة غذائية",
+      "example": "Wir kaufen Lebensmittel.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Marmelade",
+      "form": "die Marmeladen",
+      "ar": "مربى",
+      "example": "Ich mag Marmelade.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Milch",
+      "form": "Singular",
+      "ar": "لبن",
+      "example": "Trinkst du Milch?",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Mittagessen",
+      "form": "die Mittagessen",
+      "ar": "غداء",
+      "example": "Das Mittagessen ist um zwölf.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Müsli",
+      "form": "die Müslis",
+      "ar": "مزيج حبوب للفطور",
+      "example": "Ich esse Müsli mit Milch.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Öl",
+      "form": "die Öle",
+      "ar": "زيت",
+      "example": "Wir brauchen etwas Öl.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Orangensaft",
+      "form": "die Orangensäfte",
+      "ar": "عصير برتقال",
+      "example": "Der Orangensaft ist kalt.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Pfeffer",
+      "form": "Singular üblich",
+      "ar": "فلفل أسود",
+      "example": "Bitte etwas Pfeffer.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Salz",
+      "form": "die Salze · oft Sg.",
+      "ar": "ملح",
+      "example": "Die Suppe braucht Salz.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Tee",
+      "form": "die Tees",
+      "ar": "شاي",
+      "example": "Ich trinke gern Tee.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "verbinden",
+      "form": "hat verbunden · verbindet",
+      "ar": "يربط",
+      "example": "Verbinden Sie die Wörter.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Wasser",
+      "form": "Singular meist",
+      "ar": "ماء",
+      "example": "Wir trinken Wasser.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Muttersprache",
+      "form": "die Muttersprachen",
+      "ar": "اللغة الأم",
+      "example": "Arabisch ist meine Muttersprache.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Bäckerei",
+      "form": "die Bäckereien",
+      "ar": "مخبز",
+      "example": "Ich gehe zur Bäckerei.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "einkaufen",
+      "form": "hat eingekauft · kauft ein",
+      "ar": "يتسوق",
+      "example": "Wir kaufen heute ein.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Metzgerei",
+      "form": "die Metzgereien",
+      "ar": "محل لحوم",
+      "example": "Die Metzgerei ist geöffnet.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Supermarkt",
+      "form": "die Supermärkte",
+      "ar": "سوبر ماركت",
+      "example": "Der Supermarkt ist groß.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Abendessen",
+      "form": "die Abendessen",
+      "ar": "عشاء",
+      "example": "Das Abendessen ist um sieben.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Brot",
+      "form": "die Brote",
+      "ar": "خبز",
+      "example": "Ich kaufe Brot.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Gurke",
+      "form": "die Gurken",
+      "ar": "خيار",
+      "example": "Wir brauchen eine Gurke.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Kaffee",
+      "form": "die Kaffees",
+      "ar": "قهوة",
+      "example": "Ein Kaffee, bitte.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der/das Keks",
+      "form": "die Kekse",
+      "ar": "بسكويت · جنس إقليمي",
+      "example": "Ich esse einen Keks.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Kuchen",
+      "form": "die Kuchen",
+      "ar": "كيك",
+      "example": "Der Kuchen schmeckt gut.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Sahne",
+      "form": "Singular",
+      "ar": "كريمة",
+      "example": "Kaffee mit Sahne, bitte.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Salat",
+      "form": "die Salate",
+      "ar": "سلطة",
+      "example": "Der Salat ist frisch.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Schinken",
+      "form": "die Schinken",
+      "ar": "لحم مدخن/مقدد",
+      "example": "Das Brötchen ist mit Schinken.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Schokolade",
+      "form": "die Schokoladen",
+      "ar": "شوكولاتة",
+      "example": "Ich mag Schokolade.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Suppe",
+      "form": "die Suppen",
+      "ar": "شوربة",
+      "example": "Die Suppe ist warm.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Tomate",
+      "form": "die Tomaten",
+      "ar": "طماطم",
+      "example": "Wir kaufen Tomaten.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Wurst",
+      "form": "die Würste",
+      "ar": "نقانق",
+      "example": "Die Wurst liegt im Kühlschrank.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Zucker",
+      "form": "Singular",
+      "ar": "سكر",
+      "example": "Tee ohne Zucker, bitte.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Apfel",
+      "form": "die Äpfel",
+      "ar": "تفاحة",
+      "example": "Ich esse einen Apfel.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Geschäft",
+      "form": "die Geschäfte",
+      "ar": "متجر",
+      "example": "Das Geschäft ist offen.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "kaufen",
+      "form": "hat gekauft",
+      "ar": "يشتري",
+      "example": "Ich kaufe eine Flasche Wasser.",
+      "category": "Lebensmittel · الطعام والشراب",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "bis später",
+      "form": "Redemittel",
+      "ar": "أراك لاحقًا",
+      "example": "Tschüs, bis später!",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Einladung",
+      "form": "die Einladungen",
+      "ar": "دعوة",
+      "example": "Danke für die Einladung.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Essen",
+      "form": "Singular",
+      "ar": "طعام / وجبة",
+      "example": "Das Essen schmeckt gut.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "fertig",
+      "form": "Adjektiv",
+      "ar": "جاهز",
+      "example": "Der Salat ist fertig.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "gleich",
+      "form": "Adverb",
+      "ar": "حالًا",
+      "example": "Wir essen gleich.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "grillen",
+      "form": "hat gegrillt",
+      "ar": "يشوي",
+      "example": "Wir grillen am Samstag.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Nachricht",
+      "form": "die Nachrichten",
+      "ar": "رسالة / خبر",
+      "example": "Ich schreibe eine Nachricht.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "uns",
+      "form": "Personalpronomen Akk./Dat.",
+      "ar": "نحن في حالة المفعول",
+      "example": "Wir treffen uns heute.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "vielleicht",
+      "form": "Adverb",
+      "ar": "ربما",
+      "example": "Vielleicht kommt Ali morgen.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Zeit",
+      "form": "die Zeiten",
+      "ar": "وقت",
+      "example": "Hast du heute Zeit?",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "alles",
+      "form": "Pronomen",
+      "ar": "كل شيء",
+      "example": "Ist alles fertig?",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "brauchen",
+      "form": "hat gebraucht",
+      "ar": "يحتاج",
+      "example": "Wir brauchen noch Brot.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Einkaufszettel",
+      "form": "die Einkaufszettel",
+      "ar": "قائمة مشتريات",
+      "example": "Ich schreibe einen Einkaufszettel.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Getränk",
+      "form": "die Getränke",
+      "ar": "مشروب",
+      "example": "Welches Getränk möchtest du?",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Grillparty",
+      "form": "die Grillpartys",
+      "ar": "حفلة شواء",
+      "example": "Die Grillparty beginnt um sechs.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "mehr",
+      "form": "Adverb",
+      "ar": "أكثر / لم يعد مع النفي",
+      "example": "Wir haben keine Milch mehr.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "planen",
+      "form": "hat geplant",
+      "ar": "يخطط",
+      "example": "Wir planen eine Party.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "stimmen",
+      "form": "hat gestimmt",
+      "ar": "يكون صحيحًا",
+      "example": "Ja, das stimmt.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "teuer",
+      "form": "Adjektiv",
+      "ar": "غالي",
+      "example": "Der Fisch ist zu teuer.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Einkauf",
+      "form": "die Einkäufe",
+      "ar": "تسوق / مشتريات",
+      "example": "Der Einkauf dauert lange.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Birne",
+      "form": "die Birnen",
+      "ar": "كمثرى",
+      "example": "Ich kaufe eine Birne.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Fisch",
+      "form": "die Fische",
+      "ar": "سمك",
+      "example": "Wir essen Fisch mit Reis.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Hähnchen",
+      "form": "die Hähnchen",
+      "ar": "دجاج",
+      "example": "Das Hähnchen ist fertig.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Olive",
+      "form": "die Oliven",
+      "ar": "زيتونة",
+      "example": "Ich mag Oliven.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Pommes frites",
+      "form": "Plural",
+      "ar": "بطاطس مقلية",
+      "example": "Eine Portion Pommes frites, bitte.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Reis",
+      "form": "Singular",
+      "ar": "أرز",
+      "example": "Der Reis ist fertig.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "schmecken",
+      "form": "hat geschmeckt · + Dat.",
+      "ar": "طعمه يعجب",
+      "example": "Die Suppe schmeckt mir.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "süß",
+      "form": "Adjektiv",
+      "ar": "حلو",
+      "example": "Der Saft ist süß.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Akkusativ",
+      "form": "die Akkusative",
+      "ar": "حالة النصب",
+      "example": "„Den Mann“ steht im Akkusativ.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Nominativ",
+      "form": "die Nominative",
+      "ar": "حالة الفاعل",
+      "example": "„Der Mann“ steht im Nominativ.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "essen",
+      "form": "hat gegessen · isst",
+      "ar": "يأكل",
+      "example": "Er isst einen Apfel.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "zusammen",
+      "form": "Adverb",
+      "ar": "معًا",
+      "example": "Wir essen zusammen.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Saft",
+      "form": "die Säfte",
+      "ar": "عصير",
+      "example": "Der Saft ist frisch.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Umlaut",
+      "form": "die Umlaute",
+      "ar": "تغيير حركة ä/ö/ü",
+      "example": "Ä ist ein Umlaut.",
+      "category": "Einladung und Planung · الدعوة والتخطيط",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Cent",
+      "form": "die Cent(s)",
+      "ar": "سنت",
+      "example": "Das kostet 50 Cent.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "dort",
+      "form": "Adverb",
+      "ar": "هناك",
+      "example": "Dort finden Sie den Reis.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "drankommen",
+      "form": "ist drangekommen · kommt dran",
+      "ar": "يأتي دوره",
+      "example": "Wer kommt jetzt dran?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Einkaufswagen",
+      "form": "die Einkaufswagen",
+      "ar": "عربة تسوق",
+      "example": "Der Einkaufswagen ist voll.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Emmentaler",
+      "form": "die Emmentaler",
+      "ar": "نوع جبن سويسري",
+      "example": "Ich nehme 100 Gramm Emmentaler.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "etwas",
+      "form": "Pronomen",
+      "ar": "شيء / بعض",
+      "example": "Noch etwas?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "finden",
+      "form": "hat gefunden · findet",
+      "ar": "يجد",
+      "example": "Wo finde ich die Milch?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Gramm",
+      "form": "die Gramm",
+      "ar": "جرام",
+      "example": "200 Gramm Käse, bitte.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "gut",
+      "form": "Adjektiv/Adverb",
+      "ar": "جيد",
+      "example": "Das klingt gut.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Kassenzettel",
+      "form": "die Kassenzettel",
+      "ar": "إيصال شراء",
+      "example": "Hier ist der Kassenzettel.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "kosten",
+      "form": "hat gekostet",
+      "ar": "يكلف",
+      "example": "Wie viel kostet das Brot?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "machen",
+      "form": "hat gemacht",
+      "ar": "يفعل / المجموع في السعر",
+      "example": "Das macht fünf Euro.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "möchten",
+      "form": "Konjunktiv II von mögen",
+      "ar": "يود",
+      "example": "Ich möchte einen Tee.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "nehmen",
+      "form": "hat genommen · nimmt",
+      "ar": "يأخذ",
+      "example": "Ich nehme einen Salat.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Preis",
+      "form": "die Preise",
+      "ar": "سعر",
+      "example": "Der Preis ist niedrig.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "sonst",
+      "form": "Adverb",
+      "ar": "غير ذلك",
+      "example": "Sonst noch etwas?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Stück",
+      "form": "die Stücke / Stück",
+      "ar": "قطعة",
+      "example": "Zwei Stück Kuchen, bitte.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Tüte",
+      "form": "die Tüten",
+      "ar": "كيس",
+      "example": "Brauchen Sie eine Tüte?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "wechseln",
+      "form": "hat gewechselt",
+      "ar": "يغير / يصرف",
+      "example": "Kann ich hier Geld wechseln?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "wie viel / wie viele",
+      "form": "Frageausdruck",
+      "ar": "كم",
+      "example": "Wie viele Äpfel brauchst du?",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Limonade",
+      "form": "die Limonaden",
+      "ar": "ليمونادة",
+      "example": "Ich trinke eine Limonade.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "recherchieren",
+      "form": "hat recherchiert",
+      "ar": "يبحث عن معلومات",
+      "example": "Ich recherchiere die Preise.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Becher",
+      "form": "die Becher",
+      "ar": "كوب",
+      "example": "Ein Becher Joghurt.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Dose",
+      "form": "die Dosen",
+      "ar": "علبة",
+      "example": "Ich kaufe eine Dose Tomaten.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Fett",
+      "form": "die Fette",
+      "ar": "دهن",
+      "example": "Das Gericht enthält wenig Fett.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Kilo",
+      "form": "die Kilos",
+      "ar": "كيلو",
+      "example": "Ein Kilo Kartoffeln, bitte.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Kilogramm",
+      "form": "die Kilogramm",
+      "ar": "كيلوجرام",
+      "example": "Ein Kilogramm Reis reicht.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Liter",
+      "form": "die Liter",
+      "ar": "لتر",
+      "example": "Ein Liter Wasser.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Maß",
+      "form": "die Maße",
+      "ar": "مقدار / مقياس",
+      "example": "Das Maß ist ein Liter.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Packung",
+      "form": "die Packungen",
+      "ar": "عبوة",
+      "example": "Eine Packung Nudeln, bitte.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Verpackung",
+      "form": "die Verpackungen",
+      "ar": "تغليف / عبوة",
+      "example": "Die Verpackung ist aus Papier.",
+      "category": "Im Supermarkt · التسوق والكميات",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "gerne",
+      "form": "Adverb",
+      "ar": "بكل سرور",
+      "example": "Ich koche gerne.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "gleichfalls",
+      "form": "Redemittel",
+      "ar": "وأنت كذلك",
+      "example": "Danke, gleichfalls!",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "lecker",
+      "form": "Adjektiv",
+      "ar": "لذيذ",
+      "example": "Die Suppe ist lecker.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "satt",
+      "form": "Adjektiv",
+      "ar": "شبعان",
+      "example": "Danke, ich bin satt.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Mahlzeit",
+      "form": "die Mahlzeiten",
+      "ar": "وجبة",
+      "example": "Wir essen drei Mahlzeiten.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "Prost!",
+      "form": "Redemittel · Anstoßen",
+      "ar": "في صحتك",
+      "example": "Prost, zusammen!",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "Zum Wohl!",
+      "form": "Redemittel · Anstoßen",
+      "ar": "في صحتكم",
+      "example": "Zum Wohl!",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Frau",
+      "form": "die Frauen",
+      "ar": "امرأة / زوجة",
+      "example": "Die Frau trinkt Tee.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Mann",
+      "form": "die Männer",
+      "ar": "رجل / زوج",
+      "example": "Der Mann isst Brot.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "trinken",
+      "form": "hat getrunken · trinkt",
+      "ar": "يشرب",
+      "example": "Wir trinken Wasser.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "abends",
+      "form": "Adverb",
+      "ar": "مساءً عادة",
+      "example": "Abends esse ich leicht.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "allein",
+      "form": "Adverb",
+      "ar": "بمفرده",
+      "example": "Ich esse heute allein.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Arbeit",
+      "form": "die Arbeiten · oft Sg.",
+      "ar": "عمل",
+      "example": "Nach der Arbeit koche ich.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "asiatisch",
+      "form": "Adjektiv",
+      "ar": "آسيوي",
+      "example": "Ich mag asiatisches Essen.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Döner",
+      "form": "die Döner",
+      "ar": "دونر",
+      "example": "Er nimmt einen Döner.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "frühstücken",
+      "form": "hat gefrühstückt",
+      "ar": "يفطر",
+      "example": "Ich frühstücke um sieben.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "gesund",
+      "form": "Adjektiv",
+      "ar": "صحي",
+      "example": "Das Frühstück ist gesund.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "halb",
+      "form": "Adverb / Zahl",
+      "ar": "نصف",
+      "example": "Ich esse um halb acht.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Kantine",
+      "form": "die Kantinen",
+      "ar": "مطعم العمل",
+      "example": "Wir essen in der Kantine.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "manchmal",
+      "form": "Adverb",
+      "ar": "أحيانًا",
+      "example": "Manchmal esse ich Pizza.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Mittag",
+      "form": "die Mittage",
+      "ar": "الظهر",
+      "example": "Am Mittag esse ich Reis.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "mittags",
+      "form": "Adverb",
+      "ar": "وقت الظهر عادة",
+      "example": "Mittags esse ich in der Kantine.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "mögen",
+      "form": "hat gemocht · mag",
+      "ar": "يحب",
+      "example": "Ich mag Fisch.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Morgen",
+      "form": "die Morgen",
+      "ar": "الصباح",
+      "example": "Am Morgen trinke ich Tee.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "morgens",
+      "form": "Adverb",
+      "ar": "صباحًا عادة",
+      "example": "Morgens esse ich Brot.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "nachmittags",
+      "form": "Adverb",
+      "ar": "بعد الظهر عادة",
+      "example": "Nachmittags trinke ich Kaffee.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "nichts",
+      "form": "Pronomen",
+      "ar": "لا شيء",
+      "example": "Ich esse jetzt nichts.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "nur",
+      "form": "Adverb",
+      "ar": "فقط",
+      "example": "Ich nehme nur Wasser.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Obst",
+      "form": "Singular",
+      "ar": "فاكهة",
+      "example": "Ich kaufe Obst.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Pizza",
+      "form": "die Pizzas / Pizzen",
+      "ar": "بيتزا",
+      "example": "Wir essen Pizza.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "schlafen",
+      "form": "hat geschlafen · schläft",
+      "ar": "ينام",
+      "example": "Ich schlafe am Sonntag lang.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Sushi",
+      "form": "die Sushis · oft Sg.",
+      "ar": "سوشي",
+      "example": "Sie mag Sushi.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "um",
+      "form": "Präposition · Uhrzeit",
+      "ar": "الساعة (وقت)",
+      "example": "Wir essen um sechs.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "vormittags",
+      "form": "Adverb",
+      "ar": "قبل الظهر",
+      "example": "Vormittags arbeite ich.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "wach",
+      "form": "Adjektiv",
+      "ar": "مستيقظ",
+      "example": "Ich bin schon wach.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "wenig",
+      "form": "Mengenwort",
+      "ar": "قليل",
+      "example": "Ich esse wenig Zucker.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "erzählen",
+      "form": "hat erzählt",
+      "ar": "يحكي",
+      "example": "Er erzählt von seiner Arbeit.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Vormittag",
+      "form": "die Vormittage",
+      "ar": "قبل الظهر",
+      "example": "Am Vormittag gehe ich einkaufen.",
+      "category": "Essgewohnheiten · عادات الأكل",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Mindmap",
+      "form": "die Mindmaps",
+      "ar": "خريطة ذهنية",
+      "example": "Ich erstelle eine Mindmap.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Paar",
+      "form": "die Paare",
+      "ar": "زوج / ثنائي",
+      "example": "Das Paar isst zusammen.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Thema",
+      "form": "die Themen",
+      "ar": "موضوع",
+      "example": "Das Thema ist Essen.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Assoziation",
+      "form": "die Assoziationen",
+      "ar": "ارتباط أفكار",
+      "example": "Die Assoziation hilft mir.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "einfallen",
+      "form": "ist eingefallen · fällt ein",
+      "ar": "يخطر بالبال",
+      "example": "Mir fällt ein Wort ein.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "frei",
+      "form": "Adjektiv",
+      "ar": "حر / خال",
+      "example": "Ist der Tisch frei?",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Methode",
+      "form": "die Methoden",
+      "ar": "طريقة",
+      "example": "Das ist eine gute Methode.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "thematisch",
+      "form": "Adjektiv",
+      "ar": "حسب الموضوع",
+      "example": "Wir lernen thematisch.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Wortgruppe",
+      "form": "die Wortgruppen",
+      "ar": "مجموعة كلمات",
+      "example": "Die Wörter sind eine Wortgruppe.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "rund um",
+      "form": "Präposition + Akk.",
+      "ar": "حول موضوع",
+      "example": "Es geht rund um das Essen.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "als",
+      "form": "Konjunktion · Beruf",
+      "ar": "بصفته",
+      "example": "Ich arbeite als Koch.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Altstadt",
+      "form": "die Altstädte",
+      "ar": "المدينة القديمة",
+      "example": "Das Café liegt in der Altstadt.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "am",
+      "form": "an + dem · Dativ",
+      "ar": "عند / في",
+      "example": "Wir sitzen am Tisch.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Arbeitszeit",
+      "form": "die Arbeitszeiten",
+      "ar": "وقت العمل",
+      "example": "Meine Arbeitszeit beginnt um acht.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "beantworten",
+      "form": "hat beantwortet",
+      "ar": "يجيب عن",
+      "example": "Ich beantworte die Frage.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Champignon",
+      "form": "die Champignons",
+      "ar": "مشروم",
+      "example": "Wir schneiden Champignons.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Chef",
+      "form": "die Chefs",
+      "ar": "مدير / رئيس",
+      "example": "Der Chef plant das Menü.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Chefin",
+      "form": "die Chefinnen",
+      "ar": "مديرة",
+      "example": "Die Chefin kauft Gemüse.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Dessert",
+      "form": "die Desserts",
+      "ar": "حلوى بعد الوجبة",
+      "example": "Das Dessert ist lecker.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "echt",
+      "form": "Adjektiv/Adverb · umgangssprachlich",
+      "ar": "حقيقي / جدًا",
+      "example": "Das ist echt lecker.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Fischgericht",
+      "form": "die Fischgerichte",
+      "ar": "طبق سمك",
+      "example": "Das Fischgericht ist frisch.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "frisch",
+      "form": "Adjektiv",
+      "ar": "طازج",
+      "example": "Das Gemüse ist frisch.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Gericht",
+      "form": "die Gerichte",
+      "ar": "طبق طعام / محكمة",
+      "example": "Das Gericht schmeckt gut.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "helfen",
+      "form": "hat geholfen · hilft · + Dat.",
+      "ar": "يساعد",
+      "example": "Ich helfe der Kollegin.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "klein",
+      "form": "Adjektiv",
+      "ar": "صغير",
+      "example": "Die Küche ist klein.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "kreativ",
+      "form": "Adjektiv",
+      "ar": "مبدع",
+      "example": "Der Koch ist kreativ.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "länger",
+      "form": "Komparativ",
+      "ar": "أطول",
+      "example": "Er arbeitet heute länger.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "natürlich",
+      "form": "Adverb/Adjektiv",
+      "ar": "طبعًا / طبيعي",
+      "example": "Natürlich helfe ich.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "nett",
+      "form": "Adjektiv",
+      "ar": "لطيف",
+      "example": "Die Kollegin ist nett.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "normalerweise",
+      "form": "Adverb",
+      "ar": "عادةً",
+      "example": "Normalerweise frühstücke ich zu Hause.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "probieren",
+      "form": "hat probiert",
+      "ar": "يجرب / يتذوق",
+      "example": "Probieren Sie die Suppe.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "schälen",
+      "form": "hat geschält",
+      "ar": "يقشر",
+      "example": "Ich schäle eine Kartoffel.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "schneiden",
+      "form": "hat geschnitten · schneidet",
+      "ar": "يقطع",
+      "example": "Sie schneidet die Tomaten.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "seit",
+      "form": "Präposition + Dat.",
+      "ar": "منذ",
+      "example": "Er arbeitet seit zwei Jahren hier.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "der Spaß",
+      "form": "Singular meist",
+      "ar": "متعة",
+      "example": "Kochen macht Spaß.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "stressig",
+      "form": "Adjektiv",
+      "ar": "مرهق",
+      "example": "Die Arbeit ist stressig.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "das Team",
+      "form": "die Teams",
+      "ar": "فريق",
+      "example": "Wir arbeiten im Team.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "Uhr",
+      "form": "Zeitangabe",
+      "ar": "الساعة",
+      "example": "Ich arbeite bis 15 Uhr.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "waschen",
+      "form": "hat gewaschen · wäscht",
+      "ar": "يغسل",
+      "example": "Ich wasche das Gemüse.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "wichtig",
+      "form": "Adjektiv",
+      "ar": "مهم",
+      "example": "Frische Zutaten sind wichtig.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "zubereiten",
+      "form": "hat zubereitet · bereitet zu",
+      "ar": "يجهز طعامًا",
+      "example": "Wir bereiten den Salat zu.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "zurück",
+      "form": "Adverb",
+      "ar": "عودة للخلف",
+      "example": "Ich gehe zurück.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Zwiebel",
+      "form": "die Zwiebeln",
+      "ar": "بصلة",
+      "example": "Ich schneide eine Zwiebel.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "führen",
+      "form": "hat geführt",
+      "ar": "يقود / يجري",
+      "example": "Wir führen ein Gespräch.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "unregelmäßig",
+      "form": "Adjektiv",
+      "ar": "غير منتظم",
+      "example": "Essen ist ein unregelmäßiges Verb.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Vorliebe",
+      "form": "die Vorlieben",
+      "ar": "تفضيل",
+      "example": "Sie hat eine Vorliebe für Tee.",
+      "category": "Wörter & Beruf · التعلم والمهنة",
+      "source": "Glossar Netzwerk neu A1 · 17–22"
+    },
+    {
+      "de": "die Speisekarte",
+      "form": "die Speisekarten",
+      "ar": "قائمة الطعام",
+      "example": "Die Speisekarte, bitte.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Rechnung",
+      "form": "die Rechnungen",
+      "ar": "فاتورة",
+      "example": "Die Rechnung, bitte.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Zutat",
+      "form": "die Zutaten",
+      "ar": "مكوّن",
+      "example": "Welche Zutaten brauchen wir?",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Portion",
+      "form": "die Portionen",
+      "ar": "حصة طعام",
+      "example": "Eine Portion Reis, bitte.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Flasche",
+      "form": "die Flaschen",
+      "ar": "زجاجة",
+      "example": "Eine Flasche Wasser.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Trinkgeld",
+      "form": "die Trinkgelder",
+      "ar": "بقشيش",
+      "example": "Das Trinkgeld ist freiwillig.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "bestellen",
+      "form": "hat bestellt",
+      "ar": "يطلب",
+      "example": "Ich bestelle eine Suppe.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "bezahlen",
+      "form": "hat bezahlt",
+      "ar": "يدفع",
+      "example": "Ich möchte bezahlen.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "günstig",
+      "form": "Adjektiv",
+      "ar": "بسعر مناسب",
+      "example": "Das Angebot ist günstig.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "ohne",
+      "form": "Präposition + Akk.",
+      "ar": "بدون",
+      "example": "Tee ohne Zucker, bitte.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "mit",
+      "form": "Präposition + Dat.",
+      "ar": "مع",
+      "example": "Kaffee mit Milch.",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "vegetarisch",
+      "form": "Adjektiv",
+      "ar": "نباتي",
+      "example": "Ist das Gericht vegetarisch?",
+      "category": "Alltag · إثراء للمطعم",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    }
+  ]
+}

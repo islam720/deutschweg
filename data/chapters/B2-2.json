@@ -1,0 +1,93 @@
+{
+  "chapter": {
+    "id": "B2-2",
+    "num": 2,
+    "level": "B2",
+    "title": "Kommunikation und Körpersprache",
+    "ar": "التواصل ولغة الجسد",
+    "topics": [],
+    "rule": "Passiversatz: sich lassen + Infinitiv يعبر عن إمكانية (Das Problem lässt sich lösen = kann gelöst werden). لا تفترض دلالة واحدة للإيماءة دون سياق؛ اشرح ملاحظاتك ورأيك بلغة دقيقة.",
+    "words": [
+      {
+        "de": "die Mimik",
+        "ar": "تعابير الوجه"
+      },
+      {
+        "de": "die Gestik",
+        "ar": "الإيماءات"
+      },
+      {
+        "de": "das Missverständnis",
+        "ar": "سوء فهم"
+      },
+      {
+        "de": "die Körpersprache",
+        "ar": "لغة الجسد"
+      },
+      {
+        "de": "nachvollziehbar",
+        "ar": "مفهوم"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ein Missverständnis lässt sich oft durch eine Rückfrage klären.",
+        "ar": "يمكن توضيح سوء الفهم غالبًا بسؤال إضافي."
+      },
+      {
+        "de": "Die Geste kann unterschiedlich verstanden werden.",
+        "ar": "قد تُفهم الإيماءة بطرق مختلفة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Problem lässt sich leicht ___.",
+        "correct": "lösen",
+        "options": [
+          "lösen",
+          "gelöst",
+          "zu lösen"
+        ],
+        "why": "sich lassen + Infinitiv بلا zu."
+      },
+      {
+        "stem": "Die Information ___ überprüft werden.",
+        "correct": "kann",
+        "options": [
+          "kann",
+          "lässt",
+          "hat"
+        ],
+        "why": "Modalverb + Partizip II + werden."
+      }
+    ],
+    "speaking": "اشرح كيف يمكن تجنب سوء الفهم في التواصل العابر للثقافات.",
+    "writing": "اكتب تعليقًا يوازن أهمية الكلام ولغة الجسد.",
+    "model": "Körpersprache ist hilfreich, lässt sich jedoch nicht immer eindeutig interpretieren. Deshalb sollte man bei Unklarheiten nachfragen, statt vorschnell zu urteilen.",
+    "listening": "Eine Geste kann in einem Land Zustimmung und in einem anderen Ablehnung bedeuten. Eine freundliche Rückfrage hilft häufig, Missverständnisse zu vermeiden.",
+    "listenQ": {
+      "stem": "Welche Schlussfolgerung ist sinnvoll?",
+      "correct": "Gesten sollten im Kontext interpretiert werden.",
+      "options": [
+        "Gesten sollten im Kontext interpretiert werden.",
+        "Gesten bedeuten überall dasselbe.",
+        "Rückfragen sind grundsätzlich unhöflich."
+      ],
+      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+    },
+    "reading": {
+      "text": "In Gesprächen per Video fehlen manchmal wesentliche nonverbale Hinweise. Um Fehlinterpretationen vorzubeugen, empfiehlt es sich, Erwartungen ausdrücklich zu formulieren und bei Unsicherheit nachzufragen.",
+      "q": {
+        "stem": "Welche Strategie wird empfohlen?",
+        "correct": "Erwartungen klären und bei Unsicherheit nachfragen.",
+        "options": [
+          "Erwartungen klären und bei Unsicherheit nachfragen.",
+          "Alle Gesten ignorieren.",
+          "Auf Videogespräche verzichten."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

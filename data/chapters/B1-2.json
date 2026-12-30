@@ -1,0 +1,93 @@
+{
+  "chapter": {
+    "id": "B1-2",
+    "num": 2,
+    "level": "B1",
+    "title": "Alltag, Technik und Veränderungen",
+    "ar": "الحياة اليومية والتكنولوجيا",
+    "topics": [],
+    "rule": "so … dass يوضح نتيجة مرتبطة بدرجة الصفة؛ obwohl للتناقض (الفعل آخرًا). Genitiv يدل على الملكية: das Dach des Hauses؛ مؤنث der Frau.",
+    "words": [
+      {
+        "de": "das Lastenrad",
+        "ar": "دراجة شحن"
+      },
+      {
+        "de": "höhenverstellbar",
+        "ar": "قابل لتعديل الارتفاع"
+      },
+      {
+        "de": "die Erleichterung",
+        "ar": "تسهيل"
+      },
+      {
+        "de": "die Folge",
+        "ar": "نتيجة"
+      },
+      {
+        "de": "die Gewohnheit",
+        "ar": "عادة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Der Tisch ist so hoch, dass ich im Stehen arbeiten kann.",
+        "ar": "الطاولة مرتفعة لدرجة أنني أستطيع العمل واقفًا."
+      },
+      {
+        "de": "Die Farbe des Fahrrads gefällt mir.",
+        "ar": "يعجبني لون الدراجة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Gerät ist so teuer, ___ ich es nicht kaufe.",
+        "correct": "dass",
+        "options": [
+          "dass",
+          "ob",
+          "denn"
+        ],
+        "why": "so … dass للنتيجة."
+      },
+      {
+        "stem": "Die Tür ___ Hauses ist offen.",
+        "correct": "des",
+        "options": [
+          "des",
+          "dem",
+          "den"
+        ],
+        "why": "Genitiv من das Haus = des Hauses."
+      }
+    ],
+    "speaking": "اعرض رأيك في جهاز يسهّل الحياة، مع مثال ونتيجة.",
+    "writing": "اكتب تعليقًا عن تغيير تقني مفيد أو غير مفيد.",
+    "model": "Ich finde höhenverstellbare Tische praktisch, weil man zwischen Sitzen und Stehen wechseln kann. Allerdings sind sie oft teuer.",
+    "listening": "Seit Kurzem benutzt Jana ein Lastenrad. Sie findet es so praktisch, dass sie ihr Auto kaum noch braucht. Bei starkem Regen nimmt sie aber den Bus.",
+    "listenQ": {
+      "stem": "Wann nimmt Jana den Bus?",
+      "correct": "Bei starkem Regen.",
+      "options": [
+        "Bei starkem Regen.",
+        "Bei Sonnenschein.",
+        "Immer am Wochenende."
+      ],
+      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+    },
+    "reading": {
+      "text": "Der Arbeitgeber hat höhenverstellbare Tische eingeführt, sodass Mitarbeiter während der Arbeit zwischen Sitzen und Stehen wechseln können. Einige benötigen noch Zeit, um sich daran zu gewöhnen.",
+      "q": {
+        "stem": "Welchen Vorteil bietet die Änderung?",
+        "correct": "Man kann die Körperhaltung wechseln.",
+        "options": [
+          "Man kann die Körperhaltung wechseln.",
+          "Man muss immer stehen.",
+          "Die Arbeitszeit wird kürzer."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

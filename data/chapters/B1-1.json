@@ -1,0 +1,93 @@
+{
+  "chapter": {
+    "id": "B1-1",
+    "num": 1,
+    "level": "B1",
+    "title": "Reisen und Erfahrungen",
+    "ar": "السفر والتجارب",
+    "topics": [],
+    "rule": "Infinitiv mit zu بعد أفعال مثل versuchen, planen, beschließen, vorhaben. مع الفعل المنفصل داخل البادئة: anzufangen. بعد Modalverb بلا zu.",
+    "words": [
+      {
+        "de": "die Unterkunft",
+        "ar": "مكان الإقامة"
+      },
+      {
+        "de": "die Landschaft",
+        "ar": "المنظر الطبيعي"
+      },
+      {
+        "de": "vorhaben",
+        "ar": "ينوي"
+      },
+      {
+        "de": "sich entscheiden",
+        "ar": "يقرر"
+      },
+      {
+        "de": "die Erfahrung",
+        "ar": "تجربة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Wir haben vor, die Umgebung zu erkunden.",
+        "ar": "نعتزم استكشاف المنطقة."
+      },
+      {
+        "de": "Sie versucht, früher aufzustehen.",
+        "ar": "تحاول الاستيقاظ مبكرًا."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich habe vor, einen Kurs ___.",
+        "correct": "zu besuchen",
+        "options": [
+          "zu besuchen",
+          "besuchen zu",
+          "besucht"
+        ],
+        "why": "vorhaben + zu + Infinitiv."
+      },
+      {
+        "stem": "Er versucht, jeden Morgen ___. (aufstehen)",
+        "correct": "aufzustehen",
+        "options": [
+          "aufzustehen",
+          "zu aufstehen",
+          "aufstehen zu"
+        ],
+        "why": "الفعل المنفصل: auf + zu + stehen."
+      }
+    ],
+    "speaking": "قارن نوعين من الرحلات وادعم رأيك بتجربة.",
+    "writing": "اكتب بريدًا إلى صديق عن رحلة تنوي القيام بها.",
+    "model": "Ich plane, im Frühjahr nach Dresden zu fahren. Ich möchte dort Museen besuchen. Wenn du Zeit hast, können wir zusammen reisen.",
+    "listening": "Jana hat vor, im Sommer an der Küste Urlaub zu machen. Sie versucht, eine günstige Unterkunft zu finden, weil sie nicht viel Geld ausgeben möchte.",
+    "listenQ": {
+      "stem": "Warum sucht Jana eine günstige Unterkunft?",
+      "correct": "Sie möchte Geld sparen.",
+      "options": [
+        "Sie möchte Geld sparen.",
+        "Sie hat Angst vor dem Meer.",
+        "Sie arbeitet im Hotel."
+      ],
+      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+    },
+    "reading": {
+      "text": "Viele Reisende buchen Unterkünfte frühzeitig, um Preise vergleichen zu können. Manche bevorzugen jedoch spontane Reisen, da sie flexibel bleiben möchten.",
+      "q": {
+        "stem": "Warum entscheiden sich einige für spontane Reisen?",
+        "correct": "Sie möchten flexibel bleiben.",
+        "options": [
+          "Sie möchten flexibel bleiben.",
+          "Sie wollen nicht verreisen.",
+          "Frühbuchung ist verboten."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

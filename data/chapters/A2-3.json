@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "A2-3",
+    "num": 3,
+    "level": "A2.1",
+    "title": "Medien und Technik",
+    "ar": "التكنولوجيا والإعلام",
+    "topics": [
+      14,
+      15,
+      19
+    ],
+    "rule": "للمقارنة: schneller als؛ للتساوي: so schnell wie؛ للتفضيل: am schnellsten. بعض الصفات غير منتظمة (gut–besser–am besten). بعد dass يأتي الفعل المصرف آخر الجملة للتعبير عن الرأي أو ما تعرفه.",
+    "words": [
+      {
+        "de": "die App, -s",
+        "ar": "تطبيق"
+      },
+      {
+        "de": "das Projekt, -e",
+        "ar": "مشروع"
+      },
+      {
+        "de": "das Gerät, -e",
+        "ar": "جهاز"
+      },
+      {
+        "de": "praktisch",
+        "ar": "عملي"
+      },
+      {
+        "de": "die Nachricht, -en",
+        "ar": "رسالة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Mein Tablet ist leichter als mein Laptop.",
+        "ar": "جهازي اللوحي أخف من الكمبيوتر المحمول."
+      },
+      {
+        "de": "Ich finde, dass die App sehr praktisch ist.",
+        "ar": "أرى أن التطبيق عملي جدًا."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Handy ist ___ als das alte. (gut)",
+        "correct": "besser",
+        "options": [
+          "besser",
+          "guter",
+          "am besten"
+        ],
+        "why": "gut → besser عند المقارنة."
+      },
+      {
+        "stem": "Ich glaube, dass das Internet wichtig ___.",
+        "correct": "ist",
+        "options": [
+          "ist",
+          "sein",
+          "sind"
+        ],
+        "why": "dass يجعل الفعل في النهاية."
+      }
+    ],
+    "speaking": "قارن بين التعلم من الفيديو والتعلم في مجموعة.",
+    "writing": "اكتب رأيك عن استخدام الهاتف في التعلم.",
+    "model": "Ich finde, dass mein Handy praktisch ist. Mit einer Sprach-App lerne ich schneller als früher.",
+    "listening": "Lena benutzt gern ihren Laptop. Für kurze Nachrichten findet sie das Handy praktischer.",
+    "listenQ": {
+      "stem": "Was findet Lena für Nachrichten praktischer?",
+      "correct": "Das Handy.",
+      "options": [
+        "Das Handy.",
+        "Den Drucker.",
+        "Die Kamera."
+      ],
+      "why": "الهاتف أكثر عملية."
+    },
+    "reading": {
+      "text": "Der alte Laptop funktioniert noch, ist aber langsam. Das neue Tablet ist kleiner und leichter. Für lange Texte ist mir der Laptop trotzdem lieber.",
+      "q": {
+        "stem": "Wofür bevorzugt die Person den Laptop?",
+        "correct": "Für lange Texte.",
+        "options": [
+          "Für lange Texte.",
+          "Für Fotos.",
+          "Für kurze Nachrichten."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

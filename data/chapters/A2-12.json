@@ -1,0 +1,99 @@
+{
+  "chapter": {
+    "id": "A2-12",
+    "num": 12,
+    "level": "A2.2",
+    "title": "Kultur, Schreiben und Rückblick",
+    "ar": "الثقافة والكتابة والمراجعة",
+    "topics": [
+      29,
+      30,
+      31,
+      18,
+      28
+    ],
+    "rule": "Indefinitpronomen: jemand/niemand لشخص، etwas/nichts لشيء. Relativsatz يضيف معلومات عن اسم؛ جنس وعدد ضمير الوصل من الاسم، وحالته من وظيفته داخل جملة الوصل، والفعل آخرها: der Mann, den ich kenne. Dativ: dem/der/dem/denen.",
+    "words": [
+      {
+        "de": "die Veranstaltung, -en",
+        "ar": "فعالية"
+      },
+      {
+        "de": "das Konzert, -e",
+        "ar": "حفل"
+      },
+      {
+        "de": "jemand",
+        "ar": "شخص ما"
+      },
+      {
+        "de": "niemand",
+        "ar": "لا أحد"
+      },
+      {
+        "de": "etwas",
+        "ar": "شيء ما"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Das ist die Kollegin, der ich helfe.",
+        "ar": "هذه الزميلة التي أساعدها."
+      },
+      {
+        "de": "Ich möchte etwas Interessantes lesen.",
+        "ar": "أريد قراءة شيء ممتع."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das ist der Mann, ___ ich gestern gesehen habe.",
+        "correct": "den",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "why": "Mann مذكر ومفعول به داخل Relativsatz: den."
+      },
+      {
+        "stem": "___ hat angerufen, aber ich kenne die Person nicht.",
+        "correct": "Jemand",
+        "options": [
+          "Jemand",
+          "Nichts",
+          "Niemals"
+        ],
+        "why": "jemand = شخص ما."
+      }
+    ],
+    "speaking": "اختر فعالية تحبها وصفها باستخدام جملتي وصل.",
+    "writing": "اكتب رسالة لصديق تعتذر عن عدم حضور مناسبة وتعرض موعدًا بديلًا.",
+    "model": "Hallo Lina, leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Können wir uns am Sonntag treffen? Liebe Grüße!",
+    "listening": "Die Ausstellung, die morgen eröffnet wird, ist kostenlos. Niemand muss eine Eintrittskarte kaufen.",
+    "listenQ": {
+      "stem": "Was kostet der Eintritt?",
+      "correct": "Nichts.",
+      "options": [
+        "Nichts.",
+        "Zehn Euro.",
+        "Fünf Euro."
+      ],
+      "why": "الدخول مجاني."
+    },
+    "reading": {
+      "text": "Am Wochenende findet ein Straßenfest statt, das von ehrenamtlichen Helfern organisiert wird. Wer etwas mitbringen möchte, kann sich vorher anmelden.",
+      "q": {
+        "stem": "Wer organisiert das Fest?",
+        "correct": "Ehrenamtliche Helfer.",
+        "options": [
+          "Ehrenamtliche Helfer.",
+          "Eine Reiseagentur.",
+          "Niemand."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      }
+    }
+  },
+  "glossary": null
+}

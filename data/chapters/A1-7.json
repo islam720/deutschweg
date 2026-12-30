@@ -1,0 +1,3305 @@
+{
+  "chapter": {
+    "id": "A1-7",
+    "num": 7,
+    "level": "A1",
+    "title": "Arbeitsalltag",
+    "ar": "يوم العمل والتواصل والمشاوير",
+    "topics": [],
+    "rule": "Dativ: dem/einem للمذكر والمحايد، der/einer للمؤنث، den + n غالبًا للجمع. Wem? مع helfen/danken/gefallen وmit/von/zu/bei/aus/nach/seit. مع in: Wo? Dativ / Wohin? Akkusativ. لا تعمم القاعدة على كل حرف جر.",
+    "words": [
+      {
+        "de": "der Arbeitsalltag",
+        "ar": "يوم العمل المعتاد"
+      },
+      {
+        "de": "annehmen",
+        "ar": "يقبل / يستلم"
+      },
+      {
+        "de": "mitnehmen",
+        "ar": "يأخذ معه"
+      },
+      {
+        "de": "das Paket",
+        "ar": "طرد"
+      },
+      {
+        "de": "der Ticketkauf",
+        "ar": "شراء تذكرة"
+      },
+      {
+        "de": "bis dann",
+        "ar": "إلى اللقاء وقتها"
+      },
+      {
+        "de": "doch",
+        "ar": "بلى"
+      },
+      {
+        "de": "klar",
+        "ar": "واضح / بالتأكيد"
+      },
+      {
+        "de": "die Reihenfolge",
+        "ar": "ترتيب"
+      },
+      {
+        "de": "später",
+        "ar": "لاحقًا"
+      },
+      {
+        "de": "einkaufen gehen",
+        "ar": "يذهب للتسوق"
+      },
+      {
+        "de": "der Nachbar",
+        "ar": "الجار"
+      },
+      {
+        "de": "die Nachbarin",
+        "ar": "الجارة"
+      },
+      {
+        "de": "als",
+        "ar": "مِن في المقارنة / بصفته"
+      },
+      {
+        "de": "anders",
+        "ar": "مختلف"
+      },
+      {
+        "de": "bedeuten",
+        "ar": "يعني"
+      },
+      {
+        "de": "der Blog",
+        "ar": "مدونة"
+      },
+      {
+        "de": "die Computerarbeit",
+        "ar": "العمل على الحاسوب"
+      },
+      {
+        "de": "endlich",
+        "ar": "أخيرًا"
+      },
+      {
+        "de": "erklären",
+        "ar": "يشرح"
+      },
+      {
+        "de": "der Fehler",
+        "ar": "خطأ"
+      },
+      {
+        "de": "das Leben",
+        "ar": "الحياة"
+      },
+      {
+        "de": "leicht",
+        "ar": "سهل / خفيف"
+      },
+      {
+        "de": "das Lied",
+        "ar": "أغنية"
+      },
+      {
+        "de": "die Pause",
+        "ar": "استراحة"
+      },
+      {
+        "de": "das Praktikum",
+        "ar": "تدريب عملي"
+      },
+      {
+        "de": "supernett",
+        "ar": "لطيف جدًا"
+      },
+      {
+        "de": "zu",
+        "ar": "إلى / عند في تراكيب"
+      },
+      {
+        "de": "die Apfelschorle",
+        "ar": "عصير تفاح بماء غازي"
+      },
+      {
+        "de": "verwenden",
+        "ar": "يستخدم"
+      },
+      {
+        "de": "der Kundenbesuch",
+        "ar": "زيارة عميل"
+      },
+      {
+        "de": "der Mitarbeiter",
+        "ar": "موظف"
+      },
+      {
+        "de": "die Mitarbeiterin",
+        "ar": "موظفة"
+      },
+      {
+        "de": "das Sommerfest",
+        "ar": "احتفال صيفي"
+      },
+      {
+        "de": "der Urlaub",
+        "ar": "إجازة"
+      },
+      {
+        "de": "der Dativ",
+        "ar": "حالة الداتيف"
+      },
+      {
+        "de": "wem",
+        "ar": "لمن / مع من"
+      },
+      {
+        "de": "die Aussprache",
+        "ar": "النطق"
+      },
+      {
+        "de": "der Silbenanfang",
+        "ar": "بداية المقطع"
+      },
+      {
+        "de": "der Wortanfang",
+        "ar": "بداية الكلمة"
+      },
+      {
+        "de": "das Wortinnere",
+        "ar": "داخل الكلمة"
+      },
+      {
+        "de": "nach Hause",
+        "ar": "إلى البيت"
+      },
+      {
+        "de": "wohin",
+        "ar": "إلى أين"
+      },
+      {
+        "de": "der Automat",
+        "ar": "ماكينة"
+      },
+      {
+        "de": "bar",
+        "ar": "نقدًا"
+      },
+      {
+        "de": "genug",
+        "ar": "كافٍ"
+      },
+      {
+        "de": "holen",
+        "ar": "يحضر / يجلب"
+      },
+      {
+        "de": "das Konto",
+        "ar": "حساب بنكي"
+      },
+      {
+        "de": "die Kontonummer",
+        "ar": "رقم الحساب"
+      },
+      {
+        "de": "die Kreditkarte",
+        "ar": "بطاقة ائتمان"
+      },
+      {
+        "de": "überweisen",
+        "ar": "يحوّل نقودًا"
+      },
+      {
+        "de": "die Bank",
+        "ar": "بنك"
+      },
+      {
+        "de": "der Bericht",
+        "ar": "تقرير"
+      },
+      {
+        "de": "dauern",
+        "ar": "يستغرق"
+      },
+      {
+        "de": "korrigieren",
+        "ar": "يصحح"
+      },
+      {
+        "de": "die Post",
+        "ar": "البريد / مكتب البريد"
+      },
+      {
+        "de": "so",
+        "ar": "هكذا / جدًا"
+      },
+      {
+        "de": "der Zufall",
+        "ar": "مصادفة"
+      },
+      {
+        "de": "die Kurzform",
+        "ar": "صيغة مختصرة"
+      },
+      {
+        "de": "die Ortsangabe",
+        "ar": "تحديد المكان"
+      },
+      {
+        "de": "der Zahnarzt",
+        "ar": "طبيب أسنان"
+      },
+      {
+        "de": "die Zahnärztin",
+        "ar": "طبيبة أسنان"
+      },
+      {
+        "de": "der Bäcker",
+        "ar": "خباز"
+      },
+      {
+        "de": "der Hausmeister",
+        "ar": "مسؤول صيانة المبنى"
+      },
+      {
+        "de": "die Hausmeisterin",
+        "ar": "مسؤولة صيانة المبنى"
+      },
+      {
+        "de": "der Akku",
+        "ar": "بطارية قابلة للشحن"
+      },
+      {
+        "de": "anmachen",
+        "ar": "يشغل"
+      },
+      {
+        "de": "ausmachen",
+        "ar": "يطفئ"
+      },
+      {
+        "de": "die Datei",
+        "ar": "ملف"
+      },
+      {
+        "de": "drucken",
+        "ar": "يطبع"
+      },
+      {
+        "de": "der Drucker",
+        "ar": "طابعة"
+      },
+      {
+        "de": "eingeben",
+        "ar": "يدخل بيانات"
+      },
+      {
+        "de": "hochfahren",
+        "ar": "يشغّل / يقلع جهاز"
+      },
+      {
+        "de": "leer",
+        "ar": "فارغ"
+      },
+      {
+        "de": "die Medien",
+        "ar": "وسائل الإعلام"
+      },
+      {
+        "de": "der Mist",
+        "ar": "يا خسارة / هراء"
+      },
+      {
+        "de": "das Netz",
+        "ar": "شبكة"
+      },
+      {
+        "de": "offline",
+        "ar": "غير متصل"
+      },
+      {
+        "de": "öffnen",
+        "ar": "يفتح"
+      },
+      {
+        "de": "das Passwort",
+        "ar": "كلمة مرور"
+      },
+      {
+        "de": "speichern",
+        "ar": "يحفظ بيانات"
+      },
+      {
+        "de": "das WLAN",
+        "ar": "واي فاي"
+      },
+      {
+        "de": "aktuell",
+        "ar": "حالي / حديث"
+      },
+      {
+        "de": "argentinisch",
+        "ar": "أرجنتيني"
+      },
+      {
+        "de": "der Brief",
+        "ar": "خطاب"
+      },
+      {
+        "de": "diskutieren",
+        "ar": "يناقش"
+      },
+      {
+        "de": "der/die Erwachsene",
+        "ar": "شخص بالغ"
+      },
+      {
+        "de": "ganz",
+        "ar": "كامل / تمامًا"
+      },
+      {
+        "de": "das Jahrestreffen",
+        "ar": "لقاء سنوي"
+      },
+      {
+        "de": "kennenlernen",
+        "ar": "يتعرف على"
+      },
+      {
+        "de": "das Mitglied",
+        "ar": "عضو"
+      },
+      {
+        "de": "die Musikgruppe",
+        "ar": "فرقة موسيقية"
+      },
+      {
+        "de": "die Präsentation",
+        "ar": "عرض تقديمي"
+      },
+      {
+        "de": "samstags",
+        "ar": "كل سبت"
+      },
+      {
+        "de": "die Spezialität",
+        "ar": "أكلة أو منتج مميز"
+      },
+      {
+        "de": "der Stadtpark",
+        "ar": "حديقة المدينة"
+      },
+      {
+        "de": "Südamerika",
+        "ar": "أمريكا الجنوبية"
+      },
+      {
+        "de": "zeigen",
+        "ar": "يعرض / يري"
+      },
+      {
+        "de": "der Kontakt",
+        "ar": "تواصل / اتصال"
+      },
+      {
+        "de": "das Sprachinstitut",
+        "ar": "معهد لغة"
+      },
+      {
+        "de": "der Absender",
+        "ar": "المرسل"
+      },
+      {
+        "de": "der Briefstandard",
+        "ar": "معيار تنسيق الخطاب"
+      },
+      {
+        "de": "der Empfänger",
+        "ar": "المستلم"
+      },
+      {
+        "de": "die Empfängerin",
+        "ar": "المستلمة"
+      },
+      {
+        "de": "die Unterschrift",
+        "ar": "توقيع"
+      },
+      {
+        "de": "die Anredeformel",
+        "ar": "صيغة افتتاح الخطاب"
+      },
+      {
+        "de": "auswendig",
+        "ar": "عن ظهر قلب"
+      },
+      {
+        "de": "die Dame",
+        "ar": "سيدة"
+      },
+      {
+        "de": "freundlich",
+        "ar": "ودود"
+      },
+      {
+        "de": "geehrt",
+        "ar": "محترم / موقر"
+      },
+      {
+        "de": "die Grußformel",
+        "ar": "صيغة ختام التحية"
+      },
+      {
+        "de": "an",
+        "ar": "إلى شخص"
+      },
+      {
+        "de": "denken",
+        "ar": "يفكر"
+      },
+      {
+        "de": "die Krankheit",
+        "ar": "مرض"
+      },
+      {
+        "de": "die Mittagspause",
+        "ar": "استراحة الغداء"
+      },
+      {
+        "de": "die Politik",
+        "ar": "سياسة"
+      },
+      {
+        "de": "die Religion",
+        "ar": "دين"
+      },
+      {
+        "de": "die Serie",
+        "ar": "مسلسل"
+      },
+      {
+        "de": "der Aufzug",
+        "ar": "مصعد"
+      },
+      {
+        "de": "beliebt",
+        "ar": "محبوب / شائع"
+      },
+      {
+        "de": "dazu",
+        "ar": "بالإضافة إلى ذلك"
+      },
+      {
+        "de": "die meisten",
+        "ar": "معظم"
+      },
+      {
+        "de": "das Fernsehen",
+        "ar": "التلفزيون"
+      },
+      {
+        "de": "formulieren",
+        "ar": "يصوغ"
+      },
+      {
+        "de": "gar",
+        "ar": "إطلاقًا"
+      },
+      {
+        "de": "das Gesprächsthema",
+        "ar": "موضوع حديث"
+      },
+      {
+        "de": "gestern",
+        "ar": "أمس"
+      },
+      {
+        "de": "interessieren",
+        "ar": "يهتم بـ"
+      },
+      {
+        "de": "langweilig",
+        "ar": "ممل"
+      },
+      {
+        "de": "neutral",
+        "ar": "محايد"
+      },
+      {
+        "de": "reden",
+        "ar": "يتحدث"
+      },
+      {
+        "de": "schwer",
+        "ar": "صعب / ثقيل"
+      },
+      {
+        "de": "der Small Talk",
+        "ar": "دردشة قصيرة"
+      },
+      {
+        "de": "eigentlich",
+        "ar": "في الحقيقة / يا ترى"
+      },
+      {
+        "de": "heiß",
+        "ar": "حار / ساخن"
+      },
+      {
+        "de": "oder",
+        "ar": "أو / أليس كذلك"
+      },
+      {
+        "de": "regnen",
+        "ar": "يمطر"
+      },
+      {
+        "de": "schon wieder",
+        "ar": "مرة أخرى"
+      },
+      {
+        "de": "schrecklich",
+        "ar": "فظيع"
+      },
+      {
+        "de": "der Schreibtisch",
+        "ar": "مكتب كتابة"
+      },
+      {
+        "de": "der Bürostuhl",
+        "ar": "كرسي مكتب"
+      },
+      {
+        "de": "der Bleistift",
+        "ar": "قلم رصاص"
+      },
+      {
+        "de": "der Kugelschreiber",
+        "ar": "قلم حبر جاف"
+      },
+      {
+        "de": "der Textmarker",
+        "ar": "قلم تحديد"
+      },
+      {
+        "de": "der Radiergummi",
+        "ar": "ممحاة"
+      },
+      {
+        "de": "das Notizbuch",
+        "ar": "دفتر ملاحظات"
+      },
+      {
+        "de": "die Schere",
+        "ar": "مقص"
+      },
+      {
+        "de": "die Büroklammer",
+        "ar": "مشبك ورق"
+      },
+      {
+        "de": "die Haftnotiz",
+        "ar": "ورقة ملاحظات لاصقة"
+      },
+      {
+        "de": "der Tacker",
+        "ar": "دباسة"
+      },
+      {
+        "de": "der Locher",
+        "ar": "خرامة ورق"
+      },
+      {
+        "de": "der Ordner",
+        "ar": "ملف أوراق / مجلد"
+      },
+      {
+        "de": "die Tagesordnung",
+        "ar": "جدول الأعمال"
+      },
+      {
+        "de": "die Sitzung",
+        "ar": "اجتماع"
+      },
+      {
+        "de": "der Besprechungstisch",
+        "ar": "طاولة اجتماعات"
+      },
+      {
+        "de": "der Teilnehmer",
+        "ar": "مشارك"
+      },
+      {
+        "de": "der Teamleiter",
+        "ar": "رئيس فريق"
+      },
+      {
+        "de": "der Beamer",
+        "ar": "جهاز عرض"
+      },
+      {
+        "de": "die Folie",
+        "ar": "شريحة عرض"
+      },
+      {
+        "de": "der Arbeitnehmer",
+        "ar": "موظف / عامل بأجر"
+      },
+      {
+        "de": "der Arbeitgeber",
+        "ar": "صاحب العمل"
+      },
+      {
+        "de": "die Assistentin",
+        "ar": "مساعدة"
+      },
+      {
+        "de": "der Kollege",
+        "ar": "زميل"
+      },
+      {
+        "de": "die Kollegin",
+        "ar": "زميلة"
+      },
+      {
+        "de": "die Managerin",
+        "ar": "مديرة"
+      },
+      {
+        "de": "der Chef",
+        "ar": "رئيس العمل"
+      },
+      {
+        "de": "die Vertretung",
+        "ar": "بديل / تغطية العمل"
+      },
+      {
+        "de": "der Jahresurlaub",
+        "ar": "الإجازة السنوية"
+      },
+      {
+        "de": "das Gehalt",
+        "ar": "الراتب"
+      },
+      {
+        "de": "die Beförderung",
+        "ar": "ترقية"
+      },
+      {
+        "de": "protokollieren",
+        "ar": "يسجل محضرًا"
+      },
+      {
+        "de": "die Firma",
+        "ar": "شركة"
+      },
+      {
+        "de": "die Chefin",
+        "ar": "رئيسة العمل"
+      },
+      {
+        "de": "der Kunde",
+        "ar": "عميل"
+      },
+      {
+        "de": "die Kundin",
+        "ar": "عميلة"
+      },
+      {
+        "de": "die Besprechung",
+        "ar": "اجتماع"
+      },
+      {
+        "de": "die Aufgabe",
+        "ar": "مهمة"
+      },
+      {
+        "de": "der Arbeitsplatz",
+        "ar": "مكان العمل"
+      },
+      {
+        "de": "die Arbeitszeit",
+        "ar": "وقت العمل"
+      },
+      {
+        "de": "der Feierabend",
+        "ar": "نهاية الدوام"
+      },
+      {
+        "de": "die Schicht",
+        "ar": "وردية"
+      },
+      {
+        "de": "die Fahrkarte",
+        "ar": "تذكرة مواصلات"
+      },
+      {
+        "de": "die Haltestelle",
+        "ar": "موقف"
+      },
+      {
+        "de": "die Kita",
+        "ar": "حضانة"
+      },
+      {
+        "de": "die Ausbildung",
+        "ar": "تدريب مهني"
+      },
+      {
+        "de": "der Erzieher",
+        "ar": "مربي أطفال"
+      },
+      {
+        "de": "die Erzieherin",
+        "ar": "مربية أطفال"
+      },
+      {
+        "de": "der Verkäufer",
+        "ar": "بائع"
+      },
+      {
+        "de": "die Verkäuferin",
+        "ar": "بائعة"
+      },
+      {
+        "de": "die Bewerbung",
+        "ar": "طلب توظيف"
+      },
+      {
+        "de": "die Stelle",
+        "ar": "وظيفة / مكان"
+      },
+      {
+        "de": "die Berufserfahrung",
+        "ar": "خبرة مهنية"
+      },
+      {
+        "de": "helfen",
+        "ar": "يساعد"
+      },
+      {
+        "de": "danken",
+        "ar": "يشكر"
+      },
+      {
+        "de": "gehören",
+        "ar": "يخص"
+      },
+      {
+        "de": "gefallen",
+        "ar": "يعجب"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich helfe dem Mann.",
+        "ar": "أساعد الرجل."
+      },
+      {
+        "de": "Wir fahren mit dem Zug.",
+        "ar": "نسافر بالقطار."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Ich fahre mit ___ Bus.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "why": "mit + Dativ."
+      },
+      {
+        "stem": "Kannst du ___ helfen? (ich)",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "why": "helfen + Dativ."
+      },
+      {
+        "stem": "Ich helfe ___ Nachbarin.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "why": "helfen + Dativ، مؤنث."
+      },
+      {
+        "stem": "Er dankt ___ Mitarbeiter.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "why": "danken + Dativ مذكر."
+      },
+      {
+        "stem": "Wir reden mit ___ Kindern.",
+        "correct": "den",
+        "options": [
+          "den",
+          "die",
+          "dem"
+        ],
+        "why": "مع الجمع den."
+      },
+      {
+        "stem": "Ich fahre mit den ___.",
+        "correct": "Autos",
+        "options": [
+          "Autos",
+          "Auton",
+          "Autosn"
+        ],
+        "why": "جمع s لا يضاف له n."
+      },
+      {
+        "stem": "Das Handy gehört ___. (ich)",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "why": "gehören + Dat."
+      },
+      {
+        "stem": "Die Arbeit gefällt ___. (du)",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "du"
+        ],
+        "why": "gefallen + Dat."
+      },
+      {
+        "stem": "Kannst du ___ helfen? (Anna)",
+        "correct": "ihr",
+        "options": [
+          "ihr",
+          "sie",
+          "ihn"
+        ],
+        "why": "Anna → ihr (Dat.)."
+      },
+      {
+        "stem": "Ich danke ___. (Sie, höflich)",
+        "correct": "Ihnen",
+        "options": [
+          "Ihnen",
+          "Sie",
+          "ihnen"
+        ],
+        "why": "الرسم الرسمي بالحرف الكبير."
+      },
+      {
+        "stem": "Er hilft ___ Kollegen. (sein)",
+        "correct": "seinem",
+        "options": [
+          "seinem",
+          "seinen",
+          "seine"
+        ],
+        "why": "Dativ مذكر، Kollege يصير Kollegen."
+      },
+      {
+        "stem": "Sie besucht ___ Kollegin.",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "why": "besuchen + Akk."
+      },
+      {
+        "stem": "Der Chef gibt ___ Kundin einen Brief.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "why": "الشخص المتلقي Dat."
+      },
+      {
+        "stem": "Ich gebe dem Kind ___.",
+        "correct": "das Paket",
+        "options": [
+          "das Paket",
+          "dem Paket",
+          "der Paket"
+        ],
+        "why": "المفعول المباشر Akk."
+      },
+      {
+        "stem": "___ wem sprechen Sie?",
+        "correct": "Mit",
+        "options": [
+          "Mit",
+          "Für",
+          "Bis"
+        ],
+        "why": "mit wem = مع من."
+      },
+      {
+        "stem": "Das Geschenk ist ___ meinen Kollegen.",
+        "correct": "für",
+        "options": [
+          "für",
+          "mit",
+          "bei"
+        ],
+        "why": "für + Akk."
+      },
+      {
+        "stem": "Ich bin ___ Büro. (in dem)",
+        "correct": "im",
+        "options": [
+          "im",
+          "ins",
+          "zum"
+        ],
+        "why": "Wo? + Dat."
+      },
+      {
+        "stem": "Ich gehe ___ Büro. (in das)",
+        "correct": "ins",
+        "options": [
+          "ins",
+          "im",
+          "beim"
+        ],
+        "why": "Wohin? in + Akk."
+      },
+      {
+        "stem": "Ich komme ___ dem Büro.",
+        "correct": "aus",
+        "options": [
+          "aus",
+          "zu",
+          "bei"
+        ],
+        "why": "Woher? aus + Dat."
+      },
+      {
+        "stem": "Ich gehe ___ Chefin.",
+        "correct": "zur",
+        "options": [
+          "zur",
+          "zum",
+          "im"
+        ],
+        "why": "zu der = zur."
+      },
+      {
+        "stem": "Ich bin ___ Arzt.",
+        "correct": "beim",
+        "options": [
+          "beim",
+          "zum",
+          "ins"
+        ],
+        "why": "bei dem = beim."
+      },
+      {
+        "stem": "Ich komme ___ Zahnarzt.",
+        "correct": "vom",
+        "options": [
+          "vom",
+          "zum",
+          "beim"
+        ],
+        "why": "von dem = vom."
+      },
+      {
+        "stem": "Ich fahre jetzt ___ Hause.",
+        "correct": "nach",
+        "options": [
+          "nach",
+          "zu",
+          "bei"
+        ],
+        "why": "nach Hause اتجاه."
+      },
+      {
+        "stem": "Ich bin schon ___ Hause.",
+        "correct": "zu",
+        "options": [
+          "zu",
+          "nach",
+          "vom"
+        ],
+        "why": "zu Hause موقع."
+      },
+      {
+        "stem": "___ gehe ich zur Arbeit.",
+        "correct": "Danach",
+        "options": [
+          "Danach",
+          "Ich danach",
+          "Danach ich"
+        ],
+        "why": "بعد الظرف الفعل في المركز الثاني."
+      },
+      {
+        "stem": "Er ___ das Paket ___. (annehmen)",
+        "correct": "nimmt / an",
+        "options": [
+          "nimmt / an",
+          "annehmt / –",
+          "nehmt / an"
+        ],
+        "why": "nimmt an."
+      },
+      {
+        "stem": "Ich muss den Bericht ___.",
+        "correct": "speichern",
+        "options": [
+          "speichern",
+          "speichere",
+          "gespeichert"
+        ],
+        "why": "Modalverb + Infinitiv."
+      },
+      {
+        "stem": "Bitte ___ Sie das Passwort ___.",
+        "correct": "geben / ein",
+        "options": [
+          "geben / ein",
+          "eingeben / –",
+          "gibt / ein"
+        ],
+        "why": "أمر رسمي: Geben Sie ... ein."
+      },
+      {
+        "stem": "Was bedeutet „Der Akku ist leer“?",
+        "correct": "البطارية فارغة",
+        "options": [
+          "البطارية فارغة",
+          "الملف مطبوع",
+          "الشبكة قوية"
+        ],
+        "why": "Akku البطارية."
+      },
+      {
+        "stem": "Kommst du heute nicht? – ___, um acht!",
+        "correct": "Doch",
+        "options": [
+          "Doch",
+          "Nein",
+          "Kein"
+        ],
+        "why": "بلى رد بالإثبات على نفي."
+      },
+      {
+        "stem": "Wie beginnt ein formeller Brief an Frau Wolf?",
+        "correct": "Sehr geehrte Frau Wolf,",
+        "options": [
+          "Sehr geehrte Frau Wolf,",
+          "Hallo du,",
+          "Lieber Herr Wolf,"
+        ],
+        "why": "صيغة رسمية مؤنثة."
+      },
+      {
+        "stem": "Wie endet ein formeller Brief?",
+        "correct": "Mit freundlichen Grüßen",
+        "options": [
+          "Mit freundlichen Grüßen",
+          "Tschüs, mein Schatz",
+          "Sehr geehrte Damen"
+        ],
+        "why": "Grußformel رسمية دون فاصلة."
+      },
+      {
+        "stem": "Neutrales Thema beim Small Talk?",
+        "correct": "Das Wetter",
+        "options": [
+          "Das Wetter",
+          "Ihr genaues Gehalt",
+          "Ihre private Diagnose"
+        ],
+        "why": "تجنب الخصوصيات."
+      },
+      {
+        "stem": "„Alles klar“ bedeutet hier …",
+        "correct": "تمام، مفهوم",
+        "options": [
+          "تمام، مفهوم",
+          "هذا ممنوع",
+          "لا أعرفك"
+        ],
+        "why": "تعبير يومي."
+      },
+      {
+        "stem": "“Ich überweise das Geld” bedeutet …",
+        "correct": "أحوّل المال",
+        "options": [
+          "أحوّل المال",
+          "أطبع تذكرة",
+          "أغلق الحاسوب"
+        ],
+        "why": "überweisen تحويل."
+      },
+      {
+        "stem": "Das Wort mit richtiger Pluralform:",
+        "correct": "die Praktika",
+        "options": [
+          "die Praktika",
+          "die Praktikums",
+          "die Praktikumen"
+        ],
+        "why": "Praktikum → Praktika."
+      }
+    ],
+    "speaking": "صف يوم عمل حقيقي أو تخيلي، اسأل زميلًا عن مهمة واطلب المساعدة باستخدام mir/Ihnen.",
+    "writing": "اكتب رسالة رسمية قصيرة لرئيسة العمل: تحتاج إجازة يومًا واحدًا، اذكر اليوم، وسلّم مهمة لزميل، واسأل إن كان الموعد مناسبًا.",
+    "model": "Sehr geehrte Frau Wolf, ich möchte am Mittwoch frei haben. Mein Kollege übernimmt den Termin. Ist das für Sie in Ordnung? Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Omar.",
+    "listening": "Die Frau möchte mit dem Zug nach Bonn fahren. Sie kauft eine Fahrkarte am Automaten. Dort trifft sie ihren Nachbarn Paul. Er fährt heute auch nach Bonn. Beide arbeiten in der gleichen Firma, aber in verschiedenen Abteilungen. Paul sagt: Der Zug kommt um Viertel nach acht. Die Frau hat um neun einen Termin bei ihrer Chefin. Paul hilft ihr mit dem großen Koffer. Im Zug sprechen sie über das Wetter und das Wochenende. Paul steigt am Hauptbahnhof aus. Die Frau fährt noch eine Station weiter.",
+    "listenQ": {
+      "stem": "Wohin fährt die Frau?",
+      "correct": "Nach Bonn.",
+      "options": [
+        "Nach Bonn.",
+        "Nach Berlin.",
+        "Nach Köln."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Fahrgäste nach Kassel: Ihr Zug fährt heute von Gleis 7 statt Gleis 4. Bitte benutzen Sie die Treppe. Marie liest die Nachricht am Bahnhof. Sie macht ein Praktikum in einer Firma in Kassel. Heute muss sie um neun bei ihrer Chefin sein. Am Automaten kauft sie eine Tageskarte. Ein Mitarbeiter am Bahnhof hilft ihr. Im Zug öffnet sie eine Datei auf ihrem Laptop. Sie liest den Bericht für die Besprechung. Um halb neun kommt sie an. Jetzt hat sie noch Zeit für einen Kaffee.",
+      "q": {
+        "stem": "Von welchem Gleis fährt der Zug?",
+        "correct": "Gleis 7.",
+        "options": [
+          "Gleis 7.",
+          "Gleis 4.",
+          "Gleis 2."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Von welchem Gleis fährt der Zug?",
+          "correct": "Gleis 7.",
+          "options": [
+            "Gleis 7.",
+            "Gleis 4.",
+            "Gleis 2."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Wo macht Marie ein Praktikum?",
+          "correct": "In Kassel.",
+          "options": [
+            "In Kassel.",
+            "In Bonn.",
+            "In Berlin."
+          ],
+          "why": "المكان Kassel."
+        },
+        {
+          "stem": "Wer hilft ihr?",
+          "correct": "Ein Mitarbeiter am Bahnhof.",
+          "options": [
+            "Ein Mitarbeiter am Bahnhof.",
+            "Ihre Chefin.",
+            "Ihre Nachbarin."
+          ],
+          "why": "الموظف في المحطة."
+        },
+        {
+          "stem": "Was liest sie im Zug?",
+          "correct": "Den Bericht.",
+          "options": [
+            "Den Bericht.",
+            "Ein Kochbuch.",
+            "Die Zeitung."
+          ],
+          "why": "تراجع التقرير."
+        },
+        {
+          "stem": "Wann kommt sie an?",
+          "correct": "Um 8:30 Uhr.",
+          "options": [
+            "Um 8:30 Uhr.",
+            "Um 9:30 Uhr.",
+            "Um 7 Uhr."
+          ],
+          "why": "halb neun."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "تحدث عن يوم العمل والتدريب، اطلب المساعدة، استخدم الداتيف مع الشخص ومع حروف الجر، فرّق Wo/Wohin/Woher، اكتب رسالة رسمية، وابدأ محادثة قصيرة في العمل دون أسئلة شخصية.",
+    "grammarSections": [
+      [
+        "Dativ · wem?",
+        "عندما تعطي شخصًا شيئًا أو تساعده، يظهر الداتيف غالبًا مع الشخص. Nominativ فاعل، Akkusativ مفعول مباشر غالبًا، Dativ يعتمد على الفعل والحرف.",
+        "Der Mann arbeitet. | Ich sehe den Mann. | Ich helfe dem Mann."
+      ],
+      [
+        "Dativartikel",
+        "der/das → dem، die → der، plural → den + n إن كان الجمع لا ينتهي أصلًا بـ n أو s. النكرة einem/einer. kein → keinem/keiner/keinen.",
+        "mit dem Kind | bei einer Ärztin | mit den Kindern | mit den Autos"
+      ],
+      [
+        "Personalpronomen",
+        "mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen. احفظها مع السؤال Wem? لا تخلط mich مع mir.",
+        "Kannst du mir helfen? | Das Buch gehört ihm. | Ich danke Ihnen."
+      ],
+      [
+        "Verben mit Dativ",
+        "helfen, danken, gefallen, gehören, antworten تأخذ الداتيف مع الشخص. besuchen وfragen عادة Akkusativ. بعض الأفعال تحتاج مفعولين: jemandem etwas geben.",
+        "Ich helfe der Kundin. | Ich frage die Kundin. | Ich gebe dem Kind das Paket."
+      ],
+      [
+        "Feste Präpositionen",
+        "mit/zu/bei/von/aus/nach/seit + Dat. für + Akk. لا تعتمد على ترجمة حرف الجر بالعربية.",
+        "mit meiner Chefin | für meinen Chef | seit einer Woche"
+      ],
+      [
+        "Wo? Wohin? Woher?",
+        "Wo fragt Ort: im Büro، bei der Chefin. Wohin fragt Ziel: ins Büro، zur Chefin. Woher fragt Herkunft: aus dem Büro، von der Chefin.",
+        "Wo bist du? Im Büro. | Wohin gehst du? Ins Büro. | Woher kommst du? Aus dem Büro."
+      ],
+      [
+        "Kurzformen und Haus",
+        "in dem=im، in das=ins، zu dem=zum، zu der=zur، bei dem=beim، von dem=vom. zu Hause موقع؛ nach Hause اتجاه.",
+        "Ich bin zu Hause. | Ich gehe nach Hause. | Ich komme vom Arzt."
+      ],
+      [
+        "Satzstellung & Reihenfolge",
+        "إذا بدأنا بظرف، يأتي الفعل المصرف ثانيًا ثم الفاعل. الفعل المنفصل يبقي المقطع في النهاية.",
+        "Zuerst kaufe ich ein Ticket. | Dann fahre ich zur Firma. | Später hole ich das Paket ab."
+      ],
+      [
+        "Brief & Small Talk",
+        "التحية الرسمية Sehr geehrte Frau …، بعد الفاصلة تبدأ الجملة غالبًا بحرف صغير إن لم يكن اسمًا. Mit freundlichen Grüßen دون فاصلة. مع زميل مألوف: Hallo … / Viele Grüße.",
+        "Sehr geehrte Frau Berg, ich habe eine Frage. | Vielen Dank für Ihre Hilfe. | Hast du am Wochenende etwas vor?"
+      ],
+      [
+        "Aussprache · Wortanfang",
+        "في Standarddeutsch: sp/st في بداية المقطع غالبًا شْپ/شْت، مثل sprechen/stehen، وليس كل sp/st داخل الكلمة. sch = [ʃ]، ch في ich [ç] بعد صوت أمامي. اسمع KB 2.2 و2.9 وقلّد الإيقاع دون ادعاء إتقان اللهجة.",
+        "sprechen – Straße – stehen | der Sport | das Passwort | Ich spreche mit dir."
+      ]
+    ],
+    "verbTable": [
+      [
+        "annehmen",
+        "hat angenommen",
+        "يستلم / يقبل"
+      ],
+      [
+        "mitnehmen",
+        "hat mitgenommen",
+        "يأخذ معه"
+      ],
+      [
+        "abholen",
+        "hat abgeholt",
+        "يستلم / يحضر شخصًا"
+      ],
+      [
+        "arbeiten",
+        "hat gearbeitet",
+        "يعمل"
+      ],
+      [
+        "helfen",
+        "hat geholfen",
+        "يساعد"
+      ],
+      [
+        "danken",
+        "hat gedankt",
+        "يشكر"
+      ],
+      [
+        "gehören",
+        "hat gehört",
+        "يخص"
+      ],
+      [
+        "gefallen",
+        "hat gefallen",
+        "يعجب"
+      ],
+      [
+        "antworten",
+        "hat geantwortet",
+        "يرد"
+      ],
+      [
+        "fragen",
+        "hat gefragt",
+        "يسأل"
+      ],
+      [
+        "besuchen",
+        "hat besucht",
+        "يزور"
+      ],
+      [
+        "geben",
+        "hat gegeben",
+        "يعطي"
+      ],
+      [
+        "bringen",
+        "hat gebracht",
+        "يحضر"
+      ],
+      [
+        "fahren",
+        "ist gefahren",
+        "يسافر"
+      ],
+      [
+        "gehen",
+        "ist gegangen",
+        "يذهب"
+      ],
+      [
+        "kommen",
+        "ist gekommen",
+        "يأتي"
+      ],
+      [
+        "erklären",
+        "hat erklärt",
+        "يشرح"
+      ],
+      [
+        "bedeuten",
+        "hat bedeutet",
+        "يعني"
+      ],
+      [
+        "verwenden",
+        "hat verwendet",
+        "يستخدم"
+      ],
+      [
+        "überweisen",
+        "hat überwiesen",
+        "يحول"
+      ],
+      [
+        "korrigieren",
+        "hat korrigiert",
+        "يصحح"
+      ],
+      [
+        "anmachen",
+        "hat angemacht",
+        "يشغّل"
+      ],
+      [
+        "ausmachen",
+        "hat ausgemacht",
+        "يطفئ"
+      ],
+      [
+        "eingeben",
+        "hat eingegeben",
+        "يدخل بيانات"
+      ],
+      [
+        "drucken",
+        "hat gedruckt",
+        "يطبع"
+      ],
+      [
+        "öffnen",
+        "hat geöffnet",
+        "يفتح"
+      ],
+      [
+        "speichern",
+        "hat gespeichert",
+        "يحفظ"
+      ],
+      [
+        "kennenlernen",
+        "hat kennengelernt",
+        "يتعرف على"
+      ],
+      [
+        "reden",
+        "hat geredet",
+        "يتحدث"
+      ],
+      [
+        "interessieren",
+        "hat interessiert",
+        "يهتم"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Ein Tag als Praktikant",
+        "text": "Hassan macht ein Praktikum in einer kleinen Firma. Um acht Uhr fährt er mit dem Bus zur Arbeit. Seine Kollegin Nora zeigt ihm den Arbeitsplatz. Zuerst öffnet er eine Datei und korrigiert einen Bericht. Um zehn kommt ein Kunde. Hassan darf mit seiner Kollegin zum Kunden gehen. Danach machen alle Mittagspause. Am Nachmittag schreibt Hassan eine E-Mail an seine Chefin. Er hat am Freitag einen privaten Termin und möchte frei haben. Die Chefin antwortet freundlich. Um halb fünf macht Hassan den Computer aus und geht nach Hause.",
+        "questions": [
+          {
+            "stem": "Womit fährt Hassan zur Arbeit?",
+            "correct": "Mit dem Bus.",
+            "options": [
+              "Mit dem Bus.",
+              "Mit dem Zug.",
+              "Mit dem Fahrrad."
+            ],
+            "why": "Bus."
+          },
+          {
+            "stem": "Wer zeigt ihm den Arbeitsplatz?",
+            "correct": "Nora.",
+            "options": [
+              "Nora.",
+              "Der Kunde.",
+              "Der Nachbar."
+            ],
+            "why": "زميلته Nora."
+          },
+          {
+            "stem": "Warum schreibt er eine E-Mail?",
+            "correct": "Er möchte am Freitag frei haben.",
+            "options": [
+              "Er möchte am Freitag frei haben.",
+              "Er sucht ein Konto.",
+              "Er braucht einen Drucker."
+            ],
+            "why": "يريد إجازة الجمعة."
+          },
+          {
+            "stem": "Wann geht Hassan nach Hause?",
+            "correct": "Um halb fünf.",
+            "options": [
+              "Um halb fünf.",
+              "Um halb vier.",
+              "Um fünf Uhr."
+            ],
+            "why": "16:30."
+          }
+        ]
+      },
+      {
+        "title": "Eine Nachricht an die Chefin",
+        "text": "Sehr geehrte Frau Stein, am kommenden Dienstag habe ich um zehn Uhr einen Termin beim Zahnarzt. Ich möchte deshalb an diesem Tag erst um zwölf Uhr ins Büro kommen. Meine Kollegin Mira ist am Vormittag da. Sie kann den Kundenbesuch übernehmen. Den Bericht habe ich schon fertig. Er liegt im Ordner auf meinem Schreibtisch. Am Nachmittag bin ich wieder für die Kunden da. Ist das für Sie in Ordnung? Bitte geben Sie mir bis Montag Bescheid. Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Samir Hasan.",
+        "questions": [
+          {
+            "stem": "Wann ist der Zahnarzttermin?",
+            "correct": "Dienstag um zehn.",
+            "options": [
+              "Dienstag um zehn.",
+              "Montag um zwölf.",
+              "Freitag um zehn."
+            ],
+            "why": "Dienstag 10 Uhr."
+          },
+          {
+            "stem": "Wer kann den Kundenbesuch übernehmen?",
+            "correct": "Mira.",
+            "options": [
+              "Mira.",
+              "Frau Stein.",
+              "Der Zahnarzt."
+            ],
+            "why": "Mira."
+          },
+          {
+            "stem": "Wo liegt der Bericht?",
+            "correct": "Im Ordner auf dem Schreibtisch.",
+            "options": [
+              "Im Ordner auf dem Schreibtisch.",
+              "Beim Zahnarzt.",
+              "Im Zug."
+            ],
+            "why": "الملف على المكتب."
+          },
+          {
+            "stem": "Wozu dient die Nachricht?",
+            "correct": "Eine spätere Arbeitszeit anfragen.",
+            "options": [
+              "Eine spätere Arbeitszeit anfragen.",
+              "Einen Kunden einladen.",
+              "Ein Paket bestellen."
+            ],
+            "why": "طلب تعديل وقت العمل."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Wohin fährt die Frau?",
+        "correct": "Nach Bonn.",
+        "options": [
+          "Nach Bonn.",
+          "Nach Berlin.",
+          "Nach Köln."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Wen trifft die Frau?",
+        "correct": "Paul, ihren Nachbarn.",
+        "options": [
+          "Paul, ihren Nachbarn.",
+          "Ihre Chefin.",
+          "Eine Ärztin."
+        ],
+        "why": "Paul."
+      },
+      {
+        "stem": "Wann kommt der Zug?",
+        "correct": "Um 8:15 Uhr.",
+        "options": [
+          "Um 8:15 Uhr.",
+          "Um 8:45 Uhr.",
+          "Um neun."
+        ],
+        "why": "Viertel nach acht."
+      },
+      {
+        "stem": "Worüber sprechen beide?",
+        "correct": "Über das Wetter und das Wochenende.",
+        "options": [
+          "Über das Wetter und das Wochenende.",
+          "Über ihr Gehalt.",
+          "Über eine Krankheit."
+        ],
+        "why": "حديث بسيط."
+      },
+      {
+        "stem": "Wo steigt Paul aus?",
+        "correct": "Am Hauptbahnhof.",
+        "options": [
+          "Am Hauptbahnhof.",
+          "An der nächsten Haltestelle.",
+          "Bei der Firma."
+        ],
+        "why": "Hauptbahnhof."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Der Drucker funktioniert nicht",
+        "text": "Nora: Guten Morgen, Daniel. Hast du kurz Zeit? Mein Drucker funktioniert schon wieder nicht. Daniel: Klar. Ist der Drucker an? Nora: Ja, aber im Display steht ein Fehler. Daniel: Öffne bitte die Datei noch einmal. Nora: Gut, jetzt ist sie offen. Daniel: Ist das WLAN an deinem Computer an? Nora: Nein, mein Computer ist offline. Daniel: Jetzt kannst du das WLAN anmachen. Nora: Super, der Drucker druckt! Daniel: Speichere den Bericht noch einmal. Nora: Danke für deine Hilfe. Ich bringe dir später einen Kaffee.",
+        "questions": [
+          {
+            "stem": "Was funktioniert nicht?",
+            "correct": "Der Drucker.",
+            "options": [
+              "Der Drucker.",
+              "Der Aufzug.",
+              "Das Handy."
+            ],
+            "why": "الطابعة."
+          },
+          {
+            "stem": "Was steht im Display?",
+            "correct": "Ein Fehler.",
+            "options": [
+              "Ein Fehler.",
+              "Ein Termin.",
+              "Ein Preis."
+            ],
+            "why": "خطأ."
+          },
+          {
+            "stem": "Warum prüft Daniel das WLAN?",
+            "correct": "Der Computer ist offline.",
+            "options": [
+              "Der Computer ist offline.",
+              "Die Datei ist leer.",
+              "Der Drucker ist aus."
+            ],
+            "why": "غير متصل."
+          },
+          {
+            "stem": "Was möchte Nora später bringen?",
+            "correct": "Einen Kaffee.",
+            "options": [
+              "Einen Kaffee.",
+              "Ein Paket.",
+              "Eine Fahrkarte."
+            ],
+            "why": "قهوة."
+          }
+        ]
+      },
+      {
+        "title": "Ein Paket und ein Termin",
+        "text": "Guten Tag, Frau Bär. Hier ist Ihre Nachbarin, Elena. Ich muss gleich zur Arbeit fahren. Heute kommt ein Paket für mich. Können Sie es bitte annehmen? Ich bin erst gegen sechs wieder zu Hause. – Ja, natürlich. Ich bin bis vier hier. Danach gehe ich zum Bäcker und dann zur Post. – Vielen Dank! Ich hole das Paket später bei Ihnen ab. – Alles klar. Ach, am Freitag gibt es ein Sommerfest im Hof. Kommst du auch? – Ja, gern. Ich bringe etwas zu trinken mit. Bis später!",
+        "questions": [
+          {
+            "stem": "Warum bittet Elena um Hilfe?",
+            "correct": "Sie muss zur Arbeit.",
+            "options": [
+              "Sie muss zur Arbeit.",
+              "Sie ist im Urlaub.",
+              "Sie hat kein Konto."
+            ],
+            "why": "العمل."
+          },
+          {
+            "stem": "Bis wann ist die Nachbarin zu Hause?",
+            "correct": "Bis vier.",
+            "options": [
+              "Bis vier.",
+              "Bis sechs.",
+              "Bis neun."
+            ],
+            "why": "حتى الرابعة."
+          },
+          {
+            "stem": "Wo ist am Freitag das Fest?",
+            "correct": "Im Hof.",
+            "options": [
+              "Im Hof.",
+              "Im Büro.",
+              "Im Stadtpark."
+            ],
+            "why": "الفناء."
+          },
+          {
+            "stem": "Was bringt Elena mit?",
+            "correct": "Etwas zu trinken.",
+            "options": [
+              "Etwas zu trinken.",
+              "Ein Paket.",
+              "Einen Laptop."
+            ],
+            "why": "مشروب."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Bitte an die Nachbarin",
+        "prompt": "اطلب من جارتك استلام طرد وحدد موعد استلامه، واشكرها.",
+        "model": "Hallo Frau Berger, können Sie heute ein Paket für mich annehmen? Ich bin um sechs wieder zu Hause. Ich hole es dann bei Ihnen ab. Vielen Dank! Viele Grüße, Hana.",
+        "check": "für + Akk · bei Ihnen · trennbares Verb"
+      },
+      {
+        "title": "Mein Arbeitsalltag",
+        "prompt": "اكتب 6 جمل عن العمل: الوقت والمواصلات، مهمتان واستراحة ونهاية العمل، استخدم zuerst/dann/danach.",
+        "model": "Um sieben fahre ich mit dem Bus zur Firma. Zuerst öffne ich den Computer. Dann schreibe ich einen Bericht. Um zwölf mache ich Pause. Danach spreche ich mit einer Kundin. Um vier gehe ich nach Hause.",
+        "check": "V2 · mit + Dat · Reihenfolge"
+      },
+      {
+        "title": "Formelle Kontaktaufnahme",
+        "prompt": "راسل معهد لغة عن لقاء يوم السبت، اسأل عن الوقت والمكان والتسجيل.",
+        "model": "Sehr geehrte Damen und Herren, ich interessiere mich für Ihr Treffen am Samstag. Wann beginnt es? Wo findet es statt? Muss ich mich anmelden? Vielen Dank. Mit freundlichen Grüßen, Sami.",
+        "check": "Anrede · Fragen · freundlicher Schluss"
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Weg zur Arbeit",
+        "prompt": "اسأل Wo/Wohin/Woher في حوار عن البنك والمكتب والطبيب.",
+        "model": "Wo bist du? Ich bin beim Arzt. Wohin gehst du danach? Zur Bank. Woher kommst du gerade? Aus dem Büro.",
+        "check": "Wo/bei · Wohin/zu · Woher/aus"
+      },
+      {
+        "title": "Small Talk im Büro",
+        "prompt": "ابدأ محادثة من 6 أدوار عن الطقس أو نهاية الأسبوع، ثم أنهها بأدب.",
+        "model": "Guten Morgen! Wie geht es dir? Gut, danke. Hast du am Wochenende etwas vor? Ja, ich gehe in den Park. Klingt gut! Bis später!",
+        "check": "du/Sie · neutrale Themen · Abschluss"
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Einen Tee zum Mitnehmen, bitte. / Wir haben einen Termin um vier. Bis dann!",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ],
+    "vocabularyExpanded": true
+  },
+  "glossary": [
+    {
+      "de": "der Arbeitsalltag",
+      "form": "Singular",
+      "ar": "يوم العمل المعتاد",
+      "example": "Mein Arbeitsalltag beginnt um sieben.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "annehmen",
+      "form": "nimmt an · hat angenommen",
+      "ar": "يقبل / يستلم",
+      "example": "Kannst du mein Paket annehmen?",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "mitnehmen",
+      "form": "nimmt mit · hat mitgenommen",
+      "ar": "يأخذ معه",
+      "example": "Ich nehme meinen Laptop mit.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Paket",
+      "form": "die Pakete",
+      "ar": "طرد",
+      "example": "Das Paket ist für meine Nachbarin.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Ticketkauf",
+      "form": "die Ticketkäufe",
+      "ar": "شراء تذكرة",
+      "example": "Der Ticketkauf dauert zwei Minuten.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "bis dann",
+      "form": "Abschied",
+      "ar": "إلى اللقاء وقتها",
+      "example": "Bis dann, wir sehen uns um drei.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "doch",
+      "form": "Antwort auf negative Frage",
+      "ar": "بلى",
+      "example": "Kommst du nicht? – Doch!",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "klar",
+      "form": "Adjektiv / Antwort",
+      "ar": "واضح / بالتأكيد",
+      "example": "Alles klar, ich komme.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Reihenfolge",
+      "form": "die Reihenfolgen",
+      "ar": "ترتيب",
+      "example": "Die Reihenfolge ist wichtig.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "später",
+      "form": "Adverb",
+      "ar": "لاحقًا",
+      "example": "Ich rufe dich später an.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "einkaufen gehen",
+      "form": "ist einkaufen gegangen",
+      "ar": "يذهب للتسوق",
+      "example": "Nach der Arbeit gehe ich einkaufen.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Nachbar",
+      "form": "die Nachbarn",
+      "ar": "الجار",
+      "example": "Der Nachbar hat ein Fahrrad.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Nachbarin",
+      "form": "die Nachbarinnen",
+      "ar": "الجارة",
+      "example": "Meine Nachbarin hilft mir.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "als",
+      "form": "Vergleich / Funktion",
+      "ar": "مِن في المقارنة / بصفته",
+      "example": "Es ist anders als zu Hause.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "anders",
+      "form": "Adjektiv",
+      "ar": "مختلف",
+      "example": "Heute ist alles anders.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "bedeuten",
+      "form": "hat bedeutet",
+      "ar": "يعني",
+      "example": "Was bedeutet das Wort?",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Blog",
+      "form": "die Blogs",
+      "ar": "مدونة",
+      "example": "Lena schreibt einen Blog.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Computerarbeit",
+      "form": "Singular",
+      "ar": "العمل على الحاسوب",
+      "example": "Computerarbeit gehört zu meinem Beruf.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "endlich",
+      "form": "Adverb",
+      "ar": "أخيرًا",
+      "example": "Endlich habe ich Pause.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "erklären",
+      "form": "hat erklärt",
+      "ar": "يشرح",
+      "example": "Der Kollege erklärt mir die Aufgabe.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Fehler",
+      "form": "die Fehler",
+      "ar": "خطأ",
+      "example": "Ich finde den Fehler.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Leben",
+      "form": "die Leben",
+      "ar": "الحياة",
+      "example": "Das Leben in der Stadt ist laut.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "leicht",
+      "form": "Adjektiv",
+      "ar": "سهل / خفيف",
+      "example": "Die Übung ist leicht.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Lied",
+      "form": "die Lieder",
+      "ar": "أغنية",
+      "example": "Ich kenne das Lied.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Pause",
+      "form": "die Pausen",
+      "ar": "استراحة",
+      "example": "Wir machen um zehn eine Pause.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Praktikum",
+      "form": "die Praktika",
+      "ar": "تدريب عملي",
+      "example": "Ich mache ein Praktikum in einer Firma.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "supernett",
+      "form": "Adjektiv · informell",
+      "ar": "لطيف جدًا",
+      "example": "Meine Kollegin ist supernett.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "zu",
+      "form": "+ Dativ",
+      "ar": "إلى / عند في تراكيب",
+      "example": "Ich gehe zu meinem Chef.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Apfelschorle",
+      "form": "die Apfelschorlen",
+      "ar": "عصير تفاح بماء غازي",
+      "example": "Ich trinke eine Apfelschorle.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "verwenden",
+      "form": "hat verwendet",
+      "ar": "يستخدم",
+      "example": "Wir verwenden das neue Programm.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Kundenbesuch",
+      "form": "die Kundenbesuche",
+      "ar": "زيارة عميل",
+      "example": "Der Kundenbesuch ist am Montag.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Mitarbeiter",
+      "form": "die Mitarbeiter",
+      "ar": "موظف",
+      "example": "Ein Mitarbeiter hilft mir.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Mitarbeiterin",
+      "form": "die Mitarbeiterinnen",
+      "ar": "موظفة",
+      "example": "Die Mitarbeiterin schreibt eine E-Mail.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Sommerfest",
+      "form": "die Sommerfeste",
+      "ar": "احتفال صيفي",
+      "example": "Unser Sommerfest ist im Juli.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Urlaub",
+      "form": "die Urlaube",
+      "ar": "إجازة",
+      "example": "Nächste Woche habe ich Urlaub.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Dativ",
+      "form": "die Dative",
+      "ar": "حالة الداتيف",
+      "example": "Mit steht mit dem Dativ.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "wem",
+      "form": "Fragewort Dativ",
+      "ar": "لمن / مع من",
+      "example": "Wem gibst du das Buch?",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Aussprache",
+      "form": "Singular",
+      "ar": "النطق",
+      "example": "Ich übe die Aussprache.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Silbenanfang",
+      "form": "die Silbenanfänge",
+      "ar": "بداية المقطع",
+      "example": "Am Silbenanfang höre ich einen Laut.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Wortanfang",
+      "form": "die Wortanfänge",
+      "ar": "بداية الكلمة",
+      "example": "Hör auf den Wortanfang.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Wortinnere",
+      "form": "Singular",
+      "ar": "داخل الكلمة",
+      "example": "Der Laut steht im Wortinneren.",
+      "category": "Alltag und Praktikum · العمل اليومي",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "nach Hause",
+      "form": "Richtung",
+      "ar": "إلى البيت",
+      "example": "Ich gehe jetzt nach Hause.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "wohin",
+      "form": "Fragewort",
+      "ar": "إلى أين",
+      "example": "Wohin gehst du?",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Automat",
+      "form": "die Automaten",
+      "ar": "ماكينة",
+      "example": "Die Fahrkarte gibt es am Automaten.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "bar",
+      "form": "Adverb",
+      "ar": "نقدًا",
+      "example": "Ich zahle bar.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "genug",
+      "form": "Adverb",
+      "ar": "كافٍ",
+      "example": "Wir haben genug Zeit.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "holen",
+      "form": "hat geholt",
+      "ar": "يحضر / يجلب",
+      "example": "Ich hole Geld.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Konto",
+      "form": "die Konten",
+      "ar": "حساب بنكي",
+      "example": "Ich habe ein Konto bei der Bank.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Kontonummer",
+      "form": "die Kontonummern",
+      "ar": "رقم الحساب",
+      "example": "Bitte prüfen Sie die Kontonummer.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Kreditkarte",
+      "form": "die Kreditkarten",
+      "ar": "بطاقة ائتمان",
+      "example": "Kann ich mit Kreditkarte zahlen?",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "überweisen",
+      "form": "überweist · hat überwiesen",
+      "ar": "يحوّل نقودًا",
+      "example": "Ich überweise die Miete.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Bank",
+      "form": "die Banken",
+      "ar": "بنك",
+      "example": "Ich gehe zur Bank.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Bericht",
+      "form": "die Berichte",
+      "ar": "تقرير",
+      "example": "Er schreibt einen Bericht.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "dauern",
+      "form": "hat gedauert",
+      "ar": "يستغرق",
+      "example": "Die Besprechung dauert eine Stunde.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "korrigieren",
+      "form": "hat korrigiert",
+      "ar": "يصحح",
+      "example": "Sie korrigiert den Text.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Post",
+      "form": "Singular",
+      "ar": "البريد / مكتب البريد",
+      "example": "Die Post ist heute offen.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "so",
+      "form": "Adverb",
+      "ar": "هكذا / جدًا",
+      "example": "So ist es gut.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Zufall",
+      "form": "die Zufälle",
+      "ar": "مصادفة",
+      "example": "Was für ein Zufall!",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Kurzform",
+      "form": "die Kurzformen",
+      "ar": "صيغة مختصرة",
+      "example": "Zum ist die Kurzform von zu dem.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Ortsangabe",
+      "form": "die Ortsangaben",
+      "ar": "تحديد المكان",
+      "example": "Im Büro ist eine Ortsangabe.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Zahnarzt",
+      "form": "die Zahnärzte",
+      "ar": "طبيب أسنان",
+      "example": "Ich gehe morgen zum Zahnarzt.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Zahnärztin",
+      "form": "die Zahnärztinnen",
+      "ar": "طبيبة أسنان",
+      "example": "Die Zahnärztin hat heute Zeit.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Bäcker",
+      "form": "die Bäcker",
+      "ar": "خباز",
+      "example": "Beim Bäcker kaufe ich Brot.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Hausmeister",
+      "form": "die Hausmeister",
+      "ar": "مسؤول صيانة المبنى",
+      "example": "Der Hausmeister repariert die Tür.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Hausmeisterin",
+      "form": "die Hausmeisterinnen",
+      "ar": "مسؤولة صيانة المبنى",
+      "example": "Ich spreche mit der Hausmeisterin.",
+      "category": "Wege und Erledigungen · المشاوير والبنك",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Akku",
+      "form": "die Akkus",
+      "ar": "بطارية قابلة للشحن",
+      "example": "Mein Akku ist fast leer.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "anmachen",
+      "form": "hat angemacht · trennbar",
+      "ar": "يشغل",
+      "example": "Mach bitte das Licht an.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "ausmachen",
+      "form": "hat ausgemacht · trennbar",
+      "ar": "يطفئ",
+      "example": "Ich mache den Computer aus.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Datei",
+      "form": "die Dateien",
+      "ar": "ملف",
+      "example": "Die Datei ist auf dem Laptop.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "drucken",
+      "form": "hat gedruckt",
+      "ar": "يطبع",
+      "example": "Ich drucke den Bericht.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Drucker",
+      "form": "die Drucker",
+      "ar": "طابعة",
+      "example": "Der Drucker ist kaputt.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "eingeben",
+      "form": "gibt ein · hat eingegeben",
+      "ar": "يدخل بيانات",
+      "example": "Geben Sie das Passwort ein.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "hochfahren",
+      "form": "fährt hoch · ist/hat hochgefahren",
+      "ar": "يشغّل / يقلع جهاز",
+      "example": "Ich fahre den Computer hoch.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "leer",
+      "form": "Adjektiv",
+      "ar": "فارغ",
+      "example": "Der Akku ist leer.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Medien",
+      "form": "Plural",
+      "ar": "وسائل الإعلام",
+      "example": "Wir nutzen digitale Medien.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Mist",
+      "form": "Singular · Umgangssprache",
+      "ar": "يا خسارة / هراء",
+      "example": "Mist, der Bus ist weg!",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Netz",
+      "form": "die Netze",
+      "ar": "شبكة",
+      "example": "Hier habe ich kein Netz.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "offline",
+      "form": "Adjektiv / Adverb",
+      "ar": "غير متصل",
+      "example": "Mein Handy ist offline.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "öffnen",
+      "form": "hat geöffnet",
+      "ar": "يفتح",
+      "example": "Ich öffne die Datei.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Passwort",
+      "form": "die Passwörter",
+      "ar": "كلمة مرور",
+      "example": "Mein Passwort bleibt geheim.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "speichern",
+      "form": "hat gespeichert",
+      "ar": "يحفظ بيانات",
+      "example": "Speichere die Datei, bitte.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das WLAN",
+      "form": "Singular",
+      "ar": "واي فاي",
+      "example": "Das WLAN funktioniert nicht.",
+      "category": "Computer und Medien · الكمبيوتر والوسائط",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "aktuell",
+      "form": "Adjektiv",
+      "ar": "حالي / حديث",
+      "example": "Ist die Adresse aktuell?",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "argentinisch",
+      "form": "Adjektiv",
+      "ar": "أرجنتيني",
+      "example": "Wir essen argentinisches Essen.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Brief",
+      "form": "die Briefe",
+      "ar": "خطاب",
+      "example": "Der Brief liegt auf dem Tisch.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "diskutieren",
+      "form": "hat diskutiert · über + Akk.",
+      "ar": "يناقش",
+      "example": "Wir diskutieren über den Plan.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der/die Erwachsene",
+      "form": "die Erwachsenen",
+      "ar": "شخص بالغ",
+      "example": "Die Gruppe ist für Erwachsene.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "ganz",
+      "form": "Adverb / Adjektiv",
+      "ar": "كامل / تمامًا",
+      "example": "Ich arbeite den ganzen Tag.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Jahrestreffen",
+      "form": "die Jahrestreffen",
+      "ar": "لقاء سنوي",
+      "example": "Das Jahrestreffen ist im Mai.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "kennenlernen",
+      "form": "hat kennengelernt",
+      "ar": "يتعرف على",
+      "example": "Im Kurs lerne ich neue Leute kennen.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Mitglied",
+      "form": "die Mitglieder",
+      "ar": "عضو",
+      "example": "Sie ist Mitglied im Verein.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Musikgruppe",
+      "form": "die Musikgruppen",
+      "ar": "فرقة موسيقية",
+      "example": "Die Musikgruppe spielt am Freitag.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Präsentation",
+      "form": "die Präsentationen",
+      "ar": "عرض تقديمي",
+      "example": "Meine Präsentation ist kurz.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "samstags",
+      "form": "Adverb",
+      "ar": "كل سبت",
+      "example": "Samstags arbeite ich nicht.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Spezialität",
+      "form": "die Spezialitäten",
+      "ar": "أكلة أو منتج مميز",
+      "example": "Das ist eine Spezialität aus Köln.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Stadtpark",
+      "form": "die Stadtparks",
+      "ar": "حديقة المدينة",
+      "example": "Wir treffen uns im Stadtpark.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "Südamerika",
+      "form": "Kontinent",
+      "ar": "أمريكا الجنوبية",
+      "example": "Er kommt aus Südamerika.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "zeigen",
+      "form": "hat gezeigt",
+      "ar": "يعرض / يري",
+      "example": "Sie zeigt mir das Büro.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Kontakt",
+      "form": "die Kontakte",
+      "ar": "تواصل / اتصال",
+      "example": "Ich habe Kontakt zu meiner Kollegin.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Sprachinstitut",
+      "form": "die Sprachinstitute",
+      "ar": "معهد لغة",
+      "example": "Ich lerne am Sprachinstitut.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Absender",
+      "form": "die Absender",
+      "ar": "المرسل",
+      "example": "Der Absender steht oben.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Briefstandard",
+      "form": "die Briefstandards",
+      "ar": "معيار تنسيق الخطاب",
+      "example": "Wir üben den Briefstandard.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Empfänger",
+      "form": "die Empfänger",
+      "ar": "المستلم",
+      "example": "Der Empfänger ist Herr Wolf.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Empfängerin",
+      "form": "die Empfängerinnen",
+      "ar": "المستلمة",
+      "example": "Die Empfängerin heißt Anna.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Unterschrift",
+      "form": "die Unterschriften",
+      "ar": "توقيع",
+      "example": "Hier fehlt Ihre Unterschrift.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Anredeformel",
+      "form": "die Anredeformeln",
+      "ar": "صيغة افتتاح الخطاب",
+      "example": "Die Anredeformel ist höflich.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "auswendig",
+      "form": "Adverb",
+      "ar": "عن ظهر قلب",
+      "example": "Ich lerne den Dialog nicht nur auswendig.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Dame",
+      "form": "die Damen",
+      "ar": "سيدة",
+      "example": "Die Dame wartet am Eingang.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "freundlich",
+      "form": "Adjektiv",
+      "ar": "ودود",
+      "example": "Die Antwort ist freundlich.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "geehrt",
+      "form": "Adjektiv · Briefanrede",
+      "ar": "محترم / موقر",
+      "example": "Sehr geehrte Frau Klein,",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Grußformel",
+      "form": "die Grußformeln",
+      "ar": "صيغة ختام التحية",
+      "example": "Die Grußformel steht am Ende.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "an",
+      "form": "+ Akk. (Adressat)",
+      "ar": "إلى شخص",
+      "example": "Ich schreibe an meine Chefin.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "denken",
+      "form": "denkt · hat gedacht",
+      "ar": "يفكر",
+      "example": "Ich denke an morgen.",
+      "category": "Kontakt und Briefe · التواصل والرسائل",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Krankheit",
+      "form": "die Krankheiten",
+      "ar": "مرض",
+      "example": "Die Krankheit dauert eine Woche.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Mittagspause",
+      "form": "die Mittagspausen",
+      "ar": "استراحة الغداء",
+      "example": "In der Mittagspause gehe ich spazieren.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Politik",
+      "form": "Singular",
+      "ar": "سياسة",
+      "example": "Über Politik spreche ich nicht im Büro.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Religion",
+      "form": "die Religionen",
+      "ar": "دين",
+      "example": "Religion ist ein persönliches Thema.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die Serie",
+      "form": "die Serien",
+      "ar": "مسلسل",
+      "example": "Kennst du die Serie?",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Aufzug",
+      "form": "die Aufzüge",
+      "ar": "مصعد",
+      "example": "Wir nehmen den Aufzug.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "beliebt",
+      "form": "Adjektiv",
+      "ar": "محبوب / شائع",
+      "example": "Das Café ist beliebt.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "dazu",
+      "form": "Adverb",
+      "ar": "بالإضافة إلى ذلك",
+      "example": "Ich trinke Kaffee und esse etwas dazu.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "die meisten",
+      "form": "Plural",
+      "ar": "معظم",
+      "example": "Die meisten kommen mit dem Bus.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Fernsehen",
+      "form": "Singular",
+      "ar": "التلفزيون",
+      "example": "Im Fernsehen läuft ein Film.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "formulieren",
+      "form": "hat formuliert",
+      "ar": "يصوغ",
+      "example": "Formulieren Sie eine Frage.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "gar",
+      "form": "Adverb · gar nicht",
+      "ar": "إطلاقًا",
+      "example": "Das ist gar nicht schwer.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "das Gesprächsthema",
+      "form": "die Gesprächsthemen",
+      "ar": "موضوع حديث",
+      "example": "Das Wetter ist ein Gesprächsthema.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "gestern",
+      "form": "Adverb",
+      "ar": "أمس",
+      "example": "Gestern war ich frei.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "interessieren",
+      "form": "hat interessiert · sich für + Akk.",
+      "ar": "يهتم بـ",
+      "example": "Ich interessiere mich für Sport.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "langweilig",
+      "form": "Adjektiv",
+      "ar": "ممل",
+      "example": "Der Film war langweilig.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "neutral",
+      "form": "Adjektiv",
+      "ar": "محايد",
+      "example": "Das Wetter ist ein neutrales Thema.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "reden",
+      "form": "hat geredet · mit + Dat. / über + Akk.",
+      "ar": "يتحدث",
+      "example": "Wir reden über das Wochenende.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "schwer",
+      "form": "Adjektiv",
+      "ar": "صعب / ثقيل",
+      "example": "Die Frage ist nicht schwer.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Small Talk",
+      "form": "die Small Talks",
+      "ar": "دردشة قصيرة",
+      "example": "Small Talk ist im Büro normal.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "eigentlich",
+      "form": "Adverb",
+      "ar": "في الحقيقة / يا ترى",
+      "example": "Wo arbeitest du eigentlich?",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "heiß",
+      "form": "Adjektiv",
+      "ar": "حار / ساخن",
+      "example": "Heute ist es heiß.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "oder",
+      "form": "Konjunktion / Rückfrage",
+      "ar": "أو / أليس كذلك",
+      "example": "Du bist neu hier, oder?",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "regnen",
+      "form": "hat geregnet",
+      "ar": "يمطر",
+      "example": "Heute regnet es.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "schon wieder",
+      "form": "Ausdruck",
+      "ar": "مرة أخرى",
+      "example": "Der Drucker geht schon wieder nicht.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "schrecklich",
+      "form": "Adjektiv",
+      "ar": "فظيع",
+      "example": "Das Wetter ist schrecklich.",
+      "category": "Small Talk · كلام يومي ومهذب",
+      "source": "Glossar Netzwerk neu A1 · 30–34"
+    },
+    {
+      "de": "der Schreibtisch",
+      "form": "die Schreibtische",
+      "ar": "مكتب كتابة",
+      "example": "Auf dem Schreibtisch liegt ein Heft.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Bürostuhl",
+      "form": "die Bürostühle",
+      "ar": "كرسي مكتب",
+      "example": "Der Bürostuhl ist bequem.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Bleistift",
+      "form": "die Bleistifte",
+      "ar": "قلم رصاص",
+      "example": "Ich schreibe mit einem Bleistift.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Kugelschreiber",
+      "form": "die Kugelschreiber",
+      "ar": "قلم حبر جاف",
+      "example": "Hast du einen Kugelschreiber?",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Textmarker",
+      "form": "die Textmarker",
+      "ar": "قلم تحديد",
+      "example": "Ich markiere das Wort mit dem Textmarker.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Radiergummi",
+      "form": "die Radiergummis",
+      "ar": "ممحاة",
+      "example": "Der Radiergummi liegt hier.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "das Notizbuch",
+      "form": "die Notizbücher",
+      "ar": "دفتر ملاحظات",
+      "example": "Ich notiere den Termin im Notizbuch.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Schere",
+      "form": "die Scheren",
+      "ar": "مقص",
+      "example": "Die Schere ist in der Schublade.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Büroklammer",
+      "form": "die Büroklammern",
+      "ar": "مشبك ورق",
+      "example": "Ich brauche eine Büroklammer.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Haftnotiz",
+      "form": "die Haftnotizen",
+      "ar": "ورقة ملاحظات لاصقة",
+      "example": "Auf der Haftnotiz steht die Nummer.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Tacker",
+      "form": "die Tacker",
+      "ar": "دباسة",
+      "example": "Der Tacker ist auf dem Regal.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Locher",
+      "form": "die Locher",
+      "ar": "خرامة ورق",
+      "example": "Wo ist der Locher?",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Ordner",
+      "form": "die Ordner",
+      "ar": "ملف أوراق / مجلد",
+      "example": "Die Berichte sind im Ordner.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Tagesordnung",
+      "form": "die Tagesordnungen",
+      "ar": "جدول الأعمال",
+      "example": "Wir lesen die Tagesordnung.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Sitzung",
+      "form": "die Sitzungen",
+      "ar": "اجتماع",
+      "example": "Die Sitzung beginnt um neun.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Besprechungstisch",
+      "form": "die Besprechungstische",
+      "ar": "طاولة اجتماعات",
+      "example": "Wir sitzen am Besprechungstisch.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Teilnehmer",
+      "form": "die Teilnehmer",
+      "ar": "مشارك",
+      "example": "Der Teilnehmer stellt eine Frage.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Teamleiter",
+      "form": "die Teamleiter",
+      "ar": "رئيس فريق",
+      "example": "Der Teamleiter erklärt den Plan.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Beamer",
+      "form": "die Beamer",
+      "ar": "جهاز عرض",
+      "example": "Der Beamer funktioniert.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Folie",
+      "form": "die Folien",
+      "ar": "شريحة عرض",
+      "example": "Die erste Folie zeigt ein Bild.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Arbeitnehmer",
+      "form": "die Arbeitnehmer",
+      "ar": "موظف / عامل بأجر",
+      "example": "Der Arbeitnehmer hat Urlaub.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Arbeitgeber",
+      "form": "die Arbeitgeber",
+      "ar": "صاحب العمل",
+      "example": "Mein Arbeitgeber ist eine Klinik.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Assistentin",
+      "form": "die Assistentinnen",
+      "ar": "مساعدة",
+      "example": "Die Assistentin plant Termine.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Kollege",
+      "form": "die Kollegen",
+      "ar": "زميل",
+      "example": "Ich helfe meinem Kollegen.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Kollegin",
+      "form": "die Kolleginnen",
+      "ar": "زميلة",
+      "example": "Ich telefoniere mit meiner Kollegin.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Managerin",
+      "form": "die Managerinnen",
+      "ar": "مديرة",
+      "example": "Die Managerin ist im Büro.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Chef",
+      "form": "die Chefs",
+      "ar": "رئيس العمل",
+      "example": "Ich spreche mit dem Chef.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Vertretung",
+      "form": "die Vertretungen",
+      "ar": "بديل / تغطية العمل",
+      "example": "Heute bin ich die Vertretung.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "der Jahresurlaub",
+      "form": "Singular",
+      "ar": "الإجازة السنوية",
+      "example": "Ich plane meinen Jahresurlaub.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "das Gehalt",
+      "form": "die Gehälter",
+      "ar": "الراتب",
+      "example": "Das Gehalt kommt am Monatsende.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Beförderung",
+      "form": "die Beförderungen",
+      "ar": "ترقية",
+      "example": "Er freut sich über seine Beförderung.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "protokollieren",
+      "form": "hat protokolliert",
+      "ar": "يسجل محضرًا",
+      "example": "Die Kollegin protokolliert die Sitzung.",
+      "category": "PONS · Arbeit, Büro, Kommunikation",
+      "source": "PONS Bildwörterbuch S. 80–91 · إثراء موضوعي"
+    },
+    {
+      "de": "die Firma",
+      "form": "die Firmen",
+      "ar": "شركة",
+      "example": "Ich arbeite bei einer Firma.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Chefin",
+      "form": "die Chefinnen",
+      "ar": "رئيسة العمل",
+      "example": "Die Chefin hat heute Zeit.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "der Kunde",
+      "form": "die Kunden",
+      "ar": "عميل",
+      "example": "Ich rufe den Kunden an.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Kundin",
+      "form": "die Kundinnen",
+      "ar": "عميلة",
+      "example": "Ich helfe der Kundin.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Besprechung",
+      "form": "die Besprechungen",
+      "ar": "اجتماع",
+      "example": "Die Besprechung ist um elf.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Aufgabe",
+      "form": "die Aufgaben",
+      "ar": "مهمة",
+      "example": "Meine Aufgabe ist neu.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "der Arbeitsplatz",
+      "form": "die Arbeitsplätze",
+      "ar": "مكان العمل",
+      "example": "Mein Arbeitsplatz ist im zweiten Stock.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Arbeitszeit",
+      "form": "die Arbeitszeiten",
+      "ar": "وقت العمل",
+      "example": "Meine Arbeitszeit beginnt um acht.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "der Feierabend",
+      "form": "die Feierabende",
+      "ar": "نهاية الدوام",
+      "example": "Um vier habe ich Feierabend.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Schicht",
+      "form": "die Schichten",
+      "ar": "وردية",
+      "example": "Meine Schicht beginnt um sieben.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Fahrkarte",
+      "form": "die Fahrkarten",
+      "ar": "تذكرة مواصلات",
+      "example": "Ich kaufe eine Fahrkarte.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Haltestelle",
+      "form": "die Haltestellen",
+      "ar": "موقف",
+      "example": "Die Haltestelle ist vor der Firma.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Kita",
+      "form": "die Kitas",
+      "ar": "حضانة",
+      "example": "Ich bringe mein Kind zur Kita.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Ausbildung",
+      "form": "die Ausbildungen",
+      "ar": "تدريب مهني",
+      "example": "Sie macht eine Ausbildung.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "der Erzieher",
+      "form": "die Erzieher",
+      "ar": "مربي أطفال",
+      "example": "Der Erzieher arbeitet in einer Kita.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Erzieherin",
+      "form": "die Erzieherinnen",
+      "ar": "مربية أطفال",
+      "example": "Die Erzieherin begrüßt das Kind.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "der Verkäufer",
+      "form": "die Verkäufer",
+      "ar": "بائع",
+      "example": "Der Verkäufer hilft uns.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Verkäuferin",
+      "form": "die Verkäuferinnen",
+      "ar": "بائعة",
+      "example": "Die Verkäuferin kennt den Preis.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Bewerbung",
+      "form": "die Bewerbungen",
+      "ar": "طلب توظيف",
+      "example": "Ich schreibe eine Bewerbung.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Stelle",
+      "form": "die Stellen",
+      "ar": "وظيفة / مكان",
+      "example": "Ich suche eine Stelle.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "die Berufserfahrung",
+      "form": "Singular",
+      "ar": "خبرة مهنية",
+      "example": "Sie hat Berufserfahrung.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "helfen",
+      "form": "hilft · hat geholfen · + Dat.",
+      "ar": "يساعد",
+      "example": "Ich helfe dem neuen Mitarbeiter.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "danken",
+      "form": "hat gedankt · + Dat.",
+      "ar": "يشكر",
+      "example": "Ich danke Ihnen.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "gehören",
+      "form": "hat gehört · + Dat.",
+      "ar": "يخص",
+      "example": "Der Laptop gehört mir.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    },
+    {
+      "de": "gefallen",
+      "form": "gefällt · hat gefallen · + Dat.",
+      "ar": "يعجب",
+      "example": "Die Arbeit gefällt mir.",
+      "category": "Beruf und Kommunikation · Ergänzung",
+      "source": "مذكرات Kapitel 7 + Hueber H1/H3 · إثراء"
+    }
+  ]
+}

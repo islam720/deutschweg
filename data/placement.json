@@ -1,0 +1,270 @@
+[
+  {
+    "level": "A1",
+    "qs": [
+      {
+        "stem": "Ich ___ aus Ägypten.",
+        "correct": "komme",
+        "options": [
+          "komme",
+          "kommt",
+          "kommen"
+        ],
+        "why": "ich komme."
+      },
+      {
+        "stem": "Wir fahren ___ dem Bus.",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "für",
+          "ohne"
+        ],
+        "why": "mit + Dativ."
+      },
+      {
+        "stem": "Gestern ___ ich nach Hause gegangen.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "habe",
+          "ist"
+        ],
+        "why": "gehen → sein."
+      },
+      {
+        "stem": "Ich kaufe ___ Apfel.",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "einem",
+          "eine"
+        ],
+        "why": "der Apfel في Akkusativ."
+      },
+      {
+        "stem": "Wann öffnet die Praxis?",
+        "correct": "Um neun Uhr.",
+        "options": [
+          "Um neun Uhr.",
+          "Um zehn Uhr.",
+          "Am Sonntag."
+        ],
+        "why": "استخرج الوقت من النص.",
+        "reading": "Die Praxis ist heute von 9 bis 13 Uhr geöffnet."
+      },
+      {
+        "stem": "Was kauft die Frau?",
+        "correct": "Brot.",
+        "options": [
+          "Brot.",
+          "Milch.",
+          "Käse."
+        ],
+        "why": "استمع للاسم.",
+        "audio": "Die Frau kauft Brot und geht dann nach Hause."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "qs": [
+      {
+        "stem": "Ich bleibe zu Hause, weil ich krank ___.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "sein",
+          "bin ich"
+        ],
+        "why": "weil: الفعل في الأخير."
+      },
+      {
+        "stem": "Ich möchte wissen, ___ der Zug pünktlich ist.",
+        "correct": "ob",
+        "options": [
+          "ob",
+          "wo",
+          "dass"
+        ],
+        "why": "نعم/لا غير مباشر."
+      },
+      {
+        "stem": "Das Buch liegt auf ___ Tisch.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "why": "Wo + Dativ."
+      },
+      {
+        "stem": "Ich ___ gern mehr Zeit.",
+        "correct": "hätte",
+        "options": [
+          "hätte",
+          "hatte",
+          "haben"
+        ],
+        "why": "Konjunktiv II للرغبة."
+      },
+      {
+        "stem": "Warum soll man den Bus nehmen?",
+        "correct": "Die Bahn fährt heute nicht.",
+        "options": [
+          "Die Bahn fährt heute nicht.",
+          "Der Bus ist kostenlos.",
+          "Die Bahn ist schneller."
+        ],
+        "why": "السبب مذكور.",
+        "reading": "Wegen Bauarbeiten fährt die Straßenbahn heute nicht. Bitte nutzen Sie den Bus."
+      },
+      {
+        "stem": "Wann treffen sie sich?",
+        "correct": "Am Freitag um sechs.",
+        "options": [
+          "Am Freitag um sechs.",
+          "Heute um fünf.",
+          "Am Samstag um sechs."
+        ],
+        "why": "استمع لتغيير الموعد.",
+        "audio": "Heute kann ich leider nicht. Treffen wir uns am Freitag um sechs vor dem Café?"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "qs": [
+      {
+        "stem": "Sie versucht, jeden Morgen ___. (aufstehen)",
+        "correct": "aufzustehen",
+        "options": [
+          "aufzustehen",
+          "zu aufstehen",
+          "aufstehen zu"
+        ],
+        "why": "الفعل المنفصل مع zu."
+      },
+      {
+        "stem": "___ es regnet, fahren wir trotzdem los.",
+        "correct": "Obwohl",
+        "options": [
+          "Obwohl",
+          "Deshalb",
+          "Denn"
+        ],
+        "why": "Obwohl للاعتراض."
+      },
+      {
+        "stem": "Das ist das Buch, ___ ich gesucht habe.",
+        "correct": "das",
+        "options": [
+          "das",
+          "dem",
+          "dessen"
+        ],
+        "why": "Relativpronomen Akkusativ neutral."
+      },
+      {
+        "stem": "Die Formulare ___ morgen ausgefüllt.",
+        "correct": "werden",
+        "options": [
+          "werden",
+          "haben",
+          "sind werden"
+        ],
+        "why": "Passiv Präsens: werden + Partizip II."
+      },
+      {
+        "stem": "Welche Einschränkung wird genannt?",
+        "correct": "Es gibt nur wenige Plätze.",
+        "options": [
+          "Es gibt nur wenige Plätze.",
+          "Der Kurs ist kostenpflichtig.",
+          "Der Kurs fällt aus."
+        ],
+        "why": "اقرأ الاستثناء.",
+        "reading": "Der kostenlose Kurs findet jeden Dienstag statt. Wegen des kleinen Raums ist die Teilnehmerzahl allerdings begrenzt."
+      },
+      {
+        "stem": "Was soll die Person zuerst erledigen?",
+        "correct": "Den Antrag ausfüllen.",
+        "options": [
+          "Den Antrag ausfüllen.",
+          "Die Gebühr bezahlen.",
+          "Ein Foto machen."
+        ],
+        "why": "استمع لترتيب الخطوات.",
+        "audio": "Bevor Sie die Gebühr bezahlen, füllen Sie bitte den Antrag aus. Danach können Sie die Unterlagen einreichen."
+      }
+    ]
+  },
+  {
+    "level": "B2",
+    "qs": [
+      {
+        "stem": "Das Missverständnis lässt sich durch eine Rückfrage ___.",
+        "correct": "klären",
+        "options": [
+          "klären",
+          "geklärt",
+          "zu klären"
+        ],
+        "why": "sich lassen + Infinitiv."
+      },
+      {
+        "stem": "Sie hat ___ Erfahrung noch die nötige Ausbildung.",
+        "correct": "weder",
+        "options": [
+          "weder",
+          "sowohl",
+          "einerseits"
+        ],
+        "why": "weder … noch."
+      },
+      {
+        "stem": "___ er mehr Zeit hätte, würde er einen Kurs besuchen.",
+        "correct": "Wenn",
+        "options": [
+          "Wenn",
+          "Als",
+          "Obwohl"
+        ],
+        "why": "شرط افتراضي مع Konjunktiv II."
+      },
+      {
+        "stem": "Wir müssen eine Entscheidung ___.",
+        "correct": "treffen",
+        "options": [
+          "treffen",
+          "machen",
+          "bringen"
+        ],
+        "why": "تعبير ثابت."
+      },
+      {
+        "stem": "Welche Schlussfolgerung passt?",
+        "correct": "Flexibilität braucht klare Vereinbarungen.",
+        "options": [
+          "Flexibilität braucht klare Vereinbarungen.",
+          "Alle arbeiten besser von zu Hause.",
+          "Homeoffice löst sämtliche Probleme."
+        ],
+        "why": "الكاتب يوازن بين المزايا والمتطلبات.",
+        "reading": "Homeoffice ermöglicht flexible Arbeitszeiten. Damit die Zusammenarbeit jedoch nicht leidet, müssen Teams klare Kommunikationsregeln vereinbaren."
+      },
+      {
+        "stem": "Welche Haltung vertritt die Sprecherin?",
+        "correct": "Sie befürwortet gezielte Weiterbildung.",
+        "options": [
+          "Sie befürwortet gezielte Weiterbildung.",
+          "Sie lehnt Weiterbildung grundsätzlich ab.",
+          "Sie empfiehlt alle Kurse ohne Auswahl."
+        ],
+        "why": "استمع إلى موقفها المتوازن.",
+        "audio": "Weiterbildungen halte ich für sinnvoll, sofern sie tatsächlich zu den beruflichen Zielen passen. Es geht nicht darum, wahllos Zertifikate zu sammeln."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2722 @@
+{
+  "chapter": {
+    "id": "A1-10",
+    "num": 10,
+    "level": "A1",
+    "title": "Studium und Beruf",
+    "ar": "الدراسة والعمل",
+    "topics": [
+      1,
+      2,
+      11
+    ],
+    "rule": "احكِ عن يومك أو خبرتك المهنية في الماضي. Perfekt يتكوّن من haben أو sein المصرف في الموقع الثاني وPartizip II في آخر الجملة. haben مع معظم الأفعال (arbeiten، lernen)، وsein غالبًا مع الانتقال من مكان لآخر أو تغير الحالة، ومع bleiben/sein/werden. الفعل الذي ينتهي بـ -ieren لا يأخذ ge-. الأفعال المنفصلة غالبًا تضع ge بين البادئة والجذر، لكن أفعال -ieren مثل anprobieren تبقى anprobiert دون ge. لا تخلط بين حركة الجسم أثناء نشاط مثل spielen وبين الانتقال المكاني.",
+    "words": [
+      {
+        "de": "das Studium",
+        "ar": "الدراسة الجامعية"
+      },
+      {
+        "de": "betreuen",
+        "ar": "يشرف على / يرعى"
+      },
+      {
+        "de": "geben",
+        "ar": "يعطي"
+      },
+      {
+        "de": "malen",
+        "ar": "يرسم بالألوان"
+      },
+      {
+        "de": "segeln",
+        "ar": "يبحر بقارب شراعي"
+      },
+      {
+        "de": "der Unterricht",
+        "ar": "التدريس / الحصة"
+      },
+      {
+        "de": "der Künstler",
+        "ar": "الفنان"
+      },
+      {
+        "de": "die Künstlerin",
+        "ar": "الفنانة"
+      },
+      {
+        "de": "die Radiosendung",
+        "ar": "برنامج إذاعي"
+      },
+      {
+        "de": "der Segellehrer",
+        "ar": "مدرب إبحار"
+      },
+      {
+        "de": "die Segellehrerin",
+        "ar": "مدربة إبحار"
+      },
+      {
+        "de": "der Arbeitsplatz",
+        "ar": "مكان العمل"
+      },
+      {
+        "de": "die Baustelle",
+        "ar": "موقع بناء"
+      },
+      {
+        "de": "das Kaufhaus",
+        "ar": "متجر متعدد الأقسام"
+      },
+      {
+        "de": "die Werkstatt",
+        "ar": "الورشة"
+      },
+      {
+        "de": "die Karriere",
+        "ar": "المسيرة المهنية"
+      },
+      {
+        "de": "der Punkt",
+        "ar": "نقطة / درجة"
+      },
+      {
+        "de": "verdienen",
+        "ar": "يكسب المال"
+      },
+      {
+        "de": "die Kursstatistik",
+        "ar": "إحصائية الدورة"
+      },
+      {
+        "de": "der Feierabend",
+        "ar": "نهاية يوم العمل"
+      },
+      {
+        "de": "fleißig",
+        "ar": "مجتهد"
+      },
+      {
+        "de": "haben",
+        "ar": "يملك / فعل مساعد"
+      },
+      {
+        "de": "laufen",
+        "ar": "يجري / تسير الأمور"
+      },
+      {
+        "de": "leer",
+        "ar": "فارغ"
+      },
+      {
+        "de": "letzte / letzter",
+        "ar": "الماضي / الأخير"
+      },
+      {
+        "de": "mal",
+        "ar": "مرة / للتلطيف"
+      },
+      {
+        "de": "der Professor",
+        "ar": "أستاذ جامعي"
+      },
+      {
+        "de": "die Professorin",
+        "ar": "أستاذة جامعية"
+      },
+      {
+        "de": "das Projekt",
+        "ar": "مشروع"
+      },
+      {
+        "de": "das Semester",
+        "ar": "فصل دراسي جامعي"
+      },
+      {
+        "de": "vorbei sein",
+        "ar": "ينتهي"
+      },
+      {
+        "de": "ebenso",
+        "ar": "كذلك / بالمثل"
+      },
+      {
+        "de": "das Partizip",
+        "ar": "صيغة اسم الفعل"
+      },
+      {
+        "de": "das Perfekt",
+        "ar": "الماضي المركب"
+      },
+      {
+        "de": "sein",
+        "ar": "يكون / مساعد"
+      },
+      {
+        "de": "die Prüfung",
+        "ar": "امتحان"
+      },
+      {
+        "de": "die Statistik",
+        "ar": "إحصائية"
+      },
+      {
+        "de": "das Studio",
+        "ar": "استوديو"
+      },
+      {
+        "de": "trainieren",
+        "ar": "يتدرب"
+      },
+      {
+        "de": "das Unicafé",
+        "ar": "مقهى الجامعة"
+      },
+      {
+        "de": "beide",
+        "ar": "كلاهما"
+      },
+      {
+        "de": "kaum",
+        "ar": "بالكاد / تقريبًا لا"
+      },
+      {
+        "de": "nehmen",
+        "ar": "يأخذ"
+      },
+      {
+        "de": "der Anhang",
+        "ar": "مرفق / ملحق"
+      },
+      {
+        "de": "die Liste",
+        "ar": "قائمة"
+      },
+      {
+        "de": "die Aufgabe",
+        "ar": "مهمة / تمرين"
+      },
+      {
+        "de": "mischen",
+        "ar": "يخلط"
+      },
+      {
+        "de": "die Agentur für Arbeit",
+        "ar": "وكالة التوظيف"
+      },
+      {
+        "de": "arbeitslos",
+        "ar": "عاطل عن العمل"
+      },
+      {
+        "de": "die Bewerbung",
+        "ar": "طلب توظيف"
+      },
+      {
+        "de": "durch",
+        "ar": "عن طريق / خلال"
+      },
+      {
+        "de": "die Ehefrau",
+        "ar": "الزوجة"
+      },
+      {
+        "de": "der Ehemann",
+        "ar": "الزوج"
+      },
+      {
+        "de": "eilig",
+        "ar": "مستعجل"
+      },
+      {
+        "de": "fliegen",
+        "ar": "يطير / يسافر بالطائرة"
+      },
+      {
+        "de": "freundlich",
+        "ar": "ودود"
+      },
+      {
+        "de": "früher",
+        "ar": "سابقًا"
+      },
+      {
+        "de": "die Heimat",
+        "ar": "الوطن / الموطن"
+      },
+      {
+        "de": "der Hotelchef",
+        "ar": "مدير الفندق"
+      },
+      {
+        "de": "die Hotelchefin",
+        "ar": "مديرة الفندق"
+      },
+      {
+        "de": "das Internet",
+        "ar": "الإنترنت"
+      },
+      {
+        "de": "der Job",
+        "ar": "وظيفة"
+      },
+      {
+        "de": "das Jobportal",
+        "ar": "منصة وظائف"
+      },
+      {
+        "de": "nur noch",
+        "ar": "لم يتبقَّ سوى"
+      },
+      {
+        "de": "das Profil",
+        "ar": "ملف شخصي"
+      },
+      {
+        "de": "der Sekretär",
+        "ar": "سكرتير"
+      },
+      {
+        "de": "die Sekretärin",
+        "ar": "سكرتيرة"
+      },
+      {
+        "de": "die Stelle",
+        "ar": "وظيفة شاغرة / مكان"
+      },
+      {
+        "de": "die Ortsveränderung",
+        "ar": "انتقال من مكان لآخر"
+      },
+      {
+        "de": "das Angebot",
+        "ar": "عرض"
+      },
+      {
+        "de": "die Nachrichten",
+        "ar": "الأخبار"
+      },
+      {
+        "de": "normal",
+        "ar": "عادي"
+      },
+      {
+        "de": "der Spaziergang",
+        "ar": "نزهة"
+      },
+      {
+        "de": "der Tennisplatz",
+        "ar": "ملعب تنس"
+      },
+      {
+        "de": "wirklich",
+        "ar": "حقًا"
+      },
+      {
+        "de": "her",
+        "ar": "إلى هنا"
+      },
+      {
+        "de": "der Anruf",
+        "ar": "اتصال هاتفي"
+      },
+      {
+        "de": "die Durchwahl",
+        "ar": "الرقم الداخلي"
+      },
+      {
+        "de": "verbinden",
+        "ar": "يحوّل المكالمة / يربط"
+      },
+      {
+        "de": "bestimmt",
+        "ar": "محدد / بالتأكيد"
+      },
+      {
+        "de": "sich melden",
+        "ar": "يتواصل / يرد"
+      },
+      {
+        "de": "Wie bitte?",
+        "ar": "عفوًا؟ / ماذا قلت؟"
+      },
+      {
+        "de": "der Anschluss",
+        "ar": "خط / اتصال"
+      },
+      {
+        "de": "besetzt",
+        "ar": "مشغول"
+      },
+      {
+        "de": "die Computerfirma",
+        "ar": "شركة حاسوب"
+      },
+      {
+        "de": "das Computerproblem",
+        "ar": "مشكلة حاسوب"
+      },
+      {
+        "de": "vorspielen",
+        "ar": "يمثل مشهدًا / يعرض"
+      },
+      {
+        "de": "nachfragen",
+        "ar": "يستفسر"
+      },
+      {
+        "de": "der Anfang",
+        "ar": "البداية"
+      },
+      {
+        "de": "die Attraktion",
+        "ar": "عامل جذب / معلم"
+      },
+      {
+        "de": "das Ausland",
+        "ar": "الخارج"
+      },
+      {
+        "de": "berühmt",
+        "ar": "مشهور"
+      },
+      {
+        "de": "die Bühne",
+        "ar": "خشبة المسرح"
+      },
+      {
+        "de": "das Ende",
+        "ar": "النهاية"
+      },
+      {
+        "de": "das Festspiel",
+        "ar": "مهرجان فني"
+      },
+      {
+        "de": "der Händler",
+        "ar": "تاجر"
+      },
+      {
+        "de": "die Händlerin",
+        "ar": "تاجرة"
+      },
+      {
+        "de": "insgesamt",
+        "ar": "إجمالًا"
+      },
+      {
+        "de": "das Karussell",
+        "ar": "أرجوحة دوارة"
+      },
+      {
+        "de": "das Kulturfestival",
+        "ar": "مهرجان ثقافي"
+      },
+      {
+        "de": "die Oper",
+        "ar": "أوبرا"
+      },
+      {
+        "de": "stattfinden",
+        "ar": "يُقام / يحدث"
+      },
+      {
+        "de": "der Stollen",
+        "ar": "كعكة عيد الميلاد التقليدية"
+      },
+      {
+        "de": "verkaufen",
+        "ar": "يبيع"
+      },
+      {
+        "de": "die Ware",
+        "ar": "بضاعة"
+      },
+      {
+        "de": "der Weihnachtsmarkt",
+        "ar": "سوق عيد الميلاد"
+      },
+      {
+        "de": "der Zuschauer",
+        "ar": "مشاهد"
+      },
+      {
+        "de": "die Zuschauerin",
+        "ar": "مشاهدة"
+      },
+      {
+        "de": "die Veranstaltung",
+        "ar": "فعالية"
+      },
+      {
+        "de": "der Statist",
+        "ar": "ممثل إضافي"
+      },
+      {
+        "de": "die Statistin",
+        "ar": "ممثلة إضافية"
+      },
+      {
+        "de": "der Saisonjob",
+        "ar": "وظيفة موسمية"
+      },
+      {
+        "de": "der Beruf",
+        "ar": "مهنة"
+      },
+      {
+        "de": "die Ausbildung",
+        "ar": "تدريب مهني"
+      },
+      {
+        "de": "das Vorstellungsgespräch",
+        "ar": "مقابلة عمل"
+      },
+      {
+        "de": "das Gehalt",
+        "ar": "الراتب"
+      },
+      {
+        "de": "anstrengend",
+        "ar": "مرهق"
+      },
+      {
+        "de": "die Vorlesung",
+        "ar": "محاضرة جامعية"
+      },
+      {
+        "de": "der Arbeitgeber",
+        "ar": "صاحب العمل"
+      },
+      {
+        "de": "der Arbeitnehmer",
+        "ar": "موظف / عامل"
+      },
+      {
+        "de": "das Arbeitsklima",
+        "ar": "أجواء العمل"
+      },
+      {
+        "de": "die Arbeitserfahrung",
+        "ar": "خبرة العمل"
+      },
+      {
+        "de": "der Arbeitskollege",
+        "ar": "زميل العمل"
+      },
+      {
+        "de": "die Arbeitskollegin",
+        "ar": "زميلة العمل"
+      },
+      {
+        "de": "die Arbeitslosigkeit",
+        "ar": "البطالة"
+      },
+      {
+        "de": "die Berufsausbildung",
+        "ar": "تأهيل مهني"
+      },
+      {
+        "de": "die Arbeitswoche",
+        "ar": "أسبوع العمل"
+      },
+      {
+        "de": "die Arbeitszeit",
+        "ar": "ساعات العمل"
+      },
+      {
+        "de": "die Arbeitstätigkeit",
+        "ar": "نشاط العمل"
+      },
+      {
+        "de": "die Anzeige",
+        "ar": "إعلان"
+      },
+      {
+        "de": "sich bewerben",
+        "ar": "يتقدم بطلب"
+      },
+      {
+        "de": "zufrieden",
+        "ar": "راضٍ"
+      },
+      {
+        "de": "unzufrieden",
+        "ar": "غير راضٍ"
+      },
+      {
+        "de": "der Vorteil",
+        "ar": "ميزة"
+      },
+      {
+        "de": "der Nachteil",
+        "ar": "عيب"
+      },
+      {
+        "de": "Geld verdienen",
+        "ar": "يكسب مالًا"
+      },
+      {
+        "de": "Feierabend machen",
+        "ar": "ينهي عمله"
+      },
+      {
+        "de": "zurückrufen",
+        "ar": "يعاود الاتصال"
+      },
+      {
+        "de": "der Bildschirm",
+        "ar": "شاشة"
+      },
+      {
+        "de": "die Leitung",
+        "ar": "خط هاتفي / إدارة"
+      },
+      {
+        "de": "die Anmeldung",
+        "ar": "التسجيل"
+      },
+      {
+        "de": "der Termin",
+        "ar": "موعد"
+      },
+      {
+        "de": "der Dienst",
+        "ar": "نوبة خدمة / عمل"
+      },
+      {
+        "de": "der Krankenpfleger",
+        "ar": "ممرض"
+      },
+      {
+        "de": "die Pflegefachkraft",
+        "ar": "مختص تمريض مؤهل"
+      },
+      {
+        "de": "morgens / abends",
+        "ar": "كل صباح / مساء"
+      },
+      {
+        "de": "montags / freitags",
+        "ar": "كل اثنين / جمعة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Gestern habe ich auf der Station gearbeitet.",
+        "ar": "أمس عملت في القسم."
+      },
+      {
+        "de": "Um sieben bin ich ins Krankenhaus gefahren.",
+        "ar": "في السابعة ذهبت للمستشفى."
+      },
+      {
+        "de": "Ich habe mich um eine Stelle beworben.",
+        "ar": "تقدمت لوظيفة."
+      },
+      {
+        "de": "Die Kollegin hat mich zurückgerufen.",
+        "ar": "زميلتي عاودت الاتصال بي."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Gestern ___ ich früh aufgestanden.",
+        "correct": "bin",
+        "options": [
+          "bin",
+          "habe",
+          "ist"
+        ],
+        "why": "aufstehen تغير حالة؛ sein مع ich = bin."
+      },
+      {
+        "stem": "Wir haben den ganzen Tag ___.",
+        "correct": "gearbeitet",
+        "options": [
+          "gearbeitet",
+          "gearbeiten",
+          "arbeitet"
+        ],
+        "why": "arbeiten فعل منتظم: gearbeitet."
+      },
+      {
+        "stem": "Sie hat in Berlin ___. (studieren)",
+        "correct": "studiert",
+        "options": [
+          "studiert",
+          "gestudiert",
+          "studieren"
+        ],
+        "why": "-ieren لا يأخذ ge-."
+      },
+      {
+        "stem": "Er ___ nach Hause gegangen.",
+        "correct": "ist",
+        "options": [
+          "ist",
+          "hat",
+          "sind"
+        ],
+        "why": "gehen انتقال مكاني، sein مع er = ist."
+      },
+      {
+        "stem": "Ich habe gestern eine E-Mail ___.",
+        "correct": "geschrieben",
+        "options": [
+          "geschrieben",
+          "geschreibt",
+          "gesprochen"
+        ],
+        "why": "schreiben فعل قوي: geschrieben."
+      },
+      {
+        "stem": "Was sagst du am Telefon, wenn du eine Person sprechen möchtest?",
+        "correct": "Kann ich bitte mit Frau Bauer sprechen?",
+        "options": [
+          "Kann ich bitte mit Frau Bauer sprechen?",
+          "Ich bin mit Frau Bauer gesprochen.",
+          "Wo gehen Sie Frau Bauer?"
+        ],
+        "why": "طلب مهذب: Kann ich bitte mit … sprechen?"
+      },
+      {
+        "stem": "Gestern hat sie ihren Chef ___.",
+        "correct": "angerufen",
+        "options": [
+          "angerufen",
+          "geanrufen",
+          "anruft"
+        ],
+        "why": "anrufen منفصل: an + ge + rufen."
+      },
+      {
+        "stem": "Die Prüfung ___ gestern stattgefunden.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "ist",
+          "haben"
+        ],
+        "why": "stattfinden يأتي مع haben."
+      },
+      {
+        "stem": "Er ist um 23 Uhr ___.",
+        "correct": "eingeschlafen",
+        "options": [
+          "eingeschlafen",
+          "geeinschlafen",
+          "einschläft"
+        ],
+        "why": "ein + geschlafen؛ تغير حالة → sein."
+      },
+      {
+        "stem": "Wir ___ gestern in Leipzig geblieben.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "haben",
+          "ist"
+        ],
+        "why": "bleiben من أفعال sein."
+      },
+      {
+        "stem": "Sie hat die Unterlagen ___.",
+        "correct": "gebracht",
+        "options": [
+          "gebracht",
+          "gebringen",
+          "gebringt"
+        ],
+        "why": "bringen فعل مختلط: gebracht."
+      },
+      {
+        "stem": "Das Kind hat draußen ___.",
+        "correct": "gespielt",
+        "options": [
+          "gespielt",
+          "gespielen",
+          "gespieltet"
+        ],
+        "why": "النشاط spielen ليس انتقالًا مكانيًا، haben + gespielt."
+      },
+      {
+        "stem": "Ich habe gestern Deutsch ___.",
+        "correct": "gelernt",
+        "options": [
+          "gelernt",
+          "gelernen",
+          "lernt"
+        ],
+        "why": "lernen: ge + lern + t."
+      },
+      {
+        "stem": "Er hat die Wohnung ___.",
+        "correct": "verkauft",
+        "options": [
+          "verkauft",
+          "geverkauft",
+          "verkaufen"
+        ],
+        "why": "ver- غير منفصلة: دون ge."
+      },
+      {
+        "stem": "Habt ihr mit der Kollegin ___?",
+        "correct": "gesprochen",
+        "options": [
+          "gesprochen",
+          "gesprechen",
+          "gesprecht"
+        ],
+        "why": "sprechen → gesprochen."
+      },
+      {
+        "stem": "Ich bewerbe mich ___ der Firma.",
+        "correct": "bei",
+        "options": [
+          "bei",
+          "um",
+          "durch"
+        ],
+        "why": "bei + Dativ للجهة."
+      },
+      {
+        "stem": "Sie bewirbt sich ___ eine Stelle.",
+        "correct": "um",
+        "options": [
+          "um",
+          "bei",
+          "mit"
+        ],
+        "why": "um + Akkusativ للوظيفة."
+      },
+      {
+        "stem": "Ich bin ___ meiner Arbeit zufrieden.",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "für",
+          "um"
+        ],
+        "why": "zufrieden mit + Dativ."
+      },
+      {
+        "stem": "___ verdient ein Pfleger im Monat?",
+        "correct": "Wie viel",
+        "options": [
+          "Wie viel",
+          "Wie viele",
+          "Woher"
+        ],
+        "why": "Wie viel للسؤال عن مبلغ المال."
+      },
+      {
+        "stem": "Die Leitung ist besetzt. Was passt?",
+        "correct": "Ich rufe später wieder an.",
+        "options": [
+          "Ich rufe später wieder an.",
+          "Ich nehme die Prüfung.",
+          "Ich studiere die Leitung."
+        ],
+        "why": "besetzt = مشغول؛ أعاود الاتصال."
+      },
+      {
+        "stem": "Was ist der Plural von der Arbeitsplatz?",
+        "correct": "die Arbeitsplätze",
+        "options": [
+          "die Arbeitsplätze",
+          "die Arbeitsplatzen",
+          "die Arbeitsplatz"
+        ],
+        "why": "Umlaut + -e."
+      },
+      {
+        "stem": "Was bedeutet „die Stelle“ hier: Die Klinik bietet eine Stelle an?",
+        "correct": "eine Arbeit",
+        "options": [
+          "eine Arbeit",
+          "ein Semester",
+          "ein Konzert"
+        ],
+        "why": "في السياق وظيفة شاغرة."
+      },
+      {
+        "stem": "Er arbeitet ___ Krankenpfleger.",
+        "correct": "als",
+        "options": [
+          "als",
+          "bei",
+          "um"
+        ],
+        "why": "als + اسم المهنة."
+      },
+      {
+        "stem": "___ du gestern Zeit gehabt?",
+        "correct": "Hast",
+        "options": [
+          "Hast",
+          "Bist",
+          "Hat"
+        ],
+        "why": "haben مع du = hast."
+      },
+      {
+        "stem": "Was ist richtig?",
+        "correct": "Am Montag habe ich gelernt.",
+        "options": [
+          "Am Montag habe ich gelernt.",
+          "Am Montag ich habe gelernt.",
+          "Am Montag gelernt ich habe."
+        ],
+        "why": "الفعل المساعد ثانيًا وPartizip في النهاية."
+      },
+      {
+        "stem": "Sie ___ sich bei der Praxis beworben.",
+        "correct": "hat",
+        "options": [
+          "hat",
+          "ist",
+          "sind"
+        ],
+        "why": "الأفعال الانعكاسية تستعمل haben."
+      }
+    ],
+    "speaking": "احكِ في 60 ثانية عن يوم الشفت السابق: متى وصلت؟ ماذا فعلت؟ متى انتهيت؟ استخدم 3 أفعال مع haben وفعلين مع sein.",
+    "writing": "اكتب 5 جمل لصديق عن يوم عملك أمس باستخدام Perfekt. استخدم zuerst, dann, danach, zum Schluss.",
+    "model": "Gestern bin ich früh aufgestanden. Zuerst bin ich zur Arbeit gefahren. Dann habe ich mit meiner Kollegin gesprochen. Danach habe ich meine Aufgaben erledigt. Zum Schluss bin ich nach Hause gegangen.",
+    "listening": "Gestern ist Amir um sechs Uhr aufgestanden. Er hat gefrühstückt und ist mit dem Bus zur Arbeit gefahren. Der Bus war fünf Minuten zu spät. Um sieben Uhr war Amir im Krankenhaus. Zuerst hat er mit seiner Kollegin gesprochen. Dann hat er viele Aufgaben erledigt. In der Pause hat er ein Brot gegessen. Nach dem Dienst hat er eine Bewerbung geschrieben. Eine andere Klinik sucht einen neuen Mitarbeiter. Amir möchte sich dort vorstellen, weil der Weg kürzer ist. Er hat seine Bewerbung per E-Mail geschickt. Danach hat er noch im Supermarkt eingekauft. Um acht Uhr war er zu Hause. Er hat mit seiner Familie gegessen und ein bisschen Deutsch gelernt. Dann ist er müde ins Bett gegangen.",
+    "listenQ": {
+      "stem": "Was hat Amir nach dem Dienst gemacht?",
+      "correct": "Er hat eine Bewerbung geschrieben.",
+      "options": [
+        "Er hat eine Bewerbung geschrieben.",
+        "Er hat eine Vorlesung besucht.",
+        "Er ist ins Kino gegangen."
+      ],
+      "why": "بعد انتهاء العمل كتب طلب توظيف."
+    },
+    "reading": {
+      "text": "Stellenanzeige: Eine Praxis sucht ab März eine Empfangskraft. Die Arbeitszeit ist montags bis freitags, 8–14 Uhr. Bewerbungen bitte per E-Mail.\n\nSie begrüßen die Patienten, beantworten einfache Fragen und schreiben Termine in den Kalender. Die Praxis liegt direkt neben dem Bahnhof. Erfahrung ist gut, aber nicht unbedingt notwendig. Sie arbeiten in einem kleinen, freundlichen Team. Am ersten Tag erklärt Ihnen eine Kollegin alle Aufgaben. Für die Stelle brauchen Sie gute Deutschkenntnisse. Bitte schicken Sie Ihre Bewerbung mit einem kurzen Lebenslauf bis zum 20. Februar. Wir antworten innerhalb einer Woche.",
+      "q": {
+        "stem": "Wie soll man sich bewerben?",
+        "correct": "Per E-Mail.",
+        "options": [
+          "Per E-Mail.",
+          "Nur telefonisch.",
+          "Persönlich am Samstag."
+        ],
+        "why": "Bewerbungen bitte per E-Mail تعني أن طريقة إرسال الطلب المطلوبة هي البريد الإلكتروني."
+      },
+      "questions": [
+        {
+          "stem": "Wie soll man sich bewerben?",
+          "correct": "Per E-Mail.",
+          "options": [
+            "Per E-Mail.",
+            "Nur telefonisch.",
+            "Persönlich am Samstag."
+          ],
+          "why": "Bewerbungen bitte per E-Mail تعني أن طريقة إرسال الطلب المطلوبة هي البريد الإلكتروني."
+        },
+        {
+          "stem": "Wann beginnt die Arbeit?",
+          "correct": "Ab März.",
+          "options": [
+            "Ab März.",
+            "Ab Juli.",
+            "Ab Dezember."
+          ],
+          "why": "ab März = بدء العمل من مارس."
+        },
+        {
+          "stem": "Wann arbeitet die Empfangskraft?",
+          "correct": "Montag bis Freitag, 8–14 Uhr.",
+          "options": [
+            "Montag bis Freitag, 8–14 Uhr.",
+            "Abends und sonntags.",
+            "Nur am Samstag."
+          ],
+          "why": "الوقت واضح في الإعلان."
+        },
+        {
+          "stem": "Wo befindet sich die Praxis?",
+          "correct": "Neben dem Bahnhof.",
+          "options": [
+            "Neben dem Bahnhof.",
+            "Am Flughafen.",
+            "Im Kaufhaus."
+          ],
+          "why": "direkt neben dem Bahnhof."
+        },
+        {
+          "stem": "Was muss man bis zum 20. Februar schicken?",
+          "correct": "Die Bewerbung und den Lebenslauf.",
+          "options": [
+            "Die Bewerbung und den Lebenslauf.",
+            "Nur ein Foto.",
+            "Einen neuen Kalender."
+          ],
+          "why": "Bewerbung mit einem kurzen Lebenslauf."
+        },
+        {
+          "stem": "Wer erklärt die Aufgaben am ersten Tag?",
+          "correct": "Eine Kollegin.",
+          "options": [
+            "Eine Kollegin.",
+            "Ein Patient.",
+            "Der Busfahrer."
+          ],
+          "why": "التدريب في أول يوم مع زميلة."
+        }
+      ]
+    },
+    "rich": true,
+    "grammarSections": [
+      [
+        "Perfekt: التركيب",
+        "زمن المحادثة عن الماضي. الفعل المساعد المصرف في الموضع الثاني، وPartizip II آخر الجملة. إذا بدأت بظرف زمني يبقى المساعد ثانيًا: Gestern habe ich gearbeitet. أما سؤال نعم/لا فيبدأ بالمساعد.",
+        "Ich habe gestern gearbeitet. | Gestern habe ich gearbeitet. | Hast du gestern gearbeitet?"
+      ],
+      [
+        "haben أم sein؟",
+        "haben مع معظم الأفعال، خصوصًا ذات Akkusativ والأفعال الانعكاسية: Ich habe mich beworben. sein مع الانتقال المكاني أو تغير حالة الفاعل، ومع sein, bleiben, werden. الحركة دون انتقال لا تفرض sein: Ich habe Fußball gespielt.",
+        "Ich bin nach Hause gegangen. | Ich habe im Garten gearbeitet. | Ich bin zu Hause geblieben."
+      ],
+      [
+        "Regelmäßig / unregelmäßig",
+        "المنتظم: ge + Stamm + t؛ إذا انتهى الجذر بـ d أو t غالبًا -et مثل gearbeitet. القوي: غالبًا ge + جذر متغير + en. المختلط مثل bringen → gebracht، denken → gedacht. احفظ الفعل مع المساعد والصيغة.",
+        "lernen → gelernt | arbeiten → gearbeitet | schreiben → geschrieben | bringen → gebracht"
+      ],
+      [
+        "Trennbar / untrennbar / -ieren",
+        "مع الفعل المنفصل توضع ge بين البادئة والجذر: anrufen → angerufen. البادئات غير المنفصلة be-, emp-, ent-, er-, ge-, miss-, ver-, zer- لا تأخذ ge إضافية. أفعال -ieren لا تأخذ ge.",
+        "aufstehen → aufgestanden | verkaufen → verkauft | studieren → studiert"
+      ],
+      [
+        "Bewerbung: حروف الجر",
+        "sich bewerben bei + Dativ (الشركة) وum + Akkusativ (الوظيفة). arbeiten bei (جهة) / als (المهنة) / in (المكان). zufrieden mit + Dativ.",
+        "Ich bewerbe mich bei einer Klinik um eine Stelle. | Ich arbeite als Pfleger in einem Krankenhaus."
+      ],
+      [
+        "Am Telefon: عبارات وظيفية",
+        "ابدأ بالتحية والاسم، ثم طلب مهذب. إذا الشخص مشغول اطلب التحويل أو ترك رسالة أو معاودة الاتصال. اختتم بالشكر والتوديع Auf Wiederhören.",
+        "Guten Tag, hier spricht Omar. | Könnten Sie mich bitte mit Frau Klein verbinden? | Ich rufe später wieder an."
+      ]
+    ],
+    "verbTable": [
+      [
+        "lernen",
+        "hat gelernt",
+        "يتعلم"
+      ],
+      [
+        "arbeiten",
+        "hat gearbeitet",
+        "يعمل"
+      ],
+      [
+        "studieren",
+        "hat studiert",
+        "يدرس بالجامعة"
+      ],
+      [
+        "telefonieren",
+        "hat telefoniert",
+        "يتصل هاتفياً"
+      ],
+      [
+        "fotografieren",
+        "hat fotografiert",
+        "يصوّر"
+      ],
+      [
+        "machen",
+        "hat gemacht",
+        "يفعل"
+      ],
+      [
+        "wohnen",
+        "hat gewohnt",
+        "يسكن"
+      ],
+      [
+        "leben",
+        "hat gelebt",
+        "يعيش"
+      ],
+      [
+        "schreiben",
+        "hat geschrieben",
+        "يكتب"
+      ],
+      [
+        "sprechen",
+        "hat gesprochen",
+        "يتحدث"
+      ],
+      [
+        "treffen",
+        "hat getroffen",
+        "يقابل"
+      ],
+      [
+        "helfen",
+        "hat geholfen",
+        "يساعد"
+      ],
+      [
+        "nehmen",
+        "hat genommen",
+        "يأخذ"
+      ],
+      [
+        "finden",
+        "hat gefunden",
+        "يجد"
+      ],
+      [
+        "trinken",
+        "hat getrunken",
+        "يشرب"
+      ],
+      [
+        "essen",
+        "hat gegessen",
+        "يأكل"
+      ],
+      [
+        "lesen",
+        "hat gelesen",
+        "يقرأ"
+      ],
+      [
+        "sehen",
+        "hat gesehen",
+        "يرى"
+      ],
+      [
+        "wissen",
+        "hat gewusst",
+        "يعرف"
+      ],
+      [
+        "bringen",
+        "hat gebracht",
+        "يحضر"
+      ],
+      [
+        "denken",
+        "hat gedacht",
+        "يفكر"
+      ],
+      [
+        "beginnen",
+        "hat begonnen",
+        "يبدأ"
+      ],
+      [
+        "anrufen",
+        "hat angerufen",
+        "يتصل"
+      ],
+      [
+        "einkaufen",
+        "hat eingekauft",
+        "يتسوق"
+      ],
+      [
+        "fernsehen",
+        "hat ferngesehen",
+        "يشاهد التلفاز"
+      ],
+      [
+        "sich bewerben",
+        "hat sich beworben",
+        "يتقدم"
+      ],
+      [
+        "verkaufen",
+        "hat verkauft",
+        "يبيع"
+      ],
+      [
+        "verbinden",
+        "hat verbunden",
+        "يحول الاتصال"
+      ],
+      [
+        "stattfinden",
+        "hat stattgefunden",
+        "يُقام"
+      ],
+      [
+        "gehen",
+        "ist gegangen",
+        "يذهب"
+      ],
+      [
+        "kommen",
+        "ist gekommen",
+        "يأتي"
+      ],
+      [
+        "fahren",
+        "ist gefahren",
+        "يذهب بوسيلة نقل"
+      ],
+      [
+        "fliegen",
+        "ist geflogen",
+        "يطير"
+      ],
+      [
+        "aufstehen",
+        "ist aufgestanden",
+        "ينهض"
+      ],
+      [
+        "einschlafen",
+        "ist eingeschlafen",
+        "يغفو"
+      ],
+      [
+        "bleiben",
+        "ist geblieben",
+        "يبقى"
+      ],
+      [
+        "sein",
+        "ist gewesen",
+        "يكون"
+      ],
+      [
+        "werden",
+        "ist geworden",
+        "يصبح"
+      ],
+      [
+        "passieren",
+        "ist passiert",
+        "يحدث"
+      ],
+      [
+        "laufen",
+        "ist gelaufen",
+        "يجري"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Arbeitssuche",
+        "text": "Mona hat im Januar ihre Ausbildung beendet. Zwei Monate lang hat sie nach einer Stelle gesucht. Jeden Morgen hat sie Stellenanzeigen im Internet gelesen. Sie hat drei Bewerbungen geschrieben. Zwei Firmen haben nicht geantwortet. Am Dienstag hat eine Klinik angerufen. Am Donnerstag war das Vorstellungsgespräch.\n\nMona ist mit dem Bus zur Klinik gefahren. Sie hat mit der Chefin gesprochen und das Team kennengelernt. Am nächsten Montag hat sie eine E-Mail bekommen. Die Klinik hat ihr die Stelle angeboten. Jetzt arbeitet Mona in der Klinik. Sie ist zufrieden, weil ihre Kollegen freundlich sind. Der Weg zur Arbeit dauert nur zwanzig Minuten. Am Abend hat Mona Zeit für einen Deutschkurs. Ihr erster Arbeitstag war anstrengend, aber sie hat viel gelernt.",
+        "questions": [
+          {
+            "stem": "Was hat Mona im Januar gemacht?",
+            "correct": "Sie hat ihre Ausbildung beendet.",
+            "options": [
+              "Sie hat ihre Ausbildung beendet.",
+              "Sie hat eine Klinik eröffnet.",
+              "Sie hat ein Semester begonnen."
+            ],
+            "why": "الجملة الأولى تذكر إنهاء التدريب."
+          },
+          {
+            "stem": "Wie viele Bewerbungen hat sie geschrieben?",
+            "correct": "Drei.",
+            "options": [
+              "Drei.",
+              "Zwei.",
+              "Vier."
+            ],
+            "why": "drei Bewerbungen."
+          },
+          {
+            "stem": "Wann war das Vorstellungsgespräch?",
+            "correct": "Am Donnerstag.",
+            "options": [
+              "Am Donnerstag.",
+              "Am Dienstag.",
+              "Im Januar."
+            ],
+            "why": "الثلاثاء اتصال، الخميس مقابلة."
+          },
+          {
+            "stem": "Warum ist Mona zufrieden?",
+            "correct": "Die Kollegen sind freundlich.",
+            "options": [
+              "Die Kollegen sind freundlich.",
+              "Sie arbeitet nie.",
+              "Das Krankenhaus ist geschlossen."
+            ],
+            "why": "الجملة الأخيرة تذكر الزملاء."
+          },
+          {
+            "stem": "Wie viele Firmen haben nicht geantwortet?",
+            "correct": "Zwei.",
+            "options": [
+              "Zwei.",
+              "Drei.",
+              "Keine."
+            ],
+            "why": "Zwei Firmen haben nicht geantwortet."
+          },
+          {
+            "stem": "Wie lange fährt Mona zur Arbeit?",
+            "correct": "Zwanzig Minuten.",
+            "options": [
+              "Zwanzig Minuten.",
+              "Zwei Stunden.",
+              "Eine Stunde."
+            ],
+            "why": "zwanzig Minuten."
+          }
+        ]
+      },
+      {
+        "title": "Saisonarbeit",
+        "text": "Das Stadtfest findet vom 12. bis zum 15. Juni statt. Die Veranstalter suchen Helferinnen und Helfer für die Kasse und den Eingang. Die Arbeit beginnt jeden Tag um 14 Uhr. Bewerbungen sind bis zum 30. Mai möglich. Erfahrung ist gut, aber nicht notwendig.\n\nAlle Mitarbeiter treffen sich am 11. Juni um 16 Uhr in der Stadtbibliothek. Dort erklärt ein Mitarbeiter die Aufgaben. Die Helfer bekommen ein T-Shirt und jeden Tag ein warmes Essen. Wer an der Kasse arbeitet, muss gut rechnen können. Wer am Eingang arbeitet, begrüßt die Gäste und kontrolliert die Tickets. Am letzten Tag endet die Arbeit um 21 Uhr. Das Büro ist für Fragen montags und mittwochs geöffnet.",
+        "questions": [
+          {
+            "stem": "Wie lange dauert das Fest?",
+            "correct": "Vier Tage.",
+            "options": [
+              "Vier Tage.",
+              "Zwei Tage.",
+              "Eine Woche."
+            ],
+            "why": "من 12 إلى 15 يونيو شاملًا = أربعة أيام."
+          },
+          {
+            "stem": "Wann muss man sich spätestens bewerben?",
+            "correct": "Am 30. Mai.",
+            "options": [
+              "Am 30. Mai.",
+              "Am 15. Juni.",
+              "Am 12. Juni."
+            ],
+            "why": "bis zum 30. Mai."
+          },
+          {
+            "stem": "Muss man Erfahrung haben?",
+            "correct": "Nein.",
+            "options": [
+              "Nein.",
+              "Ja, mindestens ein Jahr.",
+              "Nur am Eingang."
+            ],
+            "why": "nicht notwendig = ليست شرطًا."
+          },
+          {
+            "stem": "Wann ist das Treffen vor dem Fest?",
+            "correct": "Am 11. Juni um 16 Uhr.",
+            "options": [
+              "Am 11. Juni um 16 Uhr.",
+              "Am 12. Juni um 14 Uhr.",
+              "Am 30. Mai."
+            ],
+            "why": "11 Juni، الساعة 16."
+          },
+          {
+            "stem": "Welche Aufgabe hat man am Eingang?",
+            "correct": "Tickets kontrollieren und Gäste begrüßen.",
+            "options": [
+              "Tickets kontrollieren und Gäste begrüßen.",
+              "Das warme Essen kochen.",
+              "Das Fest allein planen."
+            ],
+            "why": "الدور المطلوب من موظف المدخل."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Was hat Amir nach dem Dienst gemacht?",
+        "correct": "Er hat eine Bewerbung geschrieben.",
+        "options": [
+          "Er hat eine Bewerbung geschrieben.",
+          "Er hat eine Vorlesung besucht.",
+          "Er ist ins Kino gegangen."
+        ],
+        "why": "بعد انتهاء العمل كتب طلب توظيف."
+      },
+      {
+        "stem": "Wann ist Amir aufgestanden?",
+        "correct": "Um sechs Uhr.",
+        "options": [
+          "Um sechs Uhr.",
+          "Um sieben Uhr.",
+          "Um acht Uhr."
+        ],
+        "why": "um sechs Uhr."
+      },
+      {
+        "stem": "Wie ist er zur Arbeit gefahren?",
+        "correct": "Mit dem Bus.",
+        "options": [
+          "Mit dem Bus.",
+          "Mit dem Zug.",
+          "Mit dem Fahrrad."
+        ],
+        "why": "mit dem Bus."
+      },
+      {
+        "stem": "Wie spät war der Bus?",
+        "correct": "Fünf Minuten.",
+        "options": [
+          "Fünf Minuten.",
+          "Zwanzig Minuten.",
+          "Eine Stunde."
+        ],
+        "why": "fünf Minuten zu spät."
+      },
+      {
+        "stem": "Warum möchte er sich bei der anderen Klinik vorstellen?",
+        "correct": "Der Arbeitsweg ist kürzer.",
+        "options": [
+          "Der Arbeitsweg ist kürzer.",
+          "Er arbeitet nicht mehr.",
+          "Seine Familie wohnt im Hotel."
+        ],
+        "why": "weil der Weg kürzer ist."
+      },
+      {
+        "stem": "Was hat er nach der Bewerbung gemacht?",
+        "correct": "Er hat eingekauft.",
+        "options": [
+          "Er hat eingekauft.",
+          "Er ist ins Kino gegangen.",
+          "Er hat ein Auto verkauft."
+        ],
+        "why": "Danach hat er ... eingekauft."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Telefon in der Sprachschule",
+        "text": "Guten Tag, Sprachschule Nord, hier spricht Weber. – Guten Tag, mein Name ist Karim. Ich möchte bitte mit Frau Roth sprechen. Ich habe eine Frage zum A2-Kurs. – Frau Roth ist gerade im Gespräch. Möchten Sie Ihre Telefonnummer hinterlassen? Sie ruft Sie heute Nachmittag zurück. – Ja, gerne. Kann ich noch etwas fragen? Wann beginnt der nächste Kurs? – Der nächste Kurs beginnt am Montag um halb neun. Der Unterricht ist montags, mittwochs und freitags. – Gut. Gibt es noch Plätze? – Ja, im Moment gibt es vier freie Plätze. Bitte bringen Sie am ersten Tag Ihren Ausweis mit. – Vielen Dank. Ich warte dann auf den Anruf von Frau Roth. – Gern. Auf Wiederhören!",
+        "questions": [
+          {
+            "stem": "Warum kann man Frau Roth nicht sprechen?",
+            "correct": "Sie ist im Gespräch.",
+            "options": [
+              "Sie ist im Gespräch.",
+              "Sie ist im Urlaub.",
+              "Sie ist krank."
+            ],
+            "why": "im Gespräch = في مكالمة أو محادثة."
+          },
+          {
+            "stem": "Wann ruft sie zurück?",
+            "correct": "Heute Nachmittag.",
+            "options": [
+              "Heute Nachmittag.",
+              "Morgen früh.",
+              "Am nächsten Montag."
+            ],
+            "why": "heute Nachmittag."
+          },
+          {
+            "stem": "Wann beginnt der Kurs?",
+            "correct": "Montag, 8:30 Uhr.",
+            "options": [
+              "Montag, 8:30 Uhr.",
+              "Montag, 9:30 Uhr.",
+              "Dienstag, 8 Uhr."
+            ],
+            "why": "halb neun = الثامنة والنصف."
+          },
+          {
+            "stem": "An welchen Tagen ist der Kurs?",
+            "correct": "Montags, mittwochs und freitags.",
+            "options": [
+              "Montags, mittwochs und freitags.",
+              "Dienstags und donnerstags.",
+              "Nur samstags."
+            ],
+            "why": "الأيام الثلاثة المذكورة."
+          },
+          {
+            "stem": "Was muss Karim am ersten Tag mitbringen?",
+            "correct": "Seinen Ausweis.",
+            "options": [
+              "Seinen Ausweis.",
+              "Ein neues Handy.",
+              "Eine Stellenanzeige."
+            ],
+            "why": "Ausweis بطاقة الهوية."
+          }
+        ]
+      },
+      {
+        "title": "Ein Tag im Krankenhaus",
+        "text": "Hallo, hier ist Jan. Gestern bin ich um halb sechs aufgestanden und um sieben im Krankenhaus angekommen. Ich habe mit den Kollegen gesprochen und die Arbeit geplant. Eine neue Kollegin war an ihrem ersten Arbeitstag da. Ich habe ihr die Station gezeigt. Am Vormittag haben wir viel gearbeitet und mit Patienten gesprochen. In der Pause habe ich einen Tee getrunken. Mein Kollege hat Kaffee getrunken. Am Nachmittag hat mich die Chefin angerufen. Morgen soll ich eine Stunde später kommen. Nach acht Stunden bin ich nach Hause gefahren. Zu Hause habe ich für meine Familie gekocht. Dann habe ich den Dienstplan für nächste Woche gelesen. Heute habe ich frei und möchte meine Freunde treffen.",
+        "questions": [
+          {
+            "stem": "Wann ist Jan im Krankenhaus angekommen?",
+            "correct": "Um sieben Uhr.",
+            "options": [
+              "Um sieben Uhr.",
+              "Um halb sechs.",
+              "Um acht Uhr."
+            ],
+            "why": "وصل الساعة السابعة."
+          },
+          {
+            "stem": "Was hat er in der Pause getrunken?",
+            "correct": "Tee.",
+            "options": [
+              "Tee.",
+              "Kaffee.",
+              "Wasser."
+            ],
+            "why": "einen Tee."
+          },
+          {
+            "stem": "Wie lange hat er gearbeitet?",
+            "correct": "Acht Stunden.",
+            "options": [
+              "Acht Stunden.",
+              "Sechs Stunden.",
+              "Zwei Stunden."
+            ],
+            "why": "Nach acht Stunden ..."
+          },
+          {
+            "stem": "Wer war neu im Team?",
+            "correct": "Eine Kollegin.",
+            "options": [
+              "Eine Kollegin.",
+              "Die Chefin.",
+              "Ein Busfahrer."
+            ],
+            "why": "eine neue Kollegin."
+          },
+          {
+            "stem": "Wann soll Jan morgen kommen?",
+            "correct": "Eine Stunde später.",
+            "options": [
+              "Eine Stunde später.",
+              "Eine Stunde früher.",
+              "Gar nicht."
+            ],
+            "why": "eine Stunde später."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail: Bewerbung",
+        "prompt": "اكتب رسالة 40–60 كلمة للاستفسار عن وظيفة في عيادة. عرّف بنفسك، اذكر المهنة والخبرة، واسأل عن موعد مقابلة. استخدم تحية رسمية وختامًا.",
+        "model": "Sehr geehrte Damen und Herren, ich heiße Amir Hassan und interessiere mich für die Stelle in Ihrer Praxis. Ich habe eine Ausbildung als Krankenpfleger gemacht und schon in einem Krankenhaus gearbeitet. Wann ist ein Vorstellungsgespräch möglich? Vielen Dank. Mit freundlichen Grüßen, Amir Hassan",
+        "check": "التحية والخاتمة الرسمية · العمل والخبرة · سؤال واضح · الفعل في الموقع الثاني."
+      },
+      {
+        "title": "Mein Wochenende",
+        "prompt": "اكتب 6–8 جمل عن نهاية الأسبوع، بينها فعل منفصل وفعل -ieren وفعلان مع sein. رتب الأحداث زمنيًا.",
+        "model": "Am Samstag bin ich früh aufgestanden. Danach habe ich meine Mutter angerufen. Am Vormittag habe ich Deutsch gelernt. Ich habe mit einem Freund telefoniert. Am Nachmittag bin ich zu einem Café gegangen. Am Sonntag habe ich zu Hause gearbeitet und einen Film gesehen.",
+        "check": "المساعد مناسب · Partizip صحيح في نهاية الجملة · التنويع في الروابط الزمنية."
+      },
+      {
+        "title": "Arbeitswoche: Termine notieren",
+        "prompt": "برنامج خيالي: Montag 08:00 Besprechung; Mittwoch 13:30 Deutschkurs; Freitag 16:00 Vorstellungsgespräch. اكتب رسالة لصديق تخبره بالمواعيد الثلاثة، وتسأله عن يوم مناسب للقهوة.",
+        "model": "Hallo Lina, am Montag habe ich um acht Uhr eine Besprechung. Am Mittwoch beginnt mein Deutschkurs um halb zwei. Am Freitag habe ich um vier Uhr ein Vorstellungsgespräch. Am Samstag habe ich frei. Hast du am Samstag Zeit für einen Kaffee? Liebe Grüße, Amir",
+        "check": "أيام الأسبوع مع am · الساعة مع um · 3 مواعيد صحيحة · اقتراح وسؤال. تطبيق أصلي لنمط H3 من Lesen & Schreiben A1."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Beruf & Karriere",
+        "prompt": "عرّف نفسك كأنك في مقابلة: Was sind Sie von Beruf? Wo haben Sie gearbeitet? Was gefällt Ihnen an Ihrer Arbeit? Nennen Sie einen Vorteil und einen Nachteil.",
+        "model": "Ich bin Krankenpfleger. Ich habe in einem Krankenhaus gearbeitet. Ich helfe gern Menschen. Meine Arbeit ist interessant, aber manchmal anstrengend. Ich möchte in Deutschland arbeiten.",
+        "check": "أجب عن كل سؤال · 5 جمل كاملة · نطق واضح · kein/keine عند النفي."
+      },
+      {
+        "title": "Rollenspiel am Telefon",
+        "prompt": "أنت تتصل بعيادة وتسأل عن موعد مقابلة، الموظفة المستهدفة مشغولة. اطلب رقمًا داخليًا أو معاودة اتصال. مثّل الدورين.",
+        "model": "Guten Tag, hier spricht Amir. Kann ich bitte mit Frau Klein sprechen? – Sie ist leider im Gespräch. – Können Sie ihr bitte eine Nachricht geben? – Ja, gerne. Sie ruft Sie später zurück. – Vielen Dank. Auf Wiederhören!",
+        "check": "تحية والاسم · طلب مهذب · بديل إذا مشغولة · شكر وختام."
+      }
+    ],
+    "studyGoal": "احكِ عن خبرتك ويوم العمل بالماضي، وافهم Perfekt وابحث عن وظيفة وتواصل رسميًا على الهاتف."
+  },
+  "glossary": [
+    {
+      "de": "das Studium",
+      "form": "die Studien",
+      "ar": "الدراسة الجامعية",
+      "example": "Mein Studium beginnt im Oktober.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "betreuen",
+      "form": "hat betreut",
+      "ar": "يشرف على / يرعى",
+      "example": "Sie betreut die Kinder.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "geben",
+      "form": "hat gegeben",
+      "ar": "يعطي",
+      "example": "Er hat gestern Unterricht gegeben.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "malen",
+      "form": "hat gemalt",
+      "ar": "يرسم بالألوان",
+      "example": "Wir haben ein Bild gemalt.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "segeln",
+      "form": "ist gesegelt",
+      "ar": "يبحر بقارب شراعي",
+      "example": "Am See sind wir gesegelt.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Unterricht",
+      "form": "Singular",
+      "ar": "التدريس / الحصة",
+      "example": "Der Unterricht beginnt um neun.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Künstler",
+      "form": "die Künstler",
+      "ar": "الفنان",
+      "example": "Der Künstler malt ein Bild.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Künstlerin",
+      "form": "die Künstlerinnen",
+      "ar": "الفنانة",
+      "example": "Die Künstlerin arbeitet im Atelier.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Radiosendung",
+      "form": "die Radiosendungen",
+      "ar": "برنامج إذاعي",
+      "example": "Ich höre eine Radiosendung.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Segellehrer",
+      "form": "die Segellehrer",
+      "ar": "مدرب إبحار",
+      "example": "Der Segellehrer erklärt die Regeln.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Segellehrerin",
+      "form": "die Segellehrerinnen",
+      "ar": "مدربة إبحار",
+      "example": "Die Segellehrerin hilft uns.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Arbeitsplatz",
+      "form": "die Arbeitsplätze",
+      "ar": "مكان العمل",
+      "example": "Mein Arbeitsplatz ist in der Stadt.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Baustelle",
+      "form": "die Baustellen",
+      "ar": "موقع بناء",
+      "example": "Er arbeitet auf einer Baustelle.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Kaufhaus",
+      "form": "die Kaufhäuser",
+      "ar": "متجر متعدد الأقسام",
+      "example": "Das Kaufhaus öffnet um zehn.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Werkstatt",
+      "form": "die Werkstätten",
+      "ar": "الورشة",
+      "example": "Das Auto ist in der Werkstatt.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Karriere",
+      "form": "die Karrieren",
+      "ar": "المسيرة المهنية",
+      "example": "Sie möchte Karriere machen.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Punkt",
+      "form": "die Punkte",
+      "ar": "نقطة / درجة",
+      "example": "Ich habe zehn Punkte.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "verdienen",
+      "form": "hat verdient",
+      "ar": "يكسب المال",
+      "example": "Was verdient er im Monat?",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Kursstatistik",
+      "form": "die Kursstatistiken",
+      "ar": "إحصائية الدورة",
+      "example": "Die Kursstatistik zeigt die Ergebnisse.",
+      "category": "Studium & Berufe · الدراسة والمهن",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Feierabend",
+      "form": "die Feierabende",
+      "ar": "نهاية يوم العمل",
+      "example": "Um sechs habe ich Feierabend.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "fleißig",
+      "form": "Adjektiv",
+      "ar": "مجتهد",
+      "example": "Sie ist sehr fleißig.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "haben",
+      "form": "hat gehabt",
+      "ar": "يملك / فعل مساعد",
+      "example": "Ich habe viel Zeit gehabt.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "laufen",
+      "form": "ist gelaufen",
+      "ar": "يجري / تسير الأمور",
+      "example": "Heute läuft alles gut.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "leer",
+      "form": "Adjektiv",
+      "ar": "فارغ",
+      "example": "Die Flasche ist leer.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "letzte / letzter",
+      "form": "Adjektiv",
+      "ar": "الماضي / الأخير",
+      "example": "Letzten Montag war ich krank.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "mal",
+      "form": "Adverb",
+      "ar": "مرة / للتلطيف",
+      "example": "Komm mal bitte her.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Professor",
+      "form": "die Professoren",
+      "ar": "أستاذ جامعي",
+      "example": "Der Professor hält eine Vorlesung.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Professorin",
+      "form": "die Professorinnen",
+      "ar": "أستاذة جامعية",
+      "example": "Die Professorin erklärt die Aufgabe.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Projekt",
+      "form": "die Projekte",
+      "ar": "مشروع",
+      "example": "Wir arbeiten an einem Projekt.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Semester",
+      "form": "die Semester",
+      "ar": "فصل دراسي جامعي",
+      "example": "Das Semester dauert sechs Monate.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "vorbei sein",
+      "form": "ist vorbei gewesen",
+      "ar": "ينتهي",
+      "example": "Die Prüfung ist vorbei.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "ebenso",
+      "form": "Adverb",
+      "ar": "كذلك / بالمثل",
+      "example": "Danke, ebenso!",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Partizip",
+      "form": "die Partizipien",
+      "ar": "صيغة اسم الفعل",
+      "example": "„Gelernt“ ist ein Partizip II.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Perfekt",
+      "form": "Singular",
+      "ar": "الماضي المركب",
+      "example": "Wir üben heute das Perfekt.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "sein",
+      "form": "ist gewesen",
+      "ar": "يكون / مساعد",
+      "example": "Ich bin in Berlin gewesen.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Prüfung",
+      "form": "die Prüfungen",
+      "ar": "امتحان",
+      "example": "Morgen habe ich eine Prüfung.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Statistik",
+      "form": "die Statistiken",
+      "ar": "إحصائية",
+      "example": "Wir lesen die Statistik.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Studio",
+      "form": "die Studios",
+      "ar": "استوديو",
+      "example": "Sie trainiert im Studio.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "trainieren",
+      "form": "hat trainiert",
+      "ar": "يتدرب",
+      "example": "Ich habe gestern trainiert.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Unicafé",
+      "form": "die Unicafés",
+      "ar": "مقهى الجامعة",
+      "example": "Wir treffen uns im Unicafé.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "beide",
+      "form": "Pronomen",
+      "ar": "كلاهما",
+      "example": "Beide haben gelernt.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "kaum",
+      "form": "Adverb",
+      "ar": "بالكاد / تقريبًا لا",
+      "example": "Ich habe kaum Zeit.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "nehmen",
+      "form": "hat genommen",
+      "ar": "يأخذ",
+      "example": "Sie hat den Bus genommen.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Anhang",
+      "form": "die Anhänge",
+      "ar": "مرفق / ملحق",
+      "example": "Das Foto ist im Anhang.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Liste",
+      "form": "die Listen",
+      "ar": "قائمة",
+      "example": "Schreib deinen Namen auf die Liste.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Aufgabe",
+      "form": "die Aufgaben",
+      "ar": "مهمة / تمرين",
+      "example": "Die Aufgabe ist leicht.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "mischen",
+      "form": "hat gemischt",
+      "ar": "يخلط",
+      "example": "Er mischt die Farben.",
+      "category": "Mein Tag · يومي والدراسة",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Agentur für Arbeit",
+      "form": "Singular",
+      "ar": "وكالة التوظيف",
+      "example": "Ich frage bei der Agentur für Arbeit nach.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "arbeitslos",
+      "form": "Adjektiv",
+      "ar": "عاطل عن العمل",
+      "example": "Mein Nachbar ist arbeitslos.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Bewerbung",
+      "form": "die Bewerbungen",
+      "ar": "طلب توظيف",
+      "example": "Ich schreibe eine Bewerbung.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "durch",
+      "form": "+ Akkusativ",
+      "ar": "عن طريق / خلال",
+      "example": "Sie hat den Job durch eine Anzeige gefunden.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Ehefrau",
+      "form": "die Ehefrauen",
+      "ar": "الزوجة",
+      "example": "Seine Ehefrau arbeitet auch hier.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Ehemann",
+      "form": "die Ehemänner",
+      "ar": "الزوج",
+      "example": "Ihr Ehemann ist Lehrer.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "eilig",
+      "form": "Adjektiv",
+      "ar": "مستعجل",
+      "example": "Ich habe es eilig.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "fliegen",
+      "form": "ist geflogen",
+      "ar": "يطير / يسافر بالطائرة",
+      "example": "Wir sind nach Köln geflogen.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "freundlich",
+      "form": "Adjektiv",
+      "ar": "ودود",
+      "example": "Die Kollegen sind freundlich.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "früher",
+      "form": "Adverb",
+      "ar": "سابقًا",
+      "example": "Früher habe ich in Kairo gearbeitet.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Heimat",
+      "form": "Singular",
+      "ar": "الوطن / الموطن",
+      "example": "Meine Heimat ist Ägypten.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Hotelchef",
+      "form": "die Hotelchefs",
+      "ar": "مدير الفندق",
+      "example": "Der Hotelchef sucht Personal.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Hotelchefin",
+      "form": "die Hotelchefinnen",
+      "ar": "مديرة الفندق",
+      "example": "Die Hotelchefin ruft mich an.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Internet",
+      "form": "Singular",
+      "ar": "الإنترنت",
+      "example": "Ich suche im Internet.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Job",
+      "form": "die Jobs",
+      "ar": "وظيفة",
+      "example": "Er hat einen neuen Job.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Jobportal",
+      "form": "die Jobportale",
+      "ar": "منصة وظائف",
+      "example": "Auf dem Jobportal gibt es viele Stellen.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "nur noch",
+      "form": "Ausdruck",
+      "ar": "لم يتبقَّ سوى",
+      "example": "Ich habe nur noch zwei Aufgaben.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Profil",
+      "form": "die Profile",
+      "ar": "ملف شخصي",
+      "example": "Das Profil ist noch nicht fertig.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Sekretär",
+      "form": "die Sekretäre",
+      "ar": "سكرتير",
+      "example": "Der Sekretär beantwortet E-Mails.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Sekretärin",
+      "form": "die Sekretärinnen",
+      "ar": "سكرتيرة",
+      "example": "Die Sekretärin arbeitet im Büro.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Stelle",
+      "form": "die Stellen",
+      "ar": "وظيفة شاغرة / مكان",
+      "example": "Die Praxis bietet eine Stelle an.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Ortsveränderung",
+      "form": "die Ortsveränderungen",
+      "ar": "انتقال من مكان لآخر",
+      "example": "Gehen ist hier eine Ortsveränderung.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Angebot",
+      "form": "die Angebote",
+      "ar": "عرض",
+      "example": "Die Firma macht ein Angebot.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Nachrichten",
+      "form": "Plural",
+      "ar": "الأخبار",
+      "example": "Ich lese morgens die Nachrichten.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "normal",
+      "form": "Adjektiv",
+      "ar": "عادي",
+      "example": "Das ist ganz normal.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Spaziergang",
+      "form": "die Spaziergänge",
+      "ar": "نزهة",
+      "example": "Nach dem Essen machen wir einen Spaziergang.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Tennisplatz",
+      "form": "die Tennisplätze",
+      "ar": "ملعب تنس",
+      "example": "Wir treffen uns am Tennisplatz.",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "wirklich",
+      "form": "Adverb",
+      "ar": "حقًا",
+      "example": "Hast du wirklich keine Zeit?",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "her",
+      "form": "Adverb",
+      "ar": "إلى هنا",
+      "example": "Komm bitte her!",
+      "category": "Der Weg zum Job · البحث عن عمل",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Anruf",
+      "form": "die Anrufe",
+      "ar": "اتصال هاتفي",
+      "example": "Danke für Ihren Anruf.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Durchwahl",
+      "form": "die Durchwahlen",
+      "ar": "الرقم الداخلي",
+      "example": "Wie ist Ihre Durchwahl?",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "verbinden",
+      "form": "hat verbunden",
+      "ar": "يحوّل المكالمة / يربط",
+      "example": "Ich verbinde Sie mit Herrn Klein.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "bestimmt",
+      "form": "Adjektiv / Adverb",
+      "ar": "محدد / بالتأكيد",
+      "example": "Suchen Sie eine bestimmte Person?",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "sich melden",
+      "form": "hat sich gemeldet",
+      "ar": "يتواصل / يرد",
+      "example": "Ich melde mich morgen wieder.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "Wie bitte?",
+      "form": "Redemittel",
+      "ar": "عفوًا؟ / ماذا قلت؟",
+      "example": "Wie bitte? Können Sie das wiederholen?",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Anschluss",
+      "form": "die Anschlüsse",
+      "ar": "خط / اتصال",
+      "example": "Der Anschluss funktioniert nicht.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "besetzt",
+      "form": "Adjektiv",
+      "ar": "مشغول",
+      "example": "Die Leitung ist besetzt.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Computerfirma",
+      "form": "die Computerfirmen",
+      "ar": "شركة حاسوب",
+      "example": "Er arbeitet bei einer Computerfirma.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Computerproblem",
+      "form": "die Computerprobleme",
+      "ar": "مشكلة حاسوب",
+      "example": "Ich habe ein Computerproblem.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "vorspielen",
+      "form": "hat vorgespielt",
+      "ar": "يمثل مشهدًا / يعرض",
+      "example": "Wir spielen das Gespräch vor.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "nachfragen",
+      "form": "hat nachgefragt",
+      "ar": "يستفسر",
+      "example": "Ich frage morgen noch einmal nach.",
+      "category": "Ein Anruf · مكالمة مهنية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Anfang",
+      "form": "die Anfänge",
+      "ar": "البداية",
+      "example": "Am Anfang war es schwer.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Attraktion",
+      "form": "die Attraktionen",
+      "ar": "عامل جذب / معلم",
+      "example": "Das Fest hat viele Attraktionen.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Ausland",
+      "form": "Singular",
+      "ar": "الخارج",
+      "example": "Ich möchte im Ausland arbeiten.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "berühmt",
+      "form": "Adjektiv",
+      "ar": "مشهور",
+      "example": "Die Stadt ist berühmt.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Bühne",
+      "form": "die Bühnen",
+      "ar": "خشبة المسرح",
+      "example": "Die Musiker stehen auf der Bühne.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Ende",
+      "form": "die Enden",
+      "ar": "النهاية",
+      "example": "Am Ende sind alle zufrieden.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Festspiel",
+      "form": "die Festspiele",
+      "ar": "مهرجان فني",
+      "example": "Die Festspiele beginnen im Juli.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Händler",
+      "form": "die Händler",
+      "ar": "تاجر",
+      "example": "Der Händler verkauft Obst.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Händlerin",
+      "form": "die Händlerinnen",
+      "ar": "تاجرة",
+      "example": "Die Händlerin hat einen Stand.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "insgesamt",
+      "form": "Adverb",
+      "ar": "إجمالًا",
+      "example": "Insgesamt arbeiten dort zehn Personen.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Karussell",
+      "form": "die Karussells",
+      "ar": "أرجوحة دوارة",
+      "example": "Die Kinder fahren Karussell.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "das Kulturfestival",
+      "form": "die Kulturfestivals",
+      "ar": "مهرجان ثقافي",
+      "example": "Das Kulturfestival ist im Sommer.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Oper",
+      "form": "die Opern",
+      "ar": "أوبرا",
+      "example": "Wir gehen in die Oper.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "stattfinden",
+      "form": "hat stattgefunden",
+      "ar": "يُقام / يحدث",
+      "example": "Das Konzert hat gestern stattgefunden.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Stollen",
+      "form": "die Stollen",
+      "ar": "كعكة عيد الميلاد التقليدية",
+      "example": "Auf dem Markt gibt es Stollen.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "verkaufen",
+      "form": "hat verkauft",
+      "ar": "يبيع",
+      "example": "Sie verkauft Bücher.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Ware",
+      "form": "die Waren",
+      "ar": "بضاعة",
+      "example": "Die Waren sind schon da.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Weihnachtsmarkt",
+      "form": "die Weihnachtsmärkte",
+      "ar": "سوق عيد الميلاد",
+      "example": "Der Weihnachtsmarkt öffnet heute.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Zuschauer",
+      "form": "die Zuschauer",
+      "ar": "مشاهد",
+      "example": "Viele Zuschauer warten.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Zuschauerin",
+      "form": "die Zuschauerinnen",
+      "ar": "مشاهدة",
+      "example": "Die Zuschauerin ist begeistert.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Veranstaltung",
+      "form": "die Veranstaltungen",
+      "ar": "فعالية",
+      "example": "Die Veranstaltung dauert zwei Stunden.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Statist",
+      "form": "die Statisten",
+      "ar": "ممثل إضافي",
+      "example": "Er arbeitet als Statist.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "die Statistin",
+      "form": "die Statistinnen",
+      "ar": "ممثلة إضافية",
+      "example": "Sie ist Statistin im Film.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Saisonjob",
+      "form": "die Saisonjobs",
+      "ar": "وظيفة موسمية",
+      "example": "Im Sommer sucht er einen Saisonjob.",
+      "category": "Jobs rund ums Jahr · الوظائف الموسمية",
+      "source": "Glossar Netzwerk neu A1 · 42–45"
+    },
+    {
+      "de": "der Beruf",
+      "form": "die Berufe",
+      "ar": "مهنة",
+      "example": "Was bist du von Beruf?",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Ausbildung",
+      "form": "die Ausbildungen",
+      "ar": "تدريب مهني",
+      "example": "Ich mache eine Ausbildung.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "das Vorstellungsgespräch",
+      "form": "die Vorstellungsgespräche",
+      "ar": "مقابلة عمل",
+      "example": "Morgen habe ich ein Vorstellungsgespräch.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "das Gehalt",
+      "form": "die Gehälter",
+      "ar": "الراتب",
+      "example": "Das Gehalt ist gut.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "anstrengend",
+      "form": "Adjektiv",
+      "ar": "مرهق",
+      "example": "Der Arbeitstag war anstrengend.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Vorlesung",
+      "form": "die Vorlesungen",
+      "ar": "محاضرة جامعية",
+      "example": "Die Vorlesung beginnt um acht.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Arbeitgeber",
+      "form": "die Arbeitgeber",
+      "ar": "صاحب العمل",
+      "example": "Mein Arbeitgeber ist ein Krankenhaus.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Arbeitnehmer",
+      "form": "die Arbeitnehmer",
+      "ar": "موظف / عامل",
+      "example": "Der Arbeitnehmer hat Urlaub.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "das Arbeitsklima",
+      "form": "Singular",
+      "ar": "أجواء العمل",
+      "example": "Das Arbeitsklima ist gut.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Arbeitserfahrung",
+      "form": "die Arbeitserfahrungen",
+      "ar": "خبرة العمل",
+      "example": "Ich habe schon Arbeitserfahrung.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Arbeitskollege",
+      "form": "die Arbeitskollegen",
+      "ar": "زميل العمل",
+      "example": "Mein Arbeitskollege hilft mir.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Arbeitskollegin",
+      "form": "die Arbeitskolleginnen",
+      "ar": "زميلة العمل",
+      "example": "Ich spreche mit meiner Arbeitskollegin.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Arbeitslosigkeit",
+      "form": "Singular",
+      "ar": "البطالة",
+      "example": "Die Arbeitslosigkeit ist ein Problem.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Berufsausbildung",
+      "form": "die Berufsausbildungen",
+      "ar": "تأهيل مهني",
+      "example": "Die Berufsausbildung dauert drei Jahre.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Arbeitswoche",
+      "form": "die Arbeitswochen",
+      "ar": "أسبوع العمل",
+      "example": "Meine Arbeitswoche beginnt am Montag.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Arbeitszeit",
+      "form": "die Arbeitszeiten",
+      "ar": "ساعات العمل",
+      "example": "Meine Arbeitszeit ist von acht bis vier.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Arbeitstätigkeit",
+      "form": "die Arbeitstätigkeiten",
+      "ar": "نشاط العمل",
+      "example": "Die Arbeitstätigkeit ist vielfältig.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Anzeige",
+      "form": "die Anzeigen",
+      "ar": "إعلان",
+      "example": "Ich habe die Anzeige gelesen.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "sich bewerben",
+      "form": "hat sich beworben",
+      "ar": "يتقدم بطلب",
+      "example": "Ich bewerbe mich bei der Klinik um eine Stelle.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "zufrieden",
+      "form": "mit + Dativ",
+      "ar": "راضٍ",
+      "example": "Ich bin mit meiner Arbeit zufrieden.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "unzufrieden",
+      "form": "mit + Dativ",
+      "ar": "غير راضٍ",
+      "example": "Er ist mit dem Gehalt unzufrieden.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Vorteil",
+      "form": "die Vorteile",
+      "ar": "ميزة",
+      "example": "Ein Vorteil ist die kurze Arbeitszeit.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Nachteil",
+      "form": "die Nachteile",
+      "ar": "عيب",
+      "example": "Ein Nachteil ist der lange Arbeitsweg.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "Geld verdienen",
+      "form": "hat Geld verdient",
+      "ar": "يكسب مالًا",
+      "example": "Sie verdient ihr eigenes Geld.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "Feierabend machen",
+      "form": "hat Feierabend gemacht",
+      "ar": "ينهي عمله",
+      "example": "Um fünf mache ich Feierabend.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "zurückrufen",
+      "form": "hat zurückgerufen",
+      "ar": "يعاود الاتصال",
+      "example": "Sie hat mich zurückgerufen.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Bildschirm",
+      "form": "die Bildschirme",
+      "ar": "شاشة",
+      "example": "Der Bildschirm ist schwarz.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Leitung",
+      "form": "die Leitungen",
+      "ar": "خط هاتفي / إدارة",
+      "example": "Die Leitung ist gerade besetzt.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Anmeldung",
+      "form": "die Anmeldungen",
+      "ar": "التسجيل",
+      "example": "Die Anmeldung ist bis Freitag möglich.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Termin",
+      "form": "die Termine",
+      "ar": "موعد",
+      "example": "Ich habe einen Termin bei der Chefin.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Dienst",
+      "form": "die Dienste",
+      "ar": "نوبة خدمة / عمل",
+      "example": "Ich habe heute Frühdienst.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "der Krankenpfleger",
+      "form": "die Krankenpfleger",
+      "ar": "ممرض",
+      "example": "Er arbeitet als Krankenpfleger.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "die Pflegefachkraft",
+      "form": "die Pflegefachkräfte",
+      "ar": "مختص تمريض مؤهل",
+      "example": "Die Klinik sucht eine Pflegefachkraft.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "morgens / abends",
+      "form": "Adverb",
+      "ar": "كل صباح / مساء",
+      "example": "Morgens fahre ich zur Arbeit.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    },
+    {
+      "de": "montags / freitags",
+      "form": "Adverb",
+      "ar": "كل اثنين / جمعة",
+      "example": "Freitags habe ich frei.",
+      "category": "Erweiterung · من مذكرة المدرس وتطبيقات العمل",
+      "source": "مذكرة الفصل + تطبيق إضافي"
+    }
+  ]
+}

@@ -1,0 +1,2828 @@
+{
+  "chapter": {
+    "id": "A1-3",
+    "num": 3,
+    "level": "A1",
+    "title": "In Hamburg",
+    "ar": "في هامبورغ: المدينة والمواصلات والطريق والمواعيد",
+    "topics": [],
+    "rule": "الأداة المحددة der/die/das تُستخدم للمعلوم، ein/eine للتعريف الأول؛ في Nominativ ينفي kein/keine اسمًا نكرة، بينما nicht ينفي الصفة أو الفعل أو العبارة. Imperativ مع Sie: فعل + Sie.",
+    "words": [
+      {
+        "de": "die Stadttour",
+        "ar": "جولة في المدينة"
+      },
+      {
+        "de": "die Station",
+        "ar": "محطة"
+      },
+      {
+        "de": "der Bahnhof",
+        "ar": "محطة قطار"
+      },
+      {
+        "de": "die Bauzeit",
+        "ar": "مدة البناء"
+      },
+      {
+        "de": "der Besucher",
+        "ar": "زائر"
+      },
+      {
+        "de": "die Besucherin",
+        "ar": "زائرة"
+      },
+      {
+        "de": "bis",
+        "ar": "حتى"
+      },
+      {
+        "de": "breit",
+        "ar": "عريض"
+      },
+      {
+        "de": "erste / erster",
+        "ar": "الأول"
+      },
+      {
+        "de": "der Euro",
+        "ar": "يورو"
+      },
+      {
+        "de": "hoch",
+        "ar": "مرتفع"
+      },
+      {
+        "de": "die Kirche",
+        "ar": "كنيسة"
+      },
+      {
+        "de": "das Konzert",
+        "ar": "حفلة موسيقية"
+      },
+      {
+        "de": "das Konzerthaus",
+        "ar": "دار حفلات"
+      },
+      {
+        "de": "die Kosten",
+        "ar": "التكاليف"
+      },
+      {
+        "de": "der Meter",
+        "ar": "متر"
+      },
+      {
+        "de": "die Mitte",
+        "ar": "الوسط"
+      },
+      {
+        "de": "das Rathaus",
+        "ar": "دار البلدية"
+      },
+      {
+        "de": "der Star",
+        "ar": "نجم مشهور"
+      },
+      {
+        "de": "der Turm",
+        "ar": "برج"
+      },
+      {
+        "de": "über",
+        "ar": "أكثر من / فوق"
+      },
+      {
+        "de": "auf",
+        "ar": "على"
+      },
+      {
+        "de": "bis zu",
+        "ar": "حتى حد أقصى"
+      },
+      {
+        "de": "circa",
+        "ar": "تقريبًا"
+      },
+      {
+        "de": "da",
+        "ar": "هناك / هنا"
+      },
+      {
+        "de": "dem",
+        "ar": "أداة الداتيف للمذكر والمحايد"
+      },
+      {
+        "de": "der Fluss",
+        "ar": "نهر"
+      },
+      {
+        "de": "der Hafen",
+        "ar": "ميناء"
+      },
+      {
+        "de": "in",
+        "ar": "في / خلال"
+      },
+      {
+        "de": "das Meer",
+        "ar": "بحر"
+      },
+      {
+        "de": "der Mensch",
+        "ar": "إنسان"
+      },
+      {
+        "de": "nach",
+        "ar": "إلى مدينة أو بلد بلا أداة"
+      },
+      {
+        "de": "das Schiff",
+        "ar": "سفينة"
+      },
+      {
+        "de": "sehen",
+        "ar": "يرى"
+      },
+      {
+        "de": "das Symbol",
+        "ar": "رمز"
+      },
+      {
+        "de": "der Zug",
+        "ar": "قطار"
+      },
+      {
+        "de": "die Ausstellung",
+        "ar": "معرض"
+      },
+      {
+        "de": "die Brücke",
+        "ar": "جسر"
+      },
+      {
+        "de": "lang",
+        "ar": "طويل"
+      },
+      {
+        "de": "der Ort",
+        "ar": "مكان / بلدة"
+      },
+      {
+        "de": "Grüezi",
+        "ar": "مرحبًا في سويسرا"
+      },
+      {
+        "de": "Grüß Gott",
+        "ar": "تحية في جنوب ألمانيا والنمسا"
+      },
+      {
+        "de": "das Hotel",
+        "ar": "فندق"
+      },
+      {
+        "de": "Moin",
+        "ar": "تحية شمال ألمانيا"
+      },
+      {
+        "de": "so",
+        "ar": "هكذا"
+      },
+      {
+        "de": "die Taxifahrt",
+        "ar": "رحلة تاكسي"
+      },
+      {
+        "de": "der Weg",
+        "ar": "طريق"
+      },
+      {
+        "de": "interessant",
+        "ar": "ممتع / شيق"
+      },
+      {
+        "de": "die Kunsthalle",
+        "ar": "قاعة فنون"
+      },
+      {
+        "de": "die Lösung",
+        "ar": "حل"
+      },
+      {
+        "de": "okay",
+        "ar": "حسنًا"
+      },
+      {
+        "de": "der Plan",
+        "ar": "خريطة / خطة"
+      },
+      {
+        "de": "rechts",
+        "ar": "يمينًا"
+      },
+      {
+        "de": "richtig",
+        "ar": "صحيح"
+      },
+      {
+        "de": "schon",
+        "ar": "بالفعل"
+      },
+      {
+        "de": "schön",
+        "ar": "جميل"
+      },
+      {
+        "de": "der See",
+        "ar": "بحيرة"
+      },
+      {
+        "de": "zeichnen",
+        "ar": "يرسم"
+      },
+      {
+        "de": "aufstehen",
+        "ar": "ينهض"
+      },
+      {
+        "de": "bilden",
+        "ar": "يشكّل"
+      },
+      {
+        "de": "die Gruppe",
+        "ar": "مجموعة"
+      },
+      {
+        "de": "passend",
+        "ar": "مناسب"
+      },
+      {
+        "de": "unbestimmt",
+        "ar": "نكرة / غير محدد"
+      },
+      {
+        "de": "das Haus",
+        "ar": "بيت"
+      },
+      {
+        "de": "der Satz",
+        "ar": "جملة"
+      },
+      {
+        "de": "doppelt",
+        "ar": "مزدوج"
+      },
+      {
+        "de": "der Konsonant",
+        "ar": "حرف ساكن"
+      },
+      {
+        "de": "der Vokal",
+        "ar": "حرف متحرك"
+      },
+      {
+        "de": "vor",
+        "ar": "قبل / أمام"
+      },
+      {
+        "de": "der Arm",
+        "ar": "ذراع"
+      },
+      {
+        "de": "klopfen",
+        "ar": "يطرق"
+      },
+      {
+        "de": "kreisen",
+        "ar": "يدور"
+      },
+      {
+        "de": "der Tisch",
+        "ar": "طاولة"
+      },
+      {
+        "de": "die Bildgeschichte",
+        "ar": "قصة بالصور"
+      },
+      {
+        "de": "der Bus",
+        "ar": "أتوبيس"
+      },
+      {
+        "de": "das Fahrrad",
+        "ar": "دراجة"
+      },
+      {
+        "de": "die U-Bahn",
+        "ar": "مترو"
+      },
+      {
+        "de": "zeigen",
+        "ar": "يشير / يعرض"
+      },
+      {
+        "de": "zu Fuß",
+        "ar": "مشيًا"
+      },
+      {
+        "de": "das Flugzeug",
+        "ar": "طائرة"
+      },
+      {
+        "de": "die S-Bahn",
+        "ar": "قطار ضواحي"
+      },
+      {
+        "de": "die Straßenbahn",
+        "ar": "ترام"
+      },
+      {
+        "de": "aber",
+        "ar": "لكن"
+      },
+      {
+        "de": "also",
+        "ar": "إذن"
+      },
+      {
+        "de": "das Bild",
+        "ar": "صورة"
+      },
+      {
+        "de": "die Fahrkarte",
+        "ar": "تذكرة سفر"
+      },
+      {
+        "de": "das Glück",
+        "ar": "حظ / سعادة"
+      },
+      {
+        "de": "heute",
+        "ar": "اليوم"
+      },
+      {
+        "de": "jetzt",
+        "ar": "الآن"
+      },
+      {
+        "de": "schnell",
+        "ar": "سريع"
+      },
+      {
+        "de": "der Test",
+        "ar": "اختبار"
+      },
+      {
+        "de": "die Konzertkarte",
+        "ar": "تذكرة حفلة"
+      },
+      {
+        "de": "der Negationsartikel",
+        "ar": "أداة نفي الاسم"
+      },
+      {
+        "de": "links",
+        "ar": "يسارًا"
+      },
+      {
+        "de": "die Wegbeschreibung",
+        "ar": "وصف الطريق"
+      },
+      {
+        "de": "geradeaus",
+        "ar": "إلى الأمام"
+      },
+      {
+        "de": "der Dank",
+        "ar": "الشكر"
+      },
+      {
+        "de": "einfach",
+        "ar": "بسيط"
+      },
+      {
+        "de": "genau",
+        "ar": "بالضبط"
+      },
+      {
+        "de": "der Imperativ",
+        "ar": "صيغة الأمر"
+      },
+      {
+        "de": "das Mal",
+        "ar": "مرة"
+      },
+      {
+        "de": "der Markt",
+        "ar": "سوق"
+      },
+      {
+        "de": "der Park",
+        "ar": "حديقة عامة"
+      },
+      {
+        "de": "der Start",
+        "ar": "بداية"
+      },
+      {
+        "de": "würfeln",
+        "ar": "يرمي النرد"
+      },
+      {
+        "de": "das Ziel",
+        "ar": "هدف / وجهة"
+      },
+      {
+        "de": "an",
+        "ar": "في / عند"
+      },
+      {
+        "de": "der Chor",
+        "ar": "جوقة"
+      },
+      {
+        "de": "deutschsprachig",
+        "ar": "ناطق بالألمانية"
+      },
+      {
+        "de": "diese / dieser",
+        "ar": "هذه / هذا"
+      },
+      {
+        "de": "dirigieren",
+        "ar": "يقود فرقة موسيقية"
+      },
+      {
+        "de": "das Event",
+        "ar": "فعالية"
+      },
+      {
+        "de": "das Festival",
+        "ar": "مهرجان"
+      },
+      {
+        "de": "der Film",
+        "ar": "فيلم"
+      },
+      {
+        "de": "der Filmfan",
+        "ar": "محب أفلام"
+      },
+      {
+        "de": "der Gast",
+        "ar": "ضيف"
+      },
+      {
+        "de": "ihr / ihre",
+        "ar": "ملكها / ملكهم حسب السياق"
+      },
+      {
+        "de": "das Orchester",
+        "ar": "أوركسترا"
+      },
+      {
+        "de": "die Produktion",
+        "ar": "إنتاج"
+      },
+      {
+        "de": "das Publikum",
+        "ar": "جمهور"
+      },
+      {
+        "de": "der Regisseur",
+        "ar": "مخرج"
+      },
+      {
+        "de": "die Regisseurin",
+        "ar": "مخرجة"
+      },
+      {
+        "de": "das Requiem",
+        "ar": "قداس جنائزي موسيقي"
+      },
+      {
+        "de": "der Schauspieler",
+        "ar": "ممثل"
+      },
+      {
+        "de": "die Schauspielerin",
+        "ar": "ممثلة"
+      },
+      {
+        "de": "sein / seine",
+        "ar": "ملكه"
+      },
+      {
+        "de": "der Solist",
+        "ar": "عازف منفرد"
+      },
+      {
+        "de": "die Solistin",
+        "ar": "عازفة منفردة"
+      },
+      {
+        "de": "das Theater-Festival",
+        "ar": "مهرجان مسرح"
+      },
+      {
+        "de": "das Ticket",
+        "ar": "تذكرة"
+      },
+      {
+        "de": "die Welt",
+        "ar": "العالم"
+      },
+      {
+        "de": "ähnlich",
+        "ar": "مشابه"
+      },
+      {
+        "de": "finden",
+        "ar": "يجد / يرى في رأيه"
+      },
+      {
+        "de": "der Januar",
+        "ar": "يناير"
+      },
+      {
+        "de": "der Februar",
+        "ar": "فبراير"
+      },
+      {
+        "de": "der März",
+        "ar": "مارس"
+      },
+      {
+        "de": "der April",
+        "ar": "أبريل"
+      },
+      {
+        "de": "der Mai",
+        "ar": "مايو"
+      },
+      {
+        "de": "der Juni",
+        "ar": "يونيو"
+      },
+      {
+        "de": "der Juli",
+        "ar": "يوليو"
+      },
+      {
+        "de": "der August",
+        "ar": "أغسطس"
+      },
+      {
+        "de": "der September",
+        "ar": "سبتمبر"
+      },
+      {
+        "de": "der Oktober",
+        "ar": "أكتوبر"
+      },
+      {
+        "de": "der November",
+        "ar": "نوفمبر"
+      },
+      {
+        "de": "der Dezember",
+        "ar": "ديسمبر"
+      },
+      {
+        "de": "der Frühling",
+        "ar": "الربيع"
+      },
+      {
+        "de": "der Sommer",
+        "ar": "الصيف"
+      },
+      {
+        "de": "der Herbst",
+        "ar": "الخريف"
+      },
+      {
+        "de": "der Winter",
+        "ar": "الشتاء"
+      },
+      {
+        "de": "der Monat",
+        "ar": "شهر"
+      },
+      {
+        "de": "die Jahreszeit",
+        "ar": "فصل السنة"
+      },
+      {
+        "de": "das Plakat",
+        "ar": "ملصق"
+      },
+      {
+        "de": "das Adjektiv",
+        "ar": "صفة"
+      },
+      {
+        "de": "das Ding",
+        "ar": "شيء"
+      },
+      {
+        "de": "die Position",
+        "ar": "موضع"
+      },
+      {
+        "de": "stellen",
+        "ar": "يضع / يطرح"
+      },
+      {
+        "de": "die Haltestelle",
+        "ar": "موقف مواصلات"
+      },
+      {
+        "de": "das Gleis",
+        "ar": "رصيف/مسار قطار"
+      },
+      {
+        "de": "abfahren",
+        "ar": "ينطلق"
+      },
+      {
+        "de": "ankommen",
+        "ar": "يصل"
+      },
+      {
+        "de": "gegenüber",
+        "ar": "مقابل"
+      },
+      {
+        "de": "die Kreuzung",
+        "ar": "تقاطع"
+      },
+      {
+        "de": "die Ampel",
+        "ar": "إشارة مرور"
+      },
+      {
+        "de": "abbiegen",
+        "ar": "ينعطف"
+      },
+      {
+        "de": "die Ecke",
+        "ar": "ناصية"
+      },
+      {
+        "de": "die Entfernung",
+        "ar": "المسافة"
+      },
+      {
+        "de": "die Innenstadt",
+        "ar": "وسط المدينة"
+      },
+      {
+        "de": "der Stadtplan",
+        "ar": "خريطة المدينة"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Hier ist kein Bahnhof. Der Bahnhof ist nicht weit.",
+        "ar": "لا توجد محطة قطار هنا. المحطة ليست بعيدة."
+      },
+      {
+        "de": "Gehen Sie geradeaus und dann rechts.",
+        "ar": "اذهب مباشرة ثم يمينًا من فضلك."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das ist ___ U-Bahn.",
+        "correct": "keine",
+        "options": [
+          "keine",
+          "kein",
+          "nicht eine"
+        ],
+        "why": "die U-Bahn → keine."
+      },
+      {
+        "stem": "Der Bahnhof ist ___ weit.",
+        "correct": "nicht",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "why": "نفي الصفة بـ nicht."
+      },
+      {
+        "stem": "Das ist ___ Rathaus.",
+        "correct": "ein",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "why": "das Rathaus: Nominativ محايد ein."
+      },
+      {
+        "stem": "Das ist ___ Kirche.",
+        "correct": "eine",
+        "options": [
+          "eine",
+          "ein",
+          "einen"
+        ],
+        "why": "die Kirche مؤنث."
+      },
+      {
+        "stem": "Hier ist ___ Bahnhof.",
+        "correct": "ein",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "why": "مع sein نستخدم Nominativ: der Bahnhof/ein."
+      },
+      {
+        "stem": "___ Züge sind schnell.",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "why": "أداة الجمع die."
+      },
+      {
+        "stem": "Das ist ein Museum. ___ Museum ist neu.",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "why": "مرجع معلوم ومحايد."
+      },
+      {
+        "stem": "Hier ist eine Brücke. ___ Brücke ist alt.",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "why": "مؤنث معلوم."
+      },
+      {
+        "stem": "Das ist ___ Hotel, das ist eine Schule.",
+        "correct": "kein",
+        "options": [
+          "kein",
+          "keine",
+          "nicht"
+        ],
+        "why": "kein + اسم محايد نكرة."
+      },
+      {
+        "stem": "Das sind ___ Busse.",
+        "correct": "keine",
+        "options": [
+          "keine",
+          "kein",
+          "keinen"
+        ],
+        "why": "الجمع في Nominativ keine."
+      },
+      {
+        "stem": "Der Turm ist ___ hoch.",
+        "correct": "nicht",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "why": "نفي الصفة nicht."
+      },
+      {
+        "stem": "Ich kenne Hamburg ___.",
+        "correct": "nicht",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "why": "نفي الفعل."
+      },
+      {
+        "stem": "Gehen ___ geradeaus!",
+        "correct": "Sie",
+        "options": [
+          "Sie",
+          "du",
+          "ich"
+        ],
+        "why": "الأمر الرسمي فعل + Sie."
+      },
+      {
+        "stem": "___ Sie bitte links ab!",
+        "correct": "Biegen",
+        "options": [
+          "Biegen",
+          "Biegst",
+          "Biegt"
+        ],
+        "why": "مع Sie المصدر + Sie."
+      },
+      {
+        "stem": "Die Straße ist ___.",
+        "correct": "breit",
+        "options": [
+          "breit",
+          "der breit",
+          "breiten"
+        ],
+        "why": "بعد sein الصفة غير مصرفة."
+      },
+      {
+        "stem": "Der Bus fährt ___ Berlin.",
+        "correct": "nach",
+        "options": [
+          "nach",
+          "aus der",
+          "von der"
+        ],
+        "why": "nach للمدينة كوجهة."
+      },
+      {
+        "stem": "Ich fahre mit ___ Zug.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "why": "mit + Dativ مذكر."
+      },
+      {
+        "stem": "Ich fahre mit ___ U-Bahn.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "why": "mit + Dativ مؤنث."
+      },
+      {
+        "stem": "Wir sind ___ Hotel.",
+        "correct": "im",
+        "options": [
+          "im",
+          "ins",
+          "zum"
+        ],
+        "why": "موقع ثابت in dem."
+      },
+      {
+        "stem": "Ich gehe ___ Museum.",
+        "correct": "ins",
+        "options": [
+          "ins",
+          "im",
+          "am"
+        ],
+        "why": "وجهة إلى الداخل in das."
+      },
+      {
+        "stem": "Die Veranstaltung ist ___ Mai.",
+        "correct": "im",
+        "options": [
+          "im",
+          "am",
+          "um"
+        ],
+        "why": "الشهر im."
+      },
+      {
+        "stem": "Das Konzert ist ___ Samstag.",
+        "correct": "am",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "why": "اليوم am."
+      },
+      {
+        "stem": "Der Zug fährt ___ neun Uhr ab.",
+        "correct": "um",
+        "options": [
+          "um",
+          "im",
+          "am"
+        ],
+        "why": "الساعة um."
+      },
+      {
+        "stem": "Das Café ist von neun ___ zwölf offen.",
+        "correct": "bis",
+        "options": [
+          "bis",
+          "über",
+          "mit"
+        ],
+        "why": "von…bis."
+      },
+      {
+        "stem": "Welche Jahreszeit kommt nach dem Sommer?",
+        "correct": "Herbst",
+        "options": [
+          "Herbst",
+          "Frühling",
+          "Winter"
+        ],
+        "why": "الصيف ثم الخريف."
+      },
+      {
+        "stem": "Welcher Monat kommt nach März?",
+        "correct": "April",
+        "options": [
+          "April",
+          "Mai",
+          "Februar"
+        ],
+        "why": "الشهر الرابع أبريل."
+      },
+      {
+        "stem": "Wie heißt der Plural von der Bahnhof?",
+        "correct": "die Bahnhöfe",
+        "options": [
+          "die Bahnhöfe",
+          "die Bahnhofs",
+          "die Bahnhofen"
+        ],
+        "why": "Umlaut + e."
+      },
+      {
+        "stem": "Was bedeutet geradeaus?",
+        "correct": "إلى الأمام مباشرة",
+        "options": [
+          "إلى الأمام مباشرة",
+          "يمينًا",
+          "يسارًا"
+        ],
+        "why": "اتجاه مستقيم."
+      },
+      {
+        "stem": "Welcher Artikel passt zu Rathaus?",
+        "correct": "das",
+        "options": [
+          "das",
+          "der",
+          "die"
+        ],
+        "why": "آخر جزء Haus محايد."
+      },
+      {
+        "stem": "Welcher Artikel passt zu Fahrkarte?",
+        "correct": "die",
+        "options": [
+          "die",
+          "das",
+          "der"
+        ],
+        "why": "Karte مؤنث."
+      },
+      {
+        "stem": "„Moin“ hört man besonders in …",
+        "correct": "Norddeutschland.",
+        "options": [
+          "Norddeutschland.",
+          "einem formellen Brief.",
+          "Italien."
+        ],
+        "why": "تحية شائعة في الشمال."
+      },
+      {
+        "stem": "Das Hotel ist schon da: schon bedeutet …",
+        "correct": "بالفعل",
+        "options": [
+          "بالفعل",
+          "جميل",
+          "بعيد"
+        ],
+        "why": "لا تخلط schon وschön."
+      }
+    ],
+    "speaking": "اتكلم دقيقة: صف مدينتك ومعلمَين وطريقًا من محطة إلى مكان. ثم اسأل شريكك عن الطريق.",
+    "writing": "اكتب رسالة 6–8 جمل لصديق يزورك: أين تلتقيان ومتى وكيف يصل من المحطة، واقترح معلمين في المدينة.",
+    "model": "Hallo Lina, wir treffen uns am Samstag um elf Uhr am Bahnhof. Gehe geradeaus bis zur Ampel, dann links. Das Café ist neben dem Rathaus. Danach besuchen wir das Museum und fahren mit der U-Bahn zum Hafen. Bis Samstag!",
+    "listening": "Gehen Sie geradeaus. Dann gehen Sie links. Das Museum ist neben der Bank. Der Weg ist ganz einfach. Gehen Sie vom Hotel bis zur Kreuzung. An der Kreuzung ist eine Ampel. Gehen Sie dort links. Nach zwei Minuten sehen Sie die Bank und das Museum. Das Café ist gegenüber der Bank. Wenn Sie am Nachmittag zurück zum Hotel möchten, gehen Sie wieder zur Kreuzung. Von dort gehen Sie nach rechts und dann geradeaus. Sie brauchen kein Taxi.",
+    "listenQ": {
+      "stem": "Wo ist das Museum?",
+      "correct": "Neben der Bank.",
+      "options": [
+        "Neben der Bank.",
+        "Am Flughafen.",
+        "Im Hotel."
+      ],
+      "why": "راجع المعلومة في المقطع."
+    },
+    "reading": {
+      "text": "Das Rathaus ist in der Marktstraße. Gegenüber ist eine Bank. Der Bahnhof ist fünf Minuten zu Fuß entfernt. Neben dem Rathaus ist ein kleines Café. Es öffnet um neun Uhr. Meine Freundin Lina und ich treffen uns am Samstag am Bahnhof. Wir kaufen zuerst zwei Tickets für das Museum. Das Museum ist von zehn bis siebzehn Uhr offen. Danach gehen wir über eine Brücke zum Hafen. Am Hafen sehen wir viele Schiffe. Am Abend fahren wir mit der U-Bahn zum Hotel. Die Stadttour ist nicht teuer.",
+      "q": {
+        "stem": "Was ist gegenüber vom Rathaus?",
+        "correct": "Eine Bank.",
+        "options": [
+          "Eine Bank.",
+          "Ein Hotel.",
+          "Eine Schule."
+        ],
+        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      },
+      "questions": [
+        {
+          "stem": "Was ist gegenüber vom Rathaus?",
+          "correct": "Eine Bank.",
+          "options": [
+            "Eine Bank.",
+            "Ein Hotel.",
+            "Eine Schule."
+          ],
+          "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        },
+        {
+          "stem": "Wann öffnet das Café?",
+          "correct": "Um neun.",
+          "options": [
+            "Um neun.",
+            "Um zehn.",
+            "Um siebzehn."
+          ],
+          "why": "موعد فتح المقهى."
+        },
+        {
+          "stem": "Wann treffen sich die Freundinnen?",
+          "correct": "Am Samstag.",
+          "options": [
+            "Am Samstag.",
+            "Am Montag.",
+            "Am Sonntag."
+          ],
+          "why": "السبت."
+        },
+        {
+          "stem": "Wohin gehen sie nach dem Museum?",
+          "correct": "Zum Hafen.",
+          "options": [
+            "Zum Hafen.",
+            "Zum Bahnhof.",
+            "Zur Bank."
+          ],
+          "why": "يذهبان للميناء عبر الجسر."
+        },
+        {
+          "stem": "Wie fahren sie am Abend?",
+          "correct": "Mit der U-Bahn.",
+          "options": [
+            "Mit der U-Bahn.",
+            "Mit dem Taxi.",
+            "Mit dem Schiff."
+          ],
+          "why": "المترو."
+        }
+      ]
+    },
+    "rich": true,
+    "studyGoal": "افهم وصف المدينة، اقرأ خريطة أو إعلان فعالية، اسأل عن الطريق وأرشد شخصًا. ركّز على Artikel وkein/nicht وعلى صيغة الأمر المهذبة. تعلم im + الشهر/الفصل، am + اليوم. استمع إلى اتجاهات متتابعة دون النص.",
+    "grammarSections": [
+      [
+        "Nominativ: der / die / das",
+        "حدد جنس الاسم من القاموس؛ الجمع المحدد die مهما كان جنس المفرد. ein للمذكر والمحايد، eine للمؤنث، ولا أداة نكرة عادية للجمع.",
+        "der Bahnhof – ein Bahnhof | die Kirche – eine Kirche | das Hotel – ein Hotel | die Busse – Busse"
+      ],
+      [
+        "Bestimmt vs. unbestimmt",
+        "استخدم ein عندما تقدم شيئًا لأول مرة، ثم der/die/das عندما يعرف القارئ أي شيء تقصد؛ ليست ترجمة الأداة وحدها كافية.",
+        "Das ist ein Hotel. Das Hotel ist groß. | Hier ist eine Brücke. Die Brücke ist alt."
+      ],
+      [
+        "Negation · kein / nicht",
+        "kein يحل محل ein أو اسم بلا أداة؛ nicht قبل الصفة أو العبارة التي تنفيها، وكثيرًا ما يأتي قرب نهاية الجملة عند نفي الفعل كله.",
+        "Das ist kein Bahnhof. | Das ist keine Kirche. | Hier fahren keine Busse. | Das Hotel ist nicht teuer. | Ich komme heute nicht."
+      ],
+      [
+        "Imperativ · Wegbeschreibung",
+        "مع Sie ابدأ بالفعل ثم Sie. احفظ عبارات اتجاه قصيرة: Gehen Sie…, Biegen Sie…ab. في الفعل المنفصل ab في نهاية الجملة.",
+        "Gehen Sie geradeaus. | Biegen Sie links ab. | Fragen Sie dort. | Gehen Sie bis zur Ampel."
+      ],
+      [
+        "Orte und Verkehr · eine feste Verbindung",
+        "nach + اسم مدينة أو بلد بلا أداة، zu + Dativ لوجهة شخص أو مؤسسة؛ mit + Dativ لوسيلة النقل. in + Akkusativ للاتجاه إلى الداخل، in + Dativ للموقع؛ هنا احفظ العبارات كوحدات.",
+        "Ich fahre nach Hamburg. | Ich gehe zum Bahnhof. | Ich fahre mit der U-Bahn. | Ich bin im Hotel. | Ich gehe ins Museum."
+      ],
+      [
+        "Zeit · Monate, Jahreszeiten",
+        "im + الشهر أو الفصل (in dem)، am + اليوم (an dem)، um + الساعة الدقيقة، von … bis للمدة.",
+        "im März | im Winter | am Montag | um acht Uhr | von neun bis zwölf Uhr"
+      ],
+      [
+        "Aussprache & Alltag",
+        "انتبه إلى الفرق بين schön وschon: ö في schön مستدير، أما o في schon. آخر d في Stadt أقرب إلى t. Moin تحية يومية في شمال ألمانيا، Grüezi في سويسرا الناطقة بالألمانية، Grüß Gott في الجنوب والنمسا؛ لا تقلد لهجة كاملة من تحية واحدة.",
+        "Moin! – Guten Tag! | Ist das weit? – Nein, nur fünf Minuten. | Na, da ist der Bahnhof."
+      ],
+      [
+        "Wortbildung · الأسماء المركبة",
+        "احفظ جنس الجزء الأخير في الاسم المركب: der Hof في Bahnhof، das Haus في Rathaus، die Karte في Fahrkarte. هذا يختصر التعلم دون تخمين جنس كل اسم.",
+        "Bahn + Hof → der Bahnhof | Rat + Haus → das Rathaus | Fahr(en) + Karte → die Fahrkarte"
+      ]
+    ],
+    "verbTable": [
+      [
+        "sehen",
+        "hat gesehen",
+        "يرى"
+      ],
+      [
+        "zeichnen",
+        "hat gezeichnet",
+        "يرسم"
+      ],
+      [
+        "aufstehen",
+        "ist aufgestanden",
+        "ينهض"
+      ],
+      [
+        "bilden",
+        "hat gebildet",
+        "يشكّل"
+      ],
+      [
+        "klopfen",
+        "hat geklopft",
+        "يطرق"
+      ],
+      [
+        "kreisen",
+        "hat gekreist",
+        "يدور"
+      ],
+      [
+        "zeigen",
+        "hat gezeigt",
+        "يشير / يعرض"
+      ],
+      [
+        "würfeln",
+        "hat gewürfelt",
+        "يرمي النرد"
+      ],
+      [
+        "dirigieren",
+        "hat dirigiert",
+        "يقود فرقة موسيقية"
+      ],
+      [
+        "finden",
+        "hat gefunden",
+        "يجد / يرى في رأيه"
+      ],
+      [
+        "stellen",
+        "hat gestellt",
+        "يضع / يطرح"
+      ],
+      [
+        "abfahren",
+        "ist abgefahren",
+        "ينطلق"
+      ],
+      [
+        "ankommen",
+        "ist angekommen",
+        "يصل"
+      ],
+      [
+        "abbiegen",
+        "ist abgebogen",
+        "ينعطف"
+      ]
+    ],
+    "extraReading": [
+      {
+        "title": "Ein Wochenendprogramm",
+        "text": "Am Freitag kommt Daniel nach Hamburg. Im Hotel bekommt er einen Stadtplan. Am Samstag möchte er zuerst die Kunsthalle besuchen. Sie ist von zehn bis achtzehn Uhr offen. Seine Freundin Lea kommt erst um elf Uhr. Deshalb treffen sie sich vor dem Museum um halb zwölf. Sie besuchen die Ausstellung und essen danach im Café. Am Nachmittag fahren sie mit dem Bus zum Hafen. Am Sonntag ist das Wetter nicht schön. Sie möchten nicht draußen spazieren gehen. Stattdessen besuchen sie das Rathaus und fahren am Abend mit dem Zug zurück.",
+        "questions": [
+          {
+            "stem": "Wann kommt Daniel an?",
+            "correct": "Am Freitag.",
+            "options": [
+              "Am Freitag.",
+              "Am Samstag.",
+              "Am Sonntag."
+            ],
+            "why": "الجمعة."
+          },
+          {
+            "stem": "Wo treffen sie sich?",
+            "correct": "Vor dem Museum.",
+            "options": [
+              "Vor dem Museum.",
+              "Am Hafen.",
+              "Im Hotel."
+            ],
+            "why": "أمام المتحف."
+          },
+          {
+            "stem": "Um wie viel Uhr treffen sie sich?",
+            "correct": "11:30 Uhr.",
+            "options": [
+              "11:30 Uhr.",
+              "12:30 Uhr.",
+              "11 Uhr."
+            ],
+            "why": "halb zwölf = 11:30."
+          },
+          {
+            "stem": "Warum gehen sie am Sonntag nicht spazieren?",
+            "correct": "Das Wetter ist nicht schön.",
+            "options": [
+              "Das Wetter ist nicht schön.",
+              "Sie haben keine Tickets.",
+              "Das Museum ist zu."
+            ],
+            "why": "الطقس غير جميل."
+          }
+        ]
+      },
+      {
+        "title": "Zwei Veranstaltungen",
+        "text": "Das Kulturhaus am Park hat im Mai zwei Veranstaltungen. Am Samstag, dem 15. Mai, gibt es um 19 Uhr ein Konzert. Die Karten kosten zwölf Euro pro Person. Man kauft die Karten im Kulturhaus oder online. Am Sonntag beginnt um elf Uhr ein Filmfestival. Eine Karte für das Festival kostet acht Euro. Kinder unter sechs Jahren brauchen kein Ticket. Das Kulturhaus liegt direkt neben der U-Bahn-Station. Vom Bahnhof fährt man zwei Stationen mit der U-Bahn. Für beide Veranstaltungen ist das Café im Kulturhaus geöffnet.",
+        "questions": [
+          {
+            "stem": "Was findet am Samstag statt?",
+            "correct": "Ein Konzert.",
+            "options": [
+              "Ein Konzert.",
+              "Ein Filmfestival.",
+              "Ein Markt."
+            ],
+            "why": "السبت حفلة."
+          },
+          {
+            "stem": "Wie viel kosten zwei Konzertkarten?",
+            "correct": "24 Euro.",
+            "options": [
+              "24 Euro.",
+              "12 Euro.",
+              "16 Euro."
+            ],
+            "why": "12×2=24."
+          },
+          {
+            "stem": "Wer braucht kein Ticket für das Festival?",
+            "correct": "Kinder unter sechs Jahren.",
+            "options": [
+              "Kinder unter sechs Jahren.",
+              "Alle Kinder.",
+              "Alle Gäste."
+            ],
+            "why": "تحت ست سنوات."
+          },
+          {
+            "stem": "Wie kommt man vom Bahnhof zum Kulturhaus?",
+            "correct": "Zwei Stationen mit der U-Bahn.",
+            "options": [
+              "Zwei Stationen mit der U-Bahn.",
+              "Mit dem Flugzeug.",
+              "Mit dem Schiff."
+            ],
+            "why": "محطتان بالمترو."
+          }
+        ]
+      }
+    ],
+    "listenQuestions": [
+      {
+        "stem": "Wo ist das Museum?",
+        "correct": "Neben der Bank.",
+        "options": [
+          "Neben der Bank.",
+          "Am Flughafen.",
+          "Im Hotel."
+        ],
+        "why": "راجع المعلومة في المقطع."
+      },
+      {
+        "stem": "Wo ist die Ampel?",
+        "correct": "An der Kreuzung.",
+        "options": [
+          "An der Kreuzung.",
+          "Im Museum.",
+          "Am Hotel."
+        ],
+        "why": "عند التقاطع."
+      },
+      {
+        "stem": "Wo ist das Café?",
+        "correct": "Gegenüber der Bank.",
+        "options": [
+          "Gegenüber der Bank.",
+          "Neben dem Hotel.",
+          "Im Bahnhof."
+        ],
+        "why": "مقابل البنك."
+      },
+      {
+        "stem": "Braucht man ein Taxi?",
+        "correct": "Nein.",
+        "options": [
+          "Nein.",
+          "Ja.",
+          "Nur morgens."
+        ],
+        "why": "kein Taxi."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Am Bahnhof",
+        "text": "A: Guten Morgen! Entschuldigung, fährt der nächste Zug nach Bremen?\nB: Nein, dieser Zug fährt nach Kiel. Der Zug nach Bremen fährt um zehn Uhr von Gleis vier.\nA: Oh, jetzt ist es halb zehn. Kann ich hier eine Fahrkarte kaufen?\nB: Ja, am Automaten da links oder am Schalter.\nA: Danke. Wie komme ich zu Gleis vier?\nB: Gehen Sie geradeaus und dann die Treppe hinunter. Dort steht Gleis vier.\nA: Ist das weit?\nB: Nein, zwei Minuten zu Fuß.\nA: Vielen Dank!\nB: Bitte, gute Fahrt!",
+        "questions": [
+          {
+            "stem": "Wohin fährt der erste Zug?",
+            "correct": "Nach Kiel.",
+            "options": [
+              "Nach Kiel.",
+              "Nach Bremen.",
+              "Nach Berlin."
+            ],
+            "why": "الأول كيل."
+          },
+          {
+            "stem": "Wann fährt der Zug nach Bremen?",
+            "correct": "Um zehn.",
+            "options": [
+              "Um zehn.",
+              "Um halb zehn.",
+              "Um elf."
+            ],
+            "why": "العاشرة."
+          },
+          {
+            "stem": "Wo kauft man eine Karte?",
+            "correct": "Am Automaten oder Schalter.",
+            "options": [
+              "Am Automaten oder Schalter.",
+              "Im Hotel.",
+              "Im Café."
+            ],
+            "why": "الماكينة أو الشباك."
+          },
+          {
+            "stem": "Wie weit ist Gleis vier?",
+            "correct": "Zwei Minuten zu Fuß.",
+            "options": [
+              "Zwei Minuten zu Fuß.",
+              "Zehn Minuten.",
+              "Eine Stunde."
+            ],
+            "why": "دقيقتان."
+          }
+        ]
+      },
+      {
+        "title": "Stadtbesuch im Frühling",
+        "text": "A: Wann möchtest du Hamburg besuchen?\nB: Im April. Im Frühling ist das Wetter oft schön.\nA: Möchtest du mit dem Auto fahren?\nB: Nein, ich fahre lieber mit dem Zug. Das Ticket kostet nur 25 Euro.\nA: Und was möchtest du dort machen?\nB: Zuerst besuche ich das Rathaus. Dann mache ich eine Stadttour. Am Abend möchte ich ins Theater gehen.\nA: Wann kommst du zurück?\nB: Am Sonntagabend. Mein Zug fährt um sieben Uhr.\nA: Super! Schick mir ein Foto vom Hafen.\nB: Klar, das mache ich!",
+        "questions": [
+          {
+            "stem": "In welchem Monat möchte B reisen?",
+            "correct": "Im April.",
+            "options": [
+              "Im April.",
+              "Im August.",
+              "Im Juni."
+            ],
+            "why": "أبريل."
+          },
+          {
+            "stem": "Wie möchte B fahren?",
+            "correct": "Mit dem Zug.",
+            "options": [
+              "Mit dem Zug.",
+              "Mit dem Auto.",
+              "Mit dem Bus."
+            ],
+            "why": "قطار."
+          },
+          {
+            "stem": "Was macht B zuerst?",
+            "correct": "Besucht das Rathaus.",
+            "options": [
+              "Besucht das Rathaus.",
+              "Geht ins Theater.",
+              "Besucht den Hafen."
+            ],
+            "why": "أولًا البلدية."
+          },
+          {
+            "stem": "Wann fährt B zurück?",
+            "correct": "Sonntagabend um sieben.",
+            "options": [
+              "Sonntagabend um sieben.",
+              "Samstagmorgen.",
+              "Montag um acht."
+            ],
+            "why": "الأحد مساءً الساعة سبعة."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Anzeige lesen und beantworten",
+        "prompt": "إعلان: فاعلية في المتحف السبت 16:00، تذكرة 10 يورو. اكتب سؤالًا عن الموقع والموعد وسعر تذكرتين.",
+        "model": "Guten Tag, wo ist das Museum? Beginnt die Veranstaltung um 16 Uhr? Kosten zwei Karten zwanzig Euro? Vielen Dank!",
+        "check": "W-Frage · Uhrzeit · Plural · صيغة مهذبة."
+      },
+      {
+        "title": "Weg vom Hotel",
+        "prompt": "اكتب وصف الطريق في 4 خطوات: أمام، يمين عند إشارة، عبر الجسر، المتحف بجوار المقهى.",
+        "model": "Gehen Sie geradeaus. Biegen Sie an der Ampel rechts ab. Gehen Sie über die Brücke. Das Museum ist neben dem Café.",
+        "check": "Imperativ مع Sie · روابط الاتجاه."
+      },
+      {
+        "title": "Jahreszeiten und Pläne",
+        "prompt": "اكتب جملة عن كل فصل من السنة ونشاط يناسبه.",
+        "model": "Im Frühling fahre ich Rad. Im Sommer schwimme ich. Im Herbst besuche ich Museen. Im Winter lerne ich Deutsch zu Hause.",
+        "check": "im · فعل في الموضع الثاني · أربع جمل."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Stadtführung",
+        "prompt": "قدم ثلاثة معالم لطالب جديد واذكر أداة كل اسم، رقمًا أو سعرًا ووصفًا.",
+        "model": "Das ist der Bahnhof. Er ist groß. Hier ist das Rathaus. Die Kunsthalle ist am Park. Die Karte kostet zehn Euro.",
+        "check": "Artikel · Präsens · وصف مفهوم."
+      },
+      {
+        "title": "Taxi und Bahnhof",
+        "prompt": "مثل دور مسافر في التاكسي: اطلب وجهة، اسأل عن السعر والمدة، استعمل شكرًا.",
+        "model": "Zum Bahnhof, bitte. Wie lange dauert die Fahrt? Wie viel kostet sie? Vielen Dank!",
+        "check": "zum · سؤالان · تحية وشكر."
+      },
+      {
+        "title": "Hören und nachsprechen",
+        "prompt": "استمع إلى نص تدريبي من هذا الفصل، ثم كرر جمله وحاول سرد الفكرة بنفسك.",
+        "model": "Gehen Sie links. Dann gehen Sie geradeaus.",
+        "check": "وضوح النطق والتعبير بجمل مفهومة."
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "de": "die Stadttour",
+      "form": "die Stadttouren",
+      "ar": "جولة في المدينة",
+      "example": "Wir machen eine Stadttour.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Station",
+      "form": "die Stationen",
+      "ar": "محطة",
+      "example": "Die nächste Station ist am Park.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Bahnhof",
+      "form": "die Bahnhöfe",
+      "ar": "محطة قطار",
+      "example": "Der Bahnhof ist nicht weit.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Bauzeit",
+      "form": "die Bauzeiten",
+      "ar": "مدة البناء",
+      "example": "Die Bauzeit beträgt zwei Jahre.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Besucher",
+      "form": "die Besucher",
+      "ar": "زائر",
+      "example": "Der Besucher fragt nach dem Weg.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Besucherin",
+      "form": "die Besucherinnen",
+      "ar": "زائرة",
+      "example": "Die Besucherin kauft ein Ticket.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "bis",
+      "form": "Präposition · Grenze",
+      "ar": "حتى",
+      "example": "Das Museum ist bis 18 Uhr offen.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "breit",
+      "form": "Adjektiv",
+      "ar": "عريض",
+      "example": "Die Straße ist breit.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "erste / erster",
+      "form": "Ordinalzahl",
+      "ar": "الأول",
+      "example": "Das ist die erste Station.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Euro",
+      "form": "die Euro(s)",
+      "ar": "يورو",
+      "example": "Das Ticket kostet zehn Euro.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "hoch",
+      "form": "Adjektiv",
+      "ar": "مرتفع",
+      "example": "Der Turm ist sehr hoch.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Kirche",
+      "form": "die Kirchen",
+      "ar": "كنيسة",
+      "example": "Die Kirche steht am Platz.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Konzert",
+      "form": "die Konzerte",
+      "ar": "حفلة موسيقية",
+      "example": "Das Konzert beginnt um acht.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Konzerthaus",
+      "form": "die Konzerthäuser",
+      "ar": "دار حفلات",
+      "example": "Das Konzerthaus liegt am Fluss.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Kosten",
+      "form": "Plural",
+      "ar": "التكاليف",
+      "example": "Die Kosten sind hoch.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Meter",
+      "form": "die Meter",
+      "ar": "متر",
+      "example": "Der Turm ist 50 Meter hoch.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Mitte",
+      "form": "die Mitten · oft Sg.",
+      "ar": "الوسط",
+      "example": "Der Brunnen ist in der Mitte.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Rathaus",
+      "form": "die Rathäuser",
+      "ar": "دار البلدية",
+      "example": "Das Rathaus ist im Zentrum.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Star",
+      "form": "die Stars",
+      "ar": "نجم مشهور",
+      "example": "Der Star kommt heute.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Turm",
+      "form": "die Türme",
+      "ar": "برج",
+      "example": "Der Turm ist alt.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "über",
+      "form": "Präposition · bei Zahlen mehr als",
+      "ar": "أكثر من / فوق",
+      "example": "Das Gebäude ist über hundert Jahre alt.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "auf",
+      "form": "Präposition · hier + Dat.",
+      "ar": "على",
+      "example": "Das Schiff fährt auf dem Fluss.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "bis zu",
+      "form": "Ausdruck",
+      "ar": "حتى حد أقصى",
+      "example": "Hier warten bis zu zehn Busse.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "circa",
+      "form": "Adverb · ca.",
+      "ar": "تقريبًا",
+      "example": "Die Fahrt dauert circa eine Stunde.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "da",
+      "form": "Adverb",
+      "ar": "هناك / هنا",
+      "example": "Da ist das Hotel.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "dem",
+      "form": "Artikel · Dativ m/n",
+      "ar": "أداة الداتيف للمذكر والمحايد",
+      "example": "Wir sind auf dem Platz.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Fluss",
+      "form": "die Flüsse",
+      "ar": "نهر",
+      "example": "Die Stadt liegt am Fluss.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Hafen",
+      "form": "die Häfen",
+      "ar": "ميناء",
+      "example": "Im Hafen sind viele Schiffe.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "in",
+      "form": "Präposition · hier + Dat.",
+      "ar": "في / خلال",
+      "example": "In zwei Stunden sind wir da.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Meer",
+      "form": "die Meere",
+      "ar": "بحر",
+      "example": "Das Meer ist nicht weit.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Mensch",
+      "form": "die Menschen",
+      "ar": "إنسان",
+      "example": "Viele Menschen warten hier.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "nach",
+      "form": "Präposition + Dat.",
+      "ar": "إلى مدينة أو بلد بلا أداة",
+      "example": "Wir fahren nach Hamburg.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Schiff",
+      "form": "die Schiffe",
+      "ar": "سفينة",
+      "example": "Das Schiff ist groß.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "sehen",
+      "form": "hat gesehen · er sieht",
+      "ar": "يرى",
+      "example": "Wir sehen das Rathaus.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Symbol",
+      "form": "die Symbole",
+      "ar": "رمز",
+      "example": "Der Turm ist ein Symbol der Stadt.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Zug",
+      "form": "die Züge",
+      "ar": "قطار",
+      "example": "Der Zug fährt um neun.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Ausstellung",
+      "form": "die Ausstellungen",
+      "ar": "معرض",
+      "example": "Wir sehen eine Ausstellung.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Brücke",
+      "form": "die Brücken",
+      "ar": "جسر",
+      "example": "Gehen Sie über die Brücke.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "lang",
+      "form": "Adjektiv",
+      "ar": "طويل",
+      "example": "Die Fahrt ist lang.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Ort",
+      "form": "die Orte",
+      "ar": "مكان / بلدة",
+      "example": "Der Ort ist schön.",
+      "category": "Hamburg · معالم المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "Grüezi",
+      "form": "Gruß · Schweiz",
+      "ar": "مرحبًا في سويسرا",
+      "example": "Grüezi! Wie geht es Ihnen?",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "Grüß Gott",
+      "form": "Gruß · Süddeutschland/Österreich",
+      "ar": "تحية في جنوب ألمانيا والنمسا",
+      "example": "Grüß Gott, Frau Klein!",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Hotel",
+      "form": "die Hotels",
+      "ar": "فندق",
+      "example": "Das Hotel ist links.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "Moin",
+      "form": "Gruß · Norddeutschland",
+      "ar": "تحية شمال ألمانيا",
+      "example": "Moin! Alles klar?",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "so",
+      "form": "Adverb",
+      "ar": "هكذا",
+      "example": "So geht das.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Taxifahrt",
+      "form": "die Taxifahrten",
+      "ar": "رحلة تاكسي",
+      "example": "Die Taxifahrt kostet 15 Euro.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Weg",
+      "form": "die Wege",
+      "ar": "طريق",
+      "example": "Der Weg zum Bahnhof ist kurz.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "interessant",
+      "form": "Adjektiv",
+      "ar": "ممتع / شيق",
+      "example": "Das Museum ist interessant.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Kunsthalle",
+      "form": "die Kunsthallen",
+      "ar": "قاعة فنون",
+      "example": "Die Kunsthalle ist geöffnet.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Lösung",
+      "form": "die Lösungen",
+      "ar": "حل",
+      "example": "Das ist die Lösung.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "okay",
+      "form": "Ausdruck",
+      "ar": "حسنًا",
+      "example": "Okay, wir gehen zu Fuß.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Plan",
+      "form": "die Pläne",
+      "ar": "خريطة / خطة",
+      "example": "Hier ist der Plan der Stadt.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "rechts",
+      "form": "Adverb",
+      "ar": "يمينًا",
+      "example": "Gehen Sie rechts.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "richtig",
+      "form": "Adjektiv/Adverb",
+      "ar": "صحيح",
+      "example": "Die Antwort ist richtig.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "schon",
+      "form": "Adverb",
+      "ar": "بالفعل",
+      "example": "Der Bus ist schon da.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "schön",
+      "form": "Adjektiv",
+      "ar": "جميل",
+      "example": "Hamburg ist schön.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der See",
+      "form": "die Seen",
+      "ar": "بحيرة",
+      "example": "Wir fahren an den See.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "zeichnen",
+      "form": "hat gezeichnet",
+      "ar": "يرسم",
+      "example": "Ich zeichne einen Stadtplan.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "aufstehen",
+      "form": "ist aufgestanden · steht auf",
+      "ar": "ينهض",
+      "example": "Ich stehe um sieben auf.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "bilden",
+      "form": "hat gebildet",
+      "ar": "يشكّل",
+      "example": "Wir bilden zwei Gruppen.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Gruppe",
+      "form": "die Gruppen",
+      "ar": "مجموعة",
+      "example": "Unsere Gruppe ist klein.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "passend",
+      "form": "Adjektiv",
+      "ar": "مناسب",
+      "example": "Das ist eine passende Antwort.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "unbestimmt",
+      "form": "Adjektiv",
+      "ar": "نكرة / غير محدد",
+      "example": "Ein ist ein unbestimmter Artikel.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Haus",
+      "form": "die Häuser",
+      "ar": "بيت",
+      "example": "Das Haus ist groß.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Satz",
+      "form": "die Sätze",
+      "ar": "جملة",
+      "example": "Lesen Sie den Satz.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "doppelt",
+      "form": "Adjektiv",
+      "ar": "مزدوج",
+      "example": "Das Wort hat ein doppeltes s.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Konsonant",
+      "form": "die Konsonanten",
+      "ar": "حرف ساكن",
+      "example": "M ist ein Konsonant.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Vokal",
+      "form": "die Vokale",
+      "ar": "حرف متحرك",
+      "example": "A ist ein Vokal.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "vor",
+      "form": "Präposition · hier + Dat.",
+      "ar": "قبل / أمام",
+      "example": "Wir stehen vor dem Hotel.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Arm",
+      "form": "die Arme",
+      "ar": "ذراع",
+      "example": "Er hebt den Arm.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "klopfen",
+      "form": "hat geklopft · an + Akk.",
+      "ar": "يطرق",
+      "example": "Sie klopft an die Tür.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "kreisen",
+      "form": "hat gekreist",
+      "ar": "يدور",
+      "example": "Die Vögel kreisen.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Tisch",
+      "form": "die Tische",
+      "ar": "طاولة",
+      "example": "Das Buch liegt auf dem Tisch.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Bildgeschichte",
+      "form": "die Bildgeschichten",
+      "ar": "قصة بالصور",
+      "example": "Wir lesen eine Bildgeschichte.",
+      "category": "Taxifahrt & Grammatik · الاتجاه والقواعد",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Bus",
+      "form": "die Busse",
+      "ar": "أتوبيس",
+      "example": "Der Bus kommt gleich.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Fahrrad",
+      "form": "die Fahrräder",
+      "ar": "دراجة",
+      "example": "Ich fahre mit dem Fahrrad.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die U-Bahn",
+      "form": "die U-Bahnen",
+      "ar": "مترو",
+      "example": "Die U-Bahn fährt oft.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "zeigen",
+      "form": "hat gezeigt",
+      "ar": "يشير / يعرض",
+      "example": "Zeigen Sie mir den Weg.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "zu Fuß",
+      "form": "Ausdruck",
+      "ar": "مشيًا",
+      "example": "Ich gehe zu Fuß.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Flugzeug",
+      "form": "die Flugzeuge",
+      "ar": "طائرة",
+      "example": "Das Flugzeug landet.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die S-Bahn",
+      "form": "die S-Bahnen",
+      "ar": "قطار ضواحي",
+      "example": "Wir nehmen die S-Bahn.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Straßenbahn",
+      "form": "die Straßenbahnen",
+      "ar": "ترام",
+      "example": "Die Straßenbahn hält hier.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "aber",
+      "form": "Konjunktion",
+      "ar": "لكن",
+      "example": "Das Hotel ist klein, aber schön.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "also",
+      "form": "Adverb",
+      "ar": "إذن",
+      "example": "Es gibt keinen Bus, also gehen wir.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Bild",
+      "form": "die Bilder",
+      "ar": "صورة",
+      "example": "Das Bild zeigt ein Schiff.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Fahrkarte",
+      "form": "die Fahrkarten",
+      "ar": "تذكرة سفر",
+      "example": "Ich brauche eine Fahrkarte.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Glück",
+      "form": "Singular",
+      "ar": "حظ / سعادة",
+      "example": "So ein Glück!",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "heute",
+      "form": "Adverb",
+      "ar": "اليوم",
+      "example": "Heute fahren wir nach Bonn.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "jetzt",
+      "form": "Adverb",
+      "ar": "الآن",
+      "example": "Jetzt gehen wir los.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "schnell",
+      "form": "Adjektiv/Adverb",
+      "ar": "سريع",
+      "example": "Der Zug ist schnell.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Test",
+      "form": "die Tests",
+      "ar": "اختبار",
+      "example": "Der Test beginnt gleich.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Konzertkarte",
+      "form": "die Konzertkarten",
+      "ar": "تذكرة حفلة",
+      "example": "Die Konzertkarte kostet 20 Euro.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Negationsartikel",
+      "form": "die Negationsartikel",
+      "ar": "أداة نفي الاسم",
+      "example": "Kein ist ein Negationsartikel.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "links",
+      "form": "Adverb",
+      "ar": "يسارًا",
+      "example": "Die Bank ist links.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Wegbeschreibung",
+      "form": "die Wegbeschreibungen",
+      "ar": "وصف الطريق",
+      "example": "Ich verstehe die Wegbeschreibung.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "geradeaus",
+      "form": "Adverb",
+      "ar": "إلى الأمام",
+      "example": "Gehen Sie geradeaus.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Dank",
+      "form": "Singular",
+      "ar": "الشكر",
+      "example": "Vielen Dank für die Hilfe.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "einfach",
+      "form": "Adjektiv",
+      "ar": "بسيط",
+      "example": "Der Weg ist einfach.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "genau",
+      "form": "Adverb",
+      "ar": "بالضبط",
+      "example": "Ja, genau.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Imperativ",
+      "form": "die Imperative",
+      "ar": "صيغة الأمر",
+      "example": "Gehen Sie ist ein Imperativ.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Mal",
+      "form": "die Male",
+      "ar": "مرة",
+      "example": "Lesen Sie den Satz zwei Mal.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Markt",
+      "form": "die Märkte",
+      "ar": "سوق",
+      "example": "Der Markt ist am Samstag.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Park",
+      "form": "die Parks",
+      "ar": "حديقة عامة",
+      "example": "Wir treffen uns im Park.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Start",
+      "form": "die Starts",
+      "ar": "بداية",
+      "example": "Der Start ist am Rathaus.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "würfeln",
+      "form": "hat gewürfelt",
+      "ar": "يرمي النرد",
+      "example": "Wir würfeln.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "هدف / وجهة",
+      "example": "Das Ziel ist der Bahnhof.",
+      "category": "Verkehr und Weg · المواصلات",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "an",
+      "form": "Präposition · hier + Dat.",
+      "ar": "في / عند",
+      "example": "Am Samstag ist das Festival.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Chor",
+      "form": "die Chöre",
+      "ar": "جوقة",
+      "example": "Der Chor singt heute.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "deutschsprachig",
+      "form": "Adjektiv",
+      "ar": "ناطق بالألمانية",
+      "example": "Das ist ein deutschsprachiger Film.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "diese / dieser",
+      "form": "Demonstrativartikel",
+      "ar": "هذه / هذا",
+      "example": "Dieser Film ist gut.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "dirigieren",
+      "form": "hat dirigiert",
+      "ar": "يقود فرقة موسيقية",
+      "example": "Sie dirigiert das Orchester.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Event",
+      "form": "die Events",
+      "ar": "فعالية",
+      "example": "Das Event ist im Mai.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Festival",
+      "form": "die Festivals",
+      "ar": "مهرجان",
+      "example": "Das Festival dauert drei Tage.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Film",
+      "form": "die Filme",
+      "ar": "فيلم",
+      "example": "Der Film beginnt um 20 Uhr.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Filmfan",
+      "form": "die Filmfans",
+      "ar": "محب أفلام",
+      "example": "Er ist ein Filmfan.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Gast",
+      "form": "die Gäste",
+      "ar": "ضيف",
+      "example": "Die Gäste kommen heute.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "ihr / ihre",
+      "form": "Possessivartikel",
+      "ar": "ملكها / ملكهم حسب السياق",
+      "example": "Das ist ihre Karte.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Orchester",
+      "form": "die Orchester",
+      "ar": "أوركسترا",
+      "example": "Das Orchester spielt heute.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Produktion",
+      "form": "die Produktionen",
+      "ar": "إنتاج",
+      "example": "Die Produktion ist neu.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Publikum",
+      "form": "Singular",
+      "ar": "جمهور",
+      "example": "Das Publikum ist groß.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Regisseur",
+      "form": "die Regisseure",
+      "ar": "مخرج",
+      "example": "Der Regisseur ist im Kino.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Regisseurin",
+      "form": "die Regisseurinnen",
+      "ar": "مخرجة",
+      "example": "Die Regisseurin stellt den Film vor.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Requiem",
+      "form": "die Requiems",
+      "ar": "قداس جنائزي موسيقي",
+      "example": "Das Programm heißt Requiem.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Schauspieler",
+      "form": "die Schauspieler",
+      "ar": "ممثل",
+      "example": "Der Schauspieler kommt aus Wien.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Schauspielerin",
+      "form": "die Schauspielerinnen",
+      "ar": "ممثلة",
+      "example": "Die Schauspielerin ist bekannt.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "sein / seine",
+      "form": "Possessivartikel",
+      "ar": "ملكه",
+      "example": "Das ist sein Film.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Solist",
+      "form": "die Solisten",
+      "ar": "عازف منفرد",
+      "example": "Der Solist spielt Klavier.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Solistin",
+      "form": "die Solistinnen",
+      "ar": "عازفة منفردة",
+      "example": "Die Solistin spielt heute.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Theater-Festival",
+      "form": "die Theater-Festivals",
+      "ar": "مهرجان مسرح",
+      "example": "Das Theater-Festival beginnt im Juni.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Ticket",
+      "form": "die Tickets",
+      "ar": "تذكرة",
+      "example": "Die Tickets sind günstig.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Welt",
+      "form": "die Welten · oft Sg.",
+      "ar": "العالم",
+      "example": "Sie reist um die Welt.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "ähnlich",
+      "form": "Adjektiv",
+      "ar": "مشابه",
+      "example": "Die Bilder sind ähnlich.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "finden",
+      "form": "hat gefunden · er findet",
+      "ar": "يجد / يرى في رأيه",
+      "example": "Ich finde den Film gut.",
+      "category": "Events · فعاليات المدينة",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Januar",
+      "form": "Monat · Sg.",
+      "ar": "يناير",
+      "example": "Im Januar ist es kalt.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Februar",
+      "form": "Monat · Sg.",
+      "ar": "فبراير",
+      "example": "Im Februar lerne ich viel.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der März",
+      "form": "Monat · Sg.",
+      "ar": "مارس",
+      "example": "Im März beginnt der Kurs.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der April",
+      "form": "Monat · Sg.",
+      "ar": "أبريل",
+      "example": "Im April reisen wir.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Mai",
+      "form": "Monat · Sg.",
+      "ar": "مايو",
+      "example": "Im Mai ist das Konzert.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Juni",
+      "form": "Monat · Sg.",
+      "ar": "يونيو",
+      "example": "Im Juni habe ich Urlaub.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Juli",
+      "form": "Monat · Sg.",
+      "ar": "يوليو",
+      "example": "Im Juli ist es warm.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der August",
+      "form": "Monat · Sg.",
+      "ar": "أغسطس",
+      "example": "Im August ist das Festival.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der September",
+      "form": "Monat · Sg.",
+      "ar": "سبتمبر",
+      "example": "Im September beginnt die Schule.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Oktober",
+      "form": "Monat · Sg.",
+      "ar": "أكتوبر",
+      "example": "Im Oktober ist es kühl.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der November",
+      "form": "Monat · Sg.",
+      "ar": "نوفمبر",
+      "example": "Im November regnet es oft.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Dezember",
+      "form": "Monat · Sg.",
+      "ar": "ديسمبر",
+      "example": "Im Dezember ist Weihnachten.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Frühling",
+      "form": "die Frühlinge · oft Sg.",
+      "ar": "الربيع",
+      "example": "Im Frühling fahre ich Rad.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Sommer",
+      "form": "die Sommer",
+      "ar": "الصيف",
+      "example": "Im Sommer schwimme ich.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Herbst",
+      "form": "die Herbste",
+      "ar": "الخريف",
+      "example": "Im Herbst ist es windig.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Winter",
+      "form": "die Winter",
+      "ar": "الشتاء",
+      "example": "Im Winter ist es kalt.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "der Monat",
+      "form": "die Monate",
+      "ar": "شهر",
+      "example": "Ein Jahr hat zwölf Monate.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Jahreszeit",
+      "form": "die Jahreszeiten",
+      "ar": "فصل السنة",
+      "example": "Der Sommer ist meine Lieblingsjahreszeit.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Plakat",
+      "form": "die Plakate",
+      "ar": "ملصق",
+      "example": "Das Plakat zeigt den Stadtplan.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Adjektiv",
+      "form": "die Adjektive",
+      "ar": "صفة",
+      "example": "Schön ist ein Adjektiv.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "das Ding",
+      "form": "die Dinge",
+      "ar": "شيء",
+      "example": "Was ist das für ein Ding?",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Position",
+      "form": "die Positionen",
+      "ar": "موضع",
+      "example": "Die Position ist richtig.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "stellen",
+      "form": "hat gestellt",
+      "ar": "يضع / يطرح",
+      "example": "Ich stelle eine Frage.",
+      "category": "Kalender · الشهور والفصول",
+      "source": "Glossar Netzwerk neu A1 · 13–17"
+    },
+    {
+      "de": "die Haltestelle",
+      "form": "die Haltestellen",
+      "ar": "موقف مواصلات",
+      "example": "Die Haltestelle ist vor der Klinik.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "das Gleis",
+      "form": "die Gleise",
+      "ar": "رصيف/مسار قطار",
+      "example": "Der Zug fährt von Gleis zwei.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "abfahren",
+      "form": "ist abgefahren · fährt ab",
+      "ar": "ينطلق",
+      "example": "Der Bus fährt gleich ab.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "ankommen",
+      "form": "ist angekommen · kommt an",
+      "ar": "يصل",
+      "example": "Der Zug kommt pünktlich an.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "gegenüber",
+      "form": "Präposition + Dat.",
+      "ar": "مقابل",
+      "example": "Die Bank ist gegenüber dem Hotel.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Kreuzung",
+      "form": "die Kreuzungen",
+      "ar": "تقاطع",
+      "example": "An der Kreuzung links.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Ampel",
+      "form": "die Ampeln",
+      "ar": "إشارة مرور",
+      "example": "Die Ampel ist rot.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "abbiegen",
+      "form": "ist abgebogen · biegt ab",
+      "ar": "ينعطف",
+      "example": "Biegen Sie links ab.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Ecke",
+      "form": "die Ecken",
+      "ar": "ناصية",
+      "example": "Das Café ist an der Ecke.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Entfernung",
+      "form": "die Entfernungen",
+      "ar": "المسافة",
+      "example": "Die Entfernung ist gering.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "die Innenstadt",
+      "form": "die Innenstädte",
+      "ar": "وسط المدينة",
+      "example": "Wir fahren in die Innenstadt.",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    },
+    {
+      "de": "der Stadtplan",
+      "form": "die Stadtpläne",
+      "ar": "خريطة المدينة",
+      "example": "Haben Sie einen Stadtplan?",
+      "category": "Alltag · إثراء للمواقف",
+      "source": "مذكرة ومفردات تطبيقية إضافية"
+    }
+  ]
+}
