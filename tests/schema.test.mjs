@@ -44,7 +44,7 @@ test('A0 and A1 curriculum completeness: all 3/3 A0 and 12/12 A1 chapters are ri
     assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 100, `${id} should have rich glossary`);
   }
 
-  for (const id of ['A2-1', 'A2-2', 'A2-3', 'A2-4', 'A2-5', 'A2-6']) {
+  for (const id of ['A2-1', 'A2-2', 'A2-3', 'A2-4', 'A2-5', 'A2-6', 'A2-7', 'A2-8']) {
     const entry = readJson(`data/chapters/${id}.json`);
     assert.equal(entry.chapter.rich, true, `${id} should be rich`);
     assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 110, `${id} should have >=110 words`);

@@ -128,16 +128,16 @@
         "speaking": "Spiele ein kurzes Gespräch am Fahrkartenschalter (Hin- und Rückfahrt, direkter Zug, Sitzplatzreservierung, Preis) oder eine höfliche Reklamation an der Hotelrezeption."
       },
       "A2-7": {
-        "intro": "Verkehr und Wegbeschreibung",
-        "rule": "Indirekte W-Fragen behalten das Fragewort: Können Sie mir sagen, wo … ist? Indirekte Ja-/Nein-Fragen beginnen mit ob. Verb am Ende. Wegbeschreibung: durch + Akkusativ, bis zu + Dativ, an … vorbei + Dativ.",
-        "writing": "Erkläre einem Freund schriftlich den Weg zum Treffpunkt.",
-        "speaking": "Frage nach dem Weg zum Krankenhaus mit zwei indirekten Fragen."
+        "intro": "Verkehr, ÖPNV & Orientierung, indirekte Fragen (W-Fragen & ob), lokale Richtungspräpositionen, Imperativ & Modalverben im Präteritum",
+        "rule": "Bilde höfliche indirekte Fragen mit W-Wort oder „ob“ (Verb am Ende). Beschreibe Wege präzise mit durch (+ Akk.), entlang (nachgestellt + Akk.), bis zu (+ Dat.), an … vorbei (+ Dat.) und gegenüber von (+ Dat.), nutze den Imperativ und erzähle von Verkehrsproblemen mit Modalverben im Präteritum (musste, konnte, wollte, durfte).",
+        "writing": "Schreibe eine Nachricht (65–90 Wörter) an einen Freund mit einer klaren Wegbeschreibung vom Bahnhof zum Treffpunkt inklusive Hinweis auf eine Umleitung wegen Bauarbeiten.",
+        "speaking": "Frage höflich mit zwei indirekten Fragen nach dem Weg zur Klinik und beschreibe im Rollentausch einen klaren Fußweg mit mindestens vier Richtungsangaben."
       },
       "A2-8": {
-        "intro": "Lernen und Freizeit",
-        "rule": "Was für ein fragt nach der Art, welcher nach einer bestimmten Auswahl. Artikel ändern sich nach Kasus: was für einen Film, mit was für einem Gerät. Erzähle, wie du regelmäßig übst.",
-        "writing": "Schreibe einen kurzen Lernplan für die Woche.",
-        "speaking": "Erkläre, wie du Deutsch lernst und was dir beim Durchhalten hilft."
+        "intro": "Lernen, Weiterbildung & Freizeit, was für ein- vs. welch-, Verben mit Präpositionen, wo(r)-/da(r)-, um … zu / damit & wenn vs. als",
+        "rule": "Frage nach der Art mit „was für ein-“ (Deklination je nach Kasus) und nach einer Auswahl mit „welch-“. Verbinde Verben mit festen Präpositionen (sich interessieren für, sich konzentrieren auf, teilnehmen an, träumen von), bilde Finalsätze mit um … zu / damit und unterscheide wenn (Wiederholung/Gegenwart) von als (einmalige Vergangenheit).",
+        "writing": "Schreibe einen realistischen Wochen-Lernplan (70–95 Wörter) für Arbeit, Deutschlernen und Freizeit mit um … zu, damit, wenn und zwei Verben mit fester Präposition.",
+        "speaking": "Erkläre 90 Sekunden lang deine beste Lernmethode und ein Hobby zum Ausgleich nach dem Beruf (mit gern/lieber/am liebsten, um … zu und einem Beispiel aus der Vergangenheit mit als)."
       },
       "A2-9": {
         "intro": "Sport und Meinungen",

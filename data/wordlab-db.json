@@ -751,19 +751,16 @@
   },
   "aussteigen": {
     "root": "steig",
-    "parts": "aus + steig + en",
+    "parts": "aus + steigen",
     "type": "sep",
     "forms": "steigt aus · stieg aus · ist ausgestiegen",
-    "prep": "aus + Dat. (وسيلة النقل)",
-    "example": "Ich steige aus dem Bus aus.",
-    "tip": "aus- جزء الفعل وaus حرف الجر.",
+    "prep": "aus + Dat. / an + Dat. aussteigen",
+    "example": "An der nächsten Station müssen wir aussteigen.",
+    "tip": "فعل حركة منفصل شاذ يأخذ sein في Perfekt (عكسه einsteigen).",
     "related": [
-      "steigen — يصعد",
       "einsteigen — يركب",
-      "aussteigen — ينزل",
-      "umsteigen — يغير وسيلة",
-      "der Einstieg — الدخول",
-      "der Ausstieg — الخروج"
+      "umsteigen — يبدل المواصلة",
+      "der Ausstieg — النزول/المخرج"
     ]
   },
   "umsteigen": {
@@ -1027,17 +1024,16 @@
   },
   "weiterbildung": {
     "root": "bild",
-    "parts": "weiter + bild + ung",
+    "parts": "Weiter + bild + ung",
     "type": "noun",
     "forms": "die Weiterbildung · die Weiterbildungen",
-    "prep": "eine Weiterbildung machen",
-    "example": "Nächstes Jahr mache ich eine Weiterbildung in der Intensivpflege.",
-    "tip": "الأسماء المنتهية بـ -ung مؤنثة دائمًا؛ لاحظ العائلة الغنية لجذر bild.",
+    "prep": "an einer Weiterbildung teilnehmen",
+    "example": "Ich besuche eine Weiterbildung für Intensivpflege.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة (die) ومهمة جداً في السيرة الذاتية والتمريض بألمانيا.",
     "related": [
-      "die Weiterbildung — التطوير المهني",
-      "die Ausbildung — التدريب المهني",
-      "die Fortbildung — الدورة التخصصية",
-      "bilden — يكوّن/يثقّف"
+      "sich weiterbilden — يتطور مهنياً",
+      "die Bildung — التعليم",
+      "die Ausbildung — التدريب المهني"
     ]
   },
   "reisen": {
@@ -2132,19 +2128,16 @@
     ]
   },
   "treffpunkt": {
-    "root": "treff",
+    "root": "punkt",
     "parts": "Treff + Punkt",
     "type": "noun",
     "forms": "der Treffpunkt · die Treffpunkte",
-    "prep": "am Treffpunkt (an + Dat.)",
-    "example": "Wir warten am Treffpunkt.",
-    "tip": "الأداة من Punkt.",
+    "prep": "am Treffpunkt",
+    "example": "Unser Treffpunkt ist direkt vor dem Bahnhof.",
+    "tip": "يأخذ أداة الجزء الأخير der Punkt ← مذكر.",
     "related": [
-      "treffen — يقابل",
-      "der Treffpunkt — مكان لقاء",
-      "das Treffen — لقاء",
-      "betreffen — يخص",
-      "zutreffen — ينطبق"
+      "treffen — يلتقي",
+      "der Punkt — النقطة"
     ]
   },
   "einladen": {
@@ -3763,15 +3756,14 @@
   },
   "vorbereiten": {
     "root": "bereit",
-    "parts": "vor + bereit + en",
+    "parts": "vor + bereiten",
     "type": "sep",
     "forms": "bereitet vor · bereitete vor · hat vorbereitet",
     "prep": "sich auf + Akk. vorbereiten",
-    "example": "Ich bereite mich jeden Abend auf den Test vor.",
-    "tip": "فعل منفصل قياسي؛ عندما يكون انعكاسيًا يرتبط بـ auf + Akk.",
+    "example": "Wir bereiten uns gemeinsam auf die Prüfung vor.",
+    "tip": "البادئة vor- منفصلة، وفي um … zu يصبح vorzubereiten.",
     "related": [
-      "sich vorbereiten — يستعد",
-      "die Vorbereitung — الاستعداد",
+      "die Vorbereitung — التحضير",
       "bereit — جاهز"
     ]
   },
@@ -5505,17 +5497,15 @@
   },
   "teilnehmen": {
     "root": "nehm",
-    "parts": "teil + nehm + en",
+    "parts": "teil + nehmen",
     "type": "sep",
     "forms": "nimmt teil · nahm teil · hat teilgenommen",
     "prep": "an + Dat. teilnehmen",
-    "example": "Ich nehme jede Woche an einer Lerngruppe teil.",
-    "tip": "فعل منفصل قوي (nimmt / nahm / teilgenommen) ويرتبط دائمًا بـ an + Dat.",
+    "example": "Ich nehme an einem Workshop für Aussprache teil.",
+    "tip": "فعل منفصل شاذ أساسي يرتبط دائماً بحرف الجر an + Dativ.",
     "related": [
-      "teilnehmen — يشارك",
       "der Teilnehmer — المشارك",
-      "die Teilnahme — المشاركة",
-      "nehmen — يأخذ"
+      "die Teilnahme — المشاركة"
     ]
   },
   "einarbeitung": {
@@ -5648,16 +5638,15 @@
   },
   "fortschritt": {
     "root": "schritt",
-    "parts": "Fort + schritt",
+    "parts": "Fort + Schritt",
     "type": "noun",
     "forms": "der Fortschritt · die Fortschritte",
     "prep": "Fortschritte machen",
-    "example": "Nach einem Monat siehst du deutliche Fortschritte.",
-    "tip": "اسم مركب: fort (للأمام) + der Schritt (الخطوة).",
+    "example": "Durch tägliches Üben machst du große Fortschritte.",
+    "tip": "يأخذ أداة der Schritt ← مذكر؛ حرفياً \"خطوة إلى الأمام\".",
     "related": [
-      "der Fortschritt — التقدم",
       "der Schritt — الخطوة",
-      "schrittweise — تدريجيًا"
+      "der Lernfortschritt — التقدم التعليمي"
     ]
   },
   "fähigkeit": {
@@ -5666,12 +5655,11 @@
     "type": "noun",
     "forms": "die Fähigkeit · die Fähigkeiten",
     "prep": "—",
-    "example": "Teamfähigkeit ist in der Pflege besonders wichtig.",
-    "tip": "كل الأسماء المنتهية بـ -keit أو -heit مؤنثة دائمًا (die).",
+    "example": "Sprechen und Hören sind wichtige sprachliche Fähigkeiten.",
+    "tip": "كل الأسماء المنتهية بـ -keit مؤنثة دائماً (die).",
     "related": [
-      "die Fähigkeit — القدرة/المهارة",
       "fähig — قادر",
-      "die Teamfähigkeit — القدرة على العمل الجماعي"
+      "die Fertigkeit — المهارة العملية"
     ]
   },
   "zeugnis": {
@@ -6140,6 +6128,176 @@
       "sehen — يرى",
       "sehenswert — يستحق المشاهدة",
       "besichtigen — يزور معلماً"
+    ]
+  },
+  "umleitung": {
+    "root": "leit",
+    "parts": "Um + leit + ung",
+    "type": "noun",
+    "forms": "die Umleitung · die Umleitungen",
+    "prep": "einer Umleitung folgen",
+    "example": "Wegen Bauarbeiten fährt der Bus eine Umleitung.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة دائماً (die)، ومشتقة من الفعل المنفصل umleiten (يحوّل المسار).",
+    "related": [
+      "umleiten — يحوّل المسار",
+      "leiten — يوجّه / يقود",
+      "die Baustelle — أعمال الحفريات"
+    ]
+  },
+  "vorbeigehen": {
+    "root": "geh",
+    "parts": "vorbei + gehen",
+    "type": "sep",
+    "forms": "geht vorbei · ging vorbei · ist vorbeigegangen",
+    "prep": "an + Dat. vorbeigehen",
+    "example": "Gehen Sie an der alten Apotheke vorbei!",
+    "tip": "فعل حركة منفصل شاذ يأخذ sein في Perfekt ويأتي معه دائماً an + Dativ.",
+    "related": [
+      "gehen — يذهب",
+      "vorbeifahren — يمر بالسيارة بجوار"
+    ]
+  },
+  "überqueren": {
+    "root": "quer",
+    "parts": "über + queren",
+    "type": "non",
+    "forms": "überquert · überquerte · hat überquert",
+    "prep": "die Straße / den Platz (Akk.) überqueren",
+    "example": "Überqueren Sie die Straße am Zebrastreifen.",
+    "tip": "البادئة über- هنا غير منفصلة فلا يأخذ الفعل ge- في التصريف الثالث: hat überquert.",
+    "related": [
+      "quer — بالعرض",
+      "der Zebrastreifen — ممر المشاة"
+    ]
+  },
+  "entwerten": {
+    "root": "wert",
+    "parts": "ent + werten",
+    "type": "non",
+    "forms": "entwertet · entwertete · hat entwertet",
+    "prep": "die Fahrkarte (Akk.) entwerten",
+    "example": "Bitte entwerten Sie Ihre Fahrkarte vor der Fahrt.",
+    "tip": "البادئة ent- غير منفصلة دائماً ← hat entwertet.",
+    "related": [
+      "der Wert — القيمة",
+      "der Entwerter — ماكينة ختم التذاكر"
+    ]
+  },
+  "verlaufen": {
+    "root": "lauf",
+    "parts": "ver + laufen",
+    "type": "non",
+    "forms": "verläuft sich · verlief sich · hat sich verlaufen",
+    "prep": "sich in + Dat. verlaufen",
+    "example": "In der großen Altstadt habe ich mich kurz verlaufen.",
+    "tip": "البادئة ver- هنا تفيد الخطأ؛ ومع الضمير الانعكاسي يأخذ الفعل haben (وليس sein!).",
+    "related": [
+      "laufen — يمشي/يجري",
+      "sich verfahren — يضل بالسيارة"
+    ]
+  },
+  "verkehrsmittel": {
+    "root": "mittel",
+    "parts": "Verkehr + s + Mittel",
+    "type": "noun",
+    "forms": "das Verkehrsmittel · die Verkehrsmittel",
+    "prep": "mit öffentlichen Verkehrsmitteln",
+    "example": "Bus und Bahn sind umweltfreundliche Verkehrsmittel.",
+    "tip": "كلمة مركبة تأخذ أداة الجزء الأخير das Mittel (محايد) وصيغة الجمع مطابقة للمفرد.",
+    "related": [
+      "der Verkehr — المرور",
+      "das Mittel — الوسيلة"
+    ]
+  },
+  "rettungsgasse": {
+    "root": "gasse",
+    "parts": "Rettung + s + Gasse",
+    "type": "noun",
+    "forms": "die Rettungsgasse · die Rettungsgassen",
+    "prep": "eine Rettungsgasse bilden",
+    "example": "Bei Stau auf der Autobahn muss eine Rettungsgasse frei bleiben.",
+    "tip": "تأخذ أداة الجزء الأخير die Gasse (مؤنث) — مصطلح مروري وطبي مهم جداً في ألمانيا.",
+    "related": [
+      "die Rettung — الإنقاذ",
+      "der Rettungswagen — سيارة الإسعاف"
+    ]
+  },
+  "durchsage": {
+    "root": "sag",
+    "parts": "Durch + sage",
+    "type": "noun",
+    "forms": "die Durchsage · die Durchsagen",
+    "prep": "auf die Durchsage achten",
+    "example": "Bitte achten Sie auf die Durchsage am Gleis.",
+    "tip": "مؤنثة (die)، من الفعل durchsagen (يعلن عبر مكبر الصوت).",
+    "related": [
+      "sagen — يقول",
+      "durchsagen — يذيع إعلاناً",
+      "die Ansage — الإعلان"
+    ]
+  },
+  "nachschlagen": {
+    "root": "schlag",
+    "parts": "nach + schlagen",
+    "type": "sep",
+    "forms": "schlägt nach · schlug nach · hat nachgeschlagen",
+    "prep": "etwas im Wörterbuch nachschlagen",
+    "example": "Ich schlage unbekannte Wörter nach dem Lesen nach.",
+    "tip": "فعل منفصل شاذ معناه في التعلم \"يبحث عن كلمة في القاموس\".",
+    "related": [
+      "das Wörterbuch — القاموس",
+      "das Nachschlagewerk — المرجع"
+    ]
+  },
+  "wiederholen": {
+    "root": "hol",
+    "parts": "wieder + holen",
+    "type": "non",
+    "forms": "wiederholt · wiederholte · hat wiederholt",
+    "prep": "Vokabeln / Grammatik (Akk.) wiederholen",
+    "example": "Abends wiederhole ich zwanzig Wörter mit Karteikarten.",
+    "tip": "بمعنى \"يكرر/يراجع\" تكون wieder- غير منفصلة ← hat wiederholt (بدون ge-).",
+    "related": [
+      "die Wiederholung — المراجعة/التكرار"
+    ]
+  },
+  "zusammenfassung": {
+    "root": "fass",
+    "parts": "Zusammen + fass + ung",
+    "type": "noun",
+    "forms": "die Zusammenfassung · die Zusammenfassungen",
+    "prep": "eine Zusammenfassung schreiben",
+    "example": "Eine kurze Zusammenfassung hilft vor der Prüfung sehr.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة (die)، من الفعل المنفصل zusammenfassen (يلخّص).",
+    "related": [
+      "zusammenfassen — يلخّص",
+      "zusammen — معاً"
+    ]
+  },
+  "ehrenamt": {
+    "root": "amt",
+    "parts": "Ehren + Amt",
+    "type": "noun",
+    "forms": "das Ehrenamt · die Ehrenämter",
+    "prep": "in einem Ehrenamt aktiv sein",
+    "example": "Viele Menschen engagieren sich in einem Ehrenamt.",
+    "tip": "يأخذ أداة الجزء الأخير das Amt ← محايد، والجمع die Ehrenämter.",
+    "related": [
+      "ehrenamtlich — تطوعي",
+      "die Ehre — الشرف"
+    ]
+  },
+  "abwechslung": {
+    "root": "wechsel",
+    "parts": "Ab + wechsl + ung",
+    "type": "noun",
+    "forms": "die Abwechslung · die Abwechslungen",
+    "prep": "für Abwechslung sorgen",
+    "example": "Ein kreatives Hobby bringt Abwechslung in den Alltag.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة (die)، وصفتها المهمة abwechslungsreich (متنوع).",
+    "related": [
+      "abwechslungsreich — متنوع",
+      "wechseln — يبدّل/يغيّر"
     ]
   }
 }

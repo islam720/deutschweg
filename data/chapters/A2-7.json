@@ -10,88 +10,2192 @@
       22,
       26
     ],
-    "rule": "الاستفهام غير المباشر: W-Frage تحتفظ بكلمة الاستفهام (Können Sie mir sagen, wo … ist?), سؤال نعم/لا يبدأ ob. الفعل المصرف في آخر الجزء التابع. للاتجاهات: durch + Akk., bis zu + Dat., an … vorbei + Dat.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "اسأل عن الطرق ومواعيد المواصلات بلباقة باستخدام الاستفهام غير المباشر (`W-Frage` و`ob`)، وقدّم وصف طريق دقيقاً بحروف الجر الاتجاهية (`durch`, `an … vorbei`, `bis zu`, `entlang`, `gegenüber von`) وصيغة الأمر، وتحدث عن مواقف المرور السابقة بأفعال `Modalverben im Präteritum`.",
+    "rule": "الاستفهام غير المباشر يحوّل السؤال إلى جملة تابعة فيأتي الفعل المصرف في آخرها: مع كلمات الاستفهام نحتفظ بها (Können Sie mir sagen, wo die Haltestelle ist?)، ومع سؤال نعم/لا نستخدم ob (Wissen Sie, ob der Bus hier hält?). للاتجاهات: durch + Akk.، bis zu + Dat.، an … vorbei + Dat.، gegenüber von + Dat.، entlang بعد الاسم بـ Akk.",
     "words": [
       {
-        "de": "der Treffpunkt, -e",
+        "de": "der Stadtverkehr",
+        "ar": "حركة المرور داخل المدينة"
+      },
+      {
+        "de": "der Berufsverkehr",
+        "ar": "ذروة المرور الصباحية/المسائية"
+      },
+      {
+        "de": "der Stau",
+        "ar": "ازدحام مروري"
+      },
+      {
+        "de": "die Umleitung",
+        "ar": "تحويلة مرورية"
+      },
+      {
+        "de": "die Baustelle",
+        "ar": "موقع أعمال بناء/حفريات"
+      },
+      {
+        "de": "die Ersatzhaltestelle",
+        "ar": "محطة بديلة مؤقتة"
+      },
+      {
+        "de": "der Schienenersatzverkehr",
+        "ar": "حافلات بديلة للقطار/الترام"
+      },
+      {
+        "de": "der Linienbus",
+        "ar": "حافلة خط منتظم"
+      },
+      {
+        "de": "die Nachtlinie",
+        "ar": "خط مواصلات ليلي"
+      },
+      {
+        "de": "das Verkehrsmittel",
+        "ar": "وسيلة مواصلات"
+      },
+      {
+        "de": "das Elektrofahrrad",
+        "ar": "دراجة كهربائية (E-Bike)"
+      },
+      {
+        "de": "der E-Scooter",
+        "ar": "سكوتر كهربائي"
+      },
+      {
+        "de": "das Carsharing",
+        "ar": "مشاركة السيارات"
+      },
+      {
+        "de": "der Fahrgast",
+        "ar": "راكب (في المواصلات العامة)"
+      },
+      {
+        "de": "der Fahrer",
+        "ar": "سائق"
+      },
+      {
+        "de": "der Fußgänger",
+        "ar": "ماشٍ على الأقدام"
+      },
+      {
+        "de": "der Radfahrer",
+        "ar": "راكب دراجة"
+      },
+      {
+        "de": "der Autofahrer",
+        "ar": "سائق سيارة"
+      },
+      {
+        "de": "die Fahrgemeinschaft",
+        "ar": "مشاركة التوصيل للعمل مع زملاء"
+      },
+      {
+        "de": "der Fahrradhelm",
+        "ar": "خوذة دراجة"
+      },
+      {
+        "de": "die Orientierung",
+        "ar": "الاهتداء / تحديد الاتجاه"
+      },
+      {
+        "de": "die Wegbeschreibung",
+        "ar": "وصف الطريق"
+      },
+      {
+        "de": "der Treffpunkt",
         "ar": "نقطة اللقاء"
       },
       {
-        "de": "die Umleitung, -en",
-        "ar": "تحويل الطريق"
+        "de": "der Stadtplan",
+        "ar": "خريطة المدينة"
+      },
+      {
+        "de": "das Navigationsgerät",
+        "ar": "جهاز الملاحة (GPS)"
+      },
+      {
+        "de": "die Route",
+        "ar": "المسار / خط السير"
+      },
+      {
+        "de": "die Ecke",
+        "ar": "ناصية / زاوية الشارع"
+      },
+      {
+        "de": "die Kreuzung",
+        "ar": "تقاطع طرق"
+      },
+      {
+        "de": "der Kreisverkehr",
+        "ar": "دوار مروري (صينية)"
+      },
+      {
+        "de": "die Ausfahrt",
+        "ar": "مخرج طريق / دوار"
+      },
+      {
+        "de": "die Unterführung",
+        "ar": "نفق مشاة / ممر سفلي"
+      },
+      {
+        "de": "der Zebrastreifen",
+        "ar": "ممر عبور المشاة"
+      },
+      {
+        "de": "der Bürgersteig",
+        "ar": "رصيف المشاة"
+      },
+      {
+        "de": "die Seitenstraße",
+        "ar": "شارع جانبي"
+      },
+      {
+        "de": "die Hauptstraße",
+        "ar": "شارع رئيسي"
+      },
+      {
+        "de": "die Einbahnstraße",
+        "ar": "شارع باتجاه واحد"
+      },
+      {
+        "de": "die Sackgasse",
+        "ar": "شارع مغلق (مسدود)"
+      },
+      {
+        "de": "das Schild",
+        "ar": "لافتة / لوحة إرشادية"
+      },
+      {
+        "de": "der Wegweiser",
+        "ar": "علامة إرشادية للطريق"
+      },
+      {
+        "de": "die Himmelsrichtung",
+        "ar": "الاتجاه الجغرافي (شمال/جنوب/شرق/غرب)"
+      },
+      {
+        "de": "der Fahrplan",
+        "ar": "جدول مواعيد المواصلات"
+      },
+      {
+        "de": "die Fahrplanauskunft",
+        "ar": "استعلامات المواعيد"
+      },
+      {
+        "de": "die Endstation",
+        "ar": "المحطة الأخيرة في الخط"
+      },
+      {
+        "de": "der Umstieg",
+        "ar": "تبديل وسيلة المواصلات"
+      },
+      {
+        "de": "die Durchsage",
+        "ar": "إعلان صوتي في المحطة أو القطار"
+      },
+      {
+        "de": "die Anzeigetafel",
+        "ar": "لوحة العرض الإلكترونية للمواعيد"
+      },
+      {
+        "de": "die Störung",
+        "ar": "عطل / خلل في حركة السير"
+      },
+      {
+        "de": "die Fahrkarte",
+        "ar": "تذكرة مواصلات"
+      },
+      {
+        "de": "die Tageskarte",
+        "ar": "تذكرة يوم كامل"
+      },
+      {
+        "de": "der Fahrkartenautomat",
+        "ar": "ماكينة بيع التذاكر"
+      },
+      {
+        "de": "die Tarifzone",
+        "ar": "منطقة تسعيرة المواصلات"
+      },
+      {
+        "de": "die Kontrolle",
+        "ar": "تفتيش التذاكر"
+      },
+      {
+        "de": "das Bußgeld",
+        "ar": "غرامة مالية"
+      },
+      {
+        "de": "der Takt",
+        "ar": "وتيرة/فاصل زمني بين الرحلات"
+      },
+      {
+        "de": "die Haltestellenansage",
+        "ar": "إعلان اسم المحطة القادمة"
+      },
+      {
+        "de": "die Stopptaste",
+        "ar": "زر التوقف في الحافلة"
+      },
+      {
+        "de": "der Kinderwagen",
+        "ar": "عربة أطفال"
+      },
+      {
+        "de": "der Rollstuhl",
+        "ar": "كرسي متحرك"
+      },
+      {
+        "de": "das Verkehrszeichen",
+        "ar": "إشارة مرورية (لوحة قواعد)"
+      },
+      {
+        "de": "die Geschwindigkeit",
+        "ar": "السرعة"
+      },
+      {
+        "de": "das Tempolimit",
+        "ar": "الحد الأقصى للسرعة"
+      },
+      {
+        "de": "die Vorfahrt",
+        "ar": "أولوية المرور"
+      },
+      {
+        "de": "der Sicherheitsgurt",
+        "ar": "حزام الأمان"
+      },
+      {
+        "de": "die Bremse",
+        "ar": "فرامل / مكابح"
+      },
+      {
+        "de": "der Reifen",
+        "ar": "إطار (سيارة/دراجة)"
+      },
+      {
+        "de": "der Unfall",
+        "ar": "حادث مروري"
+      },
+      {
+        "de": "der Rettungswagen",
+        "ar": "سيارة إسعاف"
+      },
+      {
+        "de": "die Rettungsgasse",
+        "ar": "ممر الطوارئ في الازدحام"
+      },
+      {
+        "de": "das Parkverbot",
+        "ar": "ممنوع الوقوف / الانتظار"
+      },
+      {
+        "de": "das Parkhaus",
+        "ar": "موقف سيارات متعدد الطوابق"
+      },
+      {
+        "de": "der Strafzettel",
+        "ar": "مخالفة مرورية (ورقة غرامة)"
+      },
+      {
+        "de": "die Panne",
+        "ar": "عطل مفاجئ في السيارة"
+      },
+      {
+        "de": "das Warnblinklicht",
+        "ar": "إضاءة التحذير (الانتظار الرباعي)"
+      },
+      {
+        "de": "die Entfernung",
+        "ar": "المسافة"
+      },
+      {
+        "de": "sich orientieren",
+        "ar": "يهتدي / يحدد موقعه"
       },
       {
         "de": "abbiegen",
         "ar": "ينعطف"
       },
       {
-        "de": "der Stau, -s",
-        "ar": "ازدحام"
+        "de": "vorbeigehen an + Dat.",
+        "ar": "يمر بجوار (متجاوزاً)"
+      },
+      {
+        "de": "überqueren",
+        "ar": "يعبر (شارعاً/جسراً)"
+      },
+      {
+        "de": "folgen + Dat.",
+        "ar": "يتبع (طريقاً/لافتة)"
+      },
+      {
+        "de": "einsteigen",
+        "ar": "يركب وسيلة مواصلات"
+      },
+      {
+        "de": "aussteigen",
+        "ar": "ينزل من وسيلة مواصلات"
+      },
+      {
+        "de": "umsteigen",
+        "ar": "يبدّل المواصلة"
+      },
+      {
+        "de": "anhalten",
+        "ar": "يتوقف (حافلة/سيارة)"
+      },
+      {
+        "de": "halten",
+        "ar": "يقف / يتوقف في محطة"
+      },
+      {
+        "de": "entwerten",
+        "ar": "يختم التذكرة لتفعيلها"
+      },
+      {
+        "de": "erreichen",
+        "ar": "يصل إلى / يلحق بـ"
+      },
+      {
+        "de": "verpassen",
+        "ar": "يفوته (القطار/الحافلة)"
+      },
+      {
+        "de": "sich verlaufen",
+        "ar": "يضل طريقه ماشياً"
+      },
+      {
+        "de": "sich verfahren",
+        "ar": "يضل طريقه بالسيارة/الدراجة"
+      },
+      {
+        "de": "wenden",
+        "ar": "يستدير للخلف (U-Turn)"
+      },
+      {
+        "de": "bremsen",
+        "ar": "يفرمل / يبطئ"
+      },
+      {
+        "de": "überholen",
+        "ar": "يتجاوز مركبة أخرى"
+      },
+      {
+        "de": "sich anschnallen",
+        "ar": "يربط حزام الأمان"
+      },
+      {
+        "de": "ausleihen",
+        "ar": "يستعير / يستأجر لفترة قصيرة"
       },
       {
         "de": "pendeln",
-        "ar": "يتنقل يوميًا"
+        "ar": "يتنقل يومياً بين السكن والعمل"
+      },
+      {
+        "de": "beschreiben",
+        "ar": "يصف (الطريق)"
+      },
+      {
+        "de": "geradeaus",
+        "ar": "إلى الأمام مباشرة"
+      },
+      {
+        "de": "entlang",
+        "ar": "على امتداد / بمحاذاة"
+      },
+      {
+        "de": "gegenüber (von)",
+        "ar": "مقابل / في الجهة المقابلة لـ"
+      },
+      {
+        "de": "vorbei an",
+        "ar": "مارّاً بجوار"
+      },
+      {
+        "de": "bis zu",
+        "ar": "حتى (نقطة محددة)"
+      },
+      {
+        "de": "durch",
+        "ar": "عبر / من خلال"
+      },
+      {
+        "de": "rückwärts",
+        "ar": "إلى الخلف"
+      },
+      {
+        "de": "barrierefrei",
+        "ar": "مهيأ لذوي الإعاقة/بلا حواجز"
+      },
+      {
+        "de": "umweltfreundlich",
+        "ar": "صديق للبيئة"
+      },
+      {
+        "de": "zuverlässig",
+        "ar": "موثوق / منتظم"
+      },
+      {
+        "de": "gesperrt",
+        "ar": "مغلق أمام المرور"
+      },
+      {
+        "de": "überfüllt",
+        "ar": "مكتظ / مزدحم جداً"
+      },
+      {
+        "de": "vorsichtig",
+        "ar": "حذر"
+      },
+      {
+        "de": "schnellstmöglich",
+        "ar": "بأسرع وقت ممكن"
+      },
+      {
+        "de": "ortsfremd",
+        "ar": "غريب عن المكان / زائر جديد"
+      },
+      {
+        "de": "unmittelbar",
+        "ar": "مباشرةً / ملاصق تماماً"
       }
+    ],
+    "grammarSections": [
+      [
+        "Indirekte W-Fragen (الاستفهام غير المباشر بكلمة استفهام)",
+        "لجعل السؤال أكثر تهذيباً في الشارع أو المحطة، نبدأ بعبارة تمهيدية مثل `Können Sie mir sagen, …`, `Wissen Sie, …`, `Ich möchte gern wissen, …` ثم نحتفظ بكلمة الاستفهام (`wo, wann, wie, welcher`) ونضع **الفعل المصرف في نهاية الجملة التابعة**.",
+        "Wo ist die nächste Apotheke? → Entschuldigung, können Sie mir sagen, wo die nächste Apotheke ist? | Wann fährt der Bus ab? → Wissen Sie, wann der Bus abfährt?"
+      ],
+      [
+        "Indirekte Ja/Nein-Fragen mit „ob“",
+        "عندما يكون السؤال الأصلي سؤال نعم/لا (بدون كلمة استفهام)، نربطه في الاستفهام غير المباشر باستخدام الأداة **`ob`** (هل/إن كان) مع وضع الفعل المصرف في النهاية. لا نستخدم `wenn` أبداً في السؤال غير المباشر!",
+        "Hält der Bus vor der Klinik? → Wissen Sie, ob der Bus vor der Klinik hält? | Muss ich umsteigen? → Können Sie mir sagen, ob ich umsteigen muss?"
+      ],
+      [
+        "Lokale Präpositionen für Wegbeschreibungen",
+        "احفظ الحالة الإعرابية لكل حرف جر في وصف الطريق: **`durch + Akk.`** (عبر)، **`entlang`** (تأتي بعد الاسم مع Akk.: `die Straße entlang`)، **`bis zu + Dat.`** (`bis zum Bahnhof`, `bis zur Ampel`)، **`an … vorbei + Dat.`** (`an der Bank vorbei`)، **`gegenüber (von) + Dat.`** (`gegenüber von der Post`).",
+        "Gehen Sie durch die Unterführung, dann die Hauptstraße entlang bis zur Kreuzung. Biegen Sie rechts ab und gehen Sie an der Apotheke vorbei – die Klinik liegt gegenüber vom Park."
+      ],
+      [
+        "Imperativ in Wegbeschreibungen (Sie / du / ihr)",
+        "عند إعطاء إرشادات الطريق نستخدم صيغة الأمر: للرسمي **`Sie`** (`Gehen Sie geradeaus!`, `Biegen Sie links ab!`)، وللصديق **`du`** (`Geh geradeaus!`, `Bieg links ab!`, `Nimm die U-Bahn!`)، وللجمع **`ihr`** (`Geht bis zur Ampel!`, `Steigt am Bahnhof um!`). انتبه لانفصال البادئة في الأفعال المنفصلة (`abbiegen`, `umsteigen`, `aussteigen`).",
+        "Sie: Steigen Sie am Rathaus aus und gehen Sie rechts! | du: Nimm den Bus 14 und steig an der Klinik aus! | ihr: Folgt einfach den blauen Schildern!"
+      ],
+      [
+        "Modalverben im Präteritum (الماضي البسيط مع الأفعال الناقصة)",
+        "عند حكاية موقف مروري أو رحلة في الماضي نستخدم **Präteritum** للأفعال الناقصة (بدون أوملاوت!): `müssen → musste`, `können → konnte`, `wollen → wollte`, `dürfen → durfte`, `sollen → sollte` مع وضع المصدر في نهاية الجملة.",
+        "Wegen der Baustelle musste der Bus eine Umleitung fahren. | Ich konnte den Zug leider nicht mehr erreichen. | Wir durften dort nicht parken. | Er wollte eigentlich mit dem Rad fahren."
+      ],
+      [
+        "Wechselpräpositionen bei Treffpunkten & Orientierung",
+        "لتحديد نقطة لقاء (Wo? → **Dativ**): `vor dem Haupteingang`, `an der Ecke`, `neben dem Fahrkartenautomat`, `hinter dem Bahnhof`, `auf dem Marktplatz`. ولتحديد الوجهة (Wohin? → **Akkusativ**): `in die Seitenstraße abbiegen`, `auf die andere Straßenseite gehen`.",
+        "Wir treffen uns direkt vor dem Bahnhof (Dat.). | Bitte biegen Sie in die nächste Seitenstraße ab (Akk.). | Die Haltestelle ist neben dem Parkhaus (Dat.)."
+      ],
+      [
+        "Störungen erklären: wegen, deshalb, trotzdem, obwohl",
+        "لوصف التأخير والأعطال بوضوح: **`wegen`** (بسبب، مع Genitiv أو Dativ في الحديث اليومي: `wegen der Baustelle` / `wegen eines Staus`)، **`deshalb`** (لذلك — نتيجة في الجملة الرئيسية)، **`trotzdem`** (ومع ذلك)، و**`obwohl`** (بالرغم من أن — جملة تابعة والفعل في الآخر).",
+        "Wegen einer Störung fiel die S-Bahn aus, deshalb musste ich den Bus nehmen. | Obwohl es stark regnete, fuhr sie trotzdem mit dem Fahrrad zur Klinik."
+      ]
+    ],
+    "verbTable": [
+      [
+        "sich orientieren",
+        "hat sich orientiert",
+        "يحدد اتجاهه / يهتدي"
+      ],
+      [
+        "abbiegen",
+        "ist abgebogen",
+        "ينعطف"
+      ],
+      [
+        "vorbeigehen (an)",
+        "ist vorbeigegangen",
+        "يمر بجوار متجاوزاً"
+      ],
+      [
+        "überqueren",
+        "hat überquert",
+        "يعبر شارعاً/جسراً"
+      ],
+      [
+        "folgen (+ Dat.)",
+        "ist gefolgt",
+        "يتبع طريقاً/لافتة"
+      ],
+      [
+        "einsteigen",
+        "ist eingestiegen",
+        "يركب مواصلة"
+      ],
+      [
+        "aussteigen",
+        "ist ausgestiegen",
+        "ينزل من مواصلة"
+      ],
+      [
+        "umsteigen",
+        "ist umgestiegen",
+        "يبدّل المواصلة"
+      ],
+      [
+        "abfahren",
+        "ist abgefahren",
+        "ينطلق (قطار/حافلة)"
+      ],
+      [
+        "ankommen",
+        "ist angekommen",
+        "يصل"
+      ],
+      [
+        "anhalten",
+        "hat angehalten",
+        "يتوقف"
+      ],
+      [
+        "halten",
+        "hat gehalten",
+        "يقف في محطة"
+      ],
+      [
+        "entwerten",
+        "hat entwertet",
+        "يختم التذكرة"
+      ],
+      [
+        "erreichen",
+        "hat erreicht",
+        "يلحق بـ / يصل إلى"
+      ],
+      [
+        "verpassen",
+        "hat verpasst",
+        "يفوته قطار/حافلة"
+      ],
+      [
+        "sich verlaufen",
+        "hat sich verlaufen",
+        "يضل طريقه مشياً"
+      ],
+      [
+        "sich verfahren",
+        "hat sich verfahren",
+        "يضل طريقه بالسيارة"
+      ],
+      [
+        "wenden",
+        "hat gewendet",
+        "يستدير للخلف"
+      ],
+      [
+        "bremsen",
+        "hat gebremst",
+        "يفرمل"
+      ],
+      [
+        "überholen",
+        "hat überholt",
+        "يتجاوز مركبة"
+      ],
+      [
+        "sich anschnallen",
+        "hat sich angeschnallt",
+        "يربط حزام الأمان"
+      ],
+      [
+        "ausleihen",
+        "hat ausgeliehen",
+        "يستأجر/يستعير"
+      ],
+      [
+        "pendeln",
+        "hat/ist gependelt",
+        "يتنقل يومياً للعمل"
+      ],
+      [
+        "beschreiben",
+        "hat beschrieben",
+        "يصف الطريق"
+      ],
+      [
+        "drücken",
+        "hat gedrückt",
+        "يضغط (زر التوقف)"
+      ],
+      [
+        "kontrollieren",
+        "hat kontrolliert",
+        "يفتش / يفحص"
+      ],
+      [
+        "parken",
+        "hat geparkt",
+        "يركن سيارة"
+      ],
+      [
+        "aufpumpen",
+        "hat aufgepumpt",
+        "ينفخ إطار دراجة"
+      ]
     ],
     "examples": [
       {
-        "de": "Wissen Sie, ob der Bus hier hält?",
-        "ar": "هل تعرف إن كانت الحافلة تقف هنا؟"
+        "de": "Entschuldigung, können Sie mir sagen, wo die Ersatzhaltestelle ist?",
+        "ar": "عذراً، هل يمكنك إخباري أين تقع المحطة البديلة؟"
       },
       {
-        "de": "Gehen Sie an der Apotheke vorbei.",
-        "ar": "امشِ بجوار الصيدلية متجاوزًا إياها."
+        "de": "Wissen Sie vielleicht, ob die Straßenbahn heute wegen der Baustelle fährt?",
+        "ar": "هل تعرف ربما إن كان الترام يعمل اليوم بسبب أعمال الحفريات؟"
+      },
+      {
+        "de": "Gehen Sie durch die Unterführung und dann an der Apotheke vorbei bis zur Ampel.",
+        "ar": "امشِ عبر النفق ثم تجاوز الصيدلية حتى إشارة المرور."
+      },
+      {
+        "de": "Folgen Sie der Hauptstraße dreihundert Meter geradeaus und biegen Sie links ab.",
+        "ar": "اتبع الشارع الرئيسي ثلاثمائة متر مباشرة ثم انعطف يساراً."
+      },
+      {
+        "de": "Wegen des starken Berufsverkehrs musste ich heute zwanzig Minuten länger fahren.",
+        "ar": "بسبب ذروة المرور الشديدة اضطررت اليوم للسفر عشرين دقيقة أطول."
+      },
+      {
+        "de": "Die Klinik liegt genau gegenüber von dem großen Parkhaus.",
+        "ar": "العيادة تقع بالضبط في الجهة المقابلة لموقف السيارات الكبير."
       }
     ],
     "quiz": [
       {
-        "stem": "Können Sie mir sagen, wo die Haltestelle ___?",
+        "stem": "Entschuldigung, können Sie mir sagen, wo die nächste Haltestelle ___?",
         "correct": "ist",
         "options": [
           "ist",
           "sein",
           "sind"
         ],
-        "why": "الاستفهام غير المباشر يجعل الفعل آخرًا."
+        "whyDe": "In indirekten W-Fragen steht das konjugierte Verb am Satzende: „wo … ist“.",
+        "why": "في الاستفهام غير المباشر يأتي الفعل المصرف في نهاية الجملة: ist."
       },
       {
-        "stem": "Ich möchte wissen, ___ der Zug pünktlich ist.",
+        "stem": "Wissen Sie, ___ dieser Bus direkt vor der Universitätsklinik hält?",
         "correct": "ob",
         "options": [
           "ob",
-          "wo",
-          "wann"
+          "wenn",
+          "dass"
         ],
-        "why": "سؤال نعم/لا غير مباشر يستخدم ob."
+        "whyDe": "Indirekte Ja/Nein-Fragen beginnen immer mit „ob“.",
+        "why": "سؤال نعم/لا غير المباشر يبدأ دائماً بـ ob (وليس wenn)."
+      },
+      {
+        "stem": "Ich möchte gern wissen, wann der letzte Zug nach München ___.",
+        "correct": "abfährt",
+        "options": [
+          "abfährt",
+          "fährt ab",
+          "abfahren"
+        ],
+        "whyDe": "Im Nebensatz (indirekte Frage) bleibt das trennbare Verb am Ende zusammen: „abfährt“.",
+        "why": "في الجملة التابعة يظل الفعل المنفصل متصلاً في النهاية: abfährt."
+      },
+      {
+        "stem": "Könnten Sie mir sagen, an welcher Haltestelle ich ___?",
+        "correct": "aussteigen muss",
+        "options": [
+          "aussteigen muss",
+          "muss aussteigen",
+          "aussteige muss"
+        ],
+        "whyDe": "Mit Modalverb im Nebensatz steht das konjugierte Modalverb ganz am Ende: „aussteigen muss“.",
+        "why": "مع الفعل الناقص في الجملة التابعة يأتي الفعل الناقص المصرف آخراً: aussteigen muss."
+      },
+      {
+        "stem": "Gehen Sie bitte ___ die Unterführung auf die andere Seite!",
+        "correct": "durch",
+        "options": [
+          "durch",
+          "bei",
+          "mit"
+        ],
+        "whyDe": "„durch + Akkusativ“ beschreibt Bewegung hindurch (durch die Unterführung).",
+        "why": "للمرور عبر نفق أو ممر نستخدم durch + Akk."
+      },
+      {
+        "stem": "Fahren Sie mit der U-Bahn bis ___ Hauptbahnhof! (der Hauptbahnhof)",
+        "correct": "zum",
+        "options": [
+          "zum",
+          "zur",
+          "den"
+        ],
+        "whyDe": "„bis zu + Dativ“: zu + dem Hauptbahnhof = zum Hauptbahnhof.",
+        "why": "bis zu تأخذ Dativ: zu + dem ← zum Hauptbahnhof."
+      },
+      {
+        "stem": "Gehen Sie an ___ alten Apotheke vorbei und dann links! (die Apotheke)",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "whyDe": "„an … vorbei“ verlangt immer Dativ: die Apotheke → an der Apotheke vorbei.",
+        "why": "التركيبة an … vorbei تأخذ Dativ دائماً: der Apotheke."
+      },
+      {
+        "stem": "Das Café befindet sich direkt gegenüber von ___ Bibliothek. (die Bibliothek)",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "whyDe": "„gegenüber von“ verlangt immer Dativ: die Bibliothek → von der Bibliothek.",
+        "why": "gegenüber von يأخذ Dativ دائماً: von der Bibliothek."
+      },
+      {
+        "stem": "Gehen Sie immer diese ruhige Straße ___ bis zum Fluss!",
+        "correct": "entlang",
+        "options": [
+          "entlang",
+          "gegenüber",
+          "vorbei"
+        ],
+        "whyDe": "Nach dem Akkusativ („diese Straße“) steht „entlang“ nachgestellt.",
+        "why": "بمحاذاة الشارع نستخدم entlang بعد الاسم مباشرة."
+      },
+      {
+        "stem": "___ Sie bitte nach der Ampel rechts in die Parkstraße ab!",
+        "correct": "Biegen",
+        "options": [
+          "Biegen",
+          "Biegt",
+          "Biegst"
+        ],
+        "whyDe": "Höflicher Imperativ mit „Sie“: Infinitiv + Sie (Biegen Sie … ab!).",
+        "why": "صيغة الأمر الرسمية مع Sie هي المصدر + Sie: Biegen Sie … ab!"
+      },
+      {
+        "stem": "___ bitte die U-Bahn-Linie 2, das geht viel schneller! (du-Imperativ: nehmen)",
+        "correct": "Nimm",
+        "options": [
+          "Nimm",
+          "Nehm",
+          "Nimmst"
+        ],
+        "whyDe": "Unregelmäßiger du-Imperativ von „nehmen“ mit Vokalwechsel e → i: „Nimm!“.",
+        "why": "الأمر مع du من الفعل nehmen يتغير فيه الحرف الصوتي: Nimm!"
+      },
+      {
+        "stem": "___ einfach den weißen Schildern Richtung Ausgang! (ihr-Imperativ: folgen)",
+        "correct": "Folgt",
+        "options": [
+          "Folgt",
+          "Folgen",
+          "Folge"
+        ],
+        "whyDe": "Imperativ für „ihr“ entspricht der normalen ihr-Form ohne Pronomen: „Folgt!“.",
+        "why": "صيغة الأمر مع ihr هي تصريف ihr بدون الضمير: Folgt!"
+      },
+      {
+        "stem": "Wegen der Baustelle ___ der Bus gestern eine lange Umleitung fahren.",
+        "correct": "musste",
+        "options": [
+          "musste",
+          "müsste",
+          "muss"
+        ],
+        "whyDe": "Vergangenheit (gestern) im Präteritum von „müssen“ ohne Umlaut: „musste“.",
+        "why": "الماضي البسيط من müssen هو musste بدون أوملاوت."
+      },
+      {
+        "stem": "Ich habe den Bus verpasst, deshalb ___ ich leider nicht pünktlich kommen.",
+        "correct": "konnte",
+        "options": [
+          "konnte",
+          "könnte",
+          "kann"
+        ],
+        "whyDe": "Präteritum von „können“ ohne Umlaut: „konnte“.",
+        "why": "الماضي البسيط من können هو konnte."
+      },
+      {
+        "stem": "Vor der Notaufnahme ___ wir das Auto nicht parken.",
+        "correct": "durften",
+        "options": [
+          "durften",
+          "dürften",
+          "dürfen"
+        ],
+        "whyDe": "Präteritum von „dürfen“ (wir) ohne Umlaut: „durften“.",
+        "why": "الماضي البسيط من dürfen مع wir هو durften."
+      },
+      {
+        "stem": "___ des starken Staus auf der Autobahn kamen wir dreißig Minuten zu spät.",
+        "correct": "Wegen",
+        "options": [
+          "Wegen",
+          "Obwohl",
+          "Deshalb"
+        ],
+        "whyDe": "„wegen“ nennt den Grund vor einem Nomen (hier Genitiv: wegen des Staus).",
+        "why": "wegen تُستخدم قبل الاسم لبيان السبب (بسبب الازدحام)."
+      },
+      {
+        "stem": "Die S-Bahn hatte eine Störung, ___ bin ich mit dem Fahrrad gefahren.",
+        "correct": "deshalb",
+        "options": [
+          "deshalb",
+          "weil",
+          "obwohl"
+        ],
+        "whyDe": "„deshalb“ drückt eine Folge im Hauptsatz aus (Position 1 direkt vor dem Verb).",
+        "why": "deshalb تذكر النتيجة ويليها الفعل المصرف مباشرة."
+      },
+      {
+        "stem": "___ es heute stark regnet, fährt Miriam trotzdem mit dem E-Bike.",
+        "correct": "Obwohl",
+        "options": [
+          "Obwohl",
+          "Deshalb",
+          "Wegen"
+        ],
+        "whyDe": "„obwohl“ leitet einen konzessiven Nebensatz ein (Verb am Ende).",
+        "why": "obwohl جملة تابعة للاستدراك (بالرغم من أن) والفعل في آخرها."
+      },
+      {
+        "stem": "Am ersten Tag in Berlin habe ich mich in der Altstadt leider kurz ___.",
+        "correct": "verlaufen",
+        "options": [
+          "verlaufen",
+          "verpasst",
+          "gewendet"
+        ],
+        "whyDe": "Zu Fuß den Weg nicht finden = „sich verlaufen“ (Partizip II ohne ge-).",
+        "why": "ضلّ الطريق مشياً = sich verlaufen."
+      },
+      {
+        "stem": "Vor dem Einsteigen musst du die Papierfahrkarte am Automaten ___.",
+        "correct": "entwerten",
+        "options": [
+          "entwerten",
+          "überholen",
+          "bremsen"
+        ],
+        "whyDe": "Ein Papierticket vor Fahrtbeginn gültig stempeln = „entwerten“.",
+        "why": "ختم التذكرة الورقية قبل الركوب يسمى entwerten."
+      },
+      {
+        "stem": "Unser Treffpunkt ist um 18 Uhr direkt vor ___ Haupteingang. (der Haupteingang)",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "Frage „Wo?“ → Wechselpräposition „vor“ + Dativ: vor dem Haupteingang.",
+        "why": "السؤال بـ Wo? يأخذ Dativ: vor dem Haupteingang."
+      },
+      {
+        "stem": "Biegen Sie nach hundert Metern in ___ erste Seitenstraße links ab! (die Seitenstraße)",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "whyDe": "Frage „Wohin?“ (abbiegen) → „in“ + Akkusativ: in die erste Seitenstraße.",
+        "why": "الفعل abbiegen يدل على اتجاه (Wohin?) فيأخذ Akkusativ: in die Seitenstraße."
+      },
+      {
+        "stem": "Was muss man bei Stau auf der deutschen Autobahn sofort bilden?",
+        "correct": "Eine Rettungsgasse",
+        "options": [
+          "Eine Rettungsgasse",
+          "Eine Sackgasse",
+          "Eine Tarifzone"
+        ],
+        "whyDe": "Zwischen den Fahrspuren muss eine freie Rettungsgasse für Rettungswagen gebildet werden.",
+        "why": "يجب فتح ممر طوارئ (Rettungsgasse) لسيارات الإسعاف فور حدوث ازدحام."
+      },
+      {
+        "stem": "Wer hat am Zebrastreifen im Straßenverkehr Vorrang?",
+        "correct": "Die Fußgänger",
+        "options": [
+          "Die Fußgänger",
+          "Nur schnelle Autos",
+          "Nur E-Scooter"
+        ],
+        "whyDe": "Am Zebrastreifen müssen Fahrzeuge anhalten und Fußgänger überqueren lassen.",
+        "why": "للمشاة (Fußgänger) الأولوية دائماً عند ممر عبور المشاة."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Umleitung dauert noch zwei Wochen.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "Alle Nomen auf „-ung“ sind feminin: die Umleitung.",
+        "why": "الأسماء المنتهية بـ -ung مؤنثة دائماً: die Umleitung."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Kreisverkehr liegt hinter der Brücke.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Kreisverkehr“ übernimmt den Artikel von „der Verkehr“ (maskulin).",
+        "why": "الكلمة المركبة تأخذ أداة الجزء الأخير der Verkehr ← مذكر."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Verkehrszeichen zeigt ein Parkverbot.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Verkehrszeichen“ übernimmt den Artikel von „das Zeichen“ (neutral).",
+        "why": "تأخذ أداة das Zeichen ← محايد."
+      },
+      {
+        "stem": "Bitte drücken Sie rechtzeitig ___, damit der Bus an der nächsten Station anhält.",
+        "correct": "die Stopptaste",
+        "options": [
+          "die Stopptaste",
+          "den Strafzettel",
+          "das Bußgeld"
+        ],
+        "whyDe": "Im Bus drückt man die Stopptaste, um seinen Ausstiegswunsch zu signalisieren.",
+        "why": "نضغط زر التوقف (die Stopptaste) ليتوقف الباص في المحطة القادمة."
       }
     ],
-    "speaking": "اسأل عن طريق المستشفى مستخدمًا سؤالين غير مباشرين.",
-    "writing": "اكتب تعليمات لصديق للوصول إلى مكان اللقاء.",
-    "model": "Geh bis zur Bank, dann bieg rechts ab. Die Haltestelle ist gegenüber vom Café.",
-    "listening": "Der Bus fährt heute nicht durch die Innenstadt. Fahr zuerst mit der U-Bahn bis zum Bahnhof. Dort kannst du umsteigen.",
+    "speaking": "تدرّب بصوت عالٍ (60–90 ثانية): أنت جديد في مدينة ألمانية وتريد الوصول إلى المستشفى (`Universitätsklinik`). وجّه سؤالين غير مباشرين لمارٍ في الشارع (`Können Sie mir sagen, wie …?` و`Wissen Sie, ob …?`)، ثم تبادل الدور وصف له الطريق مستخدماً `durch`, `an … vorbei`, `bis zu` و`abbiegen`.",
+    "writing": "اكتب رسالة قصيرة لصديقك (65–90 كلمة) توضح له كيف يصل من المحطة الرئيسية إلى نقطة اللقاء (`Treffpunkt`)، واذكر أن هناك تحويلة مرورية (`Umleitung`) بسبب أعمال حفريات (`Baustelle`) ونصيحة بوسيلة المواصلات الأفضل.",
+    "model": "Hallo Tarek, schön, dass wir uns heute treffen! Achtung: Wegen einer großen Baustelle hält der Bus 14 diese Woche leider nicht am Rathaus und muss eine Umleitung fahren. Nimm am besten vom Hauptbahnhof die U-Bahn-Linie 2 bis zur Haltestelle Nordplatz. Dort steigst du aus, gehst durch die Unterführung und dann die Parkstraße entlang. Nach zweihundert Metern gehst du an einer kleinen Apotheke vorbei und biegst rechts ab. Unser Treffpunkt ist das Café direkt gegenüber von der Bibliothek. Schreib mir kurz, ob du den Weg gut findest!",
+    "listening": "Durchsage im Linienbus 24: „Liebe Fahrgäste, herzlich willkommen im Bus 24 Richtung Universitätsklinik. Bitte beachten Sie eine wichtige Änderung im Fahrplan: Wegen dringender Bauarbeiten ist die Hauptstraße zwischen Rathaus und Marktplatz heute komplett gesperrt. Unser Bus fährt deshalb eine kurze Umleitung über den Südring und hält nicht an der regulären Haltestelle Rathaus. Wenn Sie zum Rathaus oder zur Stadtbibliothek möchten, steigen Sie bitte an der nächsten Station ‚Alte Brücke‘ aus. Von dort gehen Sie durch die kleine Fußgängerzone etwa fünf Minuten geradeaus. Fahrgäste Richtung Krankenhaus bleiben einfach sitzen – wir erreichen die Klinik voraussichtlich nur vier Minuten später als geplant. Vielen Dank für Ihr Verständnis!“",
     "listenQ": {
-      "stem": "Wo kann man umsteigen?",
-      "correct": "Am Bahnhof.",
+      "stem": "Warum fährt der Bus 24 heute eine Umleitung?",
+      "correct": "Weil die Hauptstraße wegen dringender Bauarbeiten gesperrt ist.",
       "options": [
-        "Am Bahnhof.",
-        "Im Café.",
-        "Am Flughafen."
+        "Weil die Hauptstraße wegen dringender Bauarbeiten gesperrt ist.",
+        "Weil der Busfahrer sich verfahren hat.",
+        "Weil ein Stadtlauf stattfindet."
       ],
-      "why": "في المحطة."
+      "whyDe": "In der Durchsage wird erklärt, dass die Hauptstraße wegen Bauarbeiten gesperrt ist.",
+      "why": "لأن الشارع الرئيسي مغلق بسبب أعمال حفريات عاجلة."
     },
-    "reading": {
-      "text": "Wegen Bauarbeiten hält der Bus diese Woche nicht am Rathaus. Die Ersatzhaltestelle ist gegenüber von der Bibliothek.",
-      "q": {
-        "stem": "Wo ist die Ersatzhaltestelle?",
-        "correct": "Gegenüber von der Bibliothek.",
+    "listenQuestions": [
+      {
+        "stem": "An welcher regulären Haltestelle hält der Bus heute nicht?",
+        "correct": "Am Rathaus.",
         "options": [
-          "Gegenüber von der Bibliothek.",
-          "Vor dem Rathaus.",
-          "Neben dem Flughafen."
+          "Am Rathaus.",
+          "An der Alten Brücke.",
+          "An der Universitätsklinik."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Der Bus hält nicht an der regulären Haltestelle Rathaus.",
+        "why": "لا يتوقف في محطة Rathaus المعتادة."
+      },
+      {
+        "stem": "Wo sollen Fahrgäste aussteigen, die zur Stadtbibliothek möchten?",
+        "correct": "An der Station „Alte Brücke“.",
+        "options": [
+          "An der Station „Alte Brücke“.",
+          "An der Endstation Klinik.",
+          "Am Hauptbahnhof."
+        ],
+        "whyDe": "Die Durchsage empfiehlt den Ausstieg an der Station „Alte Brücke“.",
+        "why": "ينزلون في محطة Alte Brücke ثم يمشون خمس دقائق."
+      },
+      {
+        "stem": "Wie viel Verspätung hat der Bus voraussichtlich an der Klinik?",
+        "correct": "Nur etwa vier Minuten.",
+        "options": [
+          "Nur etwa vier Minuten.",
+          "Dreißig Minuten.",
+          "Gar keine Verspätung."
+        ],
+        "whyDe": "Er erreicht die Klinik voraussichtlich vier Minuten später als geplant.",
+        "why": "حوالي أربع دقائق فقط عن الموعد المخطط."
       }
-    }
+    ],
+    "reading": {
+      "text": "Sicher und entspannt durch die Stadt: Wie sich der Stadtverkehr verändert\n\nIn vielen deutschen Großstädten war das Auto jahrzehntelang das wichtigste Verkehrsmittel. Doch im täglichen Berufsverkehr stehen Autofahrer heute oft im Stau, verlieren viel Zeit bei der Parkplatzsuche und sorgen für Lärm und Abgase. Deshalb planen immer mehr Städte ihren Verkehr neu und fördern umweltfreundliche Alternativen.\n\nEin zentrales Ziel ist ein zuverlässiger Nahverkehr im kurzen Takt: Wenn Busse, Straßenbahnen und S-Bahnen alle fünf bis zehn Minuten fahren und alle Stationen barrierefrei sind, lassen viele Pendler ihr Auto gern zu Hause. Gleichzeitig werden breite, sichere Radwege gebaut, damit auch Familien und ältere Menschen entspannt mit dem Fahrrad oder Elektrofahrrad fahren können. Wer nur selten ein Auto braucht, greift zunehmend auf Carsharing zurück. Zwar gibt es wegen Baustellen und Umleitungen manchmal noch Diskussionen, aber die meisten Stadtbewohner wünschen sich langfristig ruhigere Straßen und mehr Platz für Fußgänger.",
+      "q": {
+        "stem": "Welches Ziel verfolgen viele deutsche Städte bei der Verkehrsplanung?",
+        "correct": "Sie fördern umweltfreundliche Alternativen wie ÖPNV, sichere Radwege und Carsharing.",
+        "options": [
+          "Sie fördern umweltfreundliche Alternativen wie ÖPNV, sichere Radwege und Carsharing.",
+          "Sie wollen alle Buslinien abschaffen.",
+          "Sie möchten mehr Parkplätze in Fußgängerzonen bauen."
+        ],
+        "whyDe": "Der Text beschreibt den Ausbau von Nahverkehr, Radwegen und Carsharing.",
+        "why": "تدعم المدن بدائل صديقة للبيئة مثل المواصلات العامة ومسارات الدراجات ومشاركة السيارات."
+      },
+      "questions": [
+        {
+          "stem": "Welche Probleme nennt der Text für Autofahrer im Berufsverkehr?",
+          "correct": "Staus, lange Parkplatzsuche, Lärm und Abgase.",
+          "options": [
+            "Staus, lange Parkplatzsuche, Lärm und Abgase.",
+            "Fehlende Navigationsgeräte.",
+            "Zu viele Zebrastreifen."
+          ],
+          "whyDe": "Im ersten Absatz werden Stau, Parkplatzsuche, Lärm und Abgase genannt.",
+          "why": "الازدحام والبحث الطويل عن موقف والضوضاء والعوادم."
+        },
+        {
+          "stem": "Wann lassen viele Pendler ihr Auto laut dem Text gern zu Hause?",
+          "correct": "Wenn der Nahverkehr zuverlässig im kurzen Takt fährt und barrierefrei ist.",
+          "options": [
+            "Wenn der Nahverkehr zuverlässig im kurzen Takt fährt und barrierefrei ist.",
+            "Wenn die Straßen gesperrt sind.",
+            "Nur am Sonntagabend."
+          ],
+          "whyDe": "Zuverlässiger Takt von 5–10 Minuten und Barrierefreiheit überzeugen Pendler.",
+          "why": "عندما تكون المواصلات موثوقة وبوتيرة سريعة ومهيأة للجميع."
+        },
+        {
+          "stem": "Welche Lösung nutzen Menschen, die nur selten ein Auto brauchen?",
+          "correct": "Carsharing.",
+          "options": [
+            "Carsharing.",
+            "Nachtlinien.",
+            "Bußgelder."
+          ],
+          "whyDe": "Für seltene Fahrten nutzen viele zunehmend Carsharing.",
+          "why": "يعتمدون على خدمة مشاركة السيارات Carsharing."
+        },
+        {
+          "stem": "Was wünschen sich die meisten Stadtbewohner langfristig?",
+          "correct": "Ruhigere Straßen und mehr Platz für Fußgänger.",
+          "options": [
+            "Ruhigere Straßen und mehr Platz für Fußgänger.",
+            "Mehr Baustellen im Zentrum.",
+            "Höhere Tempolimits vor Schulen."
+          ],
+          "whyDe": "Am Ende heißt es: „ruhigere Straßen und mehr Platz für Fußgänger“.",
+          "why": "شوارع أهدأ ومساحة أكبر للمشاة."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Wichtige Verkehrsregeln in Deutschland für neue Radfahrer",
+        "text": "Wer in Deutschland mit dem Fahrrad zur Arbeit oder zum Sprachkurs fährt, sollte einige wichtige Verkehrsregeln kennen – nicht nur wegen möglicher Bußgelder, sondern vor allem für die eigene Sicherheit. Erstens gilt auf der Straße und auf Radwegen strikt das Rechtsfahrgebot: Man fährt immer rechts, niemals gegen die Fahrtrichtung auf dem falschen Radweg.\n\nZweitens muss jedes Fahrrad im Dunkeln ein funktionierendes weißes Licht vorn und ein rotes Rücklicht haben. Drittens ist das Telefonieren mit dem Handy in der Hand während der Fahrt verboten und kostet sofort ein Bußgeld. Viertens sollte man vor dem Abbiegen immer ein deutliches Handzeichen geben und kurz über die Schulter schauen. Ein Fahrradhelm ist in Deutschland gesetzlich zwar nicht Pflicht, wird aber von Ärzten und Polizei dringend empfohlen.",
+        "questions": [
+          {
+            "stem": "Auf welcher Seite muss man beim Radfahren in Deutschland fahren?",
+            "correct": "Immer auf der rechten Seite in Fahrtrichtung.",
+            "options": [
+              "Immer auf der rechten Seite in Fahrtrichtung.",
+              "Immer links auf dem Bürgersteig.",
+              "Egal auf welcher Seite."
+            ],
+            "whyDe": "Es gilt das Rechtsfahrgebot in Fahrtrichtung.",
+            "why": "يجب الالتزام دائماً بالجهة اليمنى في اتجاه السير."
+          },
+          {
+            "stem": "Was ist während der Fahrt auf dem Fahrrad streng verboten?",
+            "correct": "Das Telefonieren mit dem Handy in der Hand.",
+            "options": [
+              "Das Telefonieren mit dem Handy in der Hand.",
+              "Das Tragen eines Helms.",
+              "Ein Handzeichen vor dem Abbiegen."
+            ],
+            "whyDe": "Handy in der Hand während der Fahrt ist verboten und führt zu einem Bußgeld.",
+            "why": "استخدام الهاتف باليد أثناء القيادة ممنوع وعليه غرامة."
+          },
+          {
+            "stem": "Was gilt in Deutschland für den Fahrradhelm?",
+            "correct": "Er ist keine Pflicht, wird aber dringend empfohlen.",
+            "options": [
+              "Er ist keine Pflicht, wird aber dringend empfohlen.",
+              "Er ist überall verboten.",
+              "Er kostet ein Bußgeld."
+            ],
+            "whyDe": "Der Text sagt klar: gesetzlich keine Pflicht, aber dringend empfohlen.",
+            "why": "ليس إلزامياً قانونياً لكن ينصح به بشدة للسلامة."
+          },
+          {
+            "stem": "Was muss am Fahrrad im Dunkeln funktionieren?",
+            "correct": "Ein weißes Licht vorn und ein rotes Rücklicht.",
+            "options": [
+              "Ein weißes Licht vorn und ein rotes Rücklicht.",
+              "Nur ein Navigationsgerät.",
+              "Ein Warnblinklicht."
+            ],
+            "whyDe": "Weißes Frontlicht und rotes Rücklicht sind vorgeschrieben.",
+            "why": "إضاءة أمامية بيضاء وإضاءة خلفية حمراء."
+          }
+        ]
+      },
+      {
+        "title": "Erfahrungsbericht: Ohne Ortskenntnis sicher zur neuen Klinik finden",
+        "text": "Als ich letzte Woche meinen ersten Arbeitstag in einer großen Klinik in Köln hatte, war ich sehr nervös. Ich bin noch ortsfremd und hatte Angst, mich zu verlaufen und zu spät zur Übergabe zu kommen. Deshalb bin ich schon am Sonntag vorher einmal die komplette Route zur Probe abgefahren.\n\nDas war die beste Entscheidung! Ich bemerkte nämlich sofort, dass die Straßenbahn wegen einer Baustelle an einer Ersatzhaltestelle hielt. Am Montag wusste ich dann genau, an welcher Station ich aussteigen, durch welche Unterführung ich gehen und an welchem Gebäude ich rechts abbiegen musste. Sogar im riesigen Klinikgebäude konnte ich mich dank der farbigen Wegweiser gut orientieren und kam zehn Minuten vor Dienstbeginn völlig entspannt auf meiner Station an.",
+        "questions": [
+          {
+            "stem": "Wie hat sich die Erzählerin auf ihren ersten Arbeitstag vorbereitet?",
+            "correct": "Sie ist die komplette Route schon am Sonntag vorher zur Probe abgefahren.",
+            "options": [
+              "Sie ist die komplette Route schon am Sonntag vorher zur Probe abgefahren.",
+              "Sie hat ein Taxi für einen Monat gebucht.",
+              "Sie ist erst fünf Minuten vor Dienstbeginn losgegangen."
+            ],
+            "whyDe": "Sie testete die Strecke schon einen Tag vorher am Sonntag.",
+            "why": "جرّبت المسار كاملاً يوم الأحد قبل يوم العمل الأول."
+          },
+          {
+            "stem": "Was hat sie bei der Probefahrt rechtzeitig bemerkt?",
+            "correct": "Dass die Straßenbahn wegen einer Baustelle an einer Ersatzhaltestelle hielt.",
+            "options": [
+              "Dass die Straßenbahn wegen einer Baustelle an einer Ersatzhaltestelle hielt.",
+              "Dass die Klinik geschlossen war.",
+              "Dass es keine Wegweiser gab."
+            ],
+            "whyDe": "Sie entdeckte die Baustelle und die Ersatzhaltestelle.",
+            "why": "اكتشفت وجود أعمال حفريات ومحطة بديلة مؤقتة."
+          },
+          {
+            "stem": "Was half ihr bei der Orientierung im großen Klinikgebäude?",
+            "correct": "Die farbigen Wegweiser.",
+            "options": [
+              "Die farbigen Wegweiser.",
+              "Ein Stadtplan aus Papier.",
+              "Eine Durchsage im Bus."
+            ],
+            "whyDe": "Sie orientierte sich dank der farbigen Wegweiser.",
+            "why": "اللافتات الإرشادية الملونة داخل المستشفى."
+          },
+          {
+            "stem": "Wann kam sie am Montag auf ihrer Station an?",
+            "correct": "Zehn Minuten vor Dienstbeginn.",
+            "options": [
+              "Zehn Minuten vor Dienstbeginn.",
+              "Zwanzig Minuten zu spät.",
+              "Genau um Mitternacht."
+            ],
+            "whyDe": "Sie kam zehn Minuten vor Dienstbeginn entspannt an.",
+            "why": "وصلت قبل بداية الشيفت بعشر دقائق بكل هدوء."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Höflich nach dem Weg zur Notaufnahme fragen",
+        "text": "Besucher: Entschuldigung, dürften Sie mir kurz helfen? Könnten Sie mir sagen, wie ich von hier am schnellsten zur Kinderklinik komme?\nPassantin: Natürlich! Gehen Sie hier zuerst geradeaus bis zur großen Kreuzung mit der Ampel. Überqueren Sie die Straße am Zebrastreifen und folgen Sie dann der Lindenstraße etwa dreihundert Meter entlang. Auf der linken Seite sehen Sie ein großes Parkhaus; gehen Sie daran vorbei und biegen Sie direkt danach links ab. Der Eingang zur Kinderklinik ist gleich gegenüber von der Apotheke.\nBesucher: Vielen Dank! Wissen Sie zufällig auch, ob der Bus 12 dort direkt hält?\nPassantin: Ja, genau! Wenn Sie nicht laufen möchten, können Sie hier einsteigen und zwei Stationen bis „Klinik Nord“ fahren.",
+        "questions": [
+          {
+            "stem": "Wohin möchte der Besucher gehen?",
+            "correct": "Zur Kinderklinik.",
+            "options": [
+              "Zur Kinderklinik.",
+              "Zum Hauptbahnhof.",
+              "Zur Stadtbibliothek."
+            ],
+            "whyDe": "Er fragt nach dem schnellsten Weg zur Kinderklinik.",
+            "why": "يسأل عن أسرع طريق إلى عيادة/مستشفى الأطفال."
+          },
+          {
+            "stem": "Woran muss er auf der linken Seite vorbeigehen?",
+            "correct": "An einem großen Parkhaus.",
+            "options": [
+              "An einem großen Parkhaus.",
+              "An einer Tankstelle.",
+              "An einer Schule."
+            ],
+            "whyDe": "Er soll am großen Parkhaus vorbeigehen und direkt danach links abbiegen.",
+            "why": "يمر بجوار موقف سيارات كبير متعدد الطوابق."
+          },
+          {
+            "stem": "Wie viele Stationen fährt der Bus 12 bis zur Klinik?",
+            "correct": "Zwei Stationen bis „Klinik Nord“.",
+            "options": [
+              "Zwei Stationen bis „Klinik Nord“.",
+              "Sechs Stationen.",
+              "Der Bus fährt dort nicht."
+            ],
+            "whyDe": "Die Passantin sagt: „zwei Stationen bis Klinik Nord“.",
+            "why": "محطتان فقط حتى محطة Klinik Nord."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Gespräch über eine Störung im Berufsverkehr",
+        "text": "Lukas: Hallo Hana, entschuldige die Verspätung! Hast du schon lange gewartet?\nHana: Etwa fünfzehn Minuten – kein Problem! Was ist passiert? Gab es wieder einen Stau?\nLukas: Schlimmer! Ich wollte eigentlich mit der S-Bahn fahren, aber wegen einer technischen Störung fielen zwei Züge hintereinander aus. Deshalb musste ich auf den Schienenersatzverkehr warten, und der Bus war völlig überfüllt.\nHana: Oh je, das klingt stressig! Konntest du wenigstens einen Sitzplatz finden?\nLukas: Nein, ich musste die ganze Strecke stehen. Aber ab nächste Woche nehme ich bei schönem Wetter wieder mein Fahrrad – da bin ich völlig unabhängig vom Fahrplan!",
+        "questions": [
+          {
+            "stem": "Warum kam Lukas fünfzehn Minuten zu spät?",
+            "correct": "Wegen einer technischen Störung fielen zwei S-Bahnen aus.",
+            "options": [
+              "Wegen einer technischen Störung fielen zwei S-Bahnen aus.",
+              "Er hat sein Ticket nicht entwertet.",
+              "Sein Fahrradreifen war platt."
+            ],
+            "whyDe": "Zwei S-Bahnen fielen wegen einer Störung aus, sodass er den Ersatzbus nehmen musste.",
+            "why": "بسبب عطل تقني أُلغي قطاران واضطر لانتظار الحافلة البديلة."
+          },
+          {
+            "stem": "Wie war die Fahrt im Schienenersatzverkehr?",
+            "correct": "Der Bus war völlig überfüllt und Lukas musste stehen.",
+            "options": [
+              "Der Bus war völlig überfüllt und Lukas musste stehen.",
+              "Der Bus war fast leer und sehr bequem.",
+              "Der Bus hielt direkt vor seiner Haustür."
+            ],
+            "whyDe": "Er sagt, der Bus war überfüllt und er musste die ganze Strecke stehen.",
+            "why": "كانت الحافلة مكتظة تماماً واضطر للوقوف طوال الطريق."
+          },
+          {
+            "stem": "Wie möchte Lukas ab nächster Woche bei schönem Wetter fahren?",
+            "correct": "Mit dem Fahrrad.",
+            "options": [
+              "Mit dem Fahrrad.",
+              "Mit dem eigenen Auto.",
+              "Mit dem E-Scooter."
+            ],
+            "whyDe": "Mit dem Fahrrad ist er unabhängig vom Fahrplan.",
+            "why": "بالدراجة ليكون مستقلاً عن مواعيد المواصلات."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Höfliche Anfrage per E-Mail an die Verkehrsbetriebe",
+        "prompt": "اكتب بريداً قصيراً (55–75 كلمة) لشركة المواصلات تسأل فيه بأسئلة غير مباشرة (`Könnten Sie mir sagen, …?` / `Ich möchte gern wissen, ob …`) عن صلاحية التذكرة الشهرية في منطقة المطار وعن وجود حافلة بديلة يوم الأحد.",
+        "model": "Sehr geehrte Damen und Herren, ich fahre jeden Tag mit der S-Bahn zur Arbeit und habe eine Monatskarte für Tarifzone A. Könnten Sie mir bitte sagen, ob meine Karte am Wochenende auch bis zum Flughafen gilt oder ob ich ein Zusatzticket kaufen muss? Außerdem möchte ich gern wissen, wann genau der Schienenersatzverkehr am Sonntagmorgen startet. Vielen Dank im Voraus für Ihre Auskunft! Mit freundlichen Grüßen, Samira Adel",
+        "check": "تحية رسمية · سؤال غير مباشر بـ ob · سؤال غير مباشر بكلمة استفهام wann · نهاية مهذبة."
+      },
+      {
+        "title": "Kurzer Bericht: Ein chaotischer Weg zur Arbeit",
+        "prompt": "اكتب فقرة قصيرة (65–85 كلمة) عن صباح تأخرت فيه في الطريق للعمل بسبب عطل أو ازدحام. استخدم 3 أفعال ناقصة في الماضي (`musste, konnte, wollte`) ورابطين (`wegen, deshalb, obwohl`).",
+        "model": "Am Dienstagmorgen wollte ich eigentlich ganz entspannt mit der Straßenbahn zum Frühdienst fahren. Leider gab es wegen eines Unfalls eine lange Störung, und die Bahn konnte zwanzig Minuten lang nicht weiterfahren. Deshalb musste ich aussteigen und zu Fuß durch die Seitenstraßen zur nächsten Buslinie laufen. Obwohl ich mich sehr beeilte, kam ich fünf Minuten nach Dienstbeginn an. Zum Glück hatten meine Kollegen volles Verständnis.",
+        "check": "استخدام wollte/konnte/musste · استخدام wegen و deshalb و obwohl بدقة."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Weg zur Apotheke & Haltestelle erklären",
+        "prompt": "تخيل أن شخصاً غريباً عن المدينة يسألك عن أقرب صيدلية ومحطة مترو. أجب في 5–6 جمل بصيغة الأمر المهذبة (`Sie`) مع استخدام `geradeaus`, `überqueren`, `an … vorbei`, `links abbiegen`, `gegenüber von`.",
+        "model": "Sehr gern! Gehen Sie hier zuerst zweihundert Meter geradeaus bis zur Ampel. Überqueren Sie die Hauptstraße am Zebrastreifen und gehen Sie an der Bäckerei vorbei. Biegen Sie an der nächsten Ecke links in die Gartenstraße ab. Nach hundert Metern sehen Sie die Apotheke direkt gegenüber von der U-Bahn-Station. Sie können sie gar nicht verfehlen!",
+        "check": "صيغة أمر مهذبة (Sie) · حروف جر مكانية صحيحة (an … vorbei, gegenüber von)."
+      },
+      {
+        "title": "Kurzmeinung: Welches Verkehrsmittel ist im Alltag am besten?",
+        "prompt": "تحدث لمدة دقيقة عن وسيلة المواصلات المفضلة لديك في حياتك اليومية ولماذا، مع مقارنة قصيرة بين السيارة والدراجة والمواصلات العامة باستخدام `obwohl`, `deshalb`, `umweltfreundlich`.",
+        "model": "In der Stadt finde ich die Kombination aus Fahrrad und S-Bahn am praktischsten. Mit dem Fahrrad bin ich flexibel, spare Geld und tue etwas für meine Gesundheit. Obwohl es im Winter manchmal kalt oder regnerisch ist, nehme ich dann einfach die zuverlässige S-Bahn. Ein eigenes Auto steht im Berufsverkehr oft im Stau, deshalb brauche ich in der Großstadt keines.",
+        "check": "ذكر وسيلتين مع سبب · استخدام obwohl و deshalb · نطق واضح وهادئ."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "der Stadtverkehr",
+      "form": "Sg.",
+      "ar": "حركة المرور داخل المدينة",
+      "example": "Im morgendlichen Stadtverkehr kommt man mit der U-Bahn oft schneller voran.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Berufsverkehr",
+      "form": "Sg.",
+      "ar": "ذروة المرور الصباحية/المسائية",
+      "example": "Zwischen sieben und neun Uhr gibt es im Berufsverkehr viele Staus.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Stau",
+      "form": "die Staus",
+      "ar": "ازدحام مروري",
+      "example": "Wegen eines Unfalls standen wir vierzig Minuten im Stau.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Umleitung",
+      "form": "die Umleitungen",
+      "ar": "تحويلة مرورية",
+      "example": "Wegen Bauarbeiten müssen alle Busse einer Umleitung folgen.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Baustelle",
+      "form": "die Baustellen",
+      "ar": "موقع أعمال بناء/حفريات",
+      "example": "Auf der Hauptstraße gibt es seit Montag eine große Baustelle.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Ersatzhaltestelle",
+      "form": "die Ersatzhaltestellen",
+      "ar": "محطة بديلة مؤقتة",
+      "example": "Die Ersatzhaltestelle liegt direkt gegenüber von der Stadtbibliothek.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Schienenersatzverkehr",
+      "form": "Sg.",
+      "ar": "حافلات بديلة للقطار/الترام",
+      "example": "Am Wochenende fährt zwischen Südplatz und Bahnhof ein Schienenersatzverkehr.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Linienbus",
+      "form": "die Linienbusse",
+      "ar": "حافلة خط منتظم",
+      "example": "Der Linienbus 42 fährt tagsüber alle zehn Minuten.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Nachtlinie",
+      "form": "die Nachtlinien",
+      "ar": "خط مواصلات ليلي",
+      "example": "Nach meiner Spätschicht fahre ich mit der Nachtlinie nach Hause.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Verkehrsmittel",
+      "form": "die Verkehrsmittel",
+      "ar": "وسيلة مواصلات",
+      "example": "Welches öffentliche Verkehrsmittel benutzt du am häufigsten?",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Elektrofahrrad",
+      "form": "die Elektrofahrräder",
+      "ar": "دراجة كهربائية (E-Bike)",
+      "example": "Mit einem Elektrofahrrad schafft man auch steile Straßen problemlos.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der E-Scooter",
+      "form": "die E-Scooter",
+      "ar": "سكوتر كهربائي",
+      "example": "In der Innenstadt leihen viele junge Leute einen E-Scooter per App.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Carsharing",
+      "form": "Sg.",
+      "ar": "مشاركة السيارات",
+      "example": "Für große Einkäufe nutzen wir zweimal im Monat Carsharing.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Fahrgast",
+      "form": "die Fahrgäste",
+      "ar": "راكب (في المواصلات العامة)",
+      "example": "Liebe Fahrgäste, bitte achten Sie auf die aktuellen Durchsagen.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Fahrer",
+      "form": "die Fahrer",
+      "ar": "سائق",
+      "example": "Der Busfahrer hat freundlich erklärt, wo wir aussteigen müssen.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Fußgänger",
+      "form": "die Fußgänger",
+      "ar": "ماشٍ على الأقدام",
+      "example": "Am Zebrastreifen haben Fußgänger immer Vorrang.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Radfahrer",
+      "form": "die Radfahrer",
+      "ar": "راكب دراجة",
+      "example": "Radfahrer sollten im Dunkeln immer mit Licht fahren.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Autofahrer",
+      "form": "die Autofahrer",
+      "ar": "سائق سيارة",
+      "example": "Autofahrer müssen in dieser Zone langsam fahren.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Fahrgemeinschaft",
+      "form": "die Fahrgemeinschaften",
+      "ar": "مشاركة التوصيل للعمل مع زملاء",
+      "example": "Drei Kollegen aus meiner Station bilden eine Fahrgemeinschaft.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Fahrradhelm",
+      "form": "die Fahrradhelme",
+      "ar": "خوذة دراجة",
+      "example": "Aus Sicherheitsgründen trage ich auf dem Fahrrad immer einen Fahrradhelm.",
+      "category": "Stadtverkehr & Fahrzeuge · المرور ووسائل النقل",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Orientierung",
+      "form": "Sg.",
+      "ar": "الاهتداء / تحديد الاتجاه",
+      "example": "Mit dem Stadtplan auf dem Handy fällt mir die Orientierung leicht.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Wegbeschreibung",
+      "form": "die Wegbeschreibungen",
+      "ar": "وصف الطريق",
+      "example": "Vielen Dank für Ihre klare und hilfreiche Wegbeschreibung!",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Treffpunkt",
+      "form": "die Treffpunkte",
+      "ar": "نقطة اللقاء",
+      "example": "Unser Treffpunkt ist um fünf Uhr direkt vor dem Haupteingang.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Stadtplan",
+      "form": "die Stadtpläne",
+      "ar": "خريطة المدينة",
+      "example": "Auf dem Stadtplan am Bahnhof sind alle wichtigen Straßen markiert.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Navigationsgerät",
+      "form": "die Navigationsgeräte",
+      "ar": "جهاز الملاحة (GPS)",
+      "example": "Das Navigationsgerät zeigt eine schnellere Route ohne Stau an.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Route",
+      "form": "die Routen",
+      "ar": "المسار / خط السير",
+      "example": "Wir haben die kürzeste Route durch das Zentrum gewählt.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Ecke",
+      "form": "die Ecken",
+      "ar": "ناصية / زاوية الشارع",
+      "example": "Gleich um die Ecke befindet sich eine kleine Apotheke.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Kreuzung",
+      "form": "die Kreuzungen",
+      "ar": "تقاطع طرق",
+      "example": "An der zweiten großen Kreuzung biegen Sie bitte rechts ab.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Kreisverkehr",
+      "form": "die Kreisverkehre",
+      "ar": "دوار مروري (صينية)",
+      "example": "Nehmen Sie im Kreisverkehr die zweite Ausfahrt Richtung Klinik.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Ausfahrt",
+      "form": "die Ausfahrten",
+      "ar": "مخرج طريق / دوار",
+      "example": "Nach drei Kilometern nehmen wir die Ausfahrt Nord.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Unterführung",
+      "form": "die Unterführungen",
+      "ar": "نفق مشاة / ممر سفلي",
+      "example": "Gehen Sie durch die Unterführung auf die andere Seite der Gleise.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Zebrastreifen",
+      "form": "die Zebrastreifen",
+      "ar": "ممر عبور المشاة",
+      "example": "Überqueren Sie die breite Straße am besten am Zebrastreifen.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Bürgersteig",
+      "form": "die Bürgersteige",
+      "ar": "رصيف المشاة",
+      "example": "Bleiben Sie auf dem Bürgersteig, denn der Verkehr ist sehr stark.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Seitenstraße",
+      "form": "die Seitenstraßen",
+      "ar": "شارع جانبي",
+      "example": "Die Praxis liegt in einer ruhigen Seitenstraße hinter dem Marktplatz.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Hauptstraße",
+      "form": "die Hauptstraßen",
+      "ar": "شارع رئيسي",
+      "example": "Folgen Sie der Hauptstraße etwa fünfhundert Meter geradeaus.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Einbahnstraße",
+      "form": "die Einbahnstraßen",
+      "ar": "شارع باتجاه واحد",
+      "example": "Achtung, das ist eine Einbahnstraße – hier darf man nicht einfahren.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Sackgasse",
+      "form": "die Sackgassen",
+      "ar": "شارع مغلق (مسدود)",
+      "example": "Wir müssen wenden, denn diese kleine Gasse ist eine Sackgasse.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Schild",
+      "form": "die Schilder",
+      "ar": "لافتة / لوحة إرشادية",
+      "example": "Folgen Sie einfach den weißen Schildern Richtung Universitätsklinik.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Wegweiser",
+      "form": "die Wegweiser",
+      "ar": "علامة إرشادية للطريق",
+      "example": "Am Eingang des Parks steht ein großer Wegweiser mit Entfernungen.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Himmelsrichtung",
+      "form": "die Himmelsrichtungen",
+      "ar": "الاتجاه الجغرافي (شمال/جنوب/شرق/غرب)",
+      "example": "Der Bahnhof liegt im Norden, das Krankenhaus eher im Süden der Stadt.",
+      "category": "Orientierung & Weg · الاتجاهات والاهتداء",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Fahrplan",
+      "form": "die Fahrpläne",
+      "ar": "جدول مواعيد المواصلات",
+      "example": "Laut Fahrplan kommt die Straßenbahn um 7:14 Uhr.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Fahrplanauskunft",
+      "form": "die Fahrplanauskünfte",
+      "ar": "استعلامات المواعيد",
+      "example": "In der digitalen Fahrplanauskunft sieht man Verspätungen in Echtzeit.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Endstation",
+      "form": "die Endstationen",
+      "ar": "المحطة الأخيرة في الخط",
+      "example": "Bitte alle aussteigen, dieser Zug endet an der Endstation.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Umstieg",
+      "form": "die Umstiege",
+      "ar": "تبديل وسيلة المواصلات",
+      "example": "Für den Umstieg am Hauptbahnhof hast du acht Minuten Zeit.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Durchsage",
+      "form": "die Durchsagen",
+      "ar": "إعلان صوتي في المحطة أو القطار",
+      "example": "Hast du die Durchsage verstanden? Das Gleis hat sich geändert!",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Anzeigetafel",
+      "form": "die Anzeigetafeln",
+      "ar": "لوحة العرض الإلكترونية للمواعيد",
+      "example": "Auf der Anzeigetafel steht, dass der Bus fünf Minuten später kommt.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Störung",
+      "form": "die Störungen",
+      "ar": "عطل / خلل في حركة السير",
+      "example": "Wegen einer technischen Störung fährt die U-Bahn im Moment unregelmäßig.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Fahrkarte",
+      "form": "die Fahrkarten",
+      "ar": "تذكرة مواصلات",
+      "example": "Vergiss nicht, deine Fahrkarte vor der Fahrt zu entwerten.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Tageskarte",
+      "form": "die Tageskarten",
+      "ar": "تذكرة يوم كامل",
+      "example": "Wenn du heute mehr als zweimal fährst, ist eine Tageskarte günstiger.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Fahrkartenautomat",
+      "form": "die Fahrkartenautomaten",
+      "ar": "ماكينة بيع التذاكر",
+      "example": "Am Fahrkartenautomat kann man mit Karte oder Münzen bezahlen.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Tarifzone",
+      "form": "die Tarifzonen",
+      "ar": "منطقة تسعيرة المواصلات",
+      "example": "Liegt der Flughafen noch in Tarifzone A oder schon in Zone B?",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Kontrolle",
+      "form": "die Kontrollen",
+      "ar": "تفتيش التذاكر",
+      "example": "Bei der Kontrolle im Bus musste jeder sein gültiges Ticket zeigen.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Bußgeld",
+      "form": "die Bußgelder",
+      "ar": "غرامة مالية",
+      "example": "Wer ohne gültige Fahrkarte fährt, muss ein hohes Bußgeld bezahlen.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Takt",
+      "form": "die Takte",
+      "ar": "وتيرة/فاصل زمني بين الرحلات",
+      "example": "Morgens fährt die S-Bahn im Zehn-Minuten-Takt.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Haltestellenansage",
+      "form": "die Haltestellenansagen",
+      "ar": "إعلان اسم المحطة القادمة",
+      "example": "Dank der Haltestellenansage weiß man genau, wann man aussteigen muss.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Stopptaste",
+      "form": "die Stopptasten",
+      "ar": "زر التوقف في الحافلة",
+      "example": "Drücken Sie rechtzeitig die Stopptaste, damit der Bus anhält.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Kinderwagen",
+      "form": "die Kinderwagen",
+      "ar": "عربة أطفال",
+      "example": "In der Mitte der Straßenbahn gibt es extra Platz für Kinderwagen.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Rollstuhl",
+      "form": "die Rollstühle",
+      "ar": "كرسي متحرك",
+      "example": "Alle neuen Niederflurbusse haben eine Rampe für Rollstühle.",
+      "category": "ÖPNV & Störungen · المواصلات العامة والتأخيرات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Verkehrszeichen",
+      "form": "die Verkehrszeichen",
+      "ar": "إشارة مرورية (لوحة قواعد)",
+      "example": "Dieses blaue Verkehrszeichen bedeutet: Nur für Fahrräder!",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Geschwindigkeit",
+      "form": "die Geschwindigkeiten",
+      "ar": "السرعة",
+      "example": "Vor Schulen ist die erlaubte Geschwindigkeit auf 30 km/h begrenzt.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Tempolimit",
+      "form": "die Tempolimits",
+      "ar": "الحد الأقصى للسرعة",
+      "example": "In Wohngebieten gilt oft ein Tempolimit von dreißig Stundenkilometern.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Vorfahrt",
+      "form": "Sg.",
+      "ar": "أولوية المرور",
+      "example": "An einer Kreuzung ohne Ampel gilt meist „rechts vor links“ für die Vorfahrt.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Sicherheitsgurt",
+      "form": "die Sicherheitsgurte",
+      "ar": "حزام الأمان",
+      "example": "Bitte legen Sie vor der Abfahrt den Sicherheitsgurt an.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Bremse",
+      "form": "die Bremsen",
+      "ar": "فرامل / مكابح",
+      "example": "Vor dem Winter sollte man am Fahrrad unbedingt Licht und Bremsen prüfen.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Reifen",
+      "form": "die Reifen",
+      "ar": "إطار (سيارة/دراجة)",
+      "example": "Mein hinterer Fahrradreifen ist platt, ich muss ihn aufpumpen.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Unfall",
+      "form": "die Unfälle",
+      "ar": "حادث مروري",
+      "example": "Zum Glück gab es bei dem kleinen Unfall keine Verletzten.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Rettungswagen",
+      "form": "die Rettungswagen",
+      "ar": "سيارة إسعاف",
+      "example": "Wenn ein Rettungswagen mit Sirene kommt, müssen alle Platz machen.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Rettungsgasse",
+      "form": "die Rettungsgassen",
+      "ar": "ممر الطوارئ في الازدحام",
+      "example": "Bei Stau auf der Autobahn muss sofort eine Rettungsgasse gebildet werden.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Parkverbot",
+      "form": "die Parkverbote",
+      "ar": "ممنوع الوقوف / الانتظار",
+      "example": "Direkt vor der Krankenhauszufahrt gilt absolutes Parkverbot.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Parkhaus",
+      "form": "die Parkhäuser",
+      "ar": "موقف سيارات متعدد الطوابق",
+      "example": "Im Parkhaus neben der Klinik gibt es immer freie Plätze.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "der Strafzettel",
+      "form": "die Strafzettel",
+      "ar": "مخالفة مرورية (ورقة غرامة)",
+      "example": "Er hat ohne Parkschein geparkt und einen Strafzettel bekommen.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Panne",
+      "form": "die Pannen",
+      "ar": "عطل مفاجئ في السيارة",
+      "example": "Wegen einer Panne auf der Landstraße mussten wir den Pannendienst rufen.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "das Warnblinklicht",
+      "form": "die Warnblinklichter",
+      "ar": "إضاءة التحذير (الانتظار الرباعي)",
+      "example": "Bei einer Panne schaltet man sofort das Warnblinklicht ein.",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "die Entfernung",
+      "form": "die Entfernungen",
+      "ar": "المسافة",
+      "example": "Könnten Sie mir sagen, wie groß die Entfernung bis zum Bahnhof ist?",
+      "category": "Verkehrsregeln & Sicherheit · قواعد المرور والسلامة",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "sich orientieren",
+      "form": "hat sich orientiert",
+      "ar": "يهتدي / يحدد موقعه",
+      "example": "In einer fremden Stadt orientiere ich mich gern an großen Gebäuden.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "abbiegen",
+      "form": "ist abgebogen",
+      "ar": "ينعطف",
+      "example": "Biegen Sie nach der Brücke an der ersten Ampel links ab.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "vorbeigehen an + Dat.",
+      "form": "ist vorbeigegangen",
+      "ar": "يمر بجوار (متجاوزاً)",
+      "example": "Gehen Sie an der alten Apotheke vorbei bis zum Marktplatz.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "überqueren",
+      "form": "hat überquert",
+      "ar": "يعبر (شارعاً/جسراً)",
+      "example": "Überqueren Sie die Straße erst, wenn die Ampel grün zeigt.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "folgen + Dat.",
+      "form": "ist gefolgt",
+      "ar": "يتبع (طريقاً/لافتة)",
+      "example": "Folgen Sie bitte einfach den grünen Schildern Richtung Ausgang.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "einsteigen",
+      "form": "ist eingestiegen",
+      "ar": "يركب وسيلة مواصلات",
+      "example": "Wir sind am Rathaus in den Bus 15 eingestiegen.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "aussteigen",
+      "form": "ist ausgestiegen",
+      "ar": "ينزل من وسيلة مواصلات",
+      "example": "Wissen Sie, ob ich an der nächsten Haltestelle aussteigen muss?",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "umsteigen",
+      "form": "ist umgestiegen",
+      "ar": "يبدّل المواصلة",
+      "example": "Am Sendlinger Tor müssen Sie in die U-Bahn-Linie 3 umsteigen.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "anhalten",
+      "form": "hat angehalten",
+      "ar": "يتوقف (حافلة/سيارة)",
+      "example": "Entschuldigung, hält dieser Bus auch direkt vor dem Krankenhaus an?",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "halten",
+      "form": "hat gehalten",
+      "ar": "يقف / يتوقف في محطة",
+      "example": "Wegen der Baustelle hält die Straßenbahn heute nicht am Markt.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "entwerten",
+      "form": "hat entwertet",
+      "ar": "يختم التذكرة لتفعيلها",
+      "example": "Vor dem Einsteigen muss man Papierfahrkarten am Automaten entwerten.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "erreichen",
+      "form": "hat erreicht",
+      "ar": "يصل إلى / يلحق بـ",
+      "example": "Wenn wir uns beeilen, erreichen wir den früheren Zug noch.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "verpassen",
+      "form": "hat verpasst",
+      "ar": "يفوته (القطار/الحافلة)",
+      "example": "Ich habe leider den Bus verpasst und musste zehn Minuten warten.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "sich verlaufen",
+      "form": "hat sich verlaufen",
+      "ar": "يضل طريقه ماشياً",
+      "example": "In der großen Altstadt habe ich mich am ersten Tag kurz verlaufen.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "sich verfahren",
+      "form": "hat sich verfahren",
+      "ar": "يضل طريقه بالسيارة/الدراجة",
+      "example": "Ohne Navi hätten wir uns im Industriegebiet sicher verfahren.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "wenden",
+      "form": "hat gewendet",
+      "ar": "يستدير للخلف (U-Turn)",
+      "example": "Am Ende der Sackgasse musste der Fahrer vorsichtig wenden.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "bremsen",
+      "form": "hat gebremst",
+      "ar": "يفرمل / يبطئ",
+      "example": "Der Fahrer hat rechtzeitig gebremst, als ein Kind auf die Straße lief.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "überholen",
+      "form": "hat überholt",
+      "ar": "يتجاوز مركبة أخرى",
+      "example": "An einer engen Kurve darf man andere Autos nicht überholen.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "sich anschnallen",
+      "form": "hat sich angeschnallt",
+      "ar": "يربط حزام الأمان",
+      "example": "Im Auto müssen sich alle Personen auch hinten anschnallen.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "ausleihen",
+      "form": "hat ausgeliehen",
+      "ar": "يستعير / يستأجر لفترة قصيرة",
+      "example": "Am Bahnhof kann man sich günstig ein Stadtrad ausleihen.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "pendeln",
+      "form": "hat/ist gependelt",
+      "ar": "يتنقل يومياً بين السكن والعمل",
+      "example": "Fast vierzig Prozent unserer Kollegen pendeln mit der S-Bahn.",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "beschreiben",
+      "form": "hat beschrieben",
+      "ar": "يصف (الطريق)",
+      "example": "Könnten Sie mir bitte den Weg zur Kinderklinik kurz beschreiben?",
+      "category": "Verben · أفعال المواصلات والاتجاهات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "geradeaus",
+      "form": "Adverb",
+      "ar": "إلى الأمام مباشرة",
+      "example": "Gehen Sie zweihundert Meter geradeaus bis zur großen Kirche.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "entlang",
+      "form": "Präp. (nachgestellt + Akk.)",
+      "ar": "على امتداد / بمحاذاة",
+      "example": "Gehen Sie die Flussstraße entlang bis zur alten Steinbrücke.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "gegenüber (von)",
+      "form": "Präp. + Dat.",
+      "ar": "مقابل / في الجهة المقابلة لـ",
+      "example": "Die Bushaltestelle ist genau gegenüber von dem Café.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "vorbei an",
+      "form": "Präp. + Dat.",
+      "ar": "مارّاً بجوار",
+      "example": "Der Weg führt an dem kleinen Park vorbei direkt zur Klinik.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "bis zu",
+      "form": "Präp. + Dat.",
+      "ar": "حتى (نقطة محددة)",
+      "example": "Fahren Sie mit der Straßenbahn bis zum Hauptbahnhof.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "durch",
+      "form": "Präp. + Akk.",
+      "ar": "عبر / من خلال",
+      "example": "Der kürzeste Fußweg geht durch die ruhige Fußgängerzone.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "rückwärts",
+      "form": "Adverb",
+      "ar": "إلى الخلف",
+      "example": "Vorsicht, der Lieferwagen fährt gerade langsam rückwärts.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "barrierefrei",
+      "form": "Adjektiv",
+      "ar": "مهيأ لذوي الإعاقة/بلا حواجز",
+      "example": "Ist der neue U-Bahnhof mit einem Aufzug komplett barrierefrei?",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "umweltfreundlich",
+      "form": "umweltfreundlicher",
+      "ar": "صديق للبيئة",
+      "example": "Radfahren und Bahnfahren sind sehr umweltfreundliche Alternativen.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "zuverlässig",
+      "form": "zuverlässiger",
+      "ar": "موثوق / منتظم",
+      "example": "Die S-Bahn ist auf dieser Strecke normalerweise sehr zuverlässig.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "gesperrt",
+      "form": "Partizip/Adj.",
+      "ar": "مغلق أمام المرور",
+      "example": "Wegen des Stadtlaufs ist die Innenstadt heute bis 14 Uhr gesperrt.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "überfüllt",
+      "form": "Adjektiv",
+      "ar": "مكتظ / مزدحم جداً",
+      "example": "Um acht Uhr morgens sind die Busse zur Uni oft völlig überfüllt.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "vorsichtig",
+      "form": "vorsichtiger",
+      "ar": "حذر",
+      "example": "Bei Regen und Schnee muss man im Verkehr besonders vorsichtig fahren.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "schnellstmöglich",
+      "form": "Adjektiv/Adv.",
+      "ar": "بأسرع وقت ممكن",
+      "example": "Wir müssen die Notaufnahme schnellstmöglich erreichen.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "ortsfremd",
+      "form": "Adjektiv",
+      "ar": "غريب عن المكان / زائر جديد",
+      "example": "Für ortsfremde Besucher sind klare Schilder am Bahnhof sehr wichtig.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    },
+    {
+      "de": "unmittelbar",
+      "form": "Adjektiv",
+      "ar": "مباشرةً / ملاصق تماماً",
+      "example": "Die Apotheke befindet sich in unmittelbarer Nähe der Haltestelle.",
+      "category": "Richtung & Eigenschaften · الاتجاهات والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 7"
+    }
+  ]
 }

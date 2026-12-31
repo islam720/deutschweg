@@ -10,88 +10,2192 @@
       17,
       32
     ],
-    "rule": "Was für ein يسأل عن النوع، بينما welcher يسأل عن اختيار محدد. تتغير أداة النكرة حسب الحالة: was für einen Film (Akk. maskulin)، mit was für einem Gerät (Dat. neutrum). احكِ عن مهارة تتعلمها وكيف تتدرب بانتظام.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "ميّز بدقة بين **`was für ein-`** (للسؤال عن النوع) و**`welch-`** (لاختيار محدد)، وتدرّب على الأفعال ذات حروف الجر الثابتة مع `wo(r)-` و`da(r)-`، واستخدم الجمل الغائية **`um … zu` / `damit`** والزمنية **`wenn` / `als`** للحديث عن خطط التعلم والهوايات.",
+    "rule": "Was für ein يسأل عن النوع وتتغير أداة النكرة حسب الحالة الإعرابية (was für einen Kurs, mit was für einem Gerät)، بينما welcher/welche/welches يسأل عن اختيار محدد من مجموعة. للتعبير عن الهدف نستخدم um … zu (نفس الفاعل) أو damit (فاعل مختلف). احفظ الأفعال مع حروف الجر الثابتة (sich interessieren für, sich konzentrieren auf, teilnehmen an, träumen von).",
     "words": [
       {
-        "de": "der Fortschritt, -e",
-        "ar": "تقدم"
+        "de": "der Fortschritt",
+        "ar": "تقدّم (في التعلم)"
       },
       {
-        "de": "die Anleitung, -en",
-        "ar": "تعليمات"
+        "de": "die Fähigkeit",
+        "ar": "مهارة / قدرة"
+      },
+      {
+        "de": "die Kenntnis",
+        "ar": "معرفة / دراية"
+      },
+      {
+        "de": "die Weiterbildung",
+        "ar": "تدريب مستمر / تطوير مهني"
+      },
+      {
+        "de": "der Sprachkurs",
+        "ar": "دورة لغة"
+      },
+      {
+        "de": "die Volkshochschule",
+        "ar": "جامعة شعبية / مركز دورات عام (VHS)"
+      },
+      {
+        "de": "der Workshop",
+        "ar": "ورشة عمل تدريبية"
+      },
+      {
+        "de": "der Vortrag",
+        "ar": "محاضرة / عرض تقديمي"
+      },
+      {
+        "de": "die Anleitung",
+        "ar": "تعليمات / دليل إرشادي"
+      },
+      {
+        "de": "die Lernmethode",
+        "ar": "أسلوب / طريقة تعلّم"
+      },
+      {
+        "de": "der Lernplan",
+        "ar": "خطة مذاكرة"
+      },
+      {
+        "de": "das Lernziel",
+        "ar": "هدف تعليمي"
+      },
+      {
+        "de": "die Wiederholung",
+        "ar": "مراجعة / تكرار"
+      },
+      {
+        "de": "die Konzentration",
+        "ar": "التركيز"
+      },
+      {
+        "de": "das Gedächtnis",
+        "ar": "الذاكرة"
+      },
+      {
+        "de": "die Karteikarte",
+        "ar": "بطاقة مذاكرة (Flashcard)"
+      },
+      {
+        "de": "die Aussprache",
+        "ar": "النطق"
+      },
+      {
+        "de": "die Prüfungsvorbereitung",
+        "ar": "التحضير للامتحان"
+      },
+      {
+        "de": "das Zertifikat",
+        "ar": "شهادة معتمدة"
+      },
+      {
+        "de": "die Motivation",
+        "ar": "الدافع / الحماس"
+      },
+      {
+        "de": "das Lehrbuch",
+        "ar": "كتاب تعليمي / منهجي"
+      },
+      {
+        "de": "das Wörterbuch",
+        "ar": "قاموس"
+      },
+      {
+        "de": "die Lernapp",
+        "ar": "تطبيق تعليمي"
+      },
+      {
+        "de": "der Podcast",
+        "ar": "بودكاست / بث صوتي"
+      },
+      {
+        "de": "das Hörbuch",
+        "ar": "كتاب صوتي"
+      },
+      {
+        "de": "die Notiz",
+        "ar": "ملاحظة مكتوبة"
+      },
+      {
+        "de": "die Zusammenfassung",
+        "ar": "ملخص"
+      },
+      {
+        "de": "die Übung",
+        "ar": "تمرين / تدريب"
+      },
+      {
+        "de": "der Fehler",
+        "ar": "خطأ"
+      },
+      {
+        "de": "die Korrektur",
+        "ar": "تصحيح"
+      },
+      {
+        "de": "die Rückmeldung",
+        "ar": "ملاحظة تقييمية (Feedback)"
+      },
+      {
+        "de": "die Lerngruppe",
+        "ar": "مجموعة مذاكرة"
+      },
+      {
+        "de": "der Lernpartner",
+        "ar": "شريك مذاكرة"
+      },
+      {
+        "de": "die Erfahrung",
+        "ar": "خبرة / تجربة"
+      },
+      {
+        "de": "der Erfolg",
+        "ar": "نجاح"
+      },
+      {
+        "de": "die Geduld",
+        "ar": "الصبر"
+      },
+      {
+        "de": "die Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "de": "die Freizeitaktivität",
+        "ar": "نشاط ترفيهي"
+      },
+      {
+        "de": "die Leidenschaft",
+        "ar": "شغف"
+      },
+      {
+        "de": "das Interesse",
+        "ar": "اهتمام"
+      },
+      {
+        "de": "das Instrument",
+        "ar": "آلة موسيقية"
+      },
+      {
+        "de": "die Gitarre",
+        "ar": "جيتار"
+      },
+      {
+        "de": "das Klavier",
+        "ar": "بيانو"
+      },
+      {
+        "de": "die Fotografie",
+        "ar": "التصوير الفوتوغرافي"
+      },
+      {
+        "de": "die Kamera",
+        "ar": "كاميرا"
+      },
+      {
+        "de": "das Gemälde",
+        "ar": "لوحة فنية"
+      },
+      {
+        "de": "die Ausstellung",
+        "ar": "معرض (فني/ثقافي)"
+      },
+      {
+        "de": "das Theaterstück",
+        "ar": "مسرحية"
+      },
+      {
+        "de": "der Roman",
+        "ar": "رواية"
+      },
+      {
+        "de": "das Brettspiel",
+        "ar": "لعبة طاولة / لوحية"
+      },
+      {
+        "de": "der Kochkurs",
+        "ar": "دورة طبخ"
+      },
+      {
+        "de": "das Ehrenamt",
+        "ar": "عمل تطوعي"
+      },
+      {
+        "de": "die Mitgliedschaft",
+        "ar": "عضوية (في نادٍ/جمعية)"
+      },
+      {
+        "de": "der Ausgleich",
+        "ar": "توازن نفسي / تفريغ لضغط العمل"
+      },
+      {
+        "de": "die Entspannung",
+        "ar": "الاسترخاء"
+      },
+      {
+        "de": "die Abwechslung",
+        "ar": "التنويع / كسر الروتين"
       },
       {
         "de": "üben",
-        "ar": "يتدرب"
+        "ar": "يتدرّب / يتمرّن"
       },
       {
-        "de": "die Fähigkeit, -en",
-        "ar": "مهارة"
+        "de": "wiederholen",
+        "ar": "يراجع / يكرر"
       },
       {
-        "de": "sich konzentrieren",
-        "ar": "يركّز"
+        "de": "sich konzentrieren auf + Akk.",
+        "ar": "يركّز على"
+      },
+      {
+        "de": "sich interessieren für + Akk.",
+        "ar": "يهتم بـ"
+      },
+      {
+        "de": "teilnehmen an + Dat.",
+        "ar": "يشارك في"
+      },
+      {
+        "de": "sich vorbereiten auf + Akk.",
+        "ar": "يستعد لـ"
+      },
+      {
+        "de": "sich erinnern an + Akk.",
+        "ar": "يتذكّر"
+      },
+      {
+        "de": "träumen von + Dat.",
+        "ar": "يحلم بـ"
+      },
+      {
+        "de": "anfangen mit + Dat.",
+        "ar": "يبدأ بـ"
+      },
+      {
+        "de": "aufhören mit + Dat.",
+        "ar": "يتوقف عن"
+      },
+      {
+        "de": "sich entspannen",
+        "ar": "يسترخي"
+      },
+      {
+        "de": "sich weiterbilden",
+        "ar": "يطور نفسه مهنياً/علمياً"
+      },
+      {
+        "de": "verbessern",
+        "ar": "يحسّن / يطوّر"
+      },
+      {
+        "de": "ausprobieren",
+        "ar": "يجرّب شيئاً جديداً"
+      },
+      {
+        "de": "nachschlagen",
+        "ar": "يبحث عن كلمة في القاموس"
+      },
+      {
+        "de": "auswendig lernen",
+        "ar": "يحفظ عن ظهر قلب"
+      },
+      {
+        "de": "sich merken",
+        "ar": "يحفظ في ذاكرته / يتذكر"
+      },
+      {
+        "de": "bestehen",
+        "ar": "ينجح في امتحان"
+      },
+      {
+        "de": "zeichnen",
+        "ar": "يرسم (بالقلم)"
+      },
+      {
+        "de": "malen",
+        "ar": "يرسم بالألوان / يلوّن"
+      },
+      {
+        "de": "fotografieren",
+        "ar": "يصوّر بالكاميرا"
+      },
+      {
+        "de": "basteln",
+        "ar": "يصنع أعمالاً يدوية"
+      },
+      {
+        "de": "entdecken",
+        "ar": "يكتشف"
+      },
+      {
+        "de": "sich engagieren für + Akk.",
+        "ar": "يتطوع / ينشط من أجل"
+      },
+      {
+        "de": "neugierig",
+        "ar": "فضولي / شغوف بالمعرفة"
+      },
+      {
+        "de": "kreativ",
+        "ar": "مبدع"
+      },
+      {
+        "de": "geduldig",
+        "ar": "صبور"
+      },
+      {
+        "de": "fleißig",
+        "ar": "مجتهد"
+      },
+      {
+        "de": "regelmäßig",
+        "ar": "بانتظام"
+      },
+      {
+        "de": "motiviert",
+        "ar": "متحمس / لديه دافع"
+      },
+      {
+        "de": "konzentriert",
+        "ar": "مركّز"
+      },
+      {
+        "de": "fließend",
+        "ar": "بطلاقة"
+      },
+      {
+        "de": "selbstständig",
+        "ar": "مستقل / يعتمد على نفسه"
+      },
+      {
+        "de": "spannend",
+        "ar": "مشوّق / مثير للاهتمام"
+      },
+      {
+        "de": "entspannend",
+        "ar": "مريح للأعصاب"
+      },
+      {
+        "de": "abwechslungsreich",
+        "ar": "متنوع وغير ممل"
+      },
+      {
+        "de": "hilfreich",
+        "ar": "مفيد / معين"
+      },
+      {
+        "de": "anspruchsvoll",
+        "ar": "يتطلب جهداً ومستوى عالياً"
+      },
+      {
+        "de": "nützlich",
+        "ar": "نافع / عملي"
+      },
+      {
+        "de": "sinnvoll",
+        "ar": "ذو معنى / هادف"
+      },
+      {
+        "de": "die Sprachpraxis",
+        "ar": "الممارسة العملية للغة"
+      },
+      {
+        "de": "das Sprachgefühl",
+        "ar": "الإحساس اللغوي"
+      },
+      {
+        "de": "der Lernfortschritt",
+        "ar": "التقدم التعليمي"
+      },
+      {
+        "de": "das Lerntagebuch",
+        "ar": "مفكرة يومية للتعلم"
+      },
+      {
+        "de": "die Pause",
+        "ar": "استراحة"
+      },
+      {
+        "de": "die Ablenkung",
+        "ar": "تشتيت الانتباه"
+      },
+      {
+        "de": "die Routine",
+        "ar": "روتين / عادة منتظمة"
+      },
+      {
+        "de": "die Disziplin",
+        "ar": "الانضباط"
+      },
+      {
+        "de": "das Talent",
+        "ar": "موهبة"
+      },
+      {
+        "de": "der Kursleiter",
+        "ar": "مدرّب / مشرف الدورة"
+      },
+      {
+        "de": "die Teilnehmerin",
+        "ar": "مشاركة في دورة"
+      },
+      {
+        "de": "das Hobby",
+        "ar": "هواية"
+      },
+      {
+        "de": "der Schachverein",
+        "ar": "نادي شطرنج"
+      },
+      {
+        "de": "die Wandergruppe",
+        "ar": "مجموعة مشي جبلي/طبيعي"
+      },
+      {
+        "de": "das Konzert",
+        "ar": "حفل موسيقي"
+      },
+      {
+        "de": "das Ergebnis",
+        "ar": "نتيجة"
       }
+    ],
+    "grammarSections": [
+      [
+        "Frageartikel: „welch-“ vs. „was für ein-“",
+        "**`welcher / welche / welches`** يسأل عن اختيار محدد من بين خيارات معروفة (`Welchen Kurs wählst du? — Den Abendkurs.`). أما **`was für ein-`** فيسأل عن **النوع أو الصفة** (`Was für einen Kurs besuchst du? — Einen intensiven Sprachkurs.`). لاحظ أن `für` هنا لا تؤثر على الحالة؛ بل تتصرف `ein-` حسب موقع الاسم في الجملة (Nominativ/Akkusativ/Dativ) وفي الجمع نكتب `was für` بدون `ein` (`Was für Bücher liest du?`).",
+        "Was für ein Buch liest du? (Akk. n.) | Was für einen Film siehst du? (Akk. m.) | Mit was für einem Gerät lernst du? (Dat. n.) | Welches Instrument spielst du?"
+      ],
+      [
+        "Verben mit festen Präpositionen (الأفعال مع حروف الجر الثابتة)",
+        "في مستوى A2.2 من أهم المهارات حفظ الفعل مع حرف جره وحالته معاً: `sich interessieren für + Akk.` (يهتم بـ)، `sich konzentrieren auf + Akk.` (يركز على)، `sich vorbereiten auf + Akk.` (يستعد لـ)، `sich erinnern an + Akk.` (يتذكر)، `teilnehmen an + Dat.` (يشارك في)، `träumen von + Dat.` (يحلم بـ)، `anfangen / aufhören mit + Dat.` (يبدأ/يتوقف عن).",
+        "Ich interessiere mich für Fotografie. | Sie bereitet sich auf die B1-Prüfung vor. | Wir nehmen an einem Workshop teil. | Er träumt von einer großen Reise."
+      ],
+      [
+        "Präpositionaladverbien: „wo(r)-“ & „da(r)-“ (للأشياء)",
+        "عند السؤال عن **شيء** (وليس شخص) مع فعل له حرف جر ثابت نستخدم **`wo(r) + Präposition`**: `Wofür interessierst du dich?` (`r` تظهر قبل الحروف المتحركة: `Worauf?`, `Woran?`, `Womit?`). وللإشارة لنفس الشيء نستخدم **`da(r) + Präposition`**: `Dafür!`, `Darauf!`, `Daran!`. أما مع الأشخاص فنستخدم `Für wen?`, `Mit wem?`.",
+        "Wofür interessierst du dich? — Für Musik. Ich interessiere mich sehr dafür! | Woran nimmst du teil? — An einem Kochkurs. | Worauf bereitest du dich vor? — Auf die Prüfung."
+      ],
+      [
+        "Finalsätze: „um … zu“ vs. „damit“ (التعبير عن الهدف)",
+        "لبيان هدف التعلم أو الهواية: إذا كان **الفاعل واحداً** في الجملتين نستخدم **`um … zu + Infinitiv`** (وفي الأفعال المنفصلة تدخل `zu` بين البادئة والفعل: `um weiterzulernen`). وإذا كان **الفاعل مختلفاً** نستخدم **`damit`** (جملة تابعة والفعل المصرف في آخرها).",
+        "Ich höre jeden Tag Podcasts, um mein Hörverstehen zu verbessern. (gleiches Subjekt) | Die Lehrerin spricht langsam, damit alle Teilnehmer sie gut verstehen. (verschiedene Subjekte)"
+      ],
+      [
+        "Temporal: „wenn“ vs. „als“ (متى نستخدم كل منهما؟)",
+        "نستخدم **`als`** فقط لحدث **واحد (مرة واحدة أو فترة زمنية مكتملة)** في الماضي (`Als ich ein Kind war, …` / `Als ich letztes Jahr meinen Kurs begann, …`). ونستخدم **`wenn`** للحاضر والمستقبل، وكذلك للحدث **المتكرر** حتى في الماضي (`Immer wenn ich abends lernte, …`).",
+        "Als ich acht Jahre alt war, lernte ich Klavier. (einmalige Lebensphase) | Immer wenn ich Zeit habe, lese ich einen Roman. (Gegenwart/Wiederholung)"
+      ],
+      [
+        "Reflexive Verben (الأفعال الانعكاسية مع Akkusativ / Dativ)",
+        "كثير من أفعال التعلم والاسترخاء انعكاسية: `sich konzentrieren`, `sich entspannen`, `sich vorbereiten`, `sich anmelden`, `sich weiterbilden` (Akkusativ: `mich, dich, sich, uns, euch, sich`). وعندما يوجد مفعول به مباشر آخر، يصبح الضمير في **Dativ**: `Ich merke mir die Regel`، `Ich mache mir Notizen`.",
+        "Ich entspanne mich abends beim Zeichnen. (Akk.) | Ich merke mir jedes neue Wort mit einem Beispielsatz. (Dat.: mir + Akk.: jedes Wort)"
+      ],
+      [
+        "Vorlieben vergleichen: gern – lieber – am liebsten",
+        "للحديث عن تفضيلات وقت الفراغ وأساليب المذاكرة نستخدم التدرج غير المنتظم **`gern → lieber → am liebsten`**، و**`gut → besser → am besten`**، و**`viel → mehr → am meisten`**.",
+        "Ich lese gern, aber ich höre noch lieber Podcasts – und am liebsten spreche ich in einer Lerngruppe. | Morgens kann ich am besten lernen."
+      ]
+    ],
+    "verbTable": [
+      [
+        "üben",
+        "hat geübt",
+        "يتدرب / يتمرن"
+      ],
+      [
+        "wiederholen",
+        "hat wiederholt",
+        "يراجع / يكرر"
+      ],
+      [
+        "sich konzentrieren auf",
+        "hat sich konzentriert",
+        "يركّز على"
+      ],
+      [
+        "sich interessieren für",
+        "hat sich interessiert",
+        "يهتم بـ"
+      ],
+      [
+        "teilnehmen an",
+        "hat teilgenommen",
+        "يشارك في"
+      ],
+      [
+        "sich vorbereiten auf",
+        "hat sich vorbereitet",
+        "يستعد لـ"
+      ],
+      [
+        "sich erinnern an",
+        "hat sich erinnert",
+        "يتذكر"
+      ],
+      [
+        "träumen von",
+        "hat geträumt",
+        "يحلم بـ"
+      ],
+      [
+        "anfangen mit",
+        "hat angefangen",
+        "يبدأ بـ"
+      ],
+      [
+        "aufhören mit",
+        "hat aufgehört",
+        "يتوقف عن"
+      ],
+      [
+        "sich entspannen",
+        "hat sich entspannt",
+        "يسترخي"
+      ],
+      [
+        "sich weiterbilden",
+        "hat sich weitergebildet",
+        "يطوّر نفسه مهنياً"
+      ],
+      [
+        "verbessern",
+        "hat verbessert",
+        "يحسّن"
+      ],
+      [
+        "ausprobieren",
+        "hat ausprobiert",
+        "يجرّب شيئاً جديداً"
+      ],
+      [
+        "nachschlagen",
+        "hat nachgeschlagen",
+        "يبحث في القاموس"
+      ],
+      [
+        "auswendig lernen",
+        "hat auswendig gelernt",
+        "يحفظ عن ظهر قلب"
+      ],
+      [
+        "sich merken",
+        "hat sich gemerkt",
+        "يحفظ في ذاكرته"
+      ],
+      [
+        "bestehen",
+        "hat bestanden",
+        "ينجح في امتحان"
+      ],
+      [
+        "zeichnen",
+        "hat gezeichnet",
+        "يرسم بالقلم"
+      ],
+      [
+        "malen",
+        "hat gemalt",
+        "يرسم بالألوان"
+      ],
+      [
+        "fotografieren",
+        "hat fotografiert",
+        "يصوّر بالكاميرا"
+      ],
+      [
+        "basteln",
+        "hat gebastelt",
+        "يصنع أعمالاً يدوية"
+      ],
+      [
+        "entdecken",
+        "hat entdeckt",
+        "يكتشف"
+      ],
+      [
+        "sich engagieren für",
+        "hat sich engagiert",
+        "يتطوع من أجل"
+      ],
+      [
+        "besuchen",
+        "hat besucht",
+        "يحضر دورة / يزور"
+      ],
+      [
+        "empfehlen",
+        "hat empfohlen",
+        "ينصح / يوصي بـ"
+      ],
+      [
+        "motivieren",
+        "hat motiviert",
+        "يحفّز"
+      ],
+      [
+        "vergleichen",
+        "hat verglichen",
+        "يقارن"
+      ]
     ],
     "examples": [
       {
-        "de": "Was für einen Kurs besuchst du?",
-        "ar": "ما نوع الدورة التي تحضرها؟"
+        "de": "Was für einen Sprachkurs besuchst du neben deiner Arbeit?",
+        "ar": "ما نوع دورة اللغة التي تحضرها بجانب عملك؟"
       },
       {
-        "de": "Mit was für einem Gerät lernst du?",
-        "ar": "بأي نوع جهاز تتعلم؟"
+        "de": "Mit was für einer Lernapp wiederholst du jeden Abend deine Vokabeln?",
+        "ar": "بأي نوع تطبيق تعليمي تراجع مفرداتك كل مساء؟"
+      },
+      {
+        "de": "Ich interessiere mich sehr für Fotografie und nehme an einem Workshop teil.",
+        "ar": "أهتم كثيراً بالتصوير الفوتوغرافي وأشارك في ورشة عمل."
+      },
+      {
+        "de": "Ich höre jeden Morgen einen Podcast, um meine Aussprache zu verbessern.",
+        "ar": "أستمع كل صباح لبودكاست لكي أحسّن نطقي."
+      },
+      {
+        "de": "Als ich noch zur Schule ging, spielte ich vier Jahre lang Gitarre.",
+        "ar": "عندما كنت لا أزال في المدرسة، عزفت الجيتار أربع سنوات."
+      },
+      {
+        "de": "Ich merke mir neue Wörter am besten, wenn ich sie laut in Sätzen übe.",
+        "ar": "أتذكر الكلمات الجديدة بأفضل شكل عندما أتدرب عليها بصوت عالٍ في جمل."
       }
     ],
     "quiz": [
       {
-        "stem": "Was für ___ Film siehst du?",
+        "stem": "Was für ___ Kurs besuchst du an der Volkshochschule? (der Kurs)",
         "correct": "einen",
         "options": [
           "einen",
           "ein",
           "einem"
         ],
-        "why": "Film مذكر ومفعول به: einen."
+        "whyDe": "„besuchen“ verlangt Akkusativ, „der Kurs“ ist maskulin → „was für einen Kurs“.",
+        "why": "الفعل besuchen يأخذ Akkusativ، وكلمة der Kurs مذكر ← einen."
       },
       {
-        "stem": "Mit was für ___ Buch lernst du?",
+        "stem": "Mit was für ___ Gerät lernst du am liebsten? (das Gerät)",
         "correct": "einem",
         "options": [
           "einem",
-          "ein",
+          "einen",
+          "ein"
+        ],
+        "whyDe": "„mit“ verlangt immer Dativ, „das Gerät“ ist neutral → „mit was für einem Gerät“.",
+        "why": "mit تأخذ Dativ دائماً، وكلمة das Gerät محايد ← einem."
+      },
+      {
+        "stem": "Was für ___ Musik hörst du gern beim Entspannen? (die Musik, kein Artikel)",
+        "correct": "— (kein Artikel)",
+        "options": [
+          "— (kein Artikel)",
+          "eine",
           "einen"
         ],
-        "why": "mit + Dativ؛ das Buch → einem."
+        "whyDe": "Bei unzählbaren Nomen (Musik) oder Plural steht „was für“ ohne „ein“: „Was für Musik …?“.",
+        "why": "مع الأسماء غير المعدودة (Musik) والجمع نستخدم was für بدون أداة نكرة."
+      },
+      {
+        "stem": "___ Lehrbuch findest du besser: das grüne oder das blaue? (das Lehrbuch)",
+        "correct": "Welches",
+        "options": [
+          "Welches",
+          "Welcher",
+          "Was für ein"
+        ],
+        "whyDe": "Auswahl aus konkreten Optionen mit neutralem Nomen (das Lehrbuch) → „Welches“.",
+        "why": "للاختيار المحدد من خيارات معروفة مع المحايد نستخدم Welches."
+      },
+      {
+        "stem": "Ich interessiere mich sehr ___ moderne Architektur und Fotografie.",
+        "correct": "für",
+        "options": [
+          "für",
+          "auf",
+          "an"
+        ],
+        "whyDe": "Feste Präposition: „sich interessieren für + Akkusativ“.",
+        "why": "التركيبة الثابتة: sich interessieren für + Akk."
+      },
+      {
+        "stem": "Ohne Lärm kann ich mich viel besser ___ meine Prüfungsvorbereitung konzentrieren.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "für",
+          "mit"
+        ],
+        "whyDe": "Feste Präposition: „sich konzentrieren auf + Akkusativ“.",
+        "why": "التركيبة الثابتة: sich konzentrieren auf + Akk."
+      },
+      {
+        "stem": "Nächsten Samstag nehme ich ___ einem Workshop für Aussprache teil.",
+        "correct": "an",
+        "options": [
+          "an",
+          "in",
+          "für"
+        ],
+        "whyDe": "Feste Präposition: „teilnehmen an + Dativ“.",
+        "why": "التركيبة الثابتة: teilnehmen an + Dat."
+      },
+      {
+        "stem": "Wir bereiten uns seit zwei Wochen intensiv ___ den A2-Test vor.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "über",
+          "von"
+        ],
+        "whyDe": "Feste Präposition: „sich vorbereiten auf + Akkusativ“.",
+        "why": "التركيبة الثابتة: sich vorbereiten auf + Akk."
+      },
+      {
+        "stem": "Viele Lernende träumen ___, bald fließend Deutsch zu sprechen.",
+        "correct": "davon",
+        "options": [
+          "davon",
+          "dafür",
+          "darauf"
+        ],
+        "whyDe": "„träumen von“ → Präpositionaladverb für einen Sachverhalt: „davon“.",
+        "why": "الفعل träumen يأخذ von ← ضمير الإشارة هو davon."
+      },
+      {
+        "stem": "___ interessierst du dich in deiner Freizeit am meisten?",
+        "correct": "Wofür",
+        "options": [
+          "Wofür",
+          "Für wen",
+          "Worauf"
+        ],
+        "whyDe": "Frage nach einer Sache bei „sich interessieren für“ → „Wofür“.",
+        "why": "السؤال عن شيء مع sich interessieren für هو Wofür."
+      },
+      {
+        "stem": "___ erinnerst du dich noch aus deinem ersten Sprachkurs?",
+        "correct": "Woran",
+        "options": [
+          "Woran",
+          "Woan",
+          "Wofür"
+        ],
+        "whyDe": "„sich erinnern an“ + Vokal → mit „-r-“: „Woran“.",
+        "why": "بسبب التقاء حرفين متحركين (wo + an) نضيف r ← Woran."
+      },
+      {
+        "stem": "Ich mache jeden Tag kurze Hörübungen, ___ mein Sprachgefühl zu verbessern.",
+        "correct": "um",
+        "options": [
+          "um",
+          "damit",
+          "weil"
+        ],
+        "whyDe": "Gleiches Subjekt (ich) + Zweck → Infinitivsatz mit „um … zu“.",
+        "why": "نفس الفاعل + هدف ← نستخدم um … zu."
+      },
+      {
+        "stem": "Unsere Lehrerin schreibt Beispiele an die Tafel, ___ alle die Regel leicht verstehen.",
+        "correct": "damit",
+        "options": [
+          "damit",
+          "um",
+          "als"
+        ],
+        "whyDe": "Verschiedene Subjekte („unsere Lehrerin“ vs. „alle“) → Finalsatz mit „damit“.",
+        "why": "عند اختلاف الفاعل بين الجملتين نستخدم damit بدلاً من um … zu."
+      },
+      {
+        "stem": "Ich brauche ein ruhiges Zimmer, um mich gut auf die Prüfung ___. (vorbereiten)",
+        "correct": "vorzubereiten",
+        "options": [
+          "vorzubereiten",
+          "zu vorbereiten",
+          "vorbereiten zu"
+        ],
+        "whyDe": "Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verb: „vor-zu-bereiten“.",
+        "why": "في الأفعال المنفصلة تدخل zu بين البادئة والفعل: vorzubereiten."
+      },
+      {
+        "stem": "___ ich ein Kind war, habe ich jeden Nachmittag gern gemalt.",
+        "correct": "Als",
+        "options": [
+          "Als",
+          "Wenn",
+          "Ob"
+        ],
+        "whyDe": "Einmalige abgeschlossene Lebensphase in der Vergangenheit → „Als“.",
+        "why": "مرحلة واحدة في الماضي (عندما كنت طفلاً) تأخذ Als."
+      },
+      {
+        "stem": "Immer ___ ich eine neue Vokabel höre, schreibe ich einen Beispielsatz dazu.",
+        "correct": "wenn",
+        "options": [
+          "wenn",
+          "als",
+          "ob"
+        ],
+        "whyDe": "Regelmäßige Wiederholung in der Gegenwart → „wenn“.",
+        "why": "التكرار والحاضر يأخذان wenn دائماً."
+      },
+      {
+        "stem": "Ich merke ___ neue Nomen am besten zusammen mit der Artikelfarbe.",
+        "correct": "mir",
+        "options": [
+          "mir",
+          "mich",
+          "mein"
+        ],
+        "whyDe": "„sich etwas (Akk.) merken“ braucht das Reflexivpronomen im Dativ: „ich merke mir“.",
+        "why": "لوجود مفعول به مباشر (neue Nomen) يأتي الضمير الانعكاسي في Dativ: mir."
+      },
+      {
+        "stem": "Nach der Spätschicht entspanne ich ___ gern bei ruhiger Musik.",
+        "correct": "mich",
+        "options": [
+          "mich",
+          "mir",
+          "sich"
+        ],
+        "whyDe": "„sich entspannen“ steht mit dem Reflexivpronomen im Akkusativ: „ich entspanne mich“.",
+        "why": "sich entspannen يأخذ ضميراً انعكاسياً في Akkusativ: mich."
+      },
+      {
+        "stem": "Wann hast du ___ dem Klavierspielen angefangen?",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "an",
+          "auf"
+        ],
+        "whyDe": "Feste Verbindung: „anfangen mit + Dativ“.",
+        "why": "التركيبة الثابتة: anfangen mit + Dat."
+      },
+      {
+        "stem": "Ich lese gern Romane, aber ich höre noch ___ deutsche Podcasts.",
+        "correct": "lieber",
+        "options": [
+          "lieber",
+          "gerner",
+          "am liebsten"
+        ],
+        "whyDe": "Unregelmäßiger Komparativ von „gern“ ist „lieber“ (nie „gerner“!).",
+        "why": "صيغة المقارنة من gern شاذة: lieber (وليس gerner)."
+      },
+      {
+        "stem": "Morgens vor der Arbeit kann ich ___ lernen, weil es noch ganz ruhig ist.",
+        "correct": "am besten",
+        "options": [
+          "am besten",
+          "besser",
+          "am gutsten"
+        ],
+        "whyDe": "Unregelmäßiger Superlativ von „gut“ ist „am besten“.",
+        "why": "صيغة التفضيل من gut هي am besten."
+      },
+      {
+        "stem": "Wenn du ein unbekanntes Wort liest, kannst du es später im Wörterbuch ___.",
+        "correct": "nachschlagen",
+        "options": [
+          "nachschlagen",
+          "bestehen",
+          "basteln"
+        ],
+        "whyDe": "Ein Wort im Wörterbuch suchen = „nachschlagen“.",
+        "why": "البحث عن كلمة في القاموس = nachschlagen."
+      },
+      {
+        "stem": "Sie hat fleißig geübt und die A2-Prüfung mit einem tollen Ergebnis ___.",
+        "correct": "bestanden",
+        "options": [
+          "bestanden",
+          "ausprobiert",
+          "gezeichnet"
+        ],
+        "whyDe": "Eine Prüfung erfolgreich abschließen = „eine Prüfung bestehen“ (hat bestanden).",
+        "why": "النجاح في الامتحان = eine Prüfung bestehen ← hat bestanden."
+      },
+      {
+        "stem": "Was hilft laut Lernforschung besonders gegen das schnelle Vergessen neuer Wörter?",
+        "correct": "Regelmäßige Wiederholung in kurzen Einheiten",
+        "options": [
+          "Regelmäßige Wiederholung in kurzen Einheiten",
+          "Nur einmal vor der Prüfung fünf Stunden lernen",
+          "Alle Wörter ohne Kontext auswendig lernen"
+        ],
+        "whyDe": "Kurze, regelmäßige Wiederholungen im Kontext festigen das Gedächtnis am nachhaltigsten.",
+        "why": "المراجعة المنتظمة على فترات قصيرة وفي سياق جمل تثبت الكلمات في الذاكرة طويلة المدى."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Fortschritt motiviert mich jeden Tag.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Fortschritt“ übernimmt den Artikel von „der Schritt“ (maskulin).",
+        "why": "تأخذ أداة الجزء الأخير der Schritt ← مذكر."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Anleitung erklärt jeden Schritt einfach.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "Alle Nomen auf „-ung“ sind feminin: die Anleitung.",
+        "why": "الأسماء المنتهية بـ -ung مؤنثة دائماً: die Anleitung."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Zertifikat brauche ich für meine Bewerbung.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Zertifikat“ ist neutral (Plural: die Zertifikate).",
+        "why": "das Zertifikat محايد وجمعه die Zertifikate."
+      },
+      {
+        "stem": "Was bedeutet ein „Ehrenamt“ in der Freizeit?",
+        "correct": "Freiwillige Arbeit ohne Bezahlung für die Gemeinschaft",
+        "options": [
+          "Freiwillige Arbeit ohne Bezahlung für die Gemeinschaft",
+          "Eine bezahlte Überstunde im Krankenhaus",
+          "Ein Pflichtkurs an der Universität"
+        ],
+        "whyDe": "Ein Ehrenamt ist ein freiwilliges, unbezahltes Engagement für andere Menschen oder Vereine.",
+        "why": "العمل التطوعي (Ehrenamt) هو نشاط اختياري دون مقابل لخدمة المجتمع."
       }
     ],
-    "speaking": "اشرح طريقة تعلمك الألمانية وماذا يساعدك على الاستمرار.",
-    "writing": "اكتب خطة تعلم قصيرة للأسبوع.",
-    "model": "Ich möchte jeden Tag Deutsch üben. Am Montag wiederhole ich Grammatik. Am Dienstag höre ich einen Dialog.",
-    "listening": "Paul lernt fotografieren. Er sieht Videos und übt jeden Samstag im Park. So macht er Fortschritte.",
+    "speaking": "تحدث لمدة 90 ثانية عن طريقتك في تعلم الألمانية وعن هواية تساعدك على الاسترخاء بعد العمل: استخدم `um … zu`, `ich interessiere mich für …`, `ich konzentriere mich auf …`, `als ich anfing, …` و`gern / lieber / am liebsten`.",
+    "writing": "اكتب خطة تعلّم أسبوعية قصيرة (70–95 كلمة) تشرح فيها كيف توفق بين العمل وتعلم الألمانية ووقت الفراغ. استخدم `um … zu`, `damit`, `wenn`, وفعلين مع حروف جر ثابتة.",
+    "model": "Mein Ziel ist es, dieses Jahr sicher das Niveau B1 zu erreichen. Deshalb habe ich mir einen realistischen Lernplan für jede Woche gemacht. Am Montag und Mittwoch wiederhole ich morgens zwanzig Minuten Vokabeln mit Karteikarten, um mir die Artikel und Beispielsätze gut zu merken. Am Dienstag höre ich auf dem Arbeitsweg einen deutschen Podcast, und am Donnerstag treffe ich mich mit meiner Lerngruppe, damit wir gemeinsam Dialoge üben. Wenn ich am Wochenende frei habe, fotografiere ich im Park oder spiele Gitarre – das ist für mich der beste Ausgleich zum Beruf.",
+    "listening": "Interview im Radio über Hobbys und Lebenslanges Lernen:\nModeratorin: Heute zu Gast im Studio ist Paul Weber, Krankenpfleger und begeisterter Hobbyfotograf. Paul, wann hast du eigentlich mit der Fotografie angefangen?\nPaul: Als ich vor vier Jahren in eine neue Stadt gezogen bin, kannte ich dort noch niemanden. Ich wollte am Wochenende raus in die Natur gehen, um den Kopf nach dem Schichtdienst frei zu bekommen. Zuerst habe ich einfach mit dem Handy fotografiert, aber bald habe ich an einem Kurs an der Volkshochschule teilgenommen.\nModeratorin: Und was für eine Kamera benutzt du heute?\nPaul: Eine leichte spiegellose Kamera, die ich überallhin mitnehmen kann. Am liebsten fotografiere ich früh morgens im Park, wenn das Licht noch ganz weich ist. Durch die Fotografie habe ich nicht nur geduldiger hingesehen, sondern im Fotoclub auch richtig gute Freunde gefunden!",
     "listenQ": {
-      "stem": "Wann übt Paul?",
-      "correct": "Jeden Samstag.",
+      "stem": "Wann und warum hat Paul mit der Fotografie angefangen?",
+      "correct": "Vor vier Jahren nach einem Umzug, um nach dem Schichtdienst raus in die Natur zu kommen.",
       "options": [
-        "Jeden Samstag.",
-        "Jeden Montag.",
-        "Nur am Sonntag."
+        "Vor vier Jahren nach einem Umzug, um nach dem Schichtdienst raus in die Natur zu kommen.",
+        "Schon als sechsjähriges Kind in der Schule.",
+        "Weil er beruflich Fotograf werden wollte."
       ],
-      "why": "كل سبت."
+      "whyDe": "Er zog vor vier Jahren um und suchte am Wochenende Ausgleich in der Natur.",
+      "why": "بدأ منذ أربع سنوات بعد انتقاله لمدينة جديدة ليخرج للطبيعة ويريح ذهنه بعد الشيفت."
     },
-    "reading": {
-      "text": "Mina möchte Gitarre lernen. Sie übt jeden Abend zehn Minuten und besucht einmal pro Woche einen Kurs. Kleine Ziele helfen ihr, motiviert zu bleiben.",
-      "q": {
-        "stem": "Was hilft Mina bei der Motivation?",
-        "correct": "Kleine Ziele.",
+    "listenQuestions": [
+      {
+        "stem": "Wo hat Paul mehr über Fotografie gelernt?",
+        "correct": "In einem Kurs an der Volkshochschule.",
         "options": [
-          "Kleine Ziele.",
-          "Gar nicht üben.",
-          "Nur neue Instrumente kaufen."
+          "In einem Kurs an der Volkshochschule.",
+          "In einem Online-Schachverein.",
+          "In einer Fahrschule."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Er hat an einem Kurs an der Volkshochschule teilgenommen.",
+        "why": "في دورة بالجامعة الشعبية (Volkshochschule)."
+      },
+      {
+        "stem": "Wann fotografiert Paul am liebsten?",
+        "correct": "Früh morgens im Park, wenn das Licht noch weich ist.",
+        "options": [
+          "Früh morgens im Park, wenn das Licht noch weich ist.",
+          "Spät nachts im Museum.",
+          "Nur bei starkem Regen."
+        ],
+        "whyDe": "Er bevorzugt das weiche Morgenlicht im Park.",
+        "why": "في الصباح الباكر بالحديقة حين يكون الضوء ناعماً."
+      },
+      {
+        "stem": "Welchen zusätzlichen Vorteil hat ihm der Fotoclub gebracht?",
+        "correct": "Er hat dort richtig gute Freunde gefunden.",
+        "options": [
+          "Er hat dort richtig gute Freunde gefunden.",
+          "Er musste kein Deutsch mehr lernen.",
+          "Er hat eine kostenlose Kamera gewonnen."
+        ],
+        "whyDe": "Im Fotoclub hat er gute Freunde gefunden.",
+        "why": "كوّن صداقات رائعة في نادي التصوير."
       }
-    }
+    ],
+    "reading": {
+      "text": "Kleine Schritte, große Wirkung: Wie Erwachsene erfolgreich eine Sprache lernen\n\nViele Erwachsene glauben, dass man neben Beruf und Familie kaum noch eine neue Sprache oder ein Instrument lernen kann. Doch aktuelle Lernstudien zeigen das Gegenteil: Nicht das Alter entscheidet über den Erfolg, sondern die richtige Lernmethode und eine feste Routine.\n\nWer nur einmal pro Woche drei Stunden am Stück paukt, verliert schnell die Konzentration und vergisst vieles wieder. Viel wirksamer ist es, jeden Tag fünfzehn bis zwanzig Minuten ohne Ablenkung zu üben – zum Beispiel morgens mit Karteikarten, unterwegs mit einem kurzen Podcast oder abends mit drei Sätzen im eigenen Lerntagebuch. Entscheidend ist auch Abwechslung: Wenn man Lesen, Hören, Schreiben und Sprechen kombiniert und sich in einer Lerngruppe gegenseitig unterstützt, wächst nicht nur der Wortschatz, sondern auch das Selbstvertrauen. Und das Wichtigste zum Schluss: Fehler sind kein Scheitern, sondern ein normaler Teil jedes Lernfortschritts.",
+      "q": {
+        "stem": "Was ist laut dem Text für Erwachsene beim Lernen am wichtigsten?",
+        "correct": "Eine gute Lernmethode, regelmäßige kurze Einheiten und eine feste Routine.",
+        "options": [
+          "Eine gute Lernmethode, regelmäßige kurze Einheiten und eine feste Routine.",
+          "Mindestens fünf Stunden am Stück pro Woche lernen.",
+          "Nie einen Fehler beim Sprechen machen."
+        ],
+        "whyDe": "Der Text betont Lernmethode, kurze tägliche Einheiten und Routine statt seltener Marathons.",
+        "why": "الطريقة الصحيحة والتمرين اليومي القصير والروتين الثابت أهم من ساعات المذاكرة الطويلة المتباعدة."
+      },
+      "questions": [
+        {
+          "stem": "Was passiert oft, wenn man nur einmal pro Woche drei Stunden am Stück lernt?",
+          "correct": "Man verliert schnell die Konzentration und vergisst vieles wieder.",
+          "options": [
+            "Man verliert schnell die Konzentration und vergisst vieles wieder.",
+            "Man spricht nach zwei Wochen fließend.",
+            "Man braucht kein Wörterbuch mehr."
+          ],
+          "whyDe": "Lange, seltene Sitzungen führen zu Konzentrationsverlust und schnellem Vergessen.",
+          "why": "يفقد المتعلم التركيز بسرعة وينسى كثيراً مما درسه."
+        },
+        {
+          "stem": "Welche täglichen Beispiele nennt der Text für kurzes Lernen?",
+          "correct": "Karteikarten morgens, Podcasts unterwegs und drei Sätze im Lerntagebuch abends.",
+          "options": [
+            "Karteikarten morgens, Podcasts unterwegs und drei Sätze im Lerntagebuch abends.",
+            "Nur lange Grammatikbücher auswendig lernen.",
+            "Keine Pausen machen."
+          ],
+          "whyDe": "Karteikarten, Podcasts und ein kurzes Lerntagebuch werden als Beispiele genannt.",
+          "why": "بطاقات المذاكرة صباحاً، بودكاست في الطريق، وثلاث جمل في مفكرة التعلم مساءً."
+        },
+        {
+          "stem": "Welchen Vorteil hat das Lernen in einer Lerngruppe?",
+          "correct": "Man unterstützt sich gegenseitig und das Selbstvertrauen wächst.",
+          "options": [
+            "Man unterstützt sich gegenseitig und das Selbstvertrauen wächst.",
+            "Man muss nicht mehr zu Hause wiederholen.",
+            "Man spart die Gebühr für die Bibliothek."
+          ],
+          "whyDe": "Gegenseitige Unterstützung stärkt Wortschatz und Selbstvertrauen.",
+          "why": "الدعم المتبادل وتنمية الثقة بالنفس."
+        },
+        {
+          "stem": "Wie bewertet der Text Fehler beim Sprachenlernen?",
+          "correct": "Als normalen Teil jedes Lernfortschritts.",
+          "options": [
+            "Als normalen Teil jedes Lernfortschritts.",
+            "Als Zeichen für fehlendes Talent.",
+            "Als Grund, mit dem Kurs aufzuhören."
+          ],
+          "whyDe": "Der letzte Satz betont: Fehler sind ein normaler Teil jedes Lernfortschritts.",
+          "why": "الأخطاء جزء طبيعي من التقدم وليست فشلاً."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Die Volkshochschule (VHS): Ein besonderer Ort für Bildung und Begegnung",
+        "text": "Fast jede deutsche Stadt hat eine eigene Volkshochschule, kurz VHS genannt. Sie ist eine öffentliche Einrichtung für Weiterbildung, die allen Menschen offensteht – egal wie alt sie sind oder welchen Beruf sie haben. Das Kursangebot ist erstaunlich vielfältig: Neben Deutsch- und Fremdsprachenkursen findet man dort Kochkurse, Gitarrenunterricht, Fotografie-Workshops, Computertrainings und sogar Yoga oder Erste-Hilfe-Kurse.\n\nEin großer Vorteil der Volkshochschule sind die fairen Preise, da sie von den Städten gefördert wird. Außerdem geht es nicht nur um Zertifikate und Prüfungen: Viele Teilnehmer melden sich an, um nach der Arbeit ein neues Hobby auszuprobieren, kreative Fähigkeiten zu entdecken und in entspannter Atmosphäre neue Kontakte in ihrer Nachbarschaft zu knüpfen.",
+        "questions": [
+          {
+            "stem": "Für wen ist das Angebot der Volkshochschule gedacht?",
+            "correct": "Für alle Menschen unabhängig von Alter und Beruf.",
+            "options": [
+              "Für alle Menschen unabhängig von Alter und Beruf.",
+              "Nur für Kinder unter zwölf Jahren.",
+              "Ausschließlich für Universitätsprofessoren."
+            ],
+            "whyDe": "Die VHS steht allen Menschen offen.",
+            "why": "متاحة لجميع الناس بغض النظر عن العمر أو المهنة."
+          },
+          {
+            "stem": "Warum sind die Kurse an der VHS meistens relativ günstig?",
+            "correct": "Weil die Volkshochschule von den Städten gefördert wird.",
+            "options": [
+              "Weil die Volkshochschule von den Städten gefördert wird.",
+              "Weil dort nur online unterrichtet wird.",
+              "Weil es keine Kursleiter gibt."
+            ],
+            "whyDe": "Die kommunale Förderung ermöglicht faire Preise.",
+            "why": "لأنها مدعومة من البلديات والمدن."
+          },
+          {
+            "stem": "Welche Kurse neben Sprachen nennt der Text?",
+            "correct": "Kochkurse, Gitarre, Fotografie, Computer, Yoga und Erste Hilfe.",
+            "options": [
+              "Kochkurse, Gitarre, Fotografie, Computer, Yoga und Erste Hilfe.",
+              "Nur Führerscheinkurse.",
+              "Nur Schachvereine."
+            ],
+            "whyDe": "Der erste Absatz listet genau diese vielfältigen Themen auf.",
+            "why": "دورات طبخ وجيتار وتصوير وكمبيوتر ويوجا وإسعافات أولية."
+          },
+          {
+            "stem": "Was suchen viele Teilnehmer an der VHS außer Zertifikaten?",
+            "correct": "Ein neues Hobby, Kreativität und neue Kontakte.",
+            "options": [
+              "Ein neues Hobby, Kreativität und neue Kontakte.",
+              "Eine neue Wohnung.",
+              "Einen günstigen Fahrplan."
+            ],
+            "whyDe": "Viele möchten Hobbys ausprobieren und neue Leute kennenlernen.",
+            "why": "تجربة هواية جديدة واكتشاف مهارات وتكوين معارف جديدة."
+          }
+        ]
+      },
+      {
+        "title": "Ehrenamt in Deutschland: Sinnvolle Freizeit und echte Sprachpraxis",
+        "text": "Mehr als ein Drittel der Menschen in Deutschland engagiert sich in der Freizeit freiwillig in einem Ehrenamt – zum Beispiel in Sportvereinen, bei der Freiwilligen Feuerwehr, in der Nachbarschaftshilfe oder in Kulturprojekten. Für Menschen, die neu nach Deutschland gekommen sind, bietet ein Ehrenamt gleich zwei wunderbare Chancen.\n\nErstens erlebt man sofort, wie schön es ist, seine eigenen Fähigkeiten sinnvoll für andere einzusetzen. Zweitens ist ein Verein oder ein soziales Projekt eine der besten Möglichkeiten für echte Sprachpraxis außerhalb des Klassenzimmers! Wenn man gemeinsam ein Stadtteilfest organisiert, Kindern beim Basteln hilft oder mit Senioren spazieren geht, spricht man ganz natürlich Deutsch – ohne Prüfungsdruck und mit viel Herzlichkeit.",
+        "questions": [
+          {
+            "stem": "Wie viele Menschen in Deutschland engagieren sich laut dem Text ehrenamtlich?",
+            "correct": "Mehr als ein Drittel der Bevölkerung.",
+            "options": [
+              "Mehr als ein Drittel der Bevölkerung.",
+              "Weniger als fünf Prozent.",
+              "Nur Rentner über achtzig Jahre."
+            ],
+            "whyDe": "Der erste Satz sagt: „Mehr als ein Drittel der Menschen in Deutschland“.",
+            "why": "أكثر من ثلث السكان في ألمانيا."
+          },
+          {
+            "stem": "Warum ist ein Ehrenamt besonders hilfreich für Deutschlernende?",
+            "correct": "Man bekommt echte, natürliche Sprachpraxis ohne Prüfungsdruck.",
+            "options": [
+              "Man bekommt echte, natürliche Sprachpraxis ohne Prüfungsdruck.",
+              "Man bekommt ein hohes Gehalt.",
+              "Man muss nie wieder Grammatik üben."
+            ],
+            "whyDe": "Im gemeinsamen Tun spricht man natürlich und ohne Prüfungsstress.",
+            "why": "يوفر ممارسة حقيقية وطبيعية للغة بدون ضغط الامتحانات."
+          },
+          {
+            "stem": "Welche Beispiele für Ehrenämter werden im Text genannt?",
+            "correct": "Sportvereine, Freiwillige Feuerwehr, Nachbarschaftshilfe und Kulturprojekte.",
+            "options": [
+              "Sportvereine, Freiwillige Feuerwehr, Nachbarschaftshilfe und Kulturprojekte.",
+              "Nur Arbeit im Bürgeramt.",
+              "Nur Autofahren im Berufsverkehr."
+            ],
+            "whyDe": "Im ersten Absatz werden genau diese vier Bereiche aufgezählt.",
+            "why": "الأندية الرياضية والإطفاء التطوعي ومساعدة الجيران والمشاريع الثقافية."
+          },
+          {
+            "stem": "Welcher Satz passt am besten zur Hauptaussage des Textes?",
+            "correct": "Ehrenamt verbindet sinnvolle Hilfe mit echter sozialer Integration und Sprachpraxis.",
+            "options": [
+              "Ehrenamt verbindet sinnvolle Hilfe mit echter sozialer Integration und Sprachpraxis.",
+              "Ehrenamt ist nur für Muttersprachler sinnvoll.",
+              "Hobbys und Sprachenlernen passen nicht zusammen."
+            ],
+            "whyDe": "Der Text hebt den doppelten Nutzen aus sinnvoller Hilfe und Sprachpraxis hervor.",
+            "why": "العمل التطوعي يجمع بين العطاء الهادف والاندماج وممارسة اللغة."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Anmeldung an der Volkshochschule",
+        "text": "Mitarbeiterin: Volkshochschule Mitte, guten Tag! Wie kann ich Ihnen helfen?\nAnruferin: Guten Tag, mein Name ist Layla Mansour. Ich interessiere mich für einen Deutschkurs auf dem Niveau A2.2 und wollte fragen, was für Kurse Sie abends anbieten.\nMitarbeiterin: Sehr gern! Ab nächstem Montag startet ein Abendkurs immer dienstags und donnerstags von 18:30 bis 20:30 Uhr. Er dauert zehn Wochen und richtet sich besonders an Berufstätige.\nAnruferin: Das passt super zu meinen Arbeitszeiten! Könnten Sie mir sagen, wie viele Teilnehmer in der Gruppe sind und welches Lehrbuch wir brauchen?\nMitarbeiterin: In der Gruppe sind maximal zwölf Personen, damit alle viel sprechen können. Das Lehrbuch bekommen Sie am ersten Abend direkt bei uns im Sekretariat.",
+        "questions": [
+          {
+            "stem": "Wann findet der empfohlene A2.2-Abendkurs statt?",
+            "correct": "Dienstags und donnerstags von 18:30 bis 20:30 Uhr.",
+            "options": [
+              "Dienstags und donnerstags von 18:30 bis 20:30 Uhr.",
+              "Jeden Morgen um 8:00 Uhr.",
+              "Nur am Sonntag."
+            ],
+            "whyDe": "Die Mitarbeiterin nennt Dienstag und Donnerstag von 18:30 bis 20:30 Uhr.",
+            "why": "الثلاثاء والخميس من 6:30 إلى 8:30 مساءً."
+          },
+          {
+            "stem": "Warum sind maximal zwölf Personen in der Gruppe?",
+            "correct": "Damit alle Teilnehmer viel sprechen können.",
+            "options": [
+              "Damit alle Teilnehmer viel sprechen können.",
+              "Weil der Raum kein Fenster hat.",
+              "Weil es nicht genug Bücher gibt."
+            ],
+            "whyDe": "Kleine Gruppen ermöglichen mehr aktive Sprechzeit.",
+            "why": "لكي يتمكن جميع المشاركين من التحدث كثيراً."
+          },
+          {
+            "stem": "Wo bekommt Layla das Lehrbuch?",
+            "correct": "Am ersten Abend direkt im Sekretariat der VHS.",
+            "options": [
+              "Am ersten Abend direkt im Sekretariat der VHS.",
+              "Sie muss es per Post bestellen.",
+              "Der Kurs hat kein Lehrbuch."
+            ],
+            "whyDe": "Sie erhält das Buch am ersten Abend im Sekretariat.",
+            "why": "في أول أمسية مباشرة من سكرتارية الجامعة الشعبية."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Zwei Freunde tauschen Lerntipps aus",
+        "text": "Omar: Sag mal, Mina, du machst in letzter Zeit riesige Fortschritte im Deutschen! Mit was für einer Methode lernst du eigentlich?\nMina: Danke, Omar! Früher habe ich immer lange Wortlisten auswendig gelernt, aber ich habe fast alles wieder vergessen. Jetzt mache ich es anders: Ich schreibe jedes Nomen mit seiner Artikelfarbe auf eine Karteikarte und erfinde einen kurzen Satz aus meinem eigenen Alltag.\nOmar: Und wie übst du das Hören und Sprechen?\nMina: Jeden Morgen beim Kaffeekochen höre ich fünf Minuten einen Podcast und spreche einzelne Sätze laut nach. Das kostet kaum extra Zeit, aber ich merke mir die Redemittel dadurch viel schneller!",
+        "questions": [
+          {
+            "stem": "Warum hat Mina ihre frühere Lernmethode geändert?",
+            "correct": "Weil sie lange Wortlisten schnell wieder vergessen hat.",
+            "options": [
+              "Weil sie lange Wortlisten schnell wieder vergessen hat.",
+              "Weil sie keine Zeit mehr für Kaffee hatte.",
+              "Weil sie kein Wörterbuch besaß."
+            ],
+            "whyDe": "Auswendiglernen isolierter Listen führte zu schnellem Vergessen.",
+            "why": "لأنها كانت تنسى قوائم الكلمات الطويلة بسرعة."
+          },
+          {
+            "stem": "Wie lernt Mina heute neue Nomen?",
+            "correct": "Mit Artikelfarbe auf Karteikarten und einem eigenen Beispielsatz.",
+            "options": [
+              "Mit Artikelfarbe auf Karteikarten und einem eigenen Beispielsatz.",
+              "Sie schreibt jedes Wort hundertmal ab.",
+              "Sie lernt nur Verben ohne Nomen."
+            ],
+            "whyDe": "Sie nutzt Artikelfarben, Karteikarten und eigene Alltagssätze.",
+            "why": "بألوان الأدوات على بطاقات مع جملة مثال من حياتها اليومية."
+          },
+          {
+            "stem": "Wann hört Mina Podcasts und spricht Sätze laut nach?",
+            "correct": "Jeden Morgen fünf Minuten beim Kaffeekochen.",
+            "options": [
+              "Jeden Morgen fünf Minuten beim Kaffeekochen.",
+              "Zwei Stunden spät in der Nacht.",
+              "Nur einmal im Monat."
+            ],
+            "whyDe": "Sie integriert fünf Minuten Shadowing in ihre Morgenroutine.",
+            "why": "خمس دقائق كل صباح أثناء تحضير القهوة."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an die Volkshochschule (Kursanfrage)",
+        "prompt": "اكتب بريداً قصيراً (55–75 كلمة) إلى الجامعة الشعبية (VHS) تسأل فيه عن نوع دورات الهوايات أو اللغة المسائية باستخدام `was für ein-`, `welch-`, و`sich interessieren für`.",
+        "model": "Sehr geehrte Damen und Herren, ich interessiere mich für Ihre Abendkurse im kommenden Semester. Könnten Sie mir bitte sagen, was für einen Fotografie-Workshop oder Sprachkurs Sie für Berufstätige nach 18 Uhr anbieten? Außerdem möchte ich gern fragen, welches Material man am ersten Tag mitbringen muss und wie hoch die Kursgebühr ist. Ich freue mich auf Ihre Rückmeldung! Mit freundlichen Grüßen, Karim Nabil",
+        "check": "استخدام sich interessieren für · استخدام was für einen و welches · أسلوب رسمي واضح."
+      },
+      {
+        "title": "Beitrag für das Kursforum: Mein bester Lerntipp",
+        "prompt": "اكتب مشاركة قصيرة (65–85 كلمة) لزملائك في الدورة عن أفضل نصيحة ساعدتك في التعلم أو حفظ الكلمات. استخدم `um … zu`, `damit`, و`sich merken` أو `sich konzentrieren auf`.",
+        "model": "Hallo zusammen! Mein bester Tipp für stressige Arbeitswochen ist eine feste Mini-Routine: Ich lerne jeden Tag nur fünfzehn Minuten, aber ohne Handy, damit es keine Ablenkung gibt. Ich konzentriere mich zehn Minuten auf fünf neue Wörter und spreche fünf Minuten einen kurzen Dialog laut nach, um meine Aussprache zu trainieren. So merke ich mir die Ausdrücke viel besser und verliere nie die Motivation!",
+        "check": "استخدام damit و um … zu · استخدام فعل انعكاسي صحيح (sich konzentrieren / sich merken)."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Monolog: Ein Hobby, das ich gern ausprobieren möchte",
+        "prompt": "تحدث لمدة دقيقة عن هواية جديدة تحب أن تجربها هذا العام: ما هي؟ لماذا تهتم بها؟ متى ستتدرب عليها؟ استخدم `ich träume davon, …`, `ich interessiere mich für …`, `um … zu` و`als`.",
+        "model": "Ich interessiere mich schon lange für das Gitarrespielen und träume davon, abends eigene kleine Lieder zu spielen. Als ich ein Kind war, hatten wir leider kein Instrument zu Hause. Deshalb möchte ich nächsten Monat an einem Anfängerkurs teilnehmen, um die Grundlagen richtig zu lernen. Ein kreatives Hobby ist für mich ein wunderbarer Ausgleich zum Alltag.",
+        "check": "استخدام träumen von و sich interessieren für و um … zu و als."
+      },
+      {
+        "title": "Kurzgespräch: Lerntipps vergleichen",
+        "prompt": "اشرح لزميلك في 5–6 جمل كيف تفضل المذاكرة (وحدك أم في مجموعة؟ بالكروت أم بالبودكاست؟) مستخدماً `gern`, `lieber`, `am liebsten` و`am besten`.",
+        "model": "Ich lerne gern allein mit Karteikarten, weil ich mich dann sehr gut konzentrieren kann. Noch lieber höre ich aber deutsche Podcasts beim Spazierengehen, denn das entspannt mich. Am liebsten übe ich jedoch in einer kleinen Lerngruppe – dort korrigieren wir uns freundlich, und so merke ich mir neue Sätze am besten!",
+        "check": "استخدام التدرج gern / lieber / am liebsten و am besten بسلاسة."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "der Fortschritt",
+      "form": "die Fortschritte",
+      "ar": "تقدّم (في التعلم)",
+      "example": "Wenn man jeden Tag fünfzehn Minuten übt, macht man schnelle Fortschritte.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Fähigkeit",
+      "form": "die Fähigkeiten",
+      "ar": "مهارة / قدرة",
+      "example": "Regelmäßiges Sprechen verbessert deine sprachlichen Fähigkeiten enorm.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Kenntnis",
+      "form": "die Kenntnisse (meist Pl.)",
+      "ar": "معرفة / دراية",
+      "example": "Für die Arbeit im Krankenhaus braucht man gute Deutschkenntnisse.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Weiterbildung",
+      "form": "die Weiterbildungen",
+      "ar": "تدريب مستمر / تطوير مهني",
+      "example": "Nächsten Monat besuche ich eine Weiterbildung für Intensivpflege.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Sprachkurs",
+      "form": "die Sprachkurse",
+      "ar": "دورة لغة",
+      "example": "Was für einen Sprachkurs besuchst du abends nach der Arbeit?",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Volkshochschule",
+      "form": "die Volkshochschulen",
+      "ar": "جامعة شعبية / مركز دورات عام (VHS)",
+      "example": "An der Volkshochschule gibt es günstige Kurse für Sprachen und Fotografie.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Workshop",
+      "form": "die Workshops",
+      "ar": "ورشة عمل تدريبية",
+      "example": "Am Samstag habe ich an einem praktischen Workshop für Aussprache teilgenommen.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Vortrag",
+      "form": "die Vorträge",
+      "ar": "محاضرة / عرض تقديمي",
+      "example": "Der Vortrag über effektive Lernstrategien war sehr inspirierend.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Anleitung",
+      "form": "die Anleitungen",
+      "ar": "تعليمات / دليل إرشادي",
+      "example": "Mit einer klaren Anleitung lernt man neue Programme viel leichter.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Lernmethode",
+      "form": "die Lernmethoden",
+      "ar": "أسلوب / طريقة تعلّم",
+      "example": "Jeder Mensch sollte herausfinden, welche Lernmethode am besten zu ihm passt.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Lernplan",
+      "form": "die Lernpläne",
+      "ar": "خطة مذاكرة",
+      "example": "Ein realistischer Lernplan hilft mir, trotz Schichtdienst regelmäßig zu üben.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Lernziel",
+      "form": "die Lernziele",
+      "ar": "هدف تعليمي",
+      "example": "Kleine, klare Lernziele halten die Motivation langfristig hoch.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Wiederholung",
+      "form": "die Wiederholungen",
+      "ar": "مراجعة / تكرار",
+      "example": "Ohne regelmäßige Wiederholung vergisst man neue Vokabeln schnell wieder.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Konzentration",
+      "form": "Sg.",
+      "ar": "التركيز",
+      "example": "Kurze Pausen alle dreißig Minuten verbessern die Konzentration.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Gedächtnis",
+      "form": "die Gedächtnisse",
+      "ar": "الذاكرة",
+      "example": "Mit farbigen Karteikarten trainiere ich mein visuelles Gedächtnis.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Karteikarte",
+      "form": "die Karteikarten",
+      "ar": "بطاقة مذاكرة (Flashcard)",
+      "example": "Ich schreibe jedes neue Nomen mit Artikel und Beispielsatz auf eine Karteikarte.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Aussprache",
+      "form": "Sg.",
+      "ar": "النطق",
+      "example": "Durch lautes Nachsprechen wird deine deutsche Aussprache immer sicherer.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Prüfungsvorbereitung",
+      "form": "die Prüfungsvorbereitungen",
+      "ar": "التحضير للامتحان",
+      "example": "Für die Prüfungsvorbereitung übe ich besonders Hören und Schreiben.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Zertifikat",
+      "form": "die Zertifikate",
+      "ar": "شهادة معتمدة",
+      "example": "Am Ende des B2-Kurses möchte ich das offizielle Zertifikat bestehen.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Motivation",
+      "form": "die Motivationen",
+      "ar": "الدافع / الحماس",
+      "example": "Wenn ich ein Gespräch auf Deutsch verstehe, steigt meine Motivation sofort.",
+      "category": "Lernen & Weiterbildung · التعلم والتطوير",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Lehrbuch",
+      "form": "die Lehrbücher",
+      "ar": "كتاب تعليمي / منهجي",
+      "example": "In unserem Kurs arbeiten wir mit einem modernen Lehrbuch und einer App.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Wörterbuch",
+      "form": "die Wörterbücher",
+      "ar": "قاموس",
+      "example": "Schlag unbekannte Wörter nicht immer sofort im Wörterbuch nach!",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Lernapp",
+      "form": "die Lernapps",
+      "ar": "تطبيق تعليمي",
+      "example": "Mit was für einer Lernapp wiederholst du unterwegs deine Vokabeln?",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Podcast",
+      "form": "die Podcasts",
+      "ar": "بودكاست / بث صوتي",
+      "example": "Beim Spazierengehen höre ich gern einen langsamen Podcast auf Deutsch.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Hörbuch",
+      "form": "die Hörbücher",
+      "ar": "كتاب صوتي",
+      "example": "Ein einfaches Hörbuch trainiert das Hörverstehen ganz nebenbei.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Notiz",
+      "form": "die Notizen",
+      "ar": "ملاحظة مكتوبة",
+      "example": "Während des Unterrichts mache ich mir kurze, übersichtliche Notizen.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Zusammenfassung",
+      "form": "die Zusammenfassungen",
+      "ar": "ملخص",
+      "example": "Am Sonntag schreibe ich eine kurze Zusammenfassung der Grammatik.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Übung",
+      "form": "die Übungen",
+      "ar": "تمرين / تدريب",
+      "example": "Übung macht den Meister – das stimmt beim Sprachenlernen wirklich!",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Fehler",
+      "form": "die Fehler",
+      "ar": "خطأ",
+      "example": "Hab keine Angst vor Fehlern, denn aus Fehlern lernt man am meisten.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Korrektur",
+      "form": "die Korrekturen",
+      "ar": "تصحيح",
+      "example": "Eine freundliche Korrektur hilft mir, denselben Fehler nicht zu wiederholen.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Rückmeldung",
+      "form": "die Rückmeldungen",
+      "ar": "ملاحظة تقييمية (Feedback)",
+      "example": "Unsere Lehrerin gibt zu jedem Aufsatz eine hilfreiche Rückmeldung.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Lerngruppe",
+      "form": "die Lerngruppen",
+      "ar": "مجموعة مذاكرة",
+      "example": "In einer Lerngruppe kann man Dialoge üben und sich gegenseitig motivieren.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Lernpartner",
+      "form": "die Lernpartner",
+      "ar": "شريك مذاكرة",
+      "example": "Jeden Mittwoch spreche ich eine Stunde mit meinem Tandem-Lernpartner.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Erfahrung",
+      "form": "die Erfahrungen",
+      "ar": "خبرة / تجربة",
+      "example": "Welche Erfahrungen hast du mit Online-Sprachkursen gemacht?",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Erfolg",
+      "form": "die Erfolge",
+      "ar": "نجاح",
+      "example": "Auch kleine Erfolge sollte man beim Lernen bewusst feiern.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Geduld",
+      "form": "Sg.",
+      "ar": "الصبر",
+      "example": "Eine Fremdsprache zu lernen braucht Zeit, Disziplin und Geduld.",
+      "category": "Lernmittel & Praxis · أدوات التعلم والتطبيق",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "Sg.",
+      "ar": "وقت الفراغ",
+      "example": "Was machst du am liebsten in deiner Freizeit nach einer anstrengenden Woche?",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Freizeitaktivität",
+      "form": "die Freizeitaktivitäten",
+      "ar": "نشاط ترفيهي",
+      "example": "Wandern, Kochen und Lesen sind meine liebsten Freizeitaktivitäten.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Leidenschaft",
+      "form": "die Leidenschaften",
+      "ar": "شغف",
+      "example": "Fotografieren ist seit fünf Jahren meine größte Leidenschaft.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Interesse",
+      "form": "die Interessen",
+      "ar": "اهتمام",
+      "example": "Wir teilen viele gemeinsame Interessen, besonders Musik und Reisen.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Instrument",
+      "form": "die Instrumente",
+      "ar": "آلة موسيقية",
+      "example": "Welches Instrument wolltest du als Kind schon immer lernen?",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Gitarre",
+      "form": "die Gitarren",
+      "ar": "جيتار",
+      "example": "Mina übt jeden Abend zwanzig Minuten auf ihrer akustischen Gitarre.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Klavier",
+      "form": "die Klaviere",
+      "ar": "بيانو",
+      "example": "Als Kind hat mein Bruder vier Jahre lang Klavier gespielt.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Fotografie",
+      "form": "Sg.",
+      "ar": "التصوير الفوتوغرافي",
+      "example": "Ich interessiere mich sehr für Naturfotografie am frühen Morgen.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Kamera",
+      "form": "die Kameras",
+      "ar": "كاميرا",
+      "example": "Mit was für einer Kamera machst du diese scharfen Fotos?",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Gemälde",
+      "form": "die Gemälde",
+      "ar": "لوحة فنية",
+      "example": "Im Museum haben wir viele beeindruckende Gemälde gesehen.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Ausstellung",
+      "form": "die Ausstellungen",
+      "ar": "معرض (فني/ثقافي)",
+      "example": "Am Sonntag besuchen wir eine interessante Ausstellung über Architektur.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Theaterstück",
+      "form": "die Theaterstücke",
+      "ar": "مسرحية",
+      "example": "Letzten Freitag habe ich zum ersten Mal ein deutsches Theaterstück gesehen.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Roman",
+      "form": "die Romane",
+      "ar": "رواية",
+      "example": "Abends vor dem Schlafen lese ich gern einen spannenden Roman.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Brettspiel",
+      "form": "die Brettspiele",
+      "ar": "لعبة طاولة / لوحية",
+      "example": "Am Wochenende machen wir oft einen gemütlichen Abend mit Brettspielen.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Kochkurs",
+      "form": "die Kochkurse",
+      "ar": "دورة طبخ",
+      "example": "In einem Kochkurs lernt man nicht nur neue Rezepte, sondern auch nette Leute kennen.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Ehrenamt",
+      "form": "die Ehrenämter",
+      "ar": "عمل تطوعي",
+      "example": "Viele Menschen in Deutschland engagieren sich in ihrer Freizeit in einem Ehrenamt.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Mitgliedschaft",
+      "form": "die Mitgliedschaften",
+      "ar": "عضوية (في نادٍ/جمعية)",
+      "example": "Die Mitgliedschaft im Schachverein kostet nur acht Euro im Monat.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Ausgleich",
+      "form": "Sg.",
+      "ar": "توازن نفسي / تفريغ لضغط العمل",
+      "example": "Sport und Musik sind für mich der beste Ausgleich zum stressigen Beruf.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Entspannung",
+      "form": "Sg.",
+      "ar": "الاسترخاء",
+      "example": "Ein Spaziergang am Fluss bringt mir sofort Ruhe und Entspannung.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Abwechslung",
+      "form": "die Abwechslungen",
+      "ar": "التنويع / كسر الروتين",
+      "example": "Ein kreatives Hobby sorgt im Alltag für eine willkommene Abwechslung.",
+      "category": "Freizeit & Hobbys · وقت الفراغ والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "üben",
+      "form": "hat geübt",
+      "ar": "يتدرّب / يتمرّن",
+      "example": "Ich übe jeden Morgen zehn Minuten lautes Vorlesen.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "wiederholen",
+      "form": "hat wiederholt",
+      "ar": "يراجع / يكرر",
+      "example": "Am Abend wiederhole ich zwanzig Wörter mit meinen Karteikarten.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich konzentrieren auf + Akk.",
+      "form": "hat sich konzentriert",
+      "ar": "يركّز على",
+      "example": "Ohne Handy auf dem Tisch kann ich mich viel besser auf den Text konzentrieren.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich interessieren für + Akk.",
+      "form": "hat sich interessiert",
+      "ar": "يهتم بـ",
+      "example": "Wofür interessierst du dich neben deinem Beruf besonders?",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "teilnehmen an + Dat.",
+      "form": "hat teilgenommen",
+      "ar": "يشارك في",
+      "example": "Nächste Woche nehme ich an einem Online-Kurs für medizinisches Deutsch teil.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich vorbereiten auf + Akk.",
+      "form": "hat sich vorbereitet",
+      "ar": "يستعد لـ",
+      "example": "Wir bereiten uns gemeinsam auf die mündliche Prüfung vor.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich erinnern an + Akk.",
+      "form": "hat sich erinnert",
+      "ar": "يتذكّر",
+      "example": "Ich erinnere mich noch gut an meinen allerersten Deutschkurs.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "träumen von + Dat.",
+      "form": "hat geträumt",
+      "ar": "يحلم بـ",
+      "example": "Viele Lernende träumen davon, fließend und ohne Angst zu sprechen.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "anfangen mit + Dat.",
+      "form": "hat angefangen",
+      "ar": "يبدأ بـ",
+      "example": "Wann hast du mit dem Gitarrespielen angefangen?",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "aufhören mit + Dat.",
+      "form": "hat aufgehört",
+      "ar": "يتوقف عن",
+      "example": "Hör nicht auf mit dem Üben, auch wenn eine Woche mal stressig ist!",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich entspannen",
+      "form": "hat sich entspannt",
+      "ar": "يسترخي",
+      "example": "Am Wochenende entspanne ich mich am liebsten beim Zeichnen oder Kochen.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich weiterbilden",
+      "form": "hat sich weitergebildet",
+      "ar": "يطور نفسه مهنياً/علمياً",
+      "example": "In der Pflege ist es wichtig, sich regelmäßig weiterzubilden.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "verbessern",
+      "form": "hat verbessert",
+      "ar": "يحسّن / يطوّر",
+      "example": "Mit Podcasts habe ich mein Hörverstehen deutlich verbessert.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "ausprobieren",
+      "form": "hat ausprobiert",
+      "ar": "يجرّب شيئاً جديداً",
+      "example": "Ich möchte dieses Jahr einmal Klettern oder Töpfern ausprobieren.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "nachschlagen",
+      "form": "hat nachgeschlagen",
+      "ar": "يبحث عن كلمة في القاموس",
+      "example": "Wenn ich ein Wort nicht verstehe, schlage ich es später nach.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "auswendig lernen",
+      "form": "hat auswendig gelernt",
+      "ar": "يحفظ عن ظهر قلب",
+      "example": "Statt nur einzelne Wörter auswendig zu lernen, übe ich ganze Sätze.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich merken",
+      "form": "hat sich gemerkt",
+      "ar": "يحفظ في ذاكرته / يتذكر",
+      "example": "Mit lustigen Beispielsätzen kann ich mir neue Artikel leichter merken.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "bestehen",
+      "form": "hat bestanden",
+      "ar": "ينجح في امتحان",
+      "example": "Sie hat die A2-Prüfung mit einem sehr guten Ergebnis bestanden.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "zeichnen",
+      "form": "hat gezeichnet",
+      "ar": "يرسم (بالقلم)",
+      "example": "In ruhigen Pausen zeichnet er gern kleine Skizzen in sein Notizbuch.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "malen",
+      "form": "hat gemalt",
+      "ar": "يرسم بالألوان / يلوّن",
+      "example": "Am Sonntag malt meine Schwester gern Landschaften mit Aquarellfarben.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "fotografieren",
+      "form": "hat fotografiert",
+      "ar": "يصوّر بالكاميرا",
+      "example": "Paul fotografiert am liebsten alte Gebäude und Tiere im Park.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "basteln",
+      "form": "hat gebastelt",
+      "ar": "يصنع أعمالاً يدوية",
+      "example": "Mit Kindern zusammen zu basteln macht viel Spaß.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "entdecken",
+      "form": "hat entdeckt",
+      "ar": "يكتشف",
+      "example": "Vor einem Jahr habe ich meine Liebe zum Schachspielen entdeckt.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sich engagieren für + Akk.",
+      "form": "hat sich engagiert",
+      "ar": "يتطوع / ينشط من أجل",
+      "example": "Viele junge Leute engagieren sich ehrenamtlich für Umweltschutz.",
+      "category": "Verben · أفعال التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "neugierig",
+      "form": "neugieriger",
+      "ar": "فضولي / شغوف بالمعرفة",
+      "example": "Wer neugierig bleibt, lernt sein ganzes Leben lang leichter.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "kreativ",
+      "form": "kreativer",
+      "ar": "مبدع",
+      "example": "Beim Schreiben kleiner Geschichten kann man sehr kreativ sein.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "geduldig",
+      "form": "geduldiger",
+      "ar": "صبور",
+      "example": "Sei geduldig mit dir selbst – jede Sprache wächst Schritt für Schritt.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "fleißig",
+      "form": "fleißiger",
+      "ar": "مجتهد",
+      "example": "Sie lernt sehr fleißig und wiederholt jeden Abend ihre Notizen.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "regelmäßig",
+      "form": "Adjektiv/Adv.",
+      "ar": "بانتظام",
+      "example": "Es ist besser, regelmäßig zehn Minuten zu lernen als einmal im Monat drei Stunden.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "motiviert",
+      "form": "motivierter",
+      "ar": "متحمس / لديه دافع",
+      "example": "Nach dem positiven Feedback war die ganze Gruppe wieder hoch motiviert.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "konzentriert",
+      "form": "konzentrierter",
+      "ar": "مركّز",
+      "example": "Morgens nach dem Kaffee arbeite ich am konzentriertesten.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "fließend",
+      "form": "Adjektiv/Adv.",
+      "ar": "بطلاقة",
+      "example": "Mein Ziel ist es, in zwei Jahren fließend Deutsch zu sprechen.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "selbstständig",
+      "form": "selbstständiger",
+      "ar": "مستقل / يعتمد على نفسه",
+      "example": "Mit guten Lernmaterialien kann man auch selbstständig zu Hause üben.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "spannend",
+      "form": "spannender",
+      "ar": "مشوّق / مثير للاهتمام",
+      "example": "Dieser Kriminalroman ist so spannend, dass ich ihn in zwei Tagen gelesen habe.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "entspannend",
+      "form": "entspannender",
+      "ar": "مريح للأعصاب",
+      "example": "Ruhige Musik und Zeichnen wirken nach dem Spätdienst sehr entspannend.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "abwechslungsreich",
+      "form": "abwechslungsreicher",
+      "ar": "متنوع وغير ممل",
+      "example": "Ein guter Sprachkurs sollte abwechslungsreich und praxisnah sein.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "hilfreich",
+      "form": "hilfreicher",
+      "ar": "مفيد / معين",
+      "example": "Deine Tipps zur Aussprache waren für mich extrem hilfreich!",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "anspruchsvoll",
+      "form": "anspruchsvoller",
+      "ar": "يتطلب جهداً ومستوى عالياً",
+      "example": "Der B2-Kurs ist anspruchsvoll, aber sehr interessant.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "nützlich",
+      "form": "nützlicher",
+      "ar": "نافع / عملي",
+      "example": "Redemittel für den Alltag sind im Beruf besonders nützlich.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "sinnvoll",
+      "form": "sinnvoller",
+      "ar": "ذو معنى / هادف",
+      "example": "Ein Ehrenamt ist eine sehr sinnvolle Freizeitbeschäftigung.",
+      "category": "Eigenschaften · صفات التعلم والهوايات",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Sprachpraxis",
+      "form": "Sg.",
+      "ar": "الممارسة العملية للغة",
+      "example": "Ohne regelmäßige Sprachpraxis bleiben Grammatikregeln nur Theorie.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Sprachgefühl",
+      "form": "Sg.",
+      "ar": "الإحساس اللغوي",
+      "example": "Durch viel Hören und Lesen entwickelt man langsam ein echtes Sprachgefühl.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Lernfortschritt",
+      "form": "die Lernfortschritte",
+      "ar": "التقدم التعليمي",
+      "example": "Ein Lerntagebuch macht den eigenen Lernfortschritt sichtbar.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Lerntagebuch",
+      "form": "die Lerntagebücher",
+      "ar": "مفكرة يومية للتعلم",
+      "example": "Abends schreibe ich drei Sätze auf Deutsch in mein Lerntagebuch.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Pause",
+      "form": "die Pausen",
+      "ar": "استراحة",
+      "example": "Nach dreißig Minuten Lernen mache ich immer fünf Minuten Pause.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Ablenkung",
+      "form": "die Ablenkungen",
+      "ar": "تشتيت الانتباه",
+      "example": "Ständige Handynachrichten sind beim Lernen die größte Ablenkung.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Routine",
+      "form": "die Routinen",
+      "ar": "روتين / عادة منتظمة",
+      "example": "Eine feste Morgenroutine hilft mir, jeden Tag zehn Wörter zu lernen.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Disziplin",
+      "form": "Sg.",
+      "ar": "الانضباط",
+      "example": "Man braucht nicht immer Talent, sondern vor allem Geduld und Disziplin.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Talent",
+      "form": "die Talente",
+      "ar": "موهبة",
+      "example": "Er hat ein großes Talent für Musik und spielt drei Instrumente.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Kursleiter",
+      "form": "die Kursleiter",
+      "ar": "مدرّب / مشرف الدورة",
+      "example": "Unser Kursleiter erklärt schwierige Grammatik immer mit witzigen Beispielen.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Teilnehmerin",
+      "form": "die Teilnehmerinnen",
+      "ar": "مشاركة في دورة",
+      "example": "Alle Teilnehmerinnen aus meinem Kurs kommen aus verschiedenen Ländern.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Hobby",
+      "form": "die Hobbys",
+      "ar": "هواية",
+      "example": "Was für ein Hobby möchtest du in Zukunft noch ausprobieren?",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "der Schachverein",
+      "form": "die Schachvereine",
+      "ar": "نادي شطرنج",
+      "example": "Jeden Donnerstagabend trainiert er zwei Stunden im Schachverein.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "die Wandergruppe",
+      "form": "die Wandergruppen",
+      "ar": "مجموعة مشي جبلي/طبيعي",
+      "example": "In einer Wandergruppe lernt man die Natur und neue Menschen kennen.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Konzert",
+      "form": "die Konzerte",
+      "ar": "حفل موسيقي",
+      "example": "Im Sommer gehen wir oft auf kleine Konzerte im Stadtpark.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    },
+    {
+      "de": "das Ergebnis",
+      "form": "die Ergebnisse",
+      "ar": "نتيجة",
+      "example": "Mit meinem Ergebnis im A2-Übungstest bin ich richtig zufrieden.",
+      "category": "Sprachpraxis & Alltag · الممارسة والأنشطة",
+      "source": "Spektrum/A2-Themen · Kapitel 8"
+    }
+  ]
 }

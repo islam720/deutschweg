@@ -1536,29 +1536,145 @@
     "A2-7": [
       {
         "id": "A2-7-red-0",
-        "use": "وصف الطريق",
-        "de": "Wenn Sie …, sehen Sie …",
-        "example": "Wenn Sie rechts abbiegen, sehen Sie den Bahnhof."
+        "use": "سؤال مهذب عن موقع (استفهام غير مباشر)",
+        "de": "Entschuldigung, können Sie mir sagen, wo … ist?",
+        "example": "Entschuldigung, können Sie mir sagen, wo die Ersatzhaltestelle ist?",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
       },
       {
         "id": "A2-7-red-1",
-        "use": "البديل",
-        "de": "Sie können stattdessen …",
-        "example": "Sie können stattdessen die Straßenbahn nehmen."
+        "use": "سؤال غير مباشر بـ ob عن خط المواصلات",
+        "de": "Wissen Sie vielleicht, ob dieser Bus / diese Bahn … hält?",
+        "example": "Wissen Sie vielleicht, ob dieser Bus direkt vor der Universitätsklinik hält?",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-2",
+        "use": "السؤال عن محطة النزول",
+        "de": "Könnten Sie mir sagen, an welcher Haltestelle ich aussteigen muss?",
+        "example": "Entschuldigung, könnten Sie mir sagen, an welcher Haltestelle ich für das Rathaus aussteigen muss?",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-3",
+        "use": "وصف طريق مباشر للأمام والانعطاف",
+        "de": "Gehen Sie geradeaus bis zur Ampel und biegen Sie dann links/rechts ab.",
+        "example": "Gehen Sie zweihundert Meter geradeaus bis zur großen Ampel und biegen Sie dann rechts ab.",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-4",
+        "use": "استخدام المرور بجوار معلم",
+        "de": "Gehen Sie an … vorbei und folgen Sie der Straße entlang.",
+        "example": "Gehen Sie an der Apotheke vorbei und folgen Sie der Parkstraße bis zur Brücke.",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-5",
+        "use": "تحديد موقع مقابل لمعلم واضح",
+        "de": "… liegt direkt gegenüber von …",
+        "example": "Der Eingang zur Kinderklinik liegt direkt gegenüber von dem großen Parkhaus.",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-6",
+        "use": "الإبلاغ عن تحويلة أو عطل مروري",
+        "de": "Wegen einer Baustelle / Störung fährt der Bus heute eine Umleitung.",
+        "example": "Achtung, wegen einer Baustelle fährt die Linie 14 heute eine Umleitung über den Südring.",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-7",
+        "use": "الاعتذار عن التأخر بسبب المواصلات",
+        "de": "Entschuldige die Verspätung, ich musste wegen … einen anderen Bus nehmen.",
+        "example": "Entschuldige die Verspätung, wegen der S-Bahn-Störung musste ich den Ersatzbus nehmen.",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-8",
+        "use": "تحديد نقطة لقاء واضحة",
+        "de": "Unser Treffpunkt ist um … direkt vor …",
+        "example": "Unser Treffpunkt ist um 18 Uhr direkt vor dem Haupteingang des Bahnhofs.",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
+      },
+      {
+        "id": "A2-7-red-9",
+        "use": "تأكيد وضوح الطريق",
+        "de": "Sie können es gar nicht verfehlen!",
+        "example": "Das rote Gebäude steht direkt an der Ecke – Sie können es gar nicht verfehlen!",
+        "source": "Spektrum/A2-Themen · Kapitel 7"
       }
     ],
     "A2-8": [
       {
         "id": "A2-8-red-0",
-        "use": "التقدم",
-        "de": "Ich habe gemerkt, dass …",
-        "example": "Ich habe gemerkt, dass ich besser verstehe."
+        "use": "السؤال عن نوع دورة أو وسيلة تعلم",
+        "de": "Was für einen Kurs / Was für eine App nutzt du?",
+        "example": "Was für einen Sprachkurs besuchst du abends an der Volkshochschule?",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
       },
       {
         "id": "A2-8-red-1",
-        "use": "نصيحة تعلم",
-        "de": "An deiner Stelle würde ich …",
-        "example": "An deiner Stelle würde ich regelmäßig üben."
+        "use": "التعبير عن الاهتمامات",
+        "de": "Ich interessiere mich besonders für …",
+        "example": "Neben meinem Beruf interessiere ich mich besonders für Fotografie und Musik.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-2",
+        "use": "التحدث عن التركيز والاستعداد",
+        "de": "Ich konzentriere mich auf … / Ich bereite mich auf … vor.",
+        "example": "Diese Woche bereite ich mich intensiv auf die mündliche Prüfung vor.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-3",
+        "use": "المشاركة في دورة أو ورشة عمل",
+        "de": "Ich nehme regelmäßig an … teil.",
+        "example": "Am Samstag nehme ich an einem praktischen Workshop für Aussprache teil.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-4",
+        "use": "ذكر الهدف من المذاكرة (نفس الفاعل)",
+        "de": "Ich übe jeden Tag, um … zu verbessern.",
+        "example": "Ich höre jeden Morgen Podcasts, um mein Hörverstehen zu verbessern.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-5",
+        "use": "ذكر الهدف مع فاعل مختلف",
+        "de": "… , damit …",
+        "example": "Ich schalte mein Handy stumm, damit mich beim Lernen nichts ablenkt.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-6",
+        "use": "الحديث عن التفضيل في الهوايات",
+        "de": "Ich … gern, aber noch lieber … und am liebsten …",
+        "example": "Ich lese gern, aber noch lieber höre ich Hörbücher und am liebsten spreche ich in der Gruppe.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-7",
+        "use": "حكاية بداية تعلم في الماضي",
+        "de": "Als ich … war / anfing, …",
+        "example": "Als ich vor vier Jahren umgezogen bin, habe ich mit dem Fotografieren angefangen.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-8",
+        "use": "التعبير عن حلم أو هدف مستقبلي",
+        "de": "Ich träume davon, … zu …",
+        "example": "Ich träume davon, bald fließend und entspannt Deutsch zu sprechen.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
+      },
+      {
+        "id": "A2-8-red-9",
+        "use": "تقديم نصيحة تعلم عملية",
+        "de": "Mir hilft es am meisten, wenn ich …",
+        "example": "Mir hilft es am meisten, wenn ich mir neue Wörter mit Beispielsätzen merke.",
+        "source": "Spektrum/A2-Themen · Kapitel 8"
       }
     ],
     "A2-9": [
