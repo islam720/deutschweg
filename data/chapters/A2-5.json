@@ -11,88 +11,2203 @@
       14,
       23
     ],
-    "rule": "mit + Dativ (mit dem Bus)، ohne + Akkusativ (ohne einen Termin). قارن باستخدام als. للطلب المهذب: Könnten Sie …? وتحدث عن المزايا والعيوب (Vorteile/Nachteile).",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "قارن بدقة بين الحياة في المدينة والريف باستخدام حروف الجر المكانية (`Wo?` Dativ مقابل `Wohin?` Akkusativ)، وحروف الجر الثابتة (`mit/zu/bei` مقابل `ohne/für/durch`)، وتعلّم لغة المصالح الحكومية والمواعيد والطلبات المهذبة بصيغة Konjunktiv II (`Könnten Sie …?`).",
+    "rule": "حروف الجر ذات الحالتين (in, an, auf, neben, vor, hinter, über, unter, zwischen) تأخذ Dativ مع الموقع الثابت (Wo?) وAkkusativ مع الحركة/الاتجاه (Wohin?). دائماً: mit/bei/nach/seit/von/zu/aus + Dativ، وohne/für/durch/gegen/um + Akkusativ. وللطلب المهذب في المكاتب نستخدم Könnten Sie …? / Würden Sie …? / Ich hätte gern …",
     "words": [
       {
-        "de": "das Formular, -e",
+        "de": "die Großstadt",
+        "ar": "مدينة كبرى"
+      },
+      {
+        "de": "die Kleinstadt",
+        "ar": "مدينة صغيرة"
+      },
+      {
+        "de": "der Stadtteil",
+        "ar": "حي سكني في المدينة"
+      },
+      {
+        "de": "die Innenstadt",
+        "ar": "وسط المدينة"
+      },
+      {
+        "de": "der Vorort",
+        "ar": "ضاحية"
+      },
+      {
+        "de": "die Umgebung",
+        "ar": "المحيط / المنطقة المجاورة"
+      },
+      {
+        "de": "das Rathaus",
+        "ar": "مبنى البلدية"
+      },
+      {
+        "de": "das Bürgeramt",
+        "ar": "مكتب خدمات المواطنين"
+      },
+      {
+        "de": "die Behörde",
+        "ar": "جهة حكومية / مصلحة رسمية"
+      },
+      {
+        "de": "die Fußgängerzone",
+        "ar": "منطقة مشاة"
+      },
+      {
+        "de": "der Spielplatz",
+        "ar": "ملعب أطفال"
+      },
+      {
+        "de": "die Bibliothek",
+        "ar": "مكتبة عامة"
+      },
+      {
+        "de": "das Einkaufszentrum",
+        "ar": "مركز تسوق (مول)"
+      },
+      {
+        "de": "die Haltestelle",
+        "ar": "محطة حافلة / ترام"
+      },
+      {
+        "de": "der Parkplatz",
+        "ar": "موقف سيارات"
+      },
+      {
+        "de": "die Kreuzung",
+        "ar": "تقاطع طرق"
+      },
+      {
+        "de": "die Ampel",
+        "ar": "إشارة مرور"
+      },
+      {
+        "de": "der Radweg",
+        "ar": "مسار دراجات"
+      },
+      {
+        "de": "der Lärm",
+        "ar": "ضوضاء / إزعاج"
+      },
+      {
+        "de": "die Miete",
+        "ar": "إيجار"
+      },
+      {
+        "de": "das Dorf",
+        "ar": "قرية"
+      },
+      {
+        "de": "die Landschaft",
+        "ar": "منظر طبيعي / طبيعة ريفية"
+      },
+      {
+        "de": "die Natur",
+        "ar": "الطبيعة"
+      },
+      {
+        "de": "der Wald",
+        "ar": "غابة"
+      },
+      {
+        "de": "das Feld",
+        "ar": "حقل زراعي"
+      },
+      {
+        "de": "die Wiese",
+        "ar": "مرج / حقل عشبي"
+      },
+      {
+        "de": "der Bauernhof",
+        "ar": "مزرعة"
+      },
+      {
+        "de": "die Luft",
+        "ar": "الهواء"
+      },
+      {
+        "de": "die Stille",
+        "ar": "الهدوء التام / السكون"
+      },
+      {
+        "de": "der Fluss",
+        "ar": "نهر"
+      },
+      {
+        "de": "die Brücke",
+        "ar": "جسر / كوبري"
+      },
+      {
+        "de": "der Berg",
+        "ar": "جبل"
+      },
+      {
+        "de": "der See",
+        "ar": "بحيرة"
+      },
+      {
+        "de": "die Nachbarschaft",
+        "ar": "الجيرة / الحي"
+      },
+      {
+        "de": "die Gemeinschaft",
+        "ar": "مجتمع محلي / جماعة"
+      },
+      {
+        "de": "der Verein",
+        "ar": "نادٍ / جمعية"
+      },
+      {
+        "de": "die Entfernung",
+        "ar": "مسافة"
+      },
+      {
+        "de": "der Platz",
+        "ar": "ساحة / مكان / مساحة"
+      },
+      {
+        "de": "das Formular",
         "ar": "استمارة"
       },
       {
-        "de": "die Arbeitszeit, -en",
+        "de": "der Antrag",
+        "ar": "طلب رسمي"
+      },
+      {
+        "de": "die Anmeldung",
+        "ar": "تسجيل (سكن/دورة)"
+      },
+      {
+        "de": "der Ausweis",
+        "ar": "بطاقة هوية"
+      },
+      {
+        "de": "der Reisepass",
+        "ar": "جواز سفر"
+      },
+      {
+        "de": "die Bescheinigung",
+        "ar": "شهادة رسمية / إفادة"
+      },
+      {
+        "de": "die Unterschrift",
+        "ar": "توقيع"
+      },
+      {
+        "de": "die Gebühr",
+        "ar": "رسم مالي (حكومي/إداري)"
+      },
+      {
+        "de": "die Öffnungszeiten",
+        "ar": "ساعات العمل / الدوام"
+      },
+      {
+        "de": "die Wartezeit",
+        "ar": "مدة الانتظار"
+      },
+      {
+        "de": "die Arbeitszeit",
         "ar": "ساعات العمل"
-      },
-      {
-        "de": "der Vorteil, -e",
-        "ar": "ميزة"
-      },
-      {
-        "de": "der Nachteil, -e",
-        "ar": "عيب"
       },
       {
         "de": "das Vorstellungsgespräch",
         "ar": "مقابلة عمل"
+      },
+      {
+        "de": "der Termin",
+        "ar": "موعد"
+      },
+      {
+        "de": "die Bankkarte",
+        "ar": "بطاقة بنكية"
+      },
+      {
+        "de": "das Bargeld",
+        "ar": "نقود ورقية (كاش)"
+      },
+      {
+        "de": "die Post",
+        "ar": "مكتب البريد / البريد"
+      },
+      {
+        "de": "der Briefkasten",
+        "ar": "صندوق البريد"
+      },
+      {
+        "de": "die Mülltrennung",
+        "ar": "فرز القمامة"
+      },
+      {
+        "de": "der Vorteil",
+        "ar": "ميزة"
+      },
+      {
+        "de": "der Nachteil",
+        "ar": "عيب / سلبية"
+      },
+      {
+        "de": "der Verkehr",
+        "ar": "حركة المرور"
+      },
+      {
+        "de": "der Stau",
+        "ar": "ازدحام مروري"
+      },
+      {
+        "de": "die Straßenbahn",
+        "ar": "الترام"
+      },
+      {
+        "de": "die U-Bahn",
+        "ar": "مترو الأنفاق"
+      },
+      {
+        "de": "die S-Bahn",
+        "ar": "قطار الضواحي السريع"
+      },
+      {
+        "de": "das Fahrrad",
+        "ar": "دراجة هوائية"
+      },
+      {
+        "de": "der Arbeitsweg",
+        "ar": "الطريق إلى العمل"
+      },
+      {
+        "de": "der Pendler",
+        "ar": "المتنقل يومياً للعمل بين مدينتين"
+      },
+      {
+        "de": "die Monatskarte",
+        "ar": "بطاقة اشتراك شهري للمواصلات"
+      },
+      {
+        "de": "der Nahverkehr",
+        "ar": "المواصلات العامة المحلية"
+      },
+      {
+        "de": "die Verbindung",
+        "ar": "وصلة مواصلات / خط نقل"
+      },
+      {
+        "de": "der Führerschein",
+        "ar": "رخصة قيادة"
+      },
+      {
+        "de": "die Tankstelle",
+        "ar": "محطة وقود"
+      },
+      {
+        "de": "die Werkstatt",
+        "ar": "ورشة صيانة (سيارات/دراجات)"
+      },
+      {
+        "de": "die Richtung",
+        "ar": "اتجاه"
+      },
+      {
+        "de": "die Abkürzung",
+        "ar": "طريق مختصر / اختصار"
+      },
+      {
+        "de": "umziehen",
+        "ar": "ينتقل لسكن جديد"
+      },
+      {
+        "de": "pendeln",
+        "ar": "يتنقل يومياً بين السكن والعمل"
+      },
+      {
+        "de": "ausfüllen",
+        "ar": "يملأ استمارة"
+      },
+      {
+        "de": "unterschreiben",
+        "ar": "يوقّع"
+      },
+      {
+        "de": "beantragen",
+        "ar": "يتقدم بطلب رسمي لـ"
+      },
+      {
+        "de": "vereinbaren",
+        "ar": "يحدد / يتفق على موعد"
+      },
+      {
+        "de": "verschieben",
+        "ar": "يؤجل موعداً"
+      },
+      {
+        "de": "absagen",
+        "ar": "يلغي موعداً"
+      },
+      {
+        "de": "abholen",
+        "ar": "يستلم / يحضر شخصاً أو طرداً"
+      },
+      {
+        "de": "erledigen",
+        "ar": "ينجز (معاملة/مهمة)"
+      },
+      {
+        "de": "stellen",
+        "ar": "يضع شيئاً واقفاً (Wohin + Akk.)"
+      },
+      {
+        "de": "legen",
+        "ar": "يضع شيئاً مسطحاً (Wohin + Akk.)"
+      },
+      {
+        "de": "setzen",
+        "ar": "يُجلس / يجلس نفسه (Wohin + Akk.)"
+      },
+      {
+        "de": "stehen",
+        "ar": "يقف / موجود عمودياً (Wo + Dat.)"
+      },
+      {
+        "de": "liegen",
+        "ar": "يقع / موضوع مسطحاً (Wo + Dat.)"
+      },
+      {
+        "de": "sitzen",
+        "ar": "يجلس (Wo + Dat.)"
+      },
+      {
+        "de": "hängen",
+        "ar": "يعلّق / يكون معلقاً"
+      },
+      {
+        "de": "abbiegen",
+        "ar": "ينعطف"
+      },
+      {
+        "de": "überqueren",
+        "ar": "يعبر (شارعاً/جسراً)"
+      },
+      {
+        "de": "sparen",
+        "ar": "يوفر (مالاً/وقتاً)"
+      },
+      {
+        "de": "vermissen",
+        "ar": "يفتقد"
+      },
+      {
+        "de": "sich gewöhnen an + Akk.",
+        "ar": "يعتاد على"
+      },
+      {
+        "de": "lebendig",
+        "ar": "حيوي / نابض بالحياة"
+      },
+      {
+        "de": "ruhig",
+        "ar": "هادئ"
+      },
+      {
+        "de": "laut",
+        "ar": "صاخب / عالي الصوت"
+      },
+      {
+        "de": "hektisch",
+        "ar": "مزدحم ومستعجل / صاخب الإيقاع"
+      },
+      {
+        "de": "zentral",
+        "ar": "مركزي (في وسط المدينة)"
+      },
+      {
+        "de": "ländlich",
+        "ar": "ريفي"
+      },
+      {
+        "de": "grün",
+        "ar": "أخضر (مليء بالمساحات الخضراء)"
+      },
+      {
+        "de": "sauber",
+        "ar": "نظيف"
+      },
+      {
+        "de": "überfüllt",
+        "ar": "مكتظ / مزدحم جداً"
+      },
+      {
+        "de": "günstig",
+        "ar": "مناسب السعر / رخيص"
+      },
+      {
+        "de": "anonym",
+        "ar": "بلا معرفة شخصية (كل شخص في حاله)"
+      },
+      {
+        "de": "persönlich",
+        "ar": "شخصي / قريب"
+      },
+      {
+        "de": "erreichbar",
+        "ar": "سهل الوصول إليه"
+      },
+      {
+        "de": "pünktlich",
+        "ar": "دقيق في المواعيد"
+      },
+      {
+        "de": "gültig",
+        "ar": "ساري المفعول"
+      },
+      {
+        "de": "vollständig",
+        "ar": "مكتمل"
       }
+    ],
+    "grammarSections": [
+      [
+        "Wechselpräpositionen: Wo? (Dativ) vs. Wohin? (Akkusativ)",
+        "حروف الجر التسعة المتغيرة (`in, an, auf, neben, vor, hinter, über, unter, zwischen`) تأخذ **Dativ** عند السؤال عن الموقع الثابت `Wo?` (`in der Stadt`, `auf dem Land`, `an der Ampel`)، وتأخذ **Akkusativ** عند السؤال عن الاتجاه/الحركة `Wohin?` (`in die Stadt`, `aufs Land`, `an den See`).",
+        "Ich wohne in der Stadt. → Ich fahre in die Stadt. | Wir leben auf dem Land. → Wir ziehen aufs Land. | Das Auto steht vor dem Rathaus. → Ich parke vor das Rathaus."
+      ],
+      [
+        "Positions- vs. Richtungsverben (stehen/stellen, liegen/legen, sitzen/setzen)",
+        "ثنائيات الأفعال المهمة في A2: أفعال **الوضع الثابت** (لازمة وتأخذ `Wo? + Dativ`: `stehen, liegen, sitzen`) مقابل أفعال **الحركة/الوضع** (متعدية وتأخذ `Wohin? + Akkusativ`: `stellen, legen, setzen`).",
+        "Ich stelle das Fahrrad neben die Tür. (Akk.) → Das Fahrrad steht neben der Tür. (Dat.) | Ich lege den Ausweis auf den Tisch. → Der Ausweis liegt auf dem Tisch."
+      ],
+      [
+        "Präpositionen mit festem Kasus: Dativ vs. Akkusativ",
+        "احفظ المجموعتين دون تردد: **دائماً Dativ** (`aus, bei, mit, nach, seit, von, zu` — مثال: `mit dem Bus`, `beim Bürgeramt`, `zum Bahnhof`) و**دائماً Akkusativ** (`durch, für, gegen, ohne, um` — مثال: `ohne einen Termin`, `durch den Park`, `für den Antrag`).",
+        "Ich fahre mit dem Fahrrad zur Arbeit. | Ohne einen Termin kann ich nicht kommen. | Wir gehen durch den Park zum Rathaus. | Seit einem Jahr wohne ich im Vorort."
+      ],
+      [
+        "Höfliche Bitten im Konjunktiv II (Behörden & Alltag)",
+        "عند التواصل مع المصالح الحكومية أو الزملاء أو الجيران نستخدم صيغة التأدب **Konjunktiv II**: `Könnten Sie …?`, `Würden Sie …?`, `Hätten Sie …?`, `Ich hätte gern …`, `Wäre es möglich, …?` (دائماً أكثر لطفاً واحترافية من الأمر المباشر!).",
+        "Könnten Sie mir bitte einen Termin am Montag geben? | Hätten Sie ein Formular für die Anmeldung? | Würden Sie mir kurz helfen, den Antrag auszufüllen? | Wäre es möglich, den Termin zu verschieben?"
+      ],
+      [
+        "Wohnort & Ziel: in der Stadt / auf dem Land / zu vs. nach",
+        "نقول دائماً: `in der Stadt` (موقع) / `in die Stadt` (اتجاه)، و`auf dem Land` (موقع) / `aufs Land` (اتجاه). ومع المدن والبلدان بدون أداة نستخدم `nach` (`nach Hamburg`)، ومع الأشخاص والأماكن المؤسسية نستخدم `zu + Dativ` (`zum Bürgeramt`, `zur Post`, `zum Arzt`).",
+        "Sara wohnt auf dem Land, arbeitet aber in der Stadt. | Nach der Arbeit gehe ich kurz zur Post. | Nächste Woche muss ich zum Bürgeramt. | Am Wochenende fahren wir aufs Land."
+      ],
+      [
+        "Argumentieren: einerseits … andererseits & zwar … aber",
+        "لعرض المزايا والعيوب (Vorteile & Nachteile) بمستوى A2 متماسك، استخدم الروابط الثنائية: `Einerseits …, andererseits …` (من ناحية… ومن ناحية أخرى…)، و`Zwar …, aber …` (صحيح أن… ولكن…).",
+        "Einerseits ist die Stadt lebendig, andererseits sind die Mieten hoch. | Das Dorf ist zwar sehr ruhig, aber der Arbeitsweg ist lang. | Ich habe kein Auto, deshalb fahre ich mit der S-Bahn."
+      ],
+      [
+        "Indefinitpronomen: man, jemand, niemand, etwas, nichts",
+        "للحديث العام عن الحياة في المدينة أو الريف نستخدم الضمائر غير المحددة: `man` (المرء — دائماً مفرد)، `jemand` (شخص ما)، `niemand` (لا أحد)، `etwas` (شيء ما)، `nichts` (لا شيء).",
+        "Auf dem Land kennt man fast jeden Nachbarn. | In der Fußgängerzone darf niemand Auto fahren. | Kann mir jemand den Weg zum Rathaus zeigen? | Ohne Ausweis kann man hier nichts abholen."
+      ]
+    ],
+    "verbTable": [
+      [
+        "umziehen",
+        "ist umgezogen",
+        "ينتقل لسكن جديد"
+      ],
+      [
+        "einziehen",
+        "ist eingezogen",
+        "يسكن في منزل جديد"
+      ],
+      [
+        "ausziehen",
+        "ist ausgezogen",
+        "يترك السكن"
+      ],
+      [
+        "pendeln",
+        "hat/ist gependelt",
+        "يتنقل يومياً للعمل"
+      ],
+      [
+        "ausfüllen",
+        "hat ausgefüllt",
+        "يملأ استمارة"
+      ],
+      [
+        "unterschreiben",
+        "hat unterschrieben",
+        "يوقّع"
+      ],
+      [
+        "beantragen",
+        "hat beantragt",
+        "يتقدم بطلب رسمي"
+      ],
+      [
+        "vereinbaren",
+        "hat vereinbart",
+        "يحدد موعداً"
+      ],
+      [
+        "verschieben",
+        "hat verschoben",
+        "يؤجل موعداً"
+      ],
+      [
+        "absagen",
+        "hat abgesagt",
+        "يلغي موعداً"
+      ],
+      [
+        "abholen",
+        "hat abgeholt",
+        "يستلم / يحضر"
+      ],
+      [
+        "abgeben",
+        "hat abgegeben",
+        "يسلّم (وثيقة/طلب)"
+      ],
+      [
+        "erledigen",
+        "hat erledigt",
+        "ينجز مهمة/معاملة"
+      ],
+      [
+        "ausstellen",
+        "hat ausgestellt",
+        "يُصدر (شهادة/وثيقة)"
+      ],
+      [
+        "stellen",
+        "hat gestellt",
+        "يضع عمودياً"
+      ],
+      [
+        "legen",
+        "hat gelegt",
+        "يضع أفقياً"
+      ],
+      [
+        "setzen",
+        "hat gesetzt",
+        "يُجلس / يجلس"
+      ],
+      [
+        "stehen",
+        "hat gestanden",
+        "يقف / موضوع عمودياً"
+      ],
+      [
+        "liegen",
+        "hat gelegen",
+        "يقع / موضوع أفقياً"
+      ],
+      [
+        "sitzen",
+        "hat gesessen",
+        "يجلس"
+      ],
+      [
+        "hängen",
+        "hat gehängt/gehangen",
+        "يعلّق / معلق"
+      ],
+      [
+        "abbiegen",
+        "ist abgebogen",
+        "ينعطف"
+      ],
+      [
+        "überqueren",
+        "hat überquert",
+        "يعبر شارعاً"
+      ],
+      [
+        "parken",
+        "hat geparkt",
+        "يركن السيارة"
+      ],
+      [
+        "sparen",
+        "hat gespart",
+        "يوفر"
+      ],
+      [
+        "vermissen",
+        "hat vermisst",
+        "يفتقد"
+      ],
+      [
+        "sich gewöhnen an",
+        "hat sich gewöhnt",
+        "يعتاد على"
+      ],
+      [
+        "sich anmelden",
+        "hat sich angemeldet",
+        "يسجل سكنه/نفسه"
+      ]
     ],
     "examples": [
       {
-        "de": "Ich fahre mit dem Fahrrad zur Arbeit.",
-        "ar": "أذهب للعمل بالدراجة."
+        "de": "Ich fahre jeden Morgen mit dem Fahrrad durch den Park zur Arbeit.",
+        "ar": "أذهب كل صباح بالدراجة عبر الحديقة إلى العمل."
       },
       {
-        "de": "Ohne meine Karte kann ich nicht bezahlen.",
-        "ar": "لا أستطيع الدفع دون بطاقتي."
+        "de": "Ohne einen Termin muss man beim Bürgeramt sehr lange warten.",
+        "ar": "بدون موعد يجب الانتظار طويلاً جداً في مكتب المواطنين."
+      },
+      {
+        "de": "Ich lege das ausgefüllte Formular auf den Schreibtisch.",
+        "ar": "أضع الاستمارة المعبأة على المكتب."
+      },
+      {
+        "de": "Das Formular liegt schon unterschrieben auf dem Schreibtisch.",
+        "ar": "الاستمارة موضوعة وموقعة بالفعل على المكتب."
+      },
+      {
+        "de": "Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen soll?",
+        "ar": "هل يمكنك إخباري من فضلك ما المستندات التي يجب أن أحضرها؟"
+      },
+      {
+        "de": "Einerseits liebe ich die Ruhe auf dem Land, andererseits ist der Arbeitsweg lang.",
+        "ar": "من ناحية أحب الهدوء في الريف، ومن ناحية أخرى الطريق إلى العمل طويل."
       }
     ],
     "quiz": [
       {
-        "stem": "Ich fahre mit ___ Bus.",
+        "stem": "Ich fahre jeden Morgen mit ___ Bus in die Stadt.",
         "correct": "dem",
         "options": [
           "dem",
           "den",
           "der"
         ],
-        "why": "mit + Dativ؛ der Bus → dem."
+        "whyDe": "„mit“ verlangt immer Dativ: der Bus → mit dem Bus.",
+        "why": "mit يأخذ Dativ دائماً: der Bus ← dem Bus."
       },
       {
-        "stem": "Ich komme ohne ___ Termin.",
+        "stem": "Leider kann man ohne ___ Termin beim Bürgeramt nicht drankommen.",
         "correct": "einen",
         "options": [
           "einen",
           "einem",
           "ein"
         ],
-        "why": "ohne + Akkusativ؛ der Termin → einen."
+        "whyDe": "„ohne“ verlangt immer Akkusativ: der Termin → ohne einen Termin.",
+        "why": "ohne يأخذ Akkusativ دائماً: der Termin ← einen Termin."
+      },
+      {
+        "stem": "Nach der Arbeit gehe ich noch kurz ___ Post.",
+        "correct": "zur",
+        "options": [
+          "zur",
+          "zum",
+          "nach"
+        ],
+        "whyDe": "„zu + Dativ“ bei femininen Nomen: zu + der Post = zur Post.",
+        "why": "zu + der (die Post) تندمج إلى zur Post."
+      },
+      {
+        "stem": "Wir wohnen seit zwei Jahren auf ___ Land.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "das",
+          "den"
+        ],
+        "whyDe": "Frage „Wo?“ → Wechselpräposition „auf“ + Dativ: das Land → auf dem Land.",
+        "why": "السؤال بـ Wo? (موقع ثابت) يأخذ Dativ: auf dem Land."
+      },
+      {
+        "stem": "Nächstes Jahr möchten meine Eltern aufs ___ ziehen.",
+        "correct": "Land",
+        "options": [
+          "Land",
+          "Dorfes",
+          "Stadt"
+        ],
+        "whyDe": "Frage „Wohin?“ → auf + das Land = aufs Land ziehen.",
+        "why": "مع الحركة/الانتقال Wohin? نستخدم aufs Land."
+      },
+      {
+        "stem": "Ich stelle mein Fahrrad direkt neben ___ Eingang. (der Eingang)",
+        "correct": "den",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "whyDe": "„stellen“ antwortet auf „Wohin?“ → Akkusativ: neben den Eingang.",
+        "why": "الفعل stellen يدل على الحركة (Wohin?) فيأخذ Akkusativ: den Eingang."
+      },
+      {
+        "stem": "Mein Fahrrad steht sicher neben ___ Eingang. (der Eingang)",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "„stehen“ antwortet auf „Wo?“ → Dativ: neben dem Eingang.",
+        "why": "الفعل stehen يدل على الثبات (Wo?) فيأخذ Dativ: dem Eingang."
+      },
+      {
+        "stem": "Bitte ___ Sie den ausgefüllten Antrag auf den Tisch!",
+        "correct": "legen",
+        "options": [
+          "legen",
+          "liegen",
+          "stehen"
+        ],
+        "whyDe": "„Wohin?“ (auf den Tisch, Akk.) verlangt das Richtungsverb „legen“.",
+        "why": "وجود حركة (auf den Tisch - Akk.) يتطلب فعل الحركة legen وليس liegen."
+      },
+      {
+        "stem": "Die Bescheinigung ___ schon in der blauen Mappe.",
+        "correct": "liegt",
+        "options": [
+          "liegt",
+          "legt",
+          "setzt"
+        ],
+        "whyDe": "„Wo?“ (in der Mappe, Dat.) verlangt das Positionsverb „liegen“.",
+        "why": "الموقع الثابت (in der Mappe - Dat.) يتطلب فعل الثبات liegt."
+      },
+      {
+        "stem": "Wir gehen abends gern durch ___ ruhigen Park spazieren.",
+        "correct": "den",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "whyDe": "„durch“ verlangt immer Akkusativ: der Park → durch den Park.",
+        "why": "durch يأخذ Akkusativ دائماً: der Park ← den Park."
+      },
+      {
+        "stem": "___ Sie mir bitte einen Termin am Montagvormittag geben?",
+        "correct": "Könnten",
+        "options": [
+          "Könnten",
+          "Konnten",
+          "Können"
+        ],
+        "whyDe": "Für besonders höfliche Bitten bei Behörden nutzt man Konjunktiv II: „Könnten Sie …?“.",
+        "why": "للطلب المهذب نستخدم صيغة Konjunktiv II: Könnten Sie …?"
+      },
+      {
+        "stem": "___ es möglich, meinen Termin auf Donnerstag zu verschieben?",
+        "correct": "Wäre",
+        "options": [
+          "Wäre",
+          "War",
+          "Sein"
+        ],
+        "whyDe": "Höfliche Frage im Konjunktiv II von „sein“: „Wäre es möglich …?“.",
+        "why": "صيغة التأدب من sein هي Wäre es möglich …?"
+      },
+      {
+        "stem": "Ich ___ gern eine aktuelle Meldebescheinigung.",
+        "correct": "hätte",
+        "options": [
+          "hätte",
+          "hatte",
+          "habe"
+        ],
+        "whyDe": "Höflicher Wunsch im Konjunktiv II: „Ich hätte gern …“.",
+        "why": "للتعبير المهذب عن الطلب نستخدم Ich hätte gern …"
+      },
+      {
+        "stem": "___ Sie mir bitte kurz beim Ausfüllen helfen?",
+        "correct": "Würden",
+        "options": [
+          "Würden",
+          "Wurden",
+          "Werden"
+        ],
+        "whyDe": "Höfliche Bitte mit „würden + Infinitiv“: „Würden Sie … helfen?“.",
+        "why": "الطلب المهذب يُصاغ بـ Würden Sie … + المصدر."
+      },
+      {
+        "stem": "Ich habe mich schnell ___ das ruhige Leben im Dorf gewöhnt.",
+        "correct": "an",
+        "options": [
+          "an",
+          "auf",
+          "mit"
+        ],
+        "whyDe": "Feste Verbindung: „sich gewöhnen an + Akk.“.",
+        "why": "التركيبة الثابتة هي sich gewöhnen an + Akk."
+      },
+      {
+        "stem": "Letzten Monat ___ unsere Nachbarn in einen Vorort umgezogen.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "haben",
+          "waren"
+        ],
+        "whyDe": "„umziehen“ (Wohnortwechsel) bildet das Perfekt mit „sein“: sind umgezogen.",
+        "why": "umziehen (الانتقال لسكن) يأخذ sein في Perfekt."
+      },
+      {
+        "stem": "Hast du das Formular schon vollständig ___? (ausfüllen)",
+        "correct": "ausgefüllt",
+        "options": [
+          "ausgefüllt",
+          "geausfüllt",
+          "ausfüllt"
+        ],
+        "whyDe": "Trennbares Verb: „aus- + ge- + füllt“.",
+        "why": "فعل منفصل تدخل فيه ge بين البادئة والجذر: ausgefüllt."
+      },
+      {
+        "stem": "Ich habe gestern einen neuen Reisepass ___. (beantragen)",
+        "correct": "beantragt",
+        "options": [
+          "beantragt",
+          "gebeantragt",
+          "beantragen"
+        ],
+        "whyDe": "Untrennbare Vorsilbe „be-“ → Partizip II ohne „ge-“: „beantragt“.",
+        "why": "البادئة be- غير منفصلة فلا نضع ge-: beantragt."
+      },
+      {
+        "stem": "Der Zug fährt nicht direkt; ___ muss ich in Köln umsteigen.",
+        "correct": "deshalb",
+        "options": [
+          "deshalb",
+          "obwohl",
+          "weil"
+        ],
+        "whyDe": "„deshalb“ nennt eine Folge im Hauptsatz (direkt vor dem Verb).",
+        "why": "deshalb تذكر النتيجة ويليها الفعل المصرف مباشرة."
+      },
+      {
+        "stem": "Die Miete auf dem Land ist ___ günstiger, aber der Weg zur Arbeit ist länger.",
+        "correct": "zwar",
+        "options": [
+          "zwar",
+          "entweder",
+          "weder"
+        ],
+        "whyDe": "Zweiteilige Konjunktion für Einschränkungen: „zwar …, aber …“.",
+        "why": "الرابط المزدوج للموازنة هو zwar …, aber …"
+      },
+      {
+        "stem": "___ gibt es in der Stadt viele Kinos, andererseits ist es dort sehr laut.",
+        "correct": "Einerseits",
+        "options": [
+          "Einerseits",
+          "Deshalb",
+          "Trotzdem"
+        ],
+        "whyDe": "Gegenüberstellung von Vor- und Nachteilen: „Einerseits …, andererseits …“.",
+        "why": "لمقارنة المزايا والعيوب نستخدم Einerseits …, andererseits …"
+      },
+      {
+        "stem": "In der Fußgängerzone darf ___ mit dem Auto fahren.",
+        "correct": "niemand",
+        "options": [
+          "niemand",
+          "nichts",
+          "jemand"
+        ],
+        "whyDe": "Für Personen in der Verneinung nutzt man „niemand“.",
+        "why": "لنفي الأشخاص (لا أحد) نستخدم niemand."
+      },
+      {
+        "stem": "Wo kann man nach einem Umzug seine neue Adresse offiziell melden?",
+        "correct": "Im Bürgeramt",
+        "options": [
+          "Im Bürgeramt",
+          "In der Werkstatt",
+          "An der Tankstelle"
+        ],
+        "whyDe": "Die Wohnsitzanmeldung erfolgt beim Bürgeramt / Einwohnermeldeamt.",
+        "why": "تسجيل عنوان السكن يتم رسمياً في مكتب المواطنين (Bürgeramt)."
+      },
+      {
+        "stem": "Was braucht man oft in Deutschland, wenn man täglich mit Bus und Bahn zur Arbeit fährt?",
+        "correct": "Eine Monatskarte",
+        "options": [
+          "Eine Monatskarte",
+          "Eine Mülltrennung",
+          "Eine Kreuzung"
+        ],
+        "whyDe": "Für regelmäßige Pendler ist eine Monatskarte günstiger als Einzeltickets.",
+        "why": "للمتنقل يومياً للمواصلات تُعد البطاقة الشهرية (Monatskarte) الأنسب."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Formular liegt auf dem Schalter.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Formular“ ist neutral (Plural: die Formulare).",
+        "why": "das Formular محايد وجمعه die Formulare."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Behörde öffnet um acht Uhr.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "„die Behörde“ ist feminin (Plural: die Behörden).",
+        "why": "die Behörde مؤنثة وجمعها die Behörden."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Vorteil der Kleinstadt ist die Ruhe.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Vorteil“ ist maskulin (wie „der Teil“).",
+        "why": "der Vorteil مذكر وجمعه die Vorteile."
+      },
+      {
+        "stem": "An der nächsten Kreuzung müssen Sie links ___.",
+        "correct": "abbiegen",
+        "options": [
+          "abbiegen",
+          "überqueren",
+          "abholen"
+        ],
+        "whyDe": "Nach „links/rechts“ steht das Verb „abbiegen“.",
+        "why": "للانعطاف يميناً أو يساراً نستخدم الفعل abbiegen."
       }
     ],
-    "speaking": "أيهما تفضل المدينة أم الريف؟ اذكر ميزتين وعيبًا.",
-    "writing": "اكتب رسالة لطلب موعد في مكتب.",
-    "model": "Guten Tag, ich möchte einen Termin vereinbaren. Könnten Sie mir bitte einen Termin am Montag geben?",
-    "listening": "Sara wohnt auf dem Land und arbeitet in der Stadt. Jeden Morgen fährt sie mit dem Bus.",
+    "speaking": "تحدث لمدة 90 ثانية: أيهما تفضل للسكن — المدينة الكبرى أم الريف/المدينة الصغيرة؟ اذكر ميزتين وعيبًا باستخدام `Einerseits …, andererseits …`, `zwar …, aber …` وحروف الجر المكانية.",
+    "writing": "اكتب رسالة رسمية قصيرة (65–90 كلمة) إلى مكتب المواطنين (`Bürgeramt`) أو مكتب إداري لطلب موعد لتسجيل سكنك الجديد أو لتأجيل موعد حالي. استخدم `Könnten Sie …?` و`Wäre es möglich, …?` واسأل عن المستندات المطلوبة.",
+    "model": "Sehr geehrte Damen und Herren, ich bin vor einer Woche in Ihren Stadtteil umgezogen und möchte meine neue Adresse anmelden. Leider habe ich am Mittwochvormittag Frühdienst im Krankenhaus und kann den bisherigen Termin nicht wahrnehmen. Wäre es möglich, den Termin auf Donnerstagnachmittag oder Freitagvormittag zu verschieben? Außerdem möchte ich kurz fragen, welche Unterlagen ich außer meinem Reisepass und der Wohnungsgeberbestätigung mitbringen soll. Vielen Dank für Ihre Mühe. Mit freundlichen Grüßen, Rami Khaled",
+    "listening": "Sara arbeitet als Krankenschwester in einer großen Klinik in Frankfurt, wohnt aber seit einem Jahr in einem kleinen Dorf dreißig Kilometer außerhalb der Stadt. Viele Kollegen fragen sie, ob das tägliche Pendeln nicht zu anstrengend ist. Sara erklärt: „Einerseits vermisse ich manchmal die kurzen Wege in der Innenstadt, denn jetzt fahre ich jeden Morgen zuerst mit dem Bus zum Bahnhof und dann mit der S-Bahn weiter. Andererseits bezahlen wir auf dem Land deutlich weniger Miete, haben einen großen Garten und genießen nach einer langen Schicht die absolute Stille.“ Im Zug nutzt Sara die vierzig Minuten klug: Morgens hört sie ruhige Musik und abends liest sie ein Buch. Nur wenn es im Winter Schnee gibt und der Bus Verspätung hat, wünscht sie sich manchmal wieder eine Wohnung näher an der Klinik.",
     "listenQ": {
-      "stem": "Wie fährt Sara zur Arbeit?",
-      "correct": "Mit dem Bus.",
+      "stem": "Wie kommt Sara morgens zur Arbeit?",
+      "correct": "Zuerst mit dem Bus zum Bahnhof und dann mit der S-Bahn.",
       "options": [
-        "Mit dem Bus.",
-        "Ohne Verkehrsmittel.",
-        "Mit dem Zug."
+        "Zuerst mit dem Bus zum Bahnhof und dann mit der S-Bahn.",
+        "Mit ihrem eigenen Auto über die Autobahn.",
+        "Zu Fuß durch den Wald."
       ],
-      "why": "تذهب بالحافلة."
+      "whyDe": "Sie fährt zuerst mit dem Bus zum Bahnhof und dann mit der S-Bahn weiter.",
+      "why": "تذهب أولاً بالحافلة إلى المحطة ثم تكمل بقطار الضواحي S-Bahn."
     },
-    "reading": {
-      "text": "Ich wohne gern auf dem Land, denn die Umgebung ist ruhig. Für einen Arzttermin muss ich allerdings oft mit dem Bus in die Stadt fahren.",
-      "q": {
-        "stem": "Was ist der genannte Nachteil?",
-        "correct": "Manche Wege sind länger.",
+    "listenQuestions": [
+      {
+        "stem": "Wie weit entfernt von Frankfurt wohnt Sara?",
+        "correct": "Dreißig Kilometer außerhalb der Stadt.",
         "options": [
-          "Manche Wege sind länger.",
-          "Es ist zu laut.",
-          "Die Person hat keinen Arzt."
+          "Dreißig Kilometer außerhalb der Stadt.",
+          "Fünf Kilometer vom Zentrum.",
+          "Hundert Kilometer entfernt."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Im Text heißt es: „in einem kleinen Dorf dreißig Kilometer außerhalb der Stadt“.",
+        "why": "تعيش في قرية على بُعد ثلاثين كيلومتراً خارج المدينة."
+      },
+      {
+        "stem": "Welche Vorteile des Landlebens nennt Sara?",
+        "correct": "Niedrigere Miete, ein großer Garten und Ruhe nach der Schicht.",
+        "options": [
+          "Niedrigere Miete, ein großer Garten und Ruhe nach der Schicht.",
+          "Viele Kinos und eine U-Bahn alle fünf Minuten.",
+          "Keine Arbeitszeiten am Wochenende."
+        ],
+        "whyDe": "Sie nennt günstigere Miete, einen großen Garten und die Stille nach dem Dienst.",
+        "why": "إيجار أقل، حديقة كبيرة، وهدوء تام بعد الشيفت."
+      },
+      {
+        "stem": "Was macht Sara während der vierzig Minuten im Zug?",
+        "correct": "Morgens hört sie Musik und abends liest sie ein Buch.",
+        "options": [
+          "Morgens hört sie Musik und abends liest sie ein Buch.",
+          "Sie schläft immer die ganze Fahrt.",
+          "Sie telefoniert mit Behörden."
+        ],
+        "whyDe": "Sie nutzt die Zeit im Zug zum Musikhören und Lesen.",
+        "why": "تستمع للموسيقى صباحاً وتقرأ كتاباً مساءً."
+      },
+      {
+        "stem": "Wann wünscht sie sich manchmal eine Wohnung näher an der Klinik?",
+        "correct": "Wenn es im Winter schneit und der Bus Verspätung hat.",
+        "options": [
+          "Wenn es im Winter schneit und der Bus Verspätung hat.",
+          "Wenn ihre Nachbarn laut feiern.",
+          "Wenn sie einen neuen Ausweis braucht."
+        ],
+        "whyDe": "Bei Schnee im Winter und Busverspätungen wäre eine nähere Wohnung praktischer.",
+        "why": "عندما يتساقط الثلج شتاءً وتتأخر الحافلة."
       }
-    }
+    ],
+    "reading": {
+      "text": "Zwischen Metropole und Dorf: Warum immer mehr Menschen die Kleinstadt wählen\n\nFrüher schien die Entscheidung einfach: Wer Karriere, Kultur und gute Busverbindungen wollte, zog in eine Großstadt. Wer Natur, Ruhe und einen Garten suchte, lebte auf dem Land. In den letzten Jahren hat sich dieses Bild jedoch verändert. In vielen deutschen Metropolen sind die Mieten stark gestiegen, Parkplätze sind knapp und der Berufsverkehr ist oft stressig.\n\nDeshalb entdecken viele Familien und Berufstätige die Vorteile von Kleinstädten und Vororten mit S-Bahn-Anschluss. Einerseits sind die Wohnungen dort oft größer und günstiger, und man erreicht Felder oder Wälder in wenigen Minuten mit dem Fahrrad. Andererseits gibt es vor Ort Schulen, Ärzte, Supermärkte und eine schnelle Zugverbindung ins Zentrum. Zwar muss man für große Konzerte oder bestimmte Behörden manchmal noch in die Großstadt fahren, aber für den normalen Alltag bietet die Kleinstadt für viele genau die richtige Mischung aus Komfort und Ruhe.",
+      "q": {
+        "stem": "Warum ziehen laut dem Text immer mehr Menschen in Kleinstädte oder Vororte?",
+        "correct": "Sie kombinieren günstigere Mieten und Natur mit guter Anbindung und Infrastruktur.",
+        "options": [
+          "Sie kombinieren günstigere Mieten und Natur mit guter Anbindung und Infrastruktur.",
+          "In Großstädten gibt es keine Supermärkte mehr.",
+          "Auf dem Land sind die Mieten am höchsten."
+        ],
+        "whyDe": "Kleinstädte bieten eine ausgewogene Mischung aus günstigerem Wohnen, Natur und guter Infrastruktur.",
+        "why": "لأنها تجمع بين إيجار أقل والطبيعة مع توفر الخدمات والمواصلات السريعة."
+      },
+      "questions": [
+        {
+          "stem": "Welche Probleme in Großstädten nennt der erste Absatz?",
+          "correct": "Hohe Mieten, knappe Parkplätze und stressigen Berufsverkehr.",
+          "options": [
+            "Hohe Mieten, knappe Parkplätze und stressigen Berufsverkehr.",
+            "Zu wenig Arbeitsplätze und keine Kultur.",
+            "Fehlende Radwege und keine Bibliotheken."
+          ],
+          "whyDe": "Der Text nennt stark gestiegene Mieten, knappe Parkplätze und stressigen Verkehr.",
+          "why": "ارتفاع الإيجارات وقلة المواقف وازدحام المرور المجهد."
+        },
+        {
+          "stem": "Welche Infrastruktur ist in vielen Kleinstädten direkt vor Ort vorhanden?",
+          "correct": "Schulen, Ärzte, Supermärkte und eine Zugverbindung ins Zentrum.",
+          "options": [
+            "Schulen, Ärzte, Supermärkte und eine Zugverbindung ins Zentrum.",
+            "Nur ein kleiner Bauernhof.",
+            "Ein internationaler Flughafen."
+          ],
+          "whyDe": "Im zweiten Absatz werden Schulen, Ärzte, Supermärkte und Zugverbindungen genannt.",
+          "why": "مدارس وأطباء وسوبرماركت ووصلة قطار سريعة لوسط المدينة."
+        },
+        {
+          "stem": "Wofür muss man aus einer Kleinstadt manchmal noch in die Großstadt fahren?",
+          "correct": "Für große Konzerte oder bestimmte Behörden.",
+          "options": [
+            "Für große Konzerte oder bestimmte Behörden.",
+            "Für frische Milch und Eier.",
+            "Für einen Spaziergang im Wald."
+          ],
+          "whyDe": "Der Text nennt große Konzerte und bestimmte Behörden als Ausnahmen.",
+          "why": "للحفلات الكبرى أو بعض المصالح الحكومية المحددة."
+        },
+        {
+          "stem": "Welche Aussage passt zum Fazit des Textes?",
+          "correct": "Die Kleinstadt ist für viele ein guter Kompromiss zwischen Großstadt und Dorf.",
+          "options": [
+            "Die Kleinstadt ist für viele ein guter Kompromiss zwischen Großstadt und Dorf.",
+            "Niemand möchte heute noch in der Nähe einer Stadt arbeiten.",
+            "Pendeln mit der S-Bahn ist immer unmöglich."
+          ],
+          "whyDe": "Das Fazit betont die richtige Mischung aus Komfort und Ruhe.",
+          "why": "تمثل المدينة الصغيرة حلاً وسطاً ممتازاً يجمع بين الراحة والهدوء."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Checkliste: Anmeldung beim Bürgeramt in Deutschland",
+        "text": "Wer in Deutschland in eine neue Wohnung zieht, muss seine Adresse in der Regel innerhalb von zwei Wochen beim zuständigen Bürgeramt anmelden. Da die Termine in größeren Städten schnell ausgebucht sind, empfiehlt es sich, direkt nach der Vertragsunterschrift online einen Termin zu vereinbaren.\n\nWelche Unterlagen braucht man? Erstens einen gültigen Personalausweis oder Reisepass. Zweitens das vollständig ausgefüllte und unterschriebene Anmeldeformular. Drittens – sehr wichtig – die sogenannte Wohnungsgeberbestätigung: Das ist ein kurzes Dokument, das der Vermieter unterschreibt, um den Einzug zu bestätigen. Ein Mietvertrag allein reicht oft nicht aus! Die Anmeldung selbst ist kostenlos, dauert vor Ort meist nur zehn Minuten und man erhält sofort eine amtliche Meldebescheinigung. Diese Bescheinigung braucht man später für ein Bankkonto, die Steuer-ID oder die Bibliothek.",
+        "questions": [
+          {
+            "stem": "Innerhalb welcher Frist muss man seine neue Adresse in der Regel anmelden?",
+            "correct": "Innerhalb von zwei Wochen nach dem Einzug.",
+            "options": [
+              "Innerhalb von zwei Wochen nach dem Einzug.",
+              "Innerhalb von sechs Monaten.",
+              "Erst nach einem Jahr."
+            ],
+            "whyDe": "Im Text steht: „in der Regel innerhalb von zwei Wochen“.",
+            "why": "خلال أسبوعين من الانتقال إلى السكن الجديد."
+          },
+          {
+            "stem": "Was ist eine Wohnungsgeberbestätigung?",
+            "correct": "Eine Bestätigung des Vermieters über den Einzug.",
+            "options": [
+              "Eine Bestätigung des Vermieters über den Einzug.",
+              "Eine Monatskarte für den Bus.",
+              "Die Stromrechnung der alten Wohnung."
+            ],
+            "whyDe": "Der Vermieter unterschreibt dieses Dokument, um den Einzug zu bestätigen.",
+            "why": "إفادة يوقّعها المؤجر لتأكيد السكن في الشقة."
+          },
+          {
+            "stem": "Wie hoch ist die Gebühr für die Anmeldung?",
+            "correct": "Sie ist kostenlos.",
+            "options": [
+              "Sie ist kostenlos.",
+              "Siebenunddreißig Euro.",
+              "Fünfzig Euro."
+            ],
+            "whyDe": "Der Text sagt klar: „Die Anmeldung selbst ist kostenlos.“",
+            "why": "تسجيل السكن مجاني بدون رسوم."
+          },
+          {
+            "stem": "Wofür braucht man die amtliche Meldebescheinigung später?",
+            "correct": "Zum Beispiel für ein Bankkonto, die Steuer-ID oder die Bibliothek.",
+            "options": [
+              "Zum Beispiel für ein Bankkonto, die Steuer-ID oder die Bibliothek.",
+              "Für den Einkauf im Supermarkt.",
+              "Für das Parken auf dem Land."
+            ],
+            "whyDe": "Sie wird für Bankkonto, Steuer-ID oder Bibliothek benötigt.",
+            "why": "لفتح حساب بنكي والرقم الضريبي والمكتبة العامة."
+          }
+        ]
+      },
+      {
+        "title": "Alltag ohne Auto: Erfahrungen aus einem autofreien Viertel",
+        "text": "Seit drei Jahren wohnt Familie Youssef in einem modernen, weitgehend autofreien Stadtteil in Freiburg. Vor dem Haus gibt es keinen Straßenlärm und keine geparkten Autos – stattdessen stehen dort Fahrräder, Bänke und viele Bäume, unter denen die Kinder sicher spielen können. Zur Arbeit fahren beide Eltern über gut ausgebaute Radwege oder mit der Straßenbahn, die direkt an der Ecke hält.\n\nNatürlich fragen Besucher oft: „Was macht ihr, wenn ihr schwere Möbel kaufen oder einen Ausflug aufs Land machen wollt?“ Die Lösung der Familie ist einfach: Sie sind Mitglied beim Carsharing. Wenn sie ein Auto brauchen, buchen sie es per App für ein paar Stunden und holen es an einer nahen Station ab. So sparen sie im Jahr mehrere Tausend Euro für Versicherung, Tanken und Werkstatt – und vermissen ein eigenes Auto überhaupt nicht.",
+        "questions": [
+          {
+            "stem": "Was gibt es direkt vor dem Haus von Familie Youssef statt Autos?",
+            "correct": "Fahrräder, Bänke, Bäume und Platz zum Spielen für Kinder.",
+            "options": [
+              "Fahrräder, Bänke, Bäume und Platz zum Spielen für Kinder.",
+              "Eine große Autobahn und eine Tankstelle.",
+              "Nur ein Parkhaus."
+            ],
+            "whyDe": "Statt Autos gibt es Fahrräder, Bänke, Bäume und sicheren Spielraum.",
+            "why": "دراجات ومقاعد وأشجار ومساحة آمنة للعب الأطفال."
+          },
+          {
+            "stem": "Wie lösen sie Situationen, in denen sie doch einmal ein Auto brauchen?",
+            "correct": "Sie buchen ein Auto per App über Carsharing.",
+            "options": [
+              "Sie buchen ein Auto per App über Carsharing.",
+              "Sie kaufen jedes Jahr ein kleines Auto.",
+              "Sie verzichten komplett auf Ausflüge."
+            ],
+            "whyDe": "Sie nutzen Carsharing per App für einige Stunden.",
+            "why": "يستأجرون سيارة لساعات عبر تطبيق Carsharing."
+          },
+          {
+            "stem": "Was spart die Familie ohne eigenes Auto?",
+            "correct": "Geld für Versicherung, Tanken und Werkstatt.",
+            "options": [
+              "Geld für Versicherung, Tanken und Werkstatt.",
+              "Die Miete für die Wohnung.",
+              "Die Gebühren beim Bürgeramt."
+            ],
+            "whyDe": "Sie sparen mehrere Tausend Euro für Versicherung, Tanken und Werkstatt.",
+            "why": "تكاليف التأمين والبنزين وورش الصيانة."
+          },
+          {
+            "stem": "Wie zufrieden ist die Familie mit diesem Modell?",
+            "correct": "Sie vermissen ein eigenes Auto überhaupt nicht.",
+            "options": [
+              "Sie vermissen ein eigenes Auto überhaupt nicht.",
+              "Sie wollen bald wieder wegziehen.",
+              "Sie finden die Straßenbahn zu weit weg."
+            ],
+            "whyDe": "Am Ende heißt es: „und vermissen ein eigenes Auto überhaupt nicht“.",
+            "why": "لا يفتقدون امتلاك سيارة خاصة على الإطلاق."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Am Telefon mit dem Bürgeramt",
+        "text": "Mitarbeiter: Bürgeramt Süd, guten Tag! Was kann ich für Sie tun?\nAnrufer: Guten Tag! Mein Name ist Karim Mansour. Ich habe am Donnerstag um zehn Uhr einen Termin zur Anmeldung meiner neuen Wohnung. Leider muss ich an diesem Tag kurzfristig eine Frühschicht übernehmen. Wäre es möglich, den Termin auf Freitagvormittag zu verschieben?\nMitarbeiter: Einen Moment, ich schaue im System … Am Freitag um neun Uhr dreißig ist gerade ein Platz frei geworden. Passt Ihnen das?\nAnrufer: Ja, perfekt! Vielen Dank! Könnten Sie mir noch sagen, ob ich außer meinem Reisepass und der Wohnungsgeberbestätigung noch ein weiteres Formular mitbringen muss?\nMitarbeiter: Das Anmeldeformular füllen wir hier direkt am Computer gemeinsam aus. Bringen Sie einfach den Pass und die Bestätigung vom Vermieter mit. Bis Freitag!",
+        "questions": [
+          {
+            "stem": "Warum möchte Herr Mansour seinen Termin verschieben?",
+            "correct": "Er muss kurzfristig eine Frühschicht übernehmen.",
+            "options": [
+              "Er muss kurzfristig eine Frühschicht übernehmen.",
+              "Sein Reisepass ist abgelaufen.",
+              "Er ist im Urlaub."
+            ],
+            "whyDe": "Er erklärt, dass er am Donnerstag kurzfristig eine Frühschicht hat.",
+            "why": "لأنه اضطر لتغطية شيفت صباحي بشكل مفاجئ."
+          },
+          {
+            "stem": "Wann findet der neue Termin statt?",
+            "correct": "Am Freitag um 9:30 Uhr.",
+            "options": [
+              "Am Freitag um 9:30 Uhr.",
+              "Am Donnerstag um 10:00 Uhr.",
+              "Am Montag um 9:30 Uhr."
+            ],
+            "whyDe": "Der Mitarbeiter vergibt den freien Platz am Freitag um 9:30 Uhr.",
+            "why": "يوم الجمعة الساعة 9:30 صباحاً."
+          },
+          {
+            "stem": "Was gilt für das Anmeldeformular?",
+            "correct": "Es wird direkt vor Ort am Computer gemeinsam ausgefüllt.",
+            "options": [
+              "Es wird direkt vor Ort am Computer gemeinsam ausgefüllt.",
+              "Es muss per Post vorab geschickt werden.",
+              "Es kostet dreißig Euro Gebühr."
+            ],
+            "whyDe": "Der Mitarbeiter sagt, sie füllen das Formular vor Ort gemeinsam am Computer aus.",
+            "why": "سيتم تعبئته معاً على الكمبيوتر أثناء الموعد."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Wegbeschreibung zum Rathaus",
+        "text": "Passantin: Entschuldigung, können Sie mir sagen, wie ich am schnellsten zum Rathaus komme?\nAnwohner: Sehr gern! Sie stehen hier direkt an der Bushaltestelle. Gehen Sie zuerst geradeaus bis zur großen Ampel und überqueren Sie die Hauptstraße. Danach biegen Sie links in die Fußgängerzone ab. Gehen Sie an der Bäckerei und an der Stadtbibliothek vorbei – nach etwa dreihundert Metern sehen Sie auf der rechten Seite ein altes gelbes Gebäude mit einer großen Uhr. Das ist das Rathaus! Zu Fuß dauert es höchstens sieben Minuten.",
+        "questions": [
+          {
+            "stem": "Wo soll die Passantin links abbiegen?",
+            "correct": "Nach der großen Ampel in die Fußgängerzone.",
+            "options": [
+              "Nach der großen Ampel in die Fußgängerzone.",
+              "Direkt vor der Bushaltestelle.",
+              "Hinter dem Rathaus."
+            ],
+            "whyDe": "Zuerst geradeaus bis zur Ampel, Straße überqueren, dann links in die Fußgängerzone.",
+            "why": "بعد إشارة المرور الكبيرة تنعطف يساراً إلى منطقة المشاة."
+          },
+          {
+            "stem": "Woran erkennt sie das Rathaus?",
+            "correct": "Es ist ein altes gelbes Gebäude mit einer großen Uhr auf der rechten Seite.",
+            "options": [
+              "Es ist ein altes gelbes Gebäude mit einer großen Uhr auf der rechten Seite.",
+              "Es ist ein modernes Einkaufszentrum aus Glas.",
+              "Es liegt links neben der Tankstelle."
+            ],
+            "whyDe": "Der Anwohner beschreibt ein altes gelbes Gebäude mit großer Uhr rechts.",
+            "why": "مبنى أصفر قديم بساعة كبيرة على الجهة اليمنى."
+          },
+          {
+            "stem": "Wie lange dauert der Weg zu Fuß?",
+            "correct": "Höchstens sieben Minuten.",
+            "options": [
+              "Höchstens sieben Minuten.",
+              "Etwa dreißig Minuten.",
+              "Ungefähr zwanzig Minuten."
+            ],
+            "whyDe": "Er sagt: „Zu Fuß dauert es höchstens sieben Minuten.“",
+            "why": "سبع دقائق سيراً على الأقدام كحد أقصى."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an die Nachbarn (Wichtige Info / Bitte)",
+        "prompt": "اكتب رسالة قصيرة ولطيفة (55–75 كلمة) لجيرانك لأنك ستنقل أثاثك يوم السبت صباحاً وتعتذر مسبقاً عن أي ضوضاء مؤقتة. استخدم `Könnten Sie …?`, `Wäre es möglich, …?` وحروف جر مكانية.",
+        "model": "Liebe Nachbarinnen und Nachbarn, am kommenden Samstag ziehe ich zwischen 9 und 13 Uhr in die Wohnung im dritten Stock ein. Dabei werden wir leider kurzfristig einige Möbel durch das Treppenhaus tragen müssen, sodass es etwas lauter sein kann. Ich bitte schon im Voraus herzlich um Verständnis! Wäre es möglich, das Fahrrad im Eingangsbereich für diesen Vormittag kurz zur Seite zu stellen? Vielen Dank für Ihre Rücksichtnahme – ich freue mich auf eine gute Nachbarschaft! Herzliche Grüße, Nadia Salem",
+        "check": "تحية ودية للجيران · اعتذار مهذب عن الضوضاء · طلب مهذب بـ Wäre es möglich · جمل مكانية صحيحة."
+      },
+      {
+        "title": "Kommentar: Stadt oder Land – wo möchte ich leben?",
+        "prompt": "اكتب تعليقاً قصيراً (65–85 كلمة) لمدونة عن سكنك المثالي. قارن بين المدينة والريف باستخدام `Einerseits …, andererseits …`, `zwar …, aber …` و`mit/ohne`.",
+        "model": "Für mich ist eine grüne Kleinstadt am Stadtrand der beste Wohnort. Einerseits brauche ich für meine Arbeit eine gute Verbindung mit der S-Bahn oder dem Fahrrad, denn ohne einen zuverlässigen Nahverkehr ist der Alltag stressig. Andererseits möchte ich nach der Arbeit Ruhe genießen und schnell im Wald spazieren gehen können. Zwar gibt es in der Großstadt mehr Kulturangebote, aber die günstigeren Mieten und die persönliche Nachbarschaft sind mir wichtiger.",
+        "check": "استخدام Einerseits/andererseits و zwar/aber · استخدام mit + Dat. و ohne + Akk."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Termin beim Bürgeramt vereinbaren",
+        "prompt": "تدرّب بصوت عالٍ على مكالمة من 5–6 جمل لحجز موعد لتسجيل سكنك الجديد: عرّف بنفسك، اذكر السبب، اقترح وقتين مناسبين، واسأل بأدب (`Könnten Sie mir sagen, ob …?`) عن الوثائق المطلوبة.",
+        "model": "Guten Tag, mein Name ist Amir Hassan. Ich bin neu in die Stadt gezogen und möchte gern einen Termin für die Anmeldung vereinbaren. Hätten Sie am Dienstagvormittag oder am Donnerstag nach 14 Uhr noch einen freien Termin? Könnten Sie mir bitte auch sagen, ob ich außer meinem Reisepass und der Wohnungsgeberbestätigung noch ein weiteres Formular mitbringen muss? Vielen Dank!",
+        "check": "استخدام Konjunktiv II (Hätten Sie / Könnten Sie) · ذكر السبب والموعد والسؤال عن المستندات."
+      },
+      {
+        "title": "Wegbeschreibung in deinem Viertel",
+        "prompt": "صف لصديق زائر لمدة دقيقة كيف يصل من أقرب محطة حافلة/مترو إلى منزلك أو مكان عملك باستخدام `geradeaus, an der Ampel, links/rechts abbiegen, überqueren, neben/gegenüber`.",
+        "model": "Wenn du aus dem Bus aussteigst, gehst du zuerst geradeaus bis zur großen Kreuzung. Überquere die Straße bei der Ampel und biege danach rechts in die Parkstraße ab. Geh an der Bäckerei vorbei und nach zweihundert Metern siehst du mein Haus direkt gegenüber dem kleinen Park. Es ist ganz leicht zu finden!",
+        "check": "حروف جر مكانية سليمة · أفعال اتجاهات واضحة (aussteigen, überqueren, abbiegen)."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Großstadt",
+      "form": "die Großstädte",
+      "ar": "مدينة كبرى",
+      "example": "In einer Großstadt gibt es viele Arbeitsplätze und Kulturangebote.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Kleinstadt",
+      "form": "die Kleinstädte",
+      "ar": "مدينة صغيرة",
+      "example": "In einer Kleinstadt kennt man oft viele Nachbarn persönlich.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Stadtteil",
+      "form": "die Stadtteile",
+      "ar": "حي سكني في المدينة",
+      "example": "Unser Stadtteil liegt ruhig, aber nah am Zentrum.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Innenstadt",
+      "form": "die Innenstädte",
+      "ar": "وسط المدينة",
+      "example": "Am Samstag ist die Innenstadt meistens sehr voll.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Vorort",
+      "form": "die Vororte",
+      "ar": "ضاحية",
+      "example": "Viele Familien ziehen wegen der günstigeren Mieten in einen Vorort.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Umgebung",
+      "form": "die Umgebungen",
+      "ar": "المحيط / المنطقة المجاورة",
+      "example": "Die grüne Umgebung lädt zu langen Spaziergängen ein.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Rathaus",
+      "form": "die Rathäuser",
+      "ar": "مبنى البلدية",
+      "example": "Im Rathaus kann man sich nach dem Umzug anmelden.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Bürgeramt",
+      "form": "die Bürgerämter",
+      "ar": "مكتب خدمات المواطنين",
+      "example": "Für einen neuen Ausweis braucht man beim Bürgeramt einen Termin.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Behörde",
+      "form": "die Behörden",
+      "ar": "جهة حكومية / مصلحة رسمية",
+      "example": "Bei deutschen Behörden sollte man alle Dokumente geordnet mitbringen.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Fußgängerzone",
+      "form": "die Fußgängerzonen",
+      "ar": "منطقة مشاة",
+      "example": "In der Fußgängerzone dürfen keine Autos fahren.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Spielplatz",
+      "form": "die Spielplätze",
+      "ar": "ملعب أطفال",
+      "example": "Direkt hinter unserem Haus gibt es einen neuen Spielplatz.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Bibliothek",
+      "form": "die Bibliotheken",
+      "ar": "مكتبة عامة",
+      "example": "In der Stadtbibliothek kann ich kostenlos in Ruhe lernen.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Einkaufszentrum",
+      "form": "die Einkaufszentren",
+      "ar": "مركز تسوق (مول)",
+      "example": "Im Einkaufszentrum finde ich Kleidung, Lebensmittel und eine Apotheke.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Haltestelle",
+      "form": "die Haltestellen",
+      "ar": "محطة حافلة / ترام",
+      "example": "Die nächste Bushaltestelle ist nur drei Minuten zu Fuß entfernt.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Parkplatz",
+      "form": "die Parkplätze",
+      "ar": "موقف سيارات",
+      "example": "Im Stadtzentrum ist es abends schwer, einen freien Parkplatz zu finden.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Kreuzung",
+      "form": "die Kreuzungen",
+      "ar": "تقاطع طرق",
+      "example": "An der großen Kreuzung biegen Sie bitte links ab.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Ampel",
+      "form": "die Ampeln",
+      "ar": "إشارة مرور",
+      "example": "Bei Rot muss man an der Ampel unbedingt stehen bleiben.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Radweg",
+      "form": "die Radwege",
+      "ar": "مسار دراجات",
+      "example": "In unserer Stadt werden jedes Jahr neue Radwege gebaut.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Lärm",
+      "form": "Sg.",
+      "ar": "ضوضاء / إزعاج",
+      "example": "Der Straßenlärm stört mich nachts, wenn das Fenster offen ist.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Miete",
+      "form": "die Mieten",
+      "ar": "إيجار",
+      "example": "In Großstädten sind die Mieten deutlich höher als auf dem Land.",
+      "category": "Stadt & Infrastruktur · المدينة والبنية التحتية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Dorf",
+      "form": "die Dörfer",
+      "ar": "قرية",
+      "example": "Meine Großeltern leben seit vierzig Jahren in einem kleinen Dorf.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Landschaft",
+      "form": "die Landschaften",
+      "ar": "منظر طبيعي / طبيعة ريفية",
+      "example": "Die Landschaft rund um den See ist im Frühling wunderschön.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Natur",
+      "form": "Sg.",
+      "ar": "الطبيعة",
+      "example": "Am Wochenende verbringe ich gern viel Zeit in der Natur.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Wald",
+      "form": "die Wälder",
+      "ar": "غابة",
+      "example": "Hinter dem Dorf beginnt ein großer Wald zum Joggen.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Feld",
+      "form": "die Felder",
+      "ar": "حقل زراعي",
+      "example": "Der Radweg führt an grünen Feldern und Wiesen vorbei.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Wiese",
+      "form": "die Wiesen",
+      "ar": "مرج / حقل عشبي",
+      "example": "Im Sommer machen die Kinder Picknick auf der Wiese.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Bauernhof",
+      "form": "die Bauernhöfe",
+      "ar": "مزرعة",
+      "example": "Auf dem Bauernhof kaufen wir jede Woche frische Eier und Milch.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Luft",
+      "form": "Sg.",
+      "ar": "الهواء",
+      "example": "Auf dem Land ist die Luft viel frischer und sauberer als in der Stadt.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Stille",
+      "form": "Sg.",
+      "ar": "الهدوء التام / السكون",
+      "example": "Nach einer hektischen Woche genieße ich die Stille im Garten.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Fluss",
+      "form": "die Flüsse",
+      "ar": "نهر",
+      "example": "Durch die Altstadt fließt ein breiter Fluss.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Brücke",
+      "form": "die Brücken",
+      "ar": "جسر / كوبري",
+      "example": "Gehen Sie über die Brücke und dann geradeaus bis zum Bahnhof.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Berg",
+      "form": "die Berge",
+      "ar": "جبل",
+      "example": "Im Urlaub wandern wir am liebsten in den Bergen.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der See",
+      "form": "die Seen",
+      "ar": "بحيرة",
+      "example": "Am Sonntag fahren wir mit dem Fahrrad an den See.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Nachbarschaft",
+      "form": "die Nachbarschaften",
+      "ar": "الجيرة / الحي",
+      "example": "In einer guten Nachbarschaft hilft man sich gegenseitig.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Gemeinschaft",
+      "form": "die Gemeinschaften",
+      "ar": "مجتمع محلي / جماعة",
+      "example": "Im Dorf gibt es eine starke Gemeinschaft und viele Vereine.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Verein",
+      "form": "die Vereine",
+      "ar": "نادٍ / جمعية",
+      "example": "Mein Sohn trainiert zweimal pro Woche im Sportverein.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Entfernung",
+      "form": "die Entfernungen",
+      "ar": "مسافة",
+      "example": "Die große Entfernung zur Klinik ist der einzige Nachteil.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Platz",
+      "form": "die Plätze",
+      "ar": "ساحة / مكان / مساحة",
+      "example": "Auf dem Land haben Familien mehr Platz für Kinder.",
+      "category": "Land & Natur · الريف والطبيعة",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Formular",
+      "form": "die Formulare",
+      "ar": "استمارة",
+      "example": "Bitte füllen Sie dieses Formular vollständig aus und unterschreiben Sie es.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Antrag",
+      "form": "die Anträge",
+      "ar": "طلب رسمي",
+      "example": "Ich habe meinen Antrag auf Anerkennung gestern abgeschickt.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Anmeldung",
+      "form": "die Anmeldungen",
+      "ar": "تسجيل (سكن/دورة)",
+      "example": "Für die Anmeldung der Wohnung braucht man eine Wohnungsgeberbestätigung.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Ausweis",
+      "form": "die Ausweise",
+      "ar": "بطاقة هوية",
+      "example": "Ohne gültigen Ausweis kann man das Paket nicht abholen.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Reisepass",
+      "form": "die Reisepässe",
+      "ar": "جواز سفر",
+      "example": "Bringen Sie bitte Ihren Reisepass zum Termin im Amt mit.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Bescheinigung",
+      "form": "die Bescheinigungen",
+      "ar": "شهادة رسمية / إفادة",
+      "example": "Könnten Sie mir bitte eine Bescheinigung für meinen Arbeitgeber ausstellen?",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Unterschrift",
+      "form": "die Unterschriften",
+      "ar": "توقيع",
+      "example": "Unten rechts auf dem Vertrag fehlt noch Ihre Unterschrift.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Gebühr",
+      "form": "die Gebühren",
+      "ar": "رسم مالي (حكومي/إداري)",
+      "example": "Die Gebühr für den neuen Ausweis beträgt siebenunddreißig Euro.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Öffnungszeiten",
+      "form": "Plural",
+      "ar": "ساعات العمل / الدوام",
+      "example": "Bitte prüfe vorher die Öffnungszeiten des Bürgeramts.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Wartezeit",
+      "form": "die Wartezeiten",
+      "ar": "مدة الانتظار",
+      "example": "Mit einem Online-Termin ist die Wartezeit viel kürzer.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Arbeitszeit",
+      "form": "die Arbeitszeiten",
+      "ar": "ساعات العمل",
+      "example": "Meine Arbeitszeiten in der Klinik wechseln jede Woche.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Vorstellungsgespräch",
+      "form": "die Vorstellungsgespräche",
+      "ar": "مقابلة عمل",
+      "example": "Nächsten Dienstag habe ich ein wichtiges Vorstellungsgespräch.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Termin",
+      "form": "die Termine",
+      "ar": "موعد",
+      "example": "Ohne einen Termin wird man im Bürgeramt leider nicht drangenommen.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Bankkarte",
+      "form": "die Bankkarten",
+      "ar": "بطاقة بنكية",
+      "example": "Kann ich die Gebühr hier mit meiner Bankkarte bezahlen?",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Bargeld",
+      "form": "Sg.",
+      "ar": "نقود ورقية (كاش)",
+      "example": "In manchen kleinen Bäckereien braucht man noch Bargeld.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Post",
+      "form": "Sg.",
+      "ar": "مكتب البريد / البريد",
+      "example": "Ich muss nach der Arbeit noch ein Paket bei der Post abholen.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Briefkasten",
+      "form": "die Briefkästen",
+      "ar": "صندوق البريد",
+      "example": "Im Briefkasten lag heute ein wichtiger Brief vom Amt.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Mülltrennung",
+      "form": "Sg.",
+      "ar": "فرز القمامة",
+      "example": "Mülltrennung gehört in Deutschland fest zum Alltag.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Vorteil",
+      "form": "die Vorteile",
+      "ar": "ميزة",
+      "example": "Ein großer Vorteil der Stadt ist der gute öffentliche Nahverkehr.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Nachteil",
+      "form": "die Nachteile",
+      "ar": "عيب / سلبية",
+      "example": "Ein Nachteil auf dem Land sind die langen Wege zur Arbeit.",
+      "category": "Behörden & Alltag · المصالح الحكومية والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Verkehr",
+      "form": "Sg.",
+      "ar": "حركة المرور",
+      "example": "Im Berufsverkehr gibt es auf der Autobahn oft Stau.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Stau",
+      "form": "die Staus",
+      "ar": "ازدحام مروري",
+      "example": "Wegen eines langen Staus kam der Bus zwanzig Minuten zu spät.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Straßenbahn",
+      "form": "die Straßenbahnen",
+      "ar": "الترام",
+      "example": "Ich fahre jeden Morgen mit der Straßenbahn ins Krankenhaus.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die U-Bahn",
+      "form": "die U-Bahnen",
+      "ar": "مترو الأنفاق",
+      "example": "Die U-Bahn fährt im Zentrum alle fünf Minuten.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die S-Bahn",
+      "form": "die S-Bahnen",
+      "ar": "قطار الضواحي السريع",
+      "example": "Vom Vorort fährt die S-Bahn direkt zum Hauptbahnhof.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "das Fahrrad",
+      "form": "die Fahrräder",
+      "ar": "دراجة هوائية",
+      "example": "Bei gutem Wetter fahre ich am liebsten mit dem Fahrrad zur Arbeit.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Arbeitsweg",
+      "form": "die Arbeitswege",
+      "ar": "الطريق إلى العمل",
+      "example": "Mein täglicher Arbeitsweg dauert mit dem Bus dreißig Minuten.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Pendler",
+      "form": "die Pendler",
+      "ar": "المتنقل يومياً للعمل بين مدينتين",
+      "example": "Viele Pendler kaufen eine günstige Monatskarte.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Monatskarte",
+      "form": "die Monatskarten",
+      "ar": "بطاقة اشتراك شهري للمواصلات",
+      "example": "Eine Monatskarte lohnt sich, wenn man täglich fährt.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Nahverkehr",
+      "form": "Sg.",
+      "ar": "المواصلات العامة المحلية",
+      "example": "Der öffentliche Nahverkehr in der Stadt ist sehr zuverlässig.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Verbindung",
+      "form": "die Verbindungen",
+      "ar": "وصلة مواصلات / خط نقل",
+      "example": "Abends gibt es auf dem Land leider nur wenige Busverbindungen.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "der Führerschein",
+      "form": "die Führerscheine",
+      "ar": "رخصة قيادة",
+      "example": "Auf dem Land ist man ohne Führerschein oft weniger flexibel.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Tankstelle",
+      "form": "die Tankstellen",
+      "ar": "محطة وقود",
+      "example": "An der Tankstelle neben der Autobahn kann man rund um die Uhr tanken.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Werkstatt",
+      "form": "die Werkstätten",
+      "ar": "ورشة صيانة (سيارات/دراجات)",
+      "example": "Mein Fahrrad ist in der Werkstatt, weil die Bremse defekt war.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Richtung",
+      "form": "die Richtungen",
+      "ar": "اتجاه",
+      "example": "Fährt diese Straßenbahn in Richtung Hauptbahnhof?",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "die Abkürzung",
+      "form": "die Abkürzungen",
+      "ar": "طريق مختصر / اختصار",
+      "example": "Durch den Park gibt es eine schöne Abkürzung zum Bahnhof.",
+      "category": "Verkehr & Pendeln · المواصلات والتنقل اليومي",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "umziehen",
+      "form": "ist umgezogen",
+      "ar": "ينتقل لسكن جديد",
+      "example": "Letzten Monat sind wir aus der Großstadt in eine ruhige Kleinstadt umgezogen.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "pendeln",
+      "form": "hat/ist gependelt",
+      "ar": "يتنقل يومياً بين السكن والعمل",
+      "example": "Viele Ärzte und Pflegekräfte pendeln jeden Tag in die Stadt.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "ausfüllen",
+      "form": "hat ausgefüllt",
+      "ar": "يملأ استمارة",
+      "example": "Könnten Sie mir helfen, dieses Formular richtig auszufüllen?",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "unterschreiben",
+      "form": "hat unterschrieben",
+      "ar": "يوقّع",
+      "example": "Bitte unterschreiben Sie den Antrag hier unten.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "beantragen",
+      "form": "hat beantragt",
+      "ar": "يتقدم بطلب رسمي لـ",
+      "example": "Ich muss nächste Woche einen neuen Reisepass beantragen.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "vereinbaren",
+      "form": "hat vereinbart",
+      "ar": "يحدد / يتفق على موعد",
+      "example": "Ich möchte gern einen Termin für nächste Woche vereinbaren.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "verschieben",
+      "form": "hat verschoben",
+      "ar": "يؤجل موعداً",
+      "example": "Könnten wir den Termin bitte auf Donnerstag verschieben?",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "absagen",
+      "form": "hat abgesagt",
+      "ar": "يلغي موعداً",
+      "example": "Leider muss ich meinen Termin heute wegen Krankheit absagen.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "abholen",
+      "form": "hat abgeholt",
+      "ar": "يستلم / يحضر شخصاً أو طرداً",
+      "example": "Nach dem Dienst hole ich meinen Ausweis im Bürgeramt ab.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "erledigen",
+      "form": "hat erledigt",
+      "ar": "ينجز (معاملة/مهمة)",
+      "example": "Am freien Tag erledige ich alle Einkäufe und Behördengänge.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "stellen",
+      "form": "hat gestellt",
+      "ar": "يضع شيئاً واقفاً (Wohin + Akk.)",
+      "example": "Ich stelle das Fahrrad neben die Haustür.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "legen",
+      "form": "hat gelegt",
+      "ar": "يضع شيئاً مسطحاً (Wohin + Akk.)",
+      "example": "Ich lege den ausgefüllten Antrag auf den Schreibtisch.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "setzen",
+      "form": "hat gesetzt",
+      "ar": "يُجلس / يجلس نفسه (Wohin + Akk.)",
+      "example": "Im Bus setze ich mich gern ans Fenster.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "stehen",
+      "form": "hat gestanden",
+      "ar": "يقف / موجود عمودياً (Wo + Dat.)",
+      "example": "Das Fahrrad steht sicher neben der Haustür.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "liegen",
+      "form": "hat gelegen",
+      "ar": "يقع / موضوع مسطحاً (Wo + Dat.)",
+      "example": "Der Antrag liegt schon auf dem Schreibtisch.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "sitzen",
+      "form": "hat gesessen",
+      "ar": "يجلس (Wo + Dat.)",
+      "example": "Im Zug sitze ich ruhig am Fenster und lese.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "hängen",
+      "form": "hat gehängt / hat gehangen",
+      "ar": "يعلّق / يكون معلقاً",
+      "example": "Der Stadtplan hängt an der Wand im Flur.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "abbiegen",
+      "form": "ist abgebogen",
+      "ar": "ينعطف",
+      "example": "Nach der Brücke biegen Sie an der zweiten Ampel rechts ab.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "überqueren",
+      "form": "hat überquert",
+      "ar": "يعبر (شارعاً/جسراً)",
+      "example": "Überqueren Sie die Straße bitte nur bei Grün.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "sparen",
+      "form": "hat gespart",
+      "ar": "يوفر (مالاً/وقتاً)",
+      "example": "Mit dem Fahrrad spare ich jeden Morgen fünfzehn Minuten.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "vermissen",
+      "form": "hat vermisst",
+      "ar": "يفتقد",
+      "example": "Auf dem Land vermisse ich manchmal die vielen Cafés in der Stadt.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "sich gewöhnen an + Akk.",
+      "form": "hat sich gewöhnt",
+      "ar": "يعتاد على",
+      "example": "Ich habe mich schnell an das ruhige Leben im Dorf gewöhnt.",
+      "category": "Verben im Alltag · أفعال الحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "lebendig",
+      "form": "lebendiger",
+      "ar": "حيوي / نابض بالحياة",
+      "example": "Unser Stadtteil ist sehr lebendig und international.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "ruhig",
+      "form": "ruhiger · am ruhigsten",
+      "ar": "هادئ",
+      "example": "Am Stadtrand wohnt man viel ruhiger als im Zentrum.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "laut",
+      "form": "lauter · am lautesten",
+      "ar": "صاخب / عالي الصوت",
+      "example": "An der Hauptstraße ist es tagsüber leider ziemlich laut.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "hektisch",
+      "form": "hektischer",
+      "ar": "مزدحم ومستعجل / صاخب الإيقاع",
+      "example": "Der Alltag in der Metropole ist oft sehr hektisch.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "zentral",
+      "form": "zentraler",
+      "ar": "مركزي (في وسط المدينة)",
+      "example": "Die Wohnung liegt sehr zentral, fünf Minuten vom Bahnhof.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "ländlich",
+      "form": "Adjektiv",
+      "ar": "ريفي",
+      "example": "Sie mag die ländliche Umgebung mit vielen Wiesen und Bäumen.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "grün",
+      "form": "grüner · am grünsten",
+      "ar": "أخضر (مليء بالمساحات الخضراء)",
+      "example": "Zum Glück gibt es auch in dieser Stadt viele grüne Parks.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "sauber",
+      "form": "sauberer",
+      "ar": "نظيف",
+      "example": "Die Luft in den Bergen ist besonders klar und sauber.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "überfüllt",
+      "form": "Adjektiv",
+      "ar": "مكتظ / مزدحم جداً",
+      "example": "Um acht Uhr morgens ist die U-Bahn oft völlig überfüllt.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "günstig",
+      "form": "günstiger · am günstigsten",
+      "ar": "مناسب السعر / رخيص",
+      "example": "Häuser auf dem Land sind meist günstiger als Wohnungen in der Stadt.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "anonym",
+      "form": "anonymer",
+      "ar": "بلا معرفة شخصية (كل شخص في حاله)",
+      "example": "In großen Hochhäusern bleibt man manchmal ziemlich anonym.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "persönlich",
+      "form": "persönlicher",
+      "ar": "شخصي / قريب",
+      "example": "Im Dorf ist der Kontakt zu den Nachbarn viel persönlicher.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "erreichbar",
+      "form": "Adjektiv",
+      "ar": "سهل الوصول إليه",
+      "example": "Die Klinik ist mit der Straßenbahn sehr gut erreichbar.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "pünktlich",
+      "form": "pünktlicher",
+      "ar": "دقيق في المواعيد",
+      "example": "Bitte kommen Sie pünktlich zu Ihrem Termin im Bürgeramt.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "gültig",
+      "form": "Adjektiv",
+      "ar": "ساري المفعول",
+      "example": "Ist Ihr Ausweis noch mindestens sechs Monate gültig?",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    },
+    {
+      "de": "vollständig",
+      "form": "Adjektiv",
+      "ar": "مكتمل",
+      "example": "Bitte geben Sie den Antrag mit vollständigen Unterlagen ab.",
+      "category": "Eigenschaften · صفات المدينة والريف",
+      "source": "Spektrum/A2-Themen · Kapitel 5"
+    }
+  ]
 }

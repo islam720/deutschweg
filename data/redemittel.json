@@ -1392,29 +1392,145 @@
     "A2-5": [
       {
         "id": "A2-5-red-0",
-        "use": "مقارنة",
-        "de": "Ein Vorteil ist, dass …",
-        "example": "Ein Vorteil ist, dass ich alles zu Fuß erreiche."
+        "use": "طلب موعد في مصلحة حكومية",
+        "de": "Ich möchte gern einen Termin für … vereinbaren.",
+        "example": "Ich möchte gern einen Termin für die Anmeldung meiner Wohnung vereinbaren.",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
       },
       {
         "id": "A2-5-red-1",
-        "use": "طلب رسمي",
-        "de": "Könnten Sie mir bitte sagen, …?",
-        "example": "Könnten Sie mir bitte sagen, wo ich das Formular finde?"
+        "use": "تأجيل موعد بأدب",
+        "de": "Wäre es möglich, den Termin auf … zu verschieben?",
+        "example": "Wäre es möglich, den Termin wegen meiner Frühschicht auf Freitag zu verschieben?",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-2",
+        "use": "طلب مساعدة مهذب بـ Konjunktiv II",
+        "de": "Könnten Sie mir bitte helfen, … auszufüllen?",
+        "example": "Könnten Sie mir bitte kurz helfen, dieses Formular richtig auszufüllen?",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-3",
+        "use": "السؤال عن المستندات المطلوبة",
+        "de": "Welche Unterlagen muss ich zum Termin mitbringen?",
+        "example": "Könnten Sie mir sagen, welche Unterlagen ich zum Termin mitbringen muss?",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-4",
+        "use": "مقارنة المزايا والعيوب",
+        "de": "Einerseits …, andererseits …",
+        "example": "Einerseits ist die Stadt lebendig, andererseits sind die Mieten dort sehr hoch.",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-5",
+        "use": "الاستدراك المتوازن",
+        "de": "… ist zwar …, aber …",
+        "example": "Das Dorf ist zwar sehr ruhig, aber der Arbeitsweg dauert vierzig Minuten.",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-6",
+        "use": "السؤال عن الطريق",
+        "de": "Entschuldigung, wie komme ich am schnellsten zu …?",
+        "example": "Entschuldigung, wie komme ich am schnellsten zum Rathaus?",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-7",
+        "use": "وصف اتجاه واضح",
+        "de": "Überqueren Sie die Straße und biegen Sie an der Ampel links ab.",
+        "example": "Gehen Sie geradeaus, überqueren Sie die Straße und biegen Sie links ab.",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-8",
+        "use": "الحديث عن وسيلة المواصلات",
+        "de": "Ich fahre jeden Morgen mit dem Bus / dem Fahrrad zur Arbeit.",
+        "example": "Bei gutem Wetter fahre ich mit dem Fahrrad durch den Park zur Arbeit.",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
+      },
+      {
+        "id": "A2-5-red-9",
+        "use": "الاعتياد على بيئة جديدة",
+        "de": "Ich habe mich schnell an … gewöhnt.",
+        "example": "Ich habe mich überraschend schnell an das ruhige Leben in der Kleinstadt gewöhnt.",
+        "source": "Spektrum/A2-Themen · Kapitel 5"
       }
     ],
     "A2-6": [
       {
         "id": "A2-6-red-0",
-        "use": "شكوى مهذبة",
-        "de": "Leider gibt es ein Problem mit …",
-        "example": "Leider gibt es ein Problem mit meiner Buchung."
+        "use": "شراء تذكرة ذهاب وعودة",
+        "de": "Ich möchte bitte eine Hin- und Rückfahrt nach …",
+        "example": "Ich möchte bitte eine günstige Hin- und Rückfahrt nach München für dieses Wochenende.",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
       },
       {
         "id": "A2-6-red-1",
-        "use": "طلب معلومات",
-        "de": "Könnten Sie mir sagen, wann …?",
-        "example": "Könnten Sie mir sagen, wann der Bus abfährt?"
+        "use": "السؤال عن الرصيف والتبديل",
+        "de": "Von welchem Gleis fährt der Zug ab, und muss ich umsteigen?",
+        "example": "Entschuldigung, von welchem Gleis fährt der Zug nach Köln ab, und muss ich umsteigen?",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-2",
+        "use": "التعامل مع تأخير أو إلغاء القطار",
+        "de": "Mein Zug ist ausgefallen – gilt meine Karte für den nächsten Zug?",
+        "example": "Entschuldigung, mein Anschlusszug ist ausgefallen – gilt mein Ticket für den nächsten ICE?",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-3",
+        "use": "حجز مقعد مفضل",
+        "de": "Könnten Sie bitte einen ruhigen Fensterplatz reservieren?",
+        "example": "Für die vierstündige Fahrt möchte ich gern einen ruhigen Fensterplatz reservieren.",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-4",
+        "use": "إبلاغ صديق بتأخر الوصول",
+        "de": "Mein Zug hat Verspätung, deshalb komme ich erst um … an.",
+        "example": "Hallo, mein Zug hat zwanzig Minuten Verspätung, ich komme erst um 18:30 Uhr an.",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-5",
+        "use": "تسجيل الدخول في الفندق",
+        "de": "Guten Tag, ich habe ein Einzelzimmer auf den Namen … gebucht.",
+        "example": "Guten Abend, ich habe ein ruhiges Einzelzimmer auf den Namen Omar Khalil gebucht.",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-6",
+        "use": "السؤال عن الإفطار والمغادرة",
+        "de": "Wann gibt es Frühstück, und bis wann muss man auschecken?",
+        "example": "Entschuldigung, ab wann ist das Frühstücksbuffet offen und bis wann muss ich auschecken?",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-7",
+        "use": "تقديم شكوى مهذبة في الفندق",
+        "de": "Leider funktioniert … in unserem Zimmer nicht richtig.",
+        "example": "Entschuldigung, leider funktioniert die Heizung in Zimmer 304 nicht richtig.",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-8",
+        "use": "طلب تعديل أو إلغاء حجز",
+        "de": "Wäre es möglich, meine Buchung kostenlos umzubuchen / zu stornieren?",
+        "example": "Wegen einer Krankheit möchte ich fragen, ob ich den Flug kostenlos umbuchen kann.",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
+      },
+      {
+        "id": "A2-6-red-9",
+        "use": "تمني رحلة سعيدة",
+        "de": "Ich wünsche dir eine gute und entspannte Reise!",
+        "example": "Viel Spaß in Wien – ich wünsche dir eine gute und entspannte Reise!",
+        "source": "Spektrum/A2-Themen · Kapitel 6"
       }
     ],
     "A2-7": [

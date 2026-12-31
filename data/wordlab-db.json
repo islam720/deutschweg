@@ -768,19 +768,16 @@
   },
   "umsteigen": {
     "root": "steig",
-    "parts": "um + steig + en",
+    "parts": "um + steigen",
     "type": "sep",
     "forms": "steigt um · stieg um · ist umgestiegen",
-    "prep": "in + Akk. (وسيلة جديدة)؛ in + Dat. (مكان)",
-    "example": "Wir steigen am Hauptbahnhof um.",
-    "tip": "um- هنا منفصل.",
+    "prep": "in + Akk. / auf Gleis … umsteigen",
+    "example": "In Mannheim müssen wir auf Gleis drei umsteigen.",
+    "tip": "فعل حركة منفصل شاذ يأخذ sein في Perfekt.",
     "related": [
-      "steigen — يصعد",
       "einsteigen — يركب",
       "aussteigen — ينزل",
-      "umsteigen — يغير وسيلة",
-      "der Einstieg — الدخول",
-      "der Ausstieg — الخروج"
+      "der Umstieg — التبديل"
     ]
   },
   "anziehen": {
@@ -818,18 +815,16 @@
   },
   "umziehen": {
     "root": "zieh",
-    "parts": "um + zieh + en",
+    "parts": "um + ziehen",
     "type": "sep",
     "forms": "zieht um · zog um · ist umgezogen",
-    "prep": "in + Akk. (إلى سكن جديد) · aus + Dat. (من سكن قديم)",
-    "example": "Nächsten Samstag ziehen wir in eine größere Wohnung um.",
-    "tip": "فعل منفصل بمعنى الانتقال السكني يأخذ sein في Perfekt؛ وبمعنى تغيير الملابس (sich umziehen) يأخذ haben.",
+    "prep": "in + Akk. / aus + Dat. umziehen",
+    "example": "Wir sind letzten Monat in eine Kleinstadt umgezogen.",
+    "tip": "عندما يعني \"الانتقال لسكن جديد\" يكون منفصلاً ويأخذ sein في Perfekt.",
     "related": [
-      "umziehen — ينتقل لسكن جديد",
       "der Umzug — الانتقال",
-      "einziehen — يسكن في مكان جديد",
-      "ausziehen — يغادر السكن القديم",
-      "die Umzugskiste — كرتونة الانتقال"
+      "einziehen — يسكن منزلاً جديداً",
+      "ausziehen — يترك السكن"
     ]
   },
   "anzug": {
@@ -1988,19 +1983,15 @@
   },
   "verpassen": {
     "root": "pass",
-    "parts": "ver + pass + en",
+    "parts": "ver + passen",
     "type": "non",
     "forms": "verpasst · verpasste · hat verpasst",
-    "prep": "etwas (Akk.) verpassen",
-    "example": "Ich habe den Zug verpasst.",
-    "tip": "لا ge-.",
+    "prep": "den Zug / Flug (Akk.) verpassen",
+    "example": "Ich habe leider meinen Anschlusszug verpasst.",
+    "tip": "البادئة ver- غير منفصلة ← hat verpasst.",
     "related": [
       "passen — يناسب",
-      "anpassen — يكيّف",
-      "aufpassen — ينتبه",
-      "zusammenpassen — يتوافق",
-      "verpassen — يفوّت",
-      "die Anpassung — تكيّف"
+      "aufpassen — ينتبه"
     ]
   },
   "singen": {
@@ -3728,18 +3719,17 @@
     ]
   },
   "verschieben": {
-    "root": "schieb / schob",
-    "parts": "ver + schieb + en",
+    "root": "schieb",
+    "parts": "ver + schieben",
     "type": "non",
     "forms": "verschiebt · verschob · hat verschoben",
-    "prep": "etwas auf + Akk. verschieben",
-    "example": "Wir verschieben den Termin auf Montag.",
-    "tip": "ver- لا تنفصل.",
+    "prep": "etwas (Akk.) auf + Akk. verschieben",
+    "example": "Könnten wir den Termin auf Freitag verschieben?",
+    "tip": "تأجيل الموعد إلى يوم معين يستخدم دائماً حرف الجر auf + Akk.",
     "related": [
       "schieben — يدفع",
-      "verschieben — يؤجل",
-      "aufschieben — يرجئ",
-      "die Verschiebung — تأجيل"
+      "die Verschiebung — التأجيل",
+      "absagen — يلغي"
     ]
   },
   "verspäten": {
@@ -3759,17 +3749,16 @@
   },
   "verspätung": {
     "root": "spät",
-    "parts": "ver + spät + ung",
+    "parts": "Ver + spät + ung",
     "type": "noun",
     "forms": "die Verspätung · die Verspätungen",
-    "prep": "mit + Dat. (mit Verspätung)",
-    "example": "Der Zug kommt mit Verspätung.",
-    "tip": "-ung مؤنث.",
+    "prep": "Verspätung haben",
+    "example": "Der ICE hat zwanzig Minuten Verspätung.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة دائماً (die).",
     "related": [
       "spät — متأخر",
-      "später — لاحقًا",
       "sich verspäten — يتأخر",
-      "die Verspätung — تأخير"
+      "verspätet — متأخر"
     ]
   },
   "vorbereiten": {
@@ -3787,18 +3776,16 @@
     ]
   },
   "vereinbaren": {
-    "root": "ein / einig",
-    "parts": "ver + einbar + en",
+    "root": "bar",
+    "parts": "ver + ein + baren",
     "type": "non",
     "forms": "vereinbart · vereinbarte · hat vereinbart",
-    "prep": "etwas mit + Dat. vereinbaren",
-    "example": "Ich vereinbare einen Termin mit der Praxis.",
-    "tip": "ver- غير منفصلة.",
+    "prep": "einen Termin (Akk.) mit + Dat. vereinbaren",
+    "example": "Ich möchte gern einen Termin vereinbaren.",
+    "tip": "البادئة ver- غير منفصلة ← hat vereinbart.",
     "related": [
-      "einigen — يتفق",
-      "vereinbaren — يتفق على",
-      "die Vereinbarung — اتفاق",
-      "vereinbar — قابل للتوافق"
+      "die Vereinbarung — الاتفاق",
+      "der Termin — الموعد"
     ]
   },
   "feiern": {
@@ -5149,16 +5136,16 @@
   },
   "ausfüllen": {
     "root": "füll",
-    "parts": "aus + füll + en",
+    "parts": "aus + füllen",
     "type": "sep",
     "forms": "füllt aus · füllte aus · hat ausgefüllt",
-    "prep": "etwas (Akk.) ausfüllen",
-    "example": "Bitte füllen Sie dieses Formular vollständig aus.",
-    "tip": "فعل منفصل قياسي؛ توضع ge- بين البادئة والجذر: ausgefüllt.",
+    "prep": "ein Formular (Akk.) ausfüllen",
+    "example": "Bitte füllen Sie das Formular vollständig aus.",
+    "tip": "فعل منفصل أساسي في كل المصالح الحكومية الألمانية (Formular / Antrag ausfüllen).",
     "related": [
-      "ausfüllen — يملأ استمارة",
       "füllen — يملأ",
-      "voll — ممتلئ"
+      "voll — ممتلئ",
+      "das Anmeldeformular — استمارة التسجيل"
     ]
   },
   "zumachen": {
@@ -5980,6 +5967,179 @@
       "die Entspannung — الاسترخاء",
       "entspannt — مسترخٍ",
       "spannend — مثير"
+    ]
+  },
+  "beantragen": {
+    "root": "trag",
+    "parts": "be + an + tragen",
+    "type": "non",
+    "forms": "beantragt · beantragte · hat beantragt",
+    "prep": "etwas (Akk.) beantragen",
+    "example": "Ich habe einen neuen Reisepass beantragt.",
+    "tip": "يبدأ بالبادئة غير المنفصلة be- لذا لا يأخذ ge- في التصريف الثالث.",
+    "related": [
+      "der Antrag — الطلب الرسمي",
+      "einen Antrag stellen — يقدم طلباً"
+    ]
+  },
+  "bürgeramt": {
+    "root": "amt",
+    "parts": "Bürger + Amt",
+    "type": "noun",
+    "forms": "das Bürgeramt · die Bürgerämter",
+    "prep": "beim / zum Bürgeramt",
+    "example": "Für die Anmeldung braucht man einen Termin beim Bürgeramt.",
+    "tip": "يأخذ أداة الجزء الأخير das Amt ← محايد، والجمع بأوملاوت: Ämter.",
+    "related": [
+      "das Amt — الدائرة الحكومية",
+      "der Bürger — المواطن",
+      "das Rathaus — مبنى البلدية"
+    ]
+  },
+  "nachbarschaft": {
+    "root": "nachbar",
+    "parts": "Nachbar + schaft",
+    "type": "noun",
+    "forms": "die Nachbarschaft · die Nachbarschaften",
+    "prep": "in der Nachbarschaft",
+    "example": "In unserer Nachbarschaft grüßt man sich freundlich.",
+    "tip": "كل الأسماء المنتهية بـ -schaft مؤنثة دائماً (die).",
+    "related": [
+      "der Nachbar — الجار",
+      "die Nachbarin — الجارة"
+    ]
+  },
+  "fußgängerzone": {
+    "root": "zone",
+    "parts": "Fuß + Gänger + Zone",
+    "type": "noun",
+    "forms": "die Fußgängerzone · die Fußgängerzonen",
+    "prep": "in der / in die Fußgängerzone",
+    "example": "In der Fußgängerzone dürfen keine Autos fahren.",
+    "tip": "كلمة مركبة من ثلاثة أجزاء تأخذ أداة الجزء الأخير: die Zone.",
+    "related": [
+      "zu Fuß — سيراً على الأقدام",
+      "der Fußgänger — الماشي"
+    ]
+  },
+  "arbeitsweg": {
+    "root": "weg",
+    "parts": "Arbeit + s + Weg",
+    "type": "noun",
+    "forms": "der Arbeitsweg · die Arbeitswege",
+    "prep": "auf dem Arbeitsweg",
+    "example": "Mein Arbeitsweg mit der S-Bahn dauert zwanzig Minuten.",
+    "tip": "يأخذ أداة der Weg ← مذكر، مع حرف الربط -s-.",
+    "related": [
+      "die Arbeit — العمل",
+      "der Weg — الطريق",
+      "pendeln — يتنقل يومياً"
+    ]
+  },
+  "bescheinigung": {
+    "root": "schein",
+    "parts": "Be + schein + ig + ung",
+    "type": "noun",
+    "forms": "die Bescheinigung · die Bescheinigungen",
+    "prep": "—",
+    "example": "Das Bürgeramt stellt sofort eine Meldebescheinigung aus.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة دائماً (die).",
+    "related": [
+      "bescheinigen — يُصدر شهادة",
+      "die Meldebescheinigung — شهادة السكن"
+    ]
+  },
+  "ausfallen": {
+    "root": "fall",
+    "parts": "aus + fallen",
+    "type": "sep",
+    "forms": "fällt aus · fiel aus · ist ausgefallen",
+    "prep": "wegen + Gen./Dat. ausfallen",
+    "example": "Unser Zug ist heute leider ausgefallen.",
+    "tip": "في سياق الرحلات والمواعيد يعني \"أُلغي\" ويأخذ sein في Perfekt.",
+    "related": [
+      "der Ausfall — الإلغاء/العطل",
+      "der Zugausfall — إلغاء القطار"
+    ]
+  },
+  "umbuchen": {
+    "root": "buch",
+    "parts": "um + buchen",
+    "type": "sep",
+    "forms": "bucht um · buchte um · hat umgebucht",
+    "prep": "etwas auf + Akk. umbuchen",
+    "example": "Ich möchte mein Ticket auf morgen umbuchen.",
+    "tip": "البادئة um- هنا تفيد التغيير وتكون منفصلة ← hat umgebucht.",
+    "related": [
+      "buchen — يحجز",
+      "die Buchung — الحجز",
+      "die Umbuchung — تعديل الحجز"
+    ]
+  },
+  "übernachten": {
+    "root": "nacht",
+    "parts": "über + nachten",
+    "type": "non",
+    "forms": "übernachtet · übernachtete · hat übernachtet",
+    "prep": "in + Dat. / bei + Dat. übernachten",
+    "example": "Wir haben in einem gemütlichen Hotel übernachtet.",
+    "tip": "البادئة über- هنا غير منفصلة فلا نضع ge- ← hat übernachtet.",
+    "related": [
+      "die Nacht — الليل",
+      "die Übernachtung — المبيت"
+    ]
+  },
+  "anschlusszug": {
+    "root": "zug",
+    "parts": "Anschluss + Zug",
+    "type": "noun",
+    "forms": "der Anschlusszug · die Anschlusszüge",
+    "prep": "—",
+    "example": "Wegen der Verspätung erreichte ich meinen Anschlusszug nicht.",
+    "tip": "الجزء الأخير der Zug مذكر، والجمع بأوملاوت: die Züge.",
+    "related": [
+      "der Zug — القطار",
+      "der Anschluss — التوصيلة"
+    ]
+  },
+  "unterkunft": {
+    "root": "komm",
+    "parts": "Unter + kunft",
+    "type": "noun",
+    "forms": "die Unterkunft · die Unterkünfte",
+    "prep": "—",
+    "example": "Wir haben eine preiswerte Unterkunft am See gebucht.",
+    "tip": "مثل die Ankunft و die Auskunft: الأسماء المنتهية بـ -kunft مؤنثة دائماً (die).",
+    "related": [
+      "die Ankunft — الوصول",
+      "die Auskunft — الاستعلام"
+    ]
+  },
+  "stornierung": {
+    "root": "stornier",
+    "parts": "Stornier + ung",
+    "type": "noun",
+    "forms": "die Stornierung · die Stornierungen",
+    "prep": "—",
+    "example": "Eine kostenlose Stornierung ist bis zwei Tage vorher möglich.",
+    "tip": "الاسم من stornieren مع لاحقة -ung ← مؤنث دائماً (die).",
+    "related": [
+      "stornieren — يلغي حجزاً",
+      "kostenlos — مجاني"
+    ]
+  },
+  "sehenswürdigkeit": {
+    "root": "seh",
+    "parts": "Sehen + s + würdig + keit",
+    "type": "noun",
+    "forms": "die Sehenswürdigkeit · die Sehenswürdigkeiten",
+    "prep": "—",
+    "example": "Berlin hat viele berühmte Sehenswürdigkeiten.",
+    "tip": "حرفياً \"ما يستحق المشاهدة\"؛ تنتهي بـ -keit فهي مؤنثة دائماً (die).",
+    "related": [
+      "sehen — يرى",
+      "sehenswert — يستحق المشاهدة",
+      "besichtigen — يزور معلماً"
     ]
   }
 }

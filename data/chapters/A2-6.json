@@ -10,88 +10,2203 @@
       17,
       1
     ],
-    "rule": "عند وصف الأشياء نغيّر نهاية الصفة حسب الأداة والحالة: der schnelle Zug / einen schnellen Zug / mit dem schnellen Zug؛ صفة بعد أداة نكرة: ein schneller Zug. في المحطة اسأل عن اتجاه الرحلة، الذهاب والعودة والمواعيد.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "أتقن تصريف الصفات أمام الأسماء (Adjektivdeklination بعد أدوات المعرفة والنكرة وبدون أداة)، وأتقن مواقف المحطة والمطار والفندق وحجز التذاكر والتعامل مع التأخير وإلغاء الرحلات باستخدام الروابط الزمنية (`bevor, während, nachdem`).",
+    "rule": "تصريف الصفات: بعد أداة المعرفة (der/die/das) تأخذ الصفة `-e` في الحالات الأساسية الخمس (Nom. المفرد + Akk. المؤنث والمحايد) و`-en` في كل الباقي (بما فيها Dativ وAkk. المذكر والجمع!). بعد أداة النكرة (ein/eine/kein) تأخذ الصفة علامة الجنس في Nom./Akk. (`ein schneller Zug`, `ein ruhiges Zimmer`, `eine günstige Fahrkarte`) و`-en` في Dativ وAkk. المذكر (`einen schnellen Zug`, `mit einem direkten Zug`).",
     "words": [
       {
-        "de": "die Fahrkarte, -n",
-        "ar": "تذكرة"
+        "de": "die Fahrkarte",
+        "ar": "تذكرة سفر"
       },
       {
-        "de": "die Rückfahrt, -en",
+        "de": "die Hin- und Rückfahrt",
+        "ar": "رحلة ذهاب وعودة"
+      },
+      {
+        "de": "die Rückfahrt",
         "ar": "رحلة العودة"
       },
       {
-        "de": "der Schalter, -",
-        "ar": "شباك"
+        "de": "der Schalter",
+        "ar": "شباك التذاكر / الاستعلامات"
       },
       {
-        "de": "die Durchsage, -n",
-        "ar": "إعلان صوتي"
+        "de": "der Fahrkartenautomat",
+        "ar": "ماكينة تذاكر"
+      },
+      {
+        "de": "das Gleis",
+        "ar": "رصيف القطار"
+      },
+      {
+        "de": "der Bahnsteig",
+        "ar": "منصة الرصيف"
+      },
+      {
+        "de": "die Durchsage",
+        "ar": "إعلان صوتي في المحطة"
+      },
+      {
+        "de": "der Fahrplan",
+        "ar": "جدول مواعيد القطارات"
+      },
+      {
+        "de": "die Abfahrt",
+        "ar": "المغادرة / الانطلاق"
+      },
+      {
+        "de": "die Ankunft",
+        "ar": "الوصول"
+      },
+      {
+        "de": "der Anschlusszug",
+        "ar": "قطار التوصيل (بعد التبديل)"
+      },
+      {
+        "de": "die Verspätung",
+        "ar": "تأخير"
+      },
+      {
+        "de": "der Ausfall",
+        "ar": "إلغاء رحلة / عطل"
+      },
+      {
+        "de": "die Sitzplatzreservierung",
+        "ar": "حجز مقعد"
+      },
+      {
+        "de": "der Fensterplatz",
+        "ar": "مقعد بجانب النافذة"
+      },
+      {
+        "de": "das Abteil",
+        "ar": "مقصورة في القطار"
+      },
+      {
+        "de": "das Schließfach",
+        "ar": "خزانة أمانات في المحطة"
+      },
+      {
+        "de": "die Zugbindung",
+        "ar": "الارتباط بقطار محدد في التذكرة"
+      },
+      {
+        "de": "der Schaffner",
+        "ar": "كمساري القطار"
+      },
+      {
+        "de": "der Flughafen",
+        "ar": "مطار"
+      },
+      {
+        "de": "der Flug",
+        "ar": "رحلة جوية"
+      },
+      {
+        "de": "die Fluggesellschaft",
+        "ar": "شركة طيران"
+      },
+      {
+        "de": "die Bordkarte",
+        "ar": "بطاقة الصعود للطائرة"
+      },
+      {
+        "de": "das Gate",
+        "ar": "بوابة الصعود"
+      },
+      {
+        "de": "die Sicherheitskontrolle",
+        "ar": "التفتيش الأمني"
+      },
+      {
+        "de": "die Passkontrolle",
+        "ar": "جوازات السفر / فحص الجوازات"
+      },
+      {
+        "de": "das Gepäck",
+        "ar": "الأمتعة"
+      },
+      {
+        "de": "das Handgepäck",
+        "ar": "حقيبة اليد (داخل الطائرة)"
+      },
+      {
+        "de": "der Koffer",
+        "ar": "حقيبة سفر (شنطة)"
+      },
+      {
+        "de": "der Rucksack",
+        "ar": "حقيبة ظهر"
+      },
+      {
+        "de": "der Abflug",
+        "ar": "إقلاع الطائرة"
+      },
+      {
+        "de": "die Landung",
+        "ar": "هبوط الطائرة"
+      },
+      {
+        "de": "der Zoll",
+        "ar": "الجمارك"
+      },
+      {
+        "de": "der Zwischenstopp",
+        "ar": "ترانزيت / توقف مؤقت"
+      },
+      {
+        "de": "die Gepäckausgabe",
+        "ar": "سير استلام الأمتعة"
+      },
+      {
+        "de": "die Unterkunft",
+        "ar": "مكان إقامة / سكن سياحي"
+      },
+      {
+        "de": "die Rezeption",
+        "ar": "الاستقبال"
+      },
+      {
+        "de": "das Einzelzimmer",
+        "ar": "غرفة فردية"
+      },
+      {
+        "de": "das Doppelzimmer",
+        "ar": "غرفة مزدوجة"
+      },
+      {
+        "de": "die Übernachtung",
+        "ar": "مبيت (ليلة فندقية)"
+      },
+      {
+        "de": "die Halbpension",
+        "ar": "إقامة نصف شاملة (فطور + عشاء)"
+      },
+      {
+        "de": "das Frühstücksbuffet",
+        "ar": "بوفيه الإفطار"
+      },
+      {
+        "de": "die Zimmerkarte",
+        "ar": "بطاقة مفتاح الغرفة"
+      },
+      {
+        "de": "die Klimaanlage",
+        "ar": "تكييف الهواء"
+      },
+      {
+        "de": "die Heizung",
+        "ar": "تدفئة"
+      },
+      {
+        "de": "das Handtuch",
+        "ar": "منشفة / فوطة"
+      },
+      {
+        "de": "die Jugendherberge",
+        "ar": "بيت شباب (هوستل)"
+      },
+      {
+        "de": "die Ferienwohnung",
+        "ar": "شقة سياحية للعطلات"
+      },
+      {
+        "de": "die Aussicht",
+        "ar": "إطلالة / منظر"
+      },
+      {
+        "de": "der Aufzug",
+        "ar": "مصعد"
+      },
+      {
+        "de": "die Buchungsbestätigung",
+        "ar": "تأكيد الحجز"
+      },
+      {
+        "de": "die Stornierung",
+        "ar": "إلغاء الحجز"
+      },
+      {
+        "de": "die Beschwerde",
+        "ar": "شكوى"
+      },
+      {
+        "de": "das Reiseziel",
+        "ar": "وجهة السفر"
+      },
+      {
+        "de": "die Sehenswürdigkeit",
+        "ar": "معلم سياحي"
+      },
+      {
+        "de": "die Stadtführung",
+        "ar": "جولة سياحية إرشادية بالمدينة"
+      },
+      {
+        "de": "der Reiseführer",
+        "ar": "دليل سياحي (كتاب أو مرشد)"
+      },
+      {
+        "de": "der Stadtplan",
+        "ar": "خريطة المدينة"
+      },
+      {
+        "de": "der Ausflug",
+        "ar": "رحلة قصيرة / نزهة"
+      },
+      {
+        "de": "der Strand",
+        "ar": "شاطئ"
+      },
+      {
+        "de": "die Insel",
+        "ar": "جزيرة"
+      },
+      {
+        "de": "die Grenze",
+        "ar": "حدود دولية"
+      },
+      {
+        "de": "die Reiseversicherung",
+        "ar": "تأمين السفر"
+      },
+      {
+        "de": "die Ermäßigung",
+        "ar": "خصم / تخفيض (تذاكر)"
+      },
+      {
+        "de": "der Sparpreis",
+        "ar": "سعر التوفير (حجز مبكر)"
+      },
+      {
+        "de": "das Souvenir",
+        "ar": "تذكار سياحي"
+      },
+      {
+        "de": "die Erholung",
+        "ar": "استجمام / راحة"
+      },
+      {
+        "de": "buchen",
+        "ar": "يحجز (رحلة/فندق)"
+      },
+      {
+        "de": "reservieren",
+        "ar": "يحجز (مقعد/طاولة)"
+      },
+      {
+        "de": "stornieren",
+        "ar": "يلغي حجزاً"
+      },
+      {
+        "de": "umbuchen",
+        "ar": "يعدّل الحجز لوقت آخر"
+      },
+      {
+        "de": "abfahren",
+        "ar": "ينطلق (قطار/حافلة)"
+      },
+      {
+        "de": "ankommen",
+        "ar": "يصل"
+      },
+      {
+        "de": "umsteigen",
+        "ar": "يبدّل القطار / المواصلات"
+      },
+      {
+        "de": "einsteigen",
+        "ar": "يركب (قطار/حافلة)"
+      },
+      {
+        "de": "aussteigen",
+        "ar": "ينزل من (قطار/حافلة)"
       },
       {
         "de": "den Zug verpassen",
         "ar": "يفوته القطار"
+      },
+      {
+        "de": "ausfallen",
+        "ar": "يُلغى (قطار/رحلة)"
+      },
+      {
+        "de": "sich verspäten",
+        "ar": "يتأخر"
+      },
+      {
+        "de": "abfliegen",
+        "ar": "يُقلع (الطائرة)"
+      },
+      {
+        "de": "landen",
+        "ar": "تهبط (الطائرة)"
+      },
+      {
+        "de": "einchecken",
+        "ar": "يسجل الدخول (فندق/مطار)"
+      },
+      {
+        "de": "auschecken",
+        "ar": "يسجل المغادرة من الفندق"
+      },
+      {
+        "de": "packen",
+        "ar": "يحزم الحقيبة"
+      },
+      {
+        "de": "übernachten",
+        "ar": "يبيت (في فندق/عند صديق)"
+      },
+      {
+        "de": "besichtigen",
+        "ar": "يزور معلماً سياحياً"
+      },
+      {
+        "de": "entdecken",
+        "ar": "يكتشف"
+      },
+      {
+        "de": "sich informieren über + Akk.",
+        "ar": "يستعلم عن"
+      },
+      {
+        "de": "sich beschweren über + Akk.",
+        "ar": "يشتكي من"
+      },
+      {
+        "de": "mitnehmen",
+        "ar": "يأخذ معه"
+      },
+      {
+        "de": "sich erholen",
+        "ar": "يستجم / يرتاح"
+      },
+      {
+        "de": "direkt",
+        "ar": "مباشر (بدون تبديل)"
+      },
+      {
+        "de": "bequem",
+        "ar": "مريح"
+      },
+      {
+        "de": "schnell",
+        "ar": "سريع"
+      },
+      {
+        "de": "preiswert",
+        "ar": "ذو سعر جيد مقابل القيمة"
+      },
+      {
+        "de": "ausgebucht",
+        "ar": "محجوز بالكامل"
+      },
+      {
+        "de": "frei",
+        "ar": "متاح / فارغ"
+      },
+      {
+        "de": "besetzt",
+        "ar": "مشغول / محجوز"
+      },
+      {
+        "de": "verspätet",
+        "ar": "متأخر"
+      },
+      {
+        "de": "früh",
+        "ar": "مبكر"
+      },
+      {
+        "de": "spät",
+        "ar": "متأخر"
+      },
+      {
+        "de": "gemütlich",
+        "ar": "دافئ ومريح"
+      },
+      {
+        "de": "hell",
+        "ar": "مضيء / مشرق"
+      },
+      {
+        "de": "schwer",
+        "ar": "ثقيل"
+      },
+      {
+        "de": "leicht",
+        "ar": "خفيف"
+      },
+      {
+        "de": "historisch",
+        "ar": "تاريخي"
+      },
+      {
+        "de": "berühmt",
+        "ar": "مشهور"
+      },
+      {
+        "de": "spannend",
+        "ar": "مشوق / مثير للاهتمام"
+      },
+      {
+        "de": "anstrengend",
+        "ar": "مرهق / متعب"
+      },
+      {
+        "de": "entspannt",
+        "ar": "مسترخٍ / مريح"
+      },
+      {
+        "de": "spontan",
+        "ar": "عفوي / بدون تخطيط طويل"
       }
+    ],
+    "grammarSections": [
+      [
+        "Adjektivdeklination nach dem bestimmten Artikel (der / die / das)",
+        "أسهل قاعدة لتصريف الصفات بعد أداة المعرفة (`der, die, das, dieser, welcher`): هناك نهايتان فقط: **`-e`** في 5 مواضع فقط (`der schnelle Zug`, `die günstige Karte`, `das ruhige Zimmer` في Nominativ + `die günstige Karte`, `das ruhige Zimmer` في Akkusativ)، و**`-en`** في جميع المواضع الأخرى (مفعول به مذكر `den schnellen Zug`، كل Dativ `mit dem schnellen Zug`، وكل الجمع `die schnellen Züge`)!",
+        "Der schnelle Zug fährt pünktlich. | Ich nehme den schnellen Zug. | Wir fahren mit dem schnellen Zug. | Die neuen Sitze sind sehr bequem."
+      ],
+      [
+        "Adjektivdeklination nach dem unbestimmten Artikel (ein / eine / kein / mein)",
+        "بعد `ein / kein / mein` (حيث لا تظهر علامة الجنس على `ein` للمذكر والمحايد)، تتحمل الصفة إظهار الجنس: مذكر Nominativ **`-er`** (`ein schneller Zug`), محايد Nom./Akk. **`-es`** (`ein ruhiges Zimmer`), مؤنث Nom./Akk. **`-e`** (`eine günstige Fahrkarte`). وفي Akkusativ المذكر وكل Dativ وكل الجمع تأخذ **`-en`** (`einen frühen Zug`, `mit einem direkten Zug`, `keine freien Plätze`).",
+        "Ein direkter Zug ist am bequemsten. | Ich suche ein ruhiges Zimmer. | Ich möchte eine günstige Fahrkarte. | Wir fahren mit einem frühen Zug."
+      ],
+      [
+        "Adjektivdeklination ohne Artikel (Nullartikel)",
+        "عند عدم وجود أداة قبل الاسم (كما في العبارات والجمع غير المعرف والسوائل)، تأخذ الصفة نهاية أداة المعرفة نفسها: `frischer Kaffee` (der → -er), `gute Reise!` (die → -e), `kaltes Wasser` (das → -es), `günstige Hotels` (Pl. → -e)، وفي Dativ: `mit kaltem Wasser`, `bei schönem Wetter`.",
+        "Gute Reise und schönen Urlaub! | Bei schönem Wetter fahren wir ans Meer. | Morgens gibt es frischen Kaffee und warmes Brot. | Wir suchen günstige Hotels im Zentrum."
+      ],
+      [
+        "Temporale Präpositionen bei Reiseplänen (am, um, von … bis, vor, nach, seit, in)",
+        "للوقت والتخطيط: `um` للساعة (`um 10 Uhr`), `am` للأيام وأجزاء اليوم (`am Samstag`), `im` للشهور والفصول (`im Juli`), و**`vor / nach / seit / in` تأخذ Dativ دائماً** (`vor dem Abflug`, `nach der Ankunft`, `in zwei Tagen`, `seit einer Stunde`).",
+        "Der Zug fährt um 10:15 Uhr ab. | Zwei Stunden vor dem Abflug sind wir am Flughafen. | Nach der Landung holen wir das Gepäck ab. | In drei Tagen beginnt mein Urlaub!"
+      ],
+      [
+        "Zeitliche Nebensätze: bevor & während (Verb am Ende)",
+        "نستخدم `bevor` (قبل أن) لربط حدثين متتاليين، و`während` (أثناء / بينما) لحدثين متزامنين. كلاهما يفتح جملة فرعية (Nebensatz) فيذهب الفعل المصرف إلى آخر الجملة.",
+        "Bevor der Zug abfährt, kaufe ich noch einen Kaffee. | Prüfe das Gleis, bevor du einsteigst! | Während wir auf den Zug warten, hören wir eine Durchsage. | Während er fährt, liest er seinen Reiseführer."
+      ],
+      [
+        "Reiseverben im Perfekt: sein (Bewegung) vs. haben",
+        "معظم أفعال الحركة والانتقال في السفر تأخذ **`sein`** في Perfekt: `ist abgefahren`, `ist angekommen`, `ist umgestiegen`, `ist eingestiegen`, `ist ausgestiegen`, `ist abgeflogen`, `ist gelandet`, `ist ausgefallen` (تغير حال!). أما أفعال الحجز والمواقف فتأخذ **`haben`**: `hat gebucht`, `hat verpasst`, `hat storniert`, `hat übernachtet`.",
+        "Wir sind in Köln umgestiegen. | Der Zug ist leider ausgefallen! | Ich habe meinen Anschlusszug verpasst. | Wir haben im kleinen Hotel übernachtet."
+      ],
+      [
+        "Probleme & Reklamationen am Schalter / im Hotel",
+        "عند التأخير أو عطل في الغرفة، استخدم صيغة مهذبة ومحددة: اذكر المشكلة بوضوح (`Leider funktioniert … nicht`, `Mein Zug ist ausgefallen`) ثم اطلب حلاً بـ Konjunktiv II (`Könnten Sie … prüfen / umbuchen / tauschen?`).",
+        "Entschuldigung, mein Zug hat Verspätung – gilt meine Karte für den nächsten Zug? | Leider funktioniert die Heizung in unserem Zimmer nicht. | Könnten wir bitte ein ruhigeres Zimmer bekommen?"
+      ]
+    ],
+    "verbTable": [
+      [
+        "buchen",
+        "hat gebucht",
+        "يحجز رحلة/فندق"
+      ],
+      [
+        "reservieren",
+        "hat reserviert",
+        "يحجز مقعداً"
+      ],
+      [
+        "stornieren",
+        "hat storniert",
+        "يلغي حجزاً"
+      ],
+      [
+        "umbuchen",
+        "hat umgebucht",
+        "يعدّل الحجز"
+      ],
+      [
+        "abfahren",
+        "ist abgefahren",
+        "ينطلق (قطار/باص)"
+      ],
+      [
+        "ankommen",
+        "ist angekommen",
+        "يصل"
+      ],
+      [
+        "umsteigen",
+        "ist umgestiegen",
+        "يبدّل المواصلات"
+      ],
+      [
+        "einsteigen",
+        "ist eingestiegen",
+        "يركب"
+      ],
+      [
+        "aussteigen",
+        "ist ausgestiegen",
+        "ينزل"
+      ],
+      [
+        "verpassen",
+        "hat verpasst",
+        "يفوته (قطار/طائرة)"
+      ],
+      [
+        "ausfallen",
+        "ist ausgefallen",
+        "يُلغى (رحلة/قطار)"
+      ],
+      [
+        "sich verspäten",
+        "hat sich verspätet",
+        "يتأخر"
+      ],
+      [
+        "abfliegen",
+        "ist abgeflogen",
+        "يُقلع"
+      ],
+      [
+        "landen",
+        "ist gelandet",
+        "يهبط"
+      ],
+      [
+        "einchecken",
+        "hat eingecheckt",
+        "يسجل الدخول"
+      ],
+      [
+        "auschecken",
+        "hat ausgecheckt",
+        "يسجل المغادرة"
+      ],
+      [
+        "packen",
+        "hat gepackt",
+        "يحزم الحقيبة"
+      ],
+      [
+        "auspacken",
+        "hat ausgepackt",
+        "يفرغ الحقيبة"
+      ],
+      [
+        "übernachten",
+        "hat übernachtet",
+        "يبيت"
+      ],
+      [
+        "besichtigen",
+        "hat besichtigt",
+        "يزور معلماً سياحياً"
+      ],
+      [
+        "entdecken",
+        "hat entdeckt",
+        "يكتشف"
+      ],
+      [
+        "sich informieren",
+        "hat sich informiert",
+        "يستعلم"
+      ],
+      [
+        "sich beschweren",
+        "hat sich beschwert",
+        "يشتكي"
+      ],
+      [
+        "mitnehmen",
+        "hat mitgenommen",
+        "يأخذ معه"
+      ],
+      [
+        "kontrollieren",
+        "hat kontrolliert",
+        "يفحص / يفتش"
+      ],
+      [
+        "aufheben",
+        "hat aufgehoben",
+        "يلغي قيداً (الارتباط بقطار)"
+      ],
+      [
+        "sich erholen",
+        "hat sich erholt",
+        "يستجم"
+      ],
+      [
+        "wandern",
+        "ist gewandert",
+        "يتنزه مشياً في الطبيعة"
+      ]
     ],
     "examples": [
       {
-        "de": "Ich nehme einen frühen Zug.",
-        "ar": "سأستقل قطارًا مبكرًا."
+        "de": "Ich möchte bitte eine günstige Fahrkarte für den nächsten Zug nach Mainz.",
+        "ar": "أريد من فضلك تذكرة مناسبة السعر للقطار القادم إلى ماينتس."
       },
       {
-        "de": "Wir fahren mit dem nächsten Zug.",
-        "ar": "نسافر بالقطار التالي."
+        "de": "Wir fahren morgen früh mit einem direkten Zug ohne Umsteigen.",
+        "ar": "نسافر صباح الغد بقطار مباشر بدون تبديل."
+      },
+      {
+        "de": "Ich habe ein ruhiges Einzelzimmer mit Balkon gebucht.",
+        "ar": "لقد حجزت غرفة فردية هادئة مع شرفة."
+      },
+      {
+        "de": "Bevor wir zum Flughafen fahren, prüfen wir noch einmal alle Dokumente.",
+        "ar": "قبل أن نذهب إلى المطار نراجع جميع المستندات مرة أخرى."
+      },
+      {
+        "de": "Leider ist unser Anschlusszug ausgefallen, deshalb kommen wir später an.",
+        "ar": "للأسف أُلغي قطار التوصيل الخاص بنا، لذلك سنصل متأخرين."
+      },
+      {
+        "de": "Nach einer langen Fahrt haben wir uns am Meer wunderbar erholt.",
+        "ar": "بعد رحلة طويلة استجممنا بشكل رائع على البحر."
       }
     ],
     "quiz": [
       {
-        "stem": "Ich möchte eine ___ Fahrkarte. (günstig)",
+        "stem": "Ich möchte eine ___ Fahrkarte nach Köln. (günstig)",
         "correct": "günstige",
         "options": [
           "günstige",
           "günstigen",
           "günstiger"
         ],
-        "why": "eine + اسم مؤنث في Akkusativ: -e."
+        "whyDe": "Nach „eine“ (Feminin Akkusativ) endet das Adjektiv auf „-e“: eine günstige Fahrkarte.",
+        "why": "بعد eine مع الاسم المؤنث في Akkusativ تأخذ الصفة النهاية -e."
       },
       {
-        "stem": "Wir fahren mit dem ___ Zug. (neu)",
+        "stem": "Wir fahren morgen mit dem ___ Zug. (neu)",
         "correct": "neuen",
         "options": [
           "neuen",
           "neue",
           "neues"
         ],
-        "why": "في Dativ بعد dem: -en."
+        "whyDe": "Nach „dem“ (Dativ) endet das Adjektiv immer auf „-en“: mit dem neuen Zug.",
+        "why": "بعد dem (Dativ) تأخذ الصفة دائماً النهاية -en."
+      },
+      {
+        "stem": "Ich habe einen ___ Zug um sechs Uhr genommen. (früh)",
+        "correct": "frühen",
+        "options": [
+          "frühen",
+          "früher",
+          "frühe"
+        ],
+        "whyDe": "Maskulin Akkusativ („einen … Zug“) hat immer die Endung „-en“.",
+        "why": "مع المذكر في Akkusativ (einen) تأخذ الصفة دائماً -en."
+      },
+      {
+        "stem": "Das ist ein ___ Zug ohne Umsteigen! (schnell)",
+        "correct": "schneller",
+        "options": [
+          "schneller",
+          "schnellen",
+          "schnelle"
+        ],
+        "whyDe": "Maskulin Nominativ nach „ein“ zeigt das Genus an der Endung: „ein schneller Zug“.",
+        "why": "المذكر في Nominativ بعد ein يأخذ النهاية -er."
+      },
+      {
+        "stem": "Wir suchen ein ___ Hotelzimmer für zwei Nächte. (ruhig)",
+        "correct": "ruhiges",
+        "options": [
+          "ruhiges",
+          "ruhige",
+          "ruhigen"
+        ],
+        "whyDe": "Neutral Akkusativ nach „ein“ zeigt „-es“: „ein ruhiges Hotelzimmer“.",
+        "why": "المحايد بعد ein في Nom./Akk. يأخذ النهاية -es."
+      },
+      {
+        "stem": "Der ___ Zug nach Berlin fährt von Gleis vier ab. (direkt)",
+        "correct": "direkte",
+        "options": [
+          "direkte",
+          "direkter",
+          "direkten"
+        ],
+        "whyDe": "Nach bestimmtem Artikel „der“ im Nominativ steht „-e“: der direkte Zug.",
+        "why": "بعد أداة المعرفة der في Nominativ تأخذ الصفة النهاية -e فقط."
+      },
+      {
+        "stem": "Die ___ Sitze im ICE sind sehr komfortabel. (bequem)",
+        "correct": "bequemen",
+        "options": [
+          "bequemen",
+          "bequeme",
+          "bequemer"
+        ],
+        "whyDe": "Im Plural nach bestimmtem Artikel („die“) steht immer „-en“.",
+        "why": "في الجمع بعد أداة المعرفة die تأخذ الصفة دائماً -en."
+      },
+      {
+        "stem": "In diesem Abteil gibt es leider keine ___ Plätze mehr. (frei)",
+        "correct": "freien",
+        "options": [
+          "freien",
+          "freie",
+          "freier"
+        ],
+        "whyDe": "Im Plural nach „keine“ steht immer „-en“: keine freien Plätze.",
+        "why": "في الجمع بعد keine تأخذ الصفة النهاية -en."
+      },
+      {
+        "stem": "Bei ___ Wetter machen wir einen Ausflug an den See. (schön)",
+        "correct": "schönem",
+        "options": [
+          "schönem",
+          "schönen",
+          "schönes"
+        ],
+        "whyDe": "Ohne Artikel im Dativ Neutral („das Wetter“) übernimmt das Adjektiv „-em“: bei schönem Wetter.",
+        "why": "بدون أداة في Dativ مع المحايد (das Wetter) تأخذ الصفة النهاية -em."
+      },
+      {
+        "stem": "Ich wünsche dir eine ___ Reise! (gut)",
+        "correct": "gute",
+        "options": [
+          "gute",
+          "guten",
+          "guter"
+        ],
+        "whyDe": "Feminin Akkusativ nach „eine“: eine gute Reise.",
+        "why": "مؤنث Akkusativ بعد eine يأخذ -e."
+      },
+      {
+        "stem": "Wir sind in Frankfurt auf Gleis zwölf ___. (umsteigen)",
+        "correct": "umgestiegen",
+        "options": [
+          "umgestiegen",
+          "geumsteigen",
+          "umgesteigt"
+        ],
+        "whyDe": "Trennbares Bewegungsverb mit „sein“: „ist umgestiegen“.",
+        "why": "فعل حركة منفصل شاذ في Perfekt مع sein: umgestiegen."
+      },
+      {
+        "stem": "Wegen einer Störung ___ der Zug um 9 Uhr leider ausgefallen.",
+        "correct": "ist",
+        "options": [
+          "ist",
+          "hat",
+          "war"
+        ],
+        "whyDe": "„ausfallen“ bildet das Perfekt mit „sein“: ist ausgefallen.",
+        "why": "الفعل ausfallen يأخذ sein في زمن Perfekt."
+      },
+      {
+        "stem": "Oh nein, ich habe wegen des Staus meinen Anschlusszug ___! (verpassen)",
+        "correct": "verpasst",
+        "options": [
+          "verpasst",
+          "geverpasst",
+          "verpassen"
+        ],
+        "whyDe": "Untrennbare Vorsilbe „ver-“ → kein „ge-“: „hat verpasst“.",
+        "why": "البادئة ver- غير منفصلة فلا نضيف ge-: verpasst."
+      },
+      {
+        "stem": "Unsere Maschine ist pünktlich um acht Uhr ___. (abfliegen)",
+        "correct": "abgeflogen",
+        "options": [
+          "abgeflogen",
+          "geabfliegen",
+          "abgefliegt"
+        ],
+        "whyDe": "Trennbares starkes Verb: „ab- + ge- + flogen“.",
+        "why": "فعل منفصل شاذ: abgeflogen."
+      },
+      {
+        "stem": "___ der Zug abfährt, kaufe ich mir noch schnell eine Flasche Wasser.",
+        "correct": "Bevor",
+        "options": [
+          "Bevor",
+          "Während",
+          "Seit"
+        ],
+        "whyDe": "Zeitliche Reihenfolge (erst Wasser kaufen, dann Abfahrt) → „Bevor“.",
+        "why": "للحدث الذي يسبق حدثاً آخر نستخدم Bevor."
+      },
+      {
+        "stem": "___ wir auf das Boarding warten, lesen wir die Nachrichten.",
+        "correct": "Während",
+        "options": [
+          "Während",
+          "Bevor",
+          "Bis"
+        ],
+        "whyDe": "Zwei gleichzeitige Handlungen → „Während“.",
+        "why": "لحدثين متزامنين في نفس الوقت نستخدم Während."
+      },
+      {
+        "stem": "Zwei Stunden ___ dem Abflug sollten Sie am Flughafen sein.",
+        "correct": "vor",
+        "options": [
+          "vor",
+          "seit",
+          "nach"
+        ],
+        "whyDe": "Zeitlich davor + Dativ: „vor dem Abflug“.",
+        "why": "قبل الإقلاع بساعتين: vor dem Abflug (Dativ)."
+      },
+      {
+        "stem": "Nach ___ Landung gehen wir direkt zur Gepäckausgabe.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "whyDe": "„nach“ verlangt Dativ: die Landung → nach der Landung.",
+        "why": "nach يأخذ Dativ دائماً: die Landung ← der Landung."
+      },
+      {
+        "stem": "Wichtige Medikamente und der Reisepass gehören immer ins ___.",
+        "correct": "Handgepäck",
+        "options": [
+          "Handgepäck",
+          "Schließfach",
+          "Gleis"
+        ],
+        "whyDe": "Was man während des Flugs oder bei Kofferverlust braucht, kommt ins Handgepäck.",
+        "why": "الأدوية والمستندات المهمة تُوضع دائماً في حقيبة اليد (Handgepäck)."
+      },
+      {
+        "stem": "Wenn der gebuchte Zug ausfällt, wo informiert man sich am Bahnhof über Alternativen?",
+        "correct": "Am Schalter",
+        "options": [
+          "Am Schalter",
+          "Im Handgepäck",
+          "Am Strand"
+        ],
+        "whyDe": "Am Infoschalter / Fahrkartenschalter erhält man Hilfe und Alternativverbindungen.",
+        "why": "يُستعلم عن البدائل عند شباك الخدمة/التذاكر (am Schalter)."
+      },
+      {
+        "stem": "Bis 48 Stunden vor der Anreise ist eine kostenlose ___ des Hotelzimmers möglich.",
+        "correct": "Stornierung",
+        "options": [
+          "Stornierung",
+          "Durchsage",
+          "Landung"
+        ],
+        "whyDe": "Das Absagen einer Buchung heißt „Stornierung“.",
+        "why": "إلغاء الحجز يُسمى die Stornierung."
+      },
+      {
+        "stem": "Ich habe meinen Flug wegen Krankheit auf nächste Woche ___.",
+        "correct": "umgebucht",
+        "options": [
+          "umgebucht",
+          "ausgecheckt",
+          "gepackt"
+        ],
+        "whyDe": "Einen Flug auf ein anderes Datum ändern = „umbuchen“.",
+        "why": "تعديل موعد التذكرة لوقت آخر هو umbuchen."
+      },
+      {
+        "stem": "Der Gast hat sich an der Rezeption höflich ___ die kaputte Heizung beschwert.",
+        "correct": "über",
+        "options": [
+          "über",
+          "auf",
+          "mit"
+        ],
+        "whyDe": "Feste Verbindung: „sich beschweren über + Akk.“.",
+        "why": "التركيبة الثابتة هي sich beschweren über + Akk."
+      },
+      {
+        "stem": "Bitte informieren Sie sich rechtzeitig ___ eventuelle Gleisänderungen.",
+        "correct": "über",
+        "options": [
+          "über",
+          "an",
+          "zu"
+        ],
+        "whyDe": "Feste Verbindung: „sich informieren über + Akk.“.",
+        "why": "التركيبة الثابتة هي sich informieren über + Akk."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Gleis wurde kurzfristig geändert.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Gleis“ ist neutral (Plural: die Gleise).",
+        "why": "das Gleis محايد وجمعه die Gleise."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Unterkunft liegt direkt am Meer.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "„die Unterkunft“ ist feminin (wie „die Ankunft“).",
+        "why": "die Unterkunft مؤنثة مثل die Ankunft."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Anschlusszug wartet leider nicht.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Zug“ ist maskulin → auch „der Anschlusszug“.",
+        "why": "الكلمة المركبة تأخذ أداة der Zug ← مذكر."
+      },
+      {
+        "stem": "Bis 11 Uhr müssen alle Gäste an der Rezeption ___.",
+        "correct": "auschecken",
+        "options": [
+          "auschecken",
+          "einchecken",
+          "umsteigen"
+        ],
+        "whyDe": "Beim Verlassen des Hotels checkt man aus („auschecken“).",
+        "why": "تسجيل المغادرة من الفندق هو auschecken."
       }
     ],
-    "speaking": "احجز تذكرة ذهاب وعودة: الوجهة، التاريخ، الساعة، السعر.",
-    "writing": "اكتب رسالة لشخص ينتظرك واشرح تأخر القطار.",
-    "model": "Hallo, mein Zug hat Verspätung. Ich komme erst um 18 Uhr an. Bitte warte nicht am Bahnhof.",
-    "listening": "Der Zug nach Mainz fährt um zehn Uhr von Gleis vier. Er hat heute zwanzig Minuten Verspätung.",
+    "speaking": "تدرّب بصوت عالٍ على حجز تذكرة ذهاب وعودة في الشباك (`am Schalter`): اذكر الوجهة، التاريخ، تفضيلك لقطار مباشر أو مبكر (مع صفة مصرّفة)، واسأل عن السعر والرصيف وحجز المقعد.",
+    "writing": "اكتب رسالة (65–90 كلمة) لصديق ينتظرك في المحطة تخبره فيها أن قطارك الأول تأخر وفاتك قطار التوصيل، وتشرح له موعد وصولك الجديد بالقطار التالي وماذا يفعل ريثما تصل.",
+    "model": "Hallo Lukas, tut mir wirklich sehr leid, aber ich komme heute leider später an! Mein früher Zug aus Frankfurt hatte wegen einer technischen Störung dreißig Minuten Verspätung, und deshalb habe ich meinen Anschlusszug in Mannheim verpasst. Am Schalter habe ich erfahren, dass meine Fahrkarte auch für den nächsten direkten ICE gilt. Ich fahre jetzt mit dem schnellen Zug um 17:20 Uhr weiter und komme voraussichtlich um 18:45 Uhr an. Bitte warte nicht am kalten Bahnsteig – wir können uns gern direkt im kleinen Café gegenüber dem Bahnhof treffen! Bis gleich, Tariq",
+    "listening": "Achtung, eine wichtige Durchsage auf Gleis vier: Der Intercity-Express 518 nach Mainz und Frankfurt, planmäßige Abfahrt um 10:05 Uhr, hat heute wegen einer Signalstörung voraussichtlich zwanzig Minuten Verspätung. Außerdem beachten Sie bitte eine Gleisänderung: Der Zug fährt heute nicht von Gleis vier, sondern von Gleis sieben ab. Reisende mit einer gebuchten Fahrkarte und Zugbindung nach Frankfurt können bei einer zu erwartenden Verspätung von mehr als zwanzig Minuten auch den nächsten Regional-Express um 10:18 Uhr von Gleis zwei nutzen. Wir bitten um Entschuldigung für die Unannehmlichkeiten und wünschen Ihnen trotzdem eine angenehme Weiterreise.",
     "listenQ": {
-      "stem": "Wann fährt er regulär?",
-      "correct": "Um zehn Uhr.",
+      "stem": "Von welchem Gleis fährt der ICE 518 heute ab?",
+      "correct": "Von Gleis sieben.",
       "options": [
-        "Um zehn Uhr.",
-        "Um vier Uhr.",
-        "Um zwanzig Uhr."
+        "Von Gleis sieben.",
+        "Von Gleis vier.",
+        "Von Gleis zwei."
       ],
-      "why": "موعده الأصلي العاشرة."
+      "whyDe": "In der Durchsage wird eine Gleisänderung angesagt: statt Gleis vier fährt der Zug von Gleis sieben ab.",
+      "why": "تم تغيير الرصيف ليغادر القطار من الرصيف السابع بدل الرابع."
     },
-    "reading": {
-      "text": "Ihre Fahrkarte gilt nur für den gebuchten Zug. Wenn dieser ausfällt, informieren Sie sich bitte am Schalter über die nächste Verbindung.",
-      "q": {
-        "stem": "Was soll man bei einem Ausfall tun?",
-        "correct": "Sich am Schalter informieren.",
+    "listenQuestions": [
+      {
+        "stem": "Wann sollte der ICE 518 eigentlich planmäßig abfahren?",
+        "correct": "Um 10:05 Uhr.",
         "options": [
-          "Sich am Schalter informieren.",
-          "Eine neue Reise buchen ohne Rückfrage.",
-          "Zu Hause bleiben."
+          "Um 10:05 Uhr.",
+          "Um 10:18 Uhr.",
+          "Um 10:25 Uhr."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Die planmäßige Abfahrt war 10:05 Uhr.",
+        "why": "موعد الانطلاق الأصلي الساعة 10:05."
+      },
+      {
+        "stem": "Warum hat der Zug heute Verspätung?",
+        "correct": "Wegen einer Signalstörung.",
+        "options": [
+          "Wegen einer Signalstörung.",
+          "Wegen starken Schneefalls.",
+          "Wegen einer Passkontrolle."
+        ],
+        "whyDe": "Die Durchsage nennt eine Signalstörung als Grund.",
+        "why": "بسبب عطل في الإشارات (Signalstörung)."
+      },
+      {
+        "stem": "Welche Alternative wird für Reisende nach Frankfurt genannt?",
+        "correct": "Der nächste Regional-Express um 10:18 Uhr von Gleis zwei.",
+        "options": [
+          "Der nächste Regional-Express um 10:18 Uhr von Gleis zwei.",
+          "Ein kostenloses Hotelzimmer am Bahnhof.",
+          "Ein Flug vom nächsten Flughafen."
+        ],
+        "whyDe": "Sie können den Regional-Express um 10:18 Uhr von Gleis zwei nutzen.",
+        "why": "يمكنهم ركوب القطار الإقليمي الساعة 10:18 من الرصيف الثاني."
+      },
+      {
+        "stem": "Ab wie viel Minuten erwarteter Verspätung wird laut Durchsage die Zugbindung gelockert?",
+        "correct": "Bei mehr als zwanzig Minuten Verspätung.",
+        "options": [
+          "Bei mehr als zwanzig Minuten Verspätung.",
+          "Schon bei fünf Minuten Verspätung.",
+          "Erst ab zwei Stunden Verspätung."
+        ],
+        "whyDe": "Im Text heißt es: „bei einer zu erwartenden Verspätung von mehr als zwanzig Minuten“.",
+        "why": "عند توقع تأخير يزيد عن عشرين دقيقة."
       }
-    }
+    ],
+    "reading": {
+      "text": "Stressfrei mit der Bahn reisen: Praktische Tipps für unterwegs\n\nZugreisen in Deutschland sind eine umweltfreundliche und bequeme Möglichkeit, neue Städte zu entdecken. Wer rechtzeitig plant, kann dabei sogar viel Geld sparen. Ein wichtiger Tipp: Buchen Sie Ihre Fahrkarte nach Möglichkeit einige Wochen vor der Abreise, denn dann sind günstige Sparpreise noch verfügbar. Beachten Sie allerdings, dass ein Sparpreis meistens eine Zugbindung hat – Ihre Karte gilt dann zunächst nur für den gebuchten Fernzug.\n\nWas tun, wenn der Zug Verspätung hat oder ganz ausfällt? Keine Panik! Sobald am Zielbahnhof eine Verspätung von mindestens zwanzig Minuten zu erwarten ist, wird die Zugbindung automatisch aufgehoben, und Sie dürfen den nächsten passenden Zug nehmen. Trotzdem lohnt es sich, die Bahn-App auf dem Smartphone zu haben, um Gleisänderungen sofort zu sehen. Außerdem empfiehlt es sich, an Freitagnachmittagen und Sonntagen einen festen Sitzplatz zu reservieren und immer etwas Wasser sowie ein Ladegerät im leichten Handgepäck dabeizuhaben.",
+      "q": {
+        "stem": "Was passiert, wenn am Zielbahnhof mindestens zwanzig Minuten Verspätung zu erwarten sind?",
+        "correct": "Die Zugbindung wird aufgehoben und man darf den nächsten passenden Zug nehmen.",
+        "options": [
+          "Die Zugbindung wird aufgehoben und man darf den nächsten passenden Zug nehmen.",
+          "Man muss eine komplett neue Fahrkarte kaufen.",
+          "Die Reise wird automatisch storniert."
+        ],
+        "whyDe": "Ab 20 Minuten erwarteter Verspätung entfällt die Zugbindung.",
+        "why": "يُرفع قيد الارتباط بالقطار المحدد ويحق لك ركوب القطار المناسب التالي."
+      },
+      "questions": [
+        {
+          "stem": "Wie kann man bei Bahnreisen in Deutschland laut Text viel Geld sparen?",
+          "correct": "Indem man die Fahrkarte einige Wochen vor der Abreise zum Sparpreis bucht.",
+          "options": [
+            "Indem man die Fahrkarte einige Wochen vor der Abreise zum Sparpreis bucht.",
+            "Indem man immer erst im Zug bezahlt.",
+            "Indem man ohne Sitzplatz im Abteil steht."
+          ],
+          "whyDe": "Frühzeitiges Buchen ermöglicht günstige Sparpreise.",
+          "why": "بحجز التذكرة قبل السفر بعدة أسابيع للاستفادة من أسعار التوفير."
+        },
+        {
+          "stem": "Was bedeutet „Zugbindung“ bei einem Sparpreis-Ticket?",
+          "correct": "Die Fahrkarte gilt regulär nur für den konkret gebuchten Fernzug.",
+          "options": [
+            "Die Fahrkarte gilt regulär nur für den konkret gebuchten Fernzug.",
+            "Man muss immer zweimal umsteigen.",
+            "Das Ticket gilt ein ganzes Jahr für alle Züge."
+          ],
+          "whyDe": "Mit Zugbindung ist man an den gebuchten Zug gebunden (außer bei Verspätung/Ausfall).",
+          "why": "أن التذكرة صالحة في الأحوال العادية للقطار المحجوز فقط."
+        },
+        {
+          "stem": "Wann empfiehlt der Text besonders eine Sitzplatzreservierung?",
+          "correct": "An Freitagnachmittagen und Sonntagen.",
+          "options": [
+            "An Freitagnachmittagen und Sonntagen.",
+            "Nur am Dienstagvormittag.",
+            "Niemals im Fernverkehr."
+          ],
+          "whyDe": "Freitagnachmittags und sonntags sind die Züge besonders voll.",
+          "why": "بعد ظهر الجمعة وأيام الأحد بسبب كثافة المسافرين."
+        },
+        {
+          "stem": "Warum ist die Bahn-App unterwegs hilfreich?",
+          "correct": "Um Gleisänderungen sofort zu sehen.",
+          "options": [
+            "Um Gleisänderungen sofort zu sehen.",
+            "Um Hotelzimmer kostenlos zu bekommen.",
+            "Um das Gepäck automatisch zu wiegen."
+          ],
+          "whyDe": "Die App zeigt kurzfristige Gleisänderungen in Echtzeit an.",
+          "why": "لمعرفة تغييرات الأرصفة بشكل فوري."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Hotelbewertung: Schöne Lage, aber ein kleines Problem mit der Heizung",
+        "text": "Wir haben letzte Woche drei Nächte in einem gemütlichen Doppelzimmer im Hotel „Am Stadtpark“ verbracht. Die Lage ist wirklich hervorragend: Vom Hauptbahnhof läuft man nur acht Minuten, und das historische Zentrum sowie viele kleine Restaurants sind direkt um die Ecke. Das Personal an der Rezeption war beim Einchecken unglaublich freundlich, und das Frühstücksbuffet bot jeden Morgen frisches Obst, warmes Brot und guten Kaffee.\n\nEin kleines Problem gab es allerdings am ersten Abend: Obwohl es draußen sehr kalt war, blieb die Heizung in unserem Zimmer völlig kalt. Ich habe sofort an der Rezeption Bescheid gesagt. Der Mitarbeiter entschuldigte sich höflich, prüfte die Anlage und bot uns innerhalb von zehn Minuten ein anderes, helles Zimmer im dritten Stock an – sogar mit schöner Aussicht auf den Park! Wegen dieses tollen Service kommen wir bei unserer nächsten Reise sehr gern wieder.",
+        "questions": [
+          {
+            "stem": "Wie lange haben die Gäste im Hotel „Am Stadtpark“ übernachtet?",
+            "correct": "Drei Nächte.",
+            "options": [
+              "Drei Nächte.",
+              "Eine Woche.",
+              "Eine Nacht."
+            ],
+            "whyDe": "Im ersten Satz steht: „drei Nächte in einem gemütlichen Doppelzimmer“.",
+            "why": "ثلاث ليالٍ في غرفة مزدوجة."
+          },
+          {
+            "stem": "Welches Problem trat am ersten Abend auf?",
+            "correct": "Die Heizung im Zimmer blieb kalt.",
+            "options": [
+              "Die Heizung im Zimmer blieb kalt.",
+              "Die Zimmerkarte ging verloren.",
+              "Es gab kein Frühstücksbuffet."
+            ],
+            "whyDe": "Obwohl es kalt war, funktionierte die Heizung im Zimmer nicht.",
+            "why": "التدفئة في الغرفة لم تعمل وبقيت باردة."
+          },
+          {
+            "stem": "Wie hat das Hotel auf die Beschwerde reagiert?",
+            "correct": "Es bot innerhalb von zehn Minuten ein anderes, helles Zimmer mit Parkblick an.",
+            "options": [
+              "Es bot innerhalb von zehn Minuten ein anderes, helles Zimmer mit Parkblick an.",
+              "Es verlangte eine zusätzliche Gebühr.",
+              "Es sagte, die Gäste sollten bis morgen warten."
+            ],
+            "whyDe": "Der Mitarbeiter entschuldigte sich und organisierte sofort ein besseres Zimmer.",
+            "why": "اعتذر الموظف ووفر خلال عشر دقائق غرفة أخرى مشرقة مطلة على الحديقة."
+          },
+          {
+            "stem": "Wie fällt das Gesamturteil der Gäste aus?",
+            "correct": "Sehr positiv – sie möchten gern wiederkommen.",
+            "options": [
+              "Sehr positiv – sie möchten gern wiederkommen.",
+              "Negativ – sie raten von dem Hotel ab.",
+              "Sie fanden die Lage zu weit vom Bahnhof entfernt."
+            ],
+            "whyDe": "Wegen des tollen Service wollen sie bei der nächsten Reise wiederkommen.",
+            "why": "تقييم إيجابي جداً وينوون العودة في رحلتهم القادمة."
+          }
+        ]
+      },
+      {
+        "title": "Checkliste für den Flughafen: Entspannt durch die Kontrolle",
+        "text": "Bevor Sie zum Flughafen aufbrechen, lohnt sich ein letzter ruhiger Blick auf die wichtigsten Punkte. Erstens: Checken Sie möglichst schon am Abend vorher online ein und speichern Sie die Bordkarte auf Ihrem Smartphone – so sparen Sie am Schalter oft dreißig Minuten Wartezeit. Zweitens: Prüfen Sie das erlaubte Gewicht für Koffer und Handgepäck bei Ihrer Fluggesellschaft, denn Übergepäck am Flughafen ist teuer.\n\nDrittens: Packen Sie Flüssigkeiten im Handgepäck nur in kleinen Behältern bis 100 Milliliter in einen transparenten, wiederverschließbaren Beutel. Laptop, Tablet und Powerbank sollten leicht erreichbar oben im Rucksack liegen, weil Sie diese an der Sicherheitskontrolle getrennt vorzeigen müssen. Viertens: Planen Sie mindestens zwei Stunden vor dem Abflug ein – bei internationalen Flügen lieber zweieinhalb Stunden. Dann bleibt nach der Passkontrolle sogar noch genug Zeit für einen entspannten Kaffee am Gate.",
+        "questions": [
+          {
+            "stem": "Welchen Vorteil hat der Online-Check-in am Abend vor dem Flug?",
+            "correct": "Man spart am Schalter oft dreißig Minuten Wartezeit.",
+            "options": [
+              "Man spart am Schalter oft dreißig Minuten Wartezeit.",
+              "Man darf kostenlos doppeltes Gepäck mitnehmen.",
+              "Man muss nicht durch die Sicherheitskontrolle."
+            ],
+            "whyDe": "Online-Check-in reduziert die Wartezeit am Flughafenschalter deutlich.",
+            "why": "يوفر غالباً نحو ثلاثين دقيقة من الانتظار عند شباك المطار."
+          },
+          {
+            "stem": "Wie müssen Flüssigkeiten im Handgepäck verpackt sein?",
+            "correct": "In Behältern bis 100 ml in einem transparenten Beutel.",
+            "options": [
+              "In Behältern bis 100 ml in einem transparenten Beutel.",
+              "In großen 1-Liter-Flaschen im Rucksack.",
+              "Flüssigkeiten sind im Handgepäck komplett verboten."
+            ],
+            "whyDe": "Maximal 100 ml pro Behälter in einem transparenten, wiederverschließbaren Beutel.",
+            "why": "في عبوات لا تتجاوز 100 مل داخل كيس شفاف قابل لإعادة الإغلاق."
+          },
+          {
+            "stem": "Warum sollten Laptop und Tablet oben im Rucksack liegen?",
+            "correct": "Weil man sie an der Sicherheitskontrolle schnell getrennt vorzeigen muss.",
+            "options": [
+              "Weil man sie an der Sicherheitskontrolle schnell getrennt vorzeigen muss.",
+              "Weil sie sonst nicht ins Flugzeug dürfen.",
+              "Weil man sie am Zoll abgeben muss."
+            ],
+            "whyDe": "An der Sicherheitskontrolle müssen elektronische Geräte separat vorgezeigt werden.",
+            "why": "لأنها تُعرض بشكل منفصل أثناء التفتيش الأمني."
+          },
+          {
+            "stem": "Wie viel Zeit vor dem Abflug empfiehlt der Text für internationale Flüge?",
+            "correct": "Lieber zweieinhalb Stunden.",
+            "options": [
+              "Lieber zweieinhalb Stunden.",
+              "Dreißig Minuten.",
+              "Genau eine Stunde."
+            ],
+            "whyDe": "Bei internationalen Flügen empfiehlt der Text zweieinhalb Stunden Puffer.",
+            "why": "يفضّل ساعتين ونصف قبل الإقلاع للرحلات الدولية."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Am Fahrkartenschalter – Ticket nach München",
+        "text": "Kundin: Guten Tag! Ich möchte am kommenden Freitag von Nürnberg nach München fahren und am Sonntagabend zurück. Haben Sie noch eine günstige Fahrkarte?\nMitarbeiter: Guten Tag! Ich schaue gern für Sie nach. Möchten Sie lieber mit dem schnellen ICE oder mit dem günstigeren Regionalzug fahren?\nKundin: Wie groß ist denn der zeitliche Unterschied?\nMitarbeiter: Der schnelle ICE fährt direkt und braucht nur eine Stunde und fünf Minuten. Mit einem Sparpreis kostet die Hin- und Rückfahrt zusammen 58 Euro. Der Regionalzug dauert eine Stunde und fünfundvierzig Minuten, ist aber ohne Zugbindung.\nKundin: Dann nehme ich gern den direkten ICE am Freitagmorgen um 8:30 Uhr und die Rückfahrt am Sonntag um 18:00 Uhr. Könnten Sie bitte auch einen ruhigen Fensterplatz reservieren?\nMitarbeiter: Sehr gern! Mit Sitzplatzreservierung macht das insgesamt 67 Euro. Möchten Sie bar oder mit Karte zahlen?",
+        "questions": [
+          {
+            "stem": "Wie lange dauert die Fahrt mit dem schnellen ICE von Nürnberg nach München?",
+            "correct": "Eine Stunde und fünf Minuten.",
+            "options": [
+              "Eine Stunde und fünf Minuten.",
+              "Eine Stunde und fünfundvierzig Minuten.",
+              "Zwei Stunden und dreißig Minuten."
+            ],
+            "whyDe": "Der ICE fährt direkt und braucht 1 Stunde und 5 Minuten.",
+            "why": "ساعة وخمس دقائق فقط."
+          },
+          {
+            "stem": "Welchen Vorteil hat der Regionalzug laut dem Mitarbeiter?",
+            "correct": "Er ist günstiger und ohne Zugbindung.",
+            "options": [
+              "Er ist günstiger und ohne Zugbindung.",
+              "Er ist doppelt so schnell wie der ICE.",
+              "Er enthält eine kostenlose Sitzplatzreservierung."
+            ],
+            "whyDe": "Der Regionalzug dauert länger, hat aber keine Zugbindung.",
+            "why": "بدون قيد الارتباط بقطار محدد (ohne Zugbindung)."
+          },
+          {
+            "stem": "Wie viel bezahlt die Kundin insgesamt inklusive Sitzplatzreservierung?",
+            "correct": "67 Euro.",
+            "options": [
+              "67 Euro.",
+              "58 Euro.",
+              "45 Euro."
+            ],
+            "whyDe": "58 Euro für die Fahrkarte plus Reservierung = 67 Euro insgesamt.",
+            "why": "67 يورو إجمالاً شاملة حجز المقعد."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: An der Hotelrezeption – Einchecken & Zimmerwunsch",
+        "text": "Rezeptionistin: Herzlich willkommen im Hotel Linde! Haben Sie reserviert?\nGast: Guten Abend! Ja, ich habe ein ruhiges Einzelzimmer auf den Namen Omar Khalil gebucht. Hier ist meine Buchungsbestätigung.\nRezeptionistin: Vielen Dank, Herr Khalil! Ich sehe Ihre Reservierung für drei Nächte inklusive Frühstück. Ihr Zimmer liegt im vierten Stock zur Gartenseite – dort ist es besonders ruhig. Hier ist Ihre Zimmerkarte. Der Aufzug befindet sich gleich links hinter dem Eingang.\nGast: Super, vielen Dank! Wann gibt es morgens Frühstück, und bis wann muss ich am Sonntag auschecken?\nRezeptionistin: Das Frühstücksbuffet ist von sieben bis zehn Uhr geöffnet, und auschecken können Sie am Sonntag ganz entspannt bis elf Uhr. Das WLAN-Passwort steht auf der Rückseite Ihrer Zimmerkarte. Einen angenehmen Aufenthalt!",
+        "questions": [
+          {
+            "stem": "Wo liegt das Zimmer von Herrn Khalil?",
+            "correct": "Im vierten Stock zur Gartenseite.",
+            "options": [
+              "Im vierten Stock zur Gartenseite.",
+              "Im Erdgeschoss direkt an der Hauptstraße.",
+              "Im zweiten Stock ohne Aufzug."
+            ],
+            "whyDe": "Die Rezeptionistin sagt: „im vierten Stock zur Gartenseite“.",
+            "why": "في الطابق الرابع مطل على جهة الحديقة."
+          },
+          {
+            "stem": "Bis wie viel Uhr kann Herr Khalil am Sonntag auschecken?",
+            "correct": "Bis elf Uhr.",
+            "options": [
+              "Bis elf Uhr.",
+              "Bis zehn Uhr.",
+              "Bis neun Uhr."
+            ],
+            "whyDe": "Das Auschecken am Sonntag ist bis elf Uhr möglich.",
+            "why": "حتى الساعة الحادية عشرة صباحاً."
+          },
+          {
+            "stem": "Wo findet er das WLAN-Passwort?",
+            "correct": "Auf der Rückseite seiner Zimmerkarte.",
+            "options": [
+              "Auf der Rückseite seiner Zimmerkarte.",
+              "An der Tür zum Aufzug.",
+              "Im Frühstücksraum."
+            ],
+            "whyDe": "Das Passwort steht auf der Rückseite der Zimmerkarte.",
+            "why": "على ظهر بطاقة مفتاح الغرفة."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "E-Mail an ein Hotel (Zimmeranfrage / Buchung)",
+        "prompt": "اكتب بريداً إلكترونياً رسمياً قصيراً (60–85 كلمة) لفندق تطلب فيه حجز غرفة فردية هادئة لثلاث ليالٍ. استخدم 3 صفات مصرّفة بدقة (`ein ruhiges Einzelzimmer`, `günstigen Preis`, `frühe Ankunft`) واسأل عن الإفطار وإلغاء الحجز.",
+        "model": "Sehr geehrte Damen und Herren, ich plane vom 12. bis 15. Mai eine kurze Reise in Ihre Stadt und möchte gern ein ruhiges Einzelzimmer mit Balkon buchen. Könnten Sie mir bitte sagen, ob Sie in diesem Zeitraum noch ein freies Zimmer haben und wie hoch der gesamte Preis inklusive Frühstück ist? Außerdem möchte ich wissen, bis wann eine kostenlose Stornierung möglich wäre und ob eine späte Ankunft nach 21 Uhr problemlos funktioniert. Vielen Dank im Voraus! Mit freundlichen Grüßen, Layla Adel",
+        "check": "صفات مصرّفة بدقة (ruhiges Einzelzimmer / freies Zimmer / späte Ankunft) · أسئلة غير مباشرة بـ ob و bis wann · نبرة رسمية."
+      },
+      {
+        "title": "Kurzbericht: Mein schönster Ausflug",
+        "prompt": "اكتب فقرة (65–85 كلمة) عن رحلة جميلة أو نزهة قمت بها: كيف سافرت، أين أقمت، وماذا شاهدت؟ استخدم Perfekt مع `sein` و`haben` ورابط `bevor` أو `während`.",
+        "model": "Letzten Sommer bin ich mit einem schnellen Zug nach Salzburg gefahren und habe dort zwei Nächte in einer gemütlichen Jugendherberge übernachtet. Bevor ich die historische Altstadt besichtigt habe, bin ich mit dem leichten Rucksack durch einen großen Park spaziert. Während ich im kleinen Café am Fluss saß, habe ich eine tolle Aussicht auf die Berge genossen. Obwohl die Rückfahrt ein wenig Verspätung hatte, war es ein unvergesslicher Ausflug.",
+        "check": "أفعال Perfekt مع sein (bin gefahren) و haben (habe übernachtet/besichtigt) · صفات مصرّفة · جملة bevor أو während."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Beschwerde an der Hotelrezeption",
+        "prompt": "تخيل أن بطاقة غرفتك لا تعمل أو التدفئة/التكييف معطل في الفندق. اشرح المشكلة بلطف لموظف الاستقبال واطلب حلاً باستخدام `Leider funktioniert … nicht` و`Könnten Sie …?`.",
+        "model": "Guten Abend! Ich wohne in Zimmer 214 und habe leider ein kleines Problem: Die Heizung wird überhaupt nicht warm, und meine Zimmerkarte öffnet die Tür erst nach dem fünften Versuch. Könnten Sie bitte die Karte neu aktivieren und jemanden schicken, um die Heizung zu prüfen? Falls es heute Abend nicht repariert werden kann, wäre es möglich, ein anderes Zimmer zu bekommen? Vielen Dank!",
+        "check": "وصف واضح للمشكلة · نبرة مهذبة بـ Konjunktiv II · اقتراح حل عملي."
+      },
+      {
+        "title": "Gespräch: Zug oder Flugzeug – wie reist du lieber?",
+        "prompt": "تحدث لمدة دقيقة عن وسيلة السفر المفضلة لديك في الرحلات المتوسطة: اذكر ميزتين وعيبًا باستخدام صفات مصرّفة (`ein direkter Zug`, `lange Wartezeiten`) و`am liebsten`.",
+        "model": "Innerhalb Europas reise ich am liebsten mit einem schnellen, direkten Zug. Ein großer Vorteil ist, dass man direkt im Stadtzentrum ankommt und keine lange Sicherheitskontrolle hat. Außerdem kann man während der Fahrt bequem lesen oder arbeiten. Ein Nachteil sind allerdings gelegentliche Verspätungen. Für sehr weite Reisen nehme ich natürlich trotzdem das Flugzeug.",
+        "check": "صفات مصرّفة صحيحة · مقارنة واضحة · جملة während أو allerdings."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Fahrkarte",
+      "form": "die Fahrkarten",
+      "ar": "تذكرة سفر",
+      "example": "Ich habe eine günstige Fahrkarte für den frühen Zug gekauft.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Hin- und Rückfahrt",
+      "form": "die Hin- und Rückfahrten",
+      "ar": "رحلة ذهاب وعودة",
+      "example": "Eine Hin- und Rückfahrt ist oft billiger als zwei Einzelfahrkarten.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Rückfahrt",
+      "form": "die Rückfahrten",
+      "ar": "رحلة العودة",
+      "example": "Für die Rückfahrt am Sonntag habe ich einen Fensterplatz reserviert.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Schalter",
+      "form": "die Schalter",
+      "ar": "شباك التذاكر / الاستعلامات",
+      "example": "Am Schalter berät mich eine freundliche Mitarbeiterin über Sparpreise.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Fahrkartenautomat",
+      "form": "die Fahrkartenautomaten",
+      "ar": "ماكينة تذاكر",
+      "example": "Am Fahrkartenautomat kann man schnell mit Karte oder Bargeld zahlen.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Gleis",
+      "form": "die Gleise",
+      "ar": "رصيف القطار",
+      "example": "Der Schnellzug nach München fährt heute ausnahmsweise von Gleis neun.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Bahnsteig",
+      "form": "die Bahnsteige",
+      "ar": "منصة الرصيف",
+      "example": "Viele Reisende warten mit ihren Koffern auf dem Bahnsteig.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Durchsage",
+      "form": "die Durchsagen",
+      "ar": "إعلان صوتي في المحطة",
+      "example": "Hör genau auf die Durchsage – vielleicht ändert sich das Gleis!",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Fahrplan",
+      "form": "die Fahrpläne",
+      "ar": "جدول مواعيد القطارات",
+      "example": "Laut Fahrplan kommt unser Zug um 14:25 Uhr in Köln an.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Abfahrt",
+      "form": "die Abfahrten",
+      "ar": "المغادرة / الانطلاق",
+      "example": "Wir sollten fünfzehn Minuten vor der Abfahrt am Gleis sein.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Ankunft",
+      "form": "die Ankünfte",
+      "ar": "الوصول",
+      "example": "Nach unserer Ankunft am Hauptbahnhof nehmen wir ein Taxi zum Hotel.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Anschlusszug",
+      "form": "die Anschlusszüge",
+      "ar": "قطار التوصيل (بعد التبديل)",
+      "example": "Wegen der Verspätung habe ich leider meinen Anschlusszug verpasst.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Verspätung",
+      "form": "die Verspätungen",
+      "ar": "تأخير",
+      "example": "Der Zug aus Hamburg hat heute zwanzig Minuten Verspätung.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Ausfall",
+      "form": "die Ausfälle",
+      "ar": "إلغاء رحلة / عطل",
+      "example": "Bei einem Zugausfall gilt die Fahrkarte auch für den nächsten Zug.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Sitzplatzreservierung",
+      "form": "die Sitzplatzreservierungen",
+      "ar": "حجز مقعد",
+      "example": "Am Wochenende empfiehlt sich im ICE eine Sitzplatzreservierung.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Fensterplatz",
+      "form": "die Fensterplätze",
+      "ar": "مقعد بجانب النافذة",
+      "example": "Auf langen Fahrten sitze ich am liebsten auf einem Fensterplatz.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Abteil",
+      "form": "die Abteile",
+      "ar": "مقصورة في القطار",
+      "example": "Im ruhigen Abteil telefonieren die Fahrgäste nicht.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Schließfach",
+      "form": "die Schließfächer",
+      "ar": "خزانة أمانات في المحطة",
+      "example": "Ich schließe meinen schweren Koffer für drei Stunden im Schließfach ein.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Zugbindung",
+      "form": "Sg.",
+      "ar": "الارتباط بقطار محدد في التذكرة",
+      "example": "Bei über zwanzig Minuten Verspätung wird die Zugbindung aufgehoben.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Schaffner",
+      "form": "die Schaffner",
+      "ar": "كمساري القطار",
+      "example": "Der Schaffner kontrolliert freundlich alle Fahrkarten.",
+      "category": "Bahnhof & Zug · المحطة والقطار",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Flughafen",
+      "form": "die Flughäfen",
+      "ar": "مطار",
+      "example": "Die S-Bahn fährt direkt vom Stadtzentrum zum Flughafen.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Flug",
+      "form": "die Flüge",
+      "ar": "رحلة جوية",
+      "example": "Der direkte Flug nach Kairo dauert ungefähr vier Stunden.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Fluggesellschaft",
+      "form": "die Fluggesellschaften",
+      "ar": "شركة طيران",
+      "example": "Bei dieser Fluggesellschaft ist ein großes Gepäckstück im Preis enthalten.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Bordkarte",
+      "form": "die Bordkarten",
+      "ar": "بطاقة الصعود للطائرة",
+      "example": "Ich habe meine Bordkarte schon digital auf dem Smartphone gespeichert.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Gate",
+      "form": "die Gates",
+      "ar": "بوابة الصعود",
+      "example": "Unser Flug startet pünktlich von Gate B14.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Sicherheitskontrolle",
+      "form": "die Sicherheitskontrollen",
+      "ar": "التفتيش الأمني",
+      "example": "Vor der Sicherheitskontrolle muss man den Laptop aus der Tasche nehmen.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Passkontrolle",
+      "form": "die Passkontrollen",
+      "ar": "جوازات السفر / فحص الجوازات",
+      "example": "An der Passkontrolle gab es heute eine lange Schlange.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Gepäck",
+      "form": "Sg.",
+      "ar": "الأمتعة",
+      "example": "Bitte lassen Sie Ihr Gepäck am Flughafen niemals unbeaufsichtigt.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Handgepäck",
+      "form": "Sg.",
+      "ar": "حقيبة اليد (داخل الطائرة)",
+      "example": "Wichtige Medikamente und Dokumente gehören immer ins Handgepäck.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Koffer",
+      "form": "die Koffer",
+      "ar": "حقيبة سفر (شنطة)",
+      "example": "Mein blauer Koffer darf maximal dreiundzwanzig Kilogramm wiegen.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Rucksack",
+      "form": "die Rucksäcke",
+      "ar": "حقيبة ظهر",
+      "example": "Für einen kurzen Wochenendausflug reicht mir ein leichter Rucksack.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Abflug",
+      "form": "die Abflüge",
+      "ar": "إقلاع الطائرة",
+      "example": "Zwei Stunden vor dem Abflug sollte man am Flughafen ankommen.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Landung",
+      "form": "die Landungen",
+      "ar": "هبوط الطائرة",
+      "example": "Nach einer ruhigen Landung klatschten einige Passagiere.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Zoll",
+      "form": "Sg.",
+      "ar": "الجمارك",
+      "example": "Am Zoll prüfen die Beamten stichprobenartig das Gepäck.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Zwischenstopp",
+      "form": "die Zwischenstopps",
+      "ar": "ترانزيت / توقف مؤقت",
+      "example": "Der Flug mit einem kurzen Zwischenstopp in Wien war viel günstiger.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Gepäckausgabe",
+      "form": "die Gepäckausgaben",
+      "ar": "سير استلام الأمتعة",
+      "example": "Wir warten zwanzig Minuten an der Gepäckausgabe auf unseren Koffer.",
+      "category": "Flughafen & Flug · المطار والطيران",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Unterkunft",
+      "form": "die Unterkünfte",
+      "ar": "مكان إقامة / سكن سياحي",
+      "example": "Wir suchen eine saubere und günstige Unterkunft in der Nähe vom Meer.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Rezeption",
+      "form": "die Rezeptionen",
+      "ar": "الاستقبال",
+      "example": "Die Rezeption in diesem Hotel ist rund um die Uhr besetzt.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Einzelzimmer",
+      "form": "die Einzelzimmer",
+      "ar": "غرفة فردية",
+      "example": "Ich habe ein ruhiges Einzelzimmer für drei Nächte gebucht.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Doppelzimmer",
+      "form": "die Doppelzimmer",
+      "ar": "غرفة مزدوجة",
+      "example": "Haben Sie noch ein freies Doppelzimmer mit Balkon?",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Übernachtung",
+      "form": "die Übernachtungen",
+      "ar": "مبيت (ليلة فندقية)",
+      "example": "Die Übernachtung inklusive Frühstück kostet achtzig Euro pro Nacht.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Halbpension",
+      "form": "Sg.",
+      "ar": "إقامة نصف شاملة (فطور + عشاء)",
+      "example": "Für unseren Familienurlaub haben wir Halbpension gewählt.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Frühstücksbuffet",
+      "form": "die Frühstücksbuffets",
+      "ar": "بوفيه الإفطار",
+      "example": "Das Frühstücksbuffet wird täglich von sieben bis zehn Uhr angeboten.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Zimmerkarte",
+      "form": "die Zimmerkarten",
+      "ar": "بطاقة مفتاح الغرفة",
+      "example": "Meine Zimmerkarte funktioniert an der Tür leider nicht.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Klimaanlage",
+      "form": "die Klimaanlagen",
+      "ar": "تكييف الهواء",
+      "example": "Im Hochsommer ist ein Hotelzimmer mit Klimaanlage sehr angenehm.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Heizung",
+      "form": "die Heizungen",
+      "ar": "تدفئة",
+      "example": "Entschuldigung, die Heizung in Zimmer 304 wird nicht warm.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Handtuch",
+      "form": "die Handtücher",
+      "ar": "منشفة / فوطة",
+      "example": "Könnten wir bitte noch zwei frische Handtücher bekommen?",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Jugendherberge",
+      "form": "die Jugendherbergen",
+      "ar": "بيت شباب (هوستل)",
+      "example": "Studierende übernachten auf Reisen oft günstig in einer Jugendherberge.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Ferienwohnung",
+      "form": "die Ferienwohnungen",
+      "ar": "شقة سياحية للعطلات",
+      "example": "In einer Ferienwohnung können wir abends selbst kochen.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Aussicht",
+      "form": "die Aussichten",
+      "ar": "إطلالة / منظر",
+      "example": "Vom Balkon hatten wir eine traumhafte Aussicht auf die Berge.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Aufzug",
+      "form": "die Aufzüge",
+      "ar": "مصعد",
+      "example": "Mit dem schweren Koffer nehme ich lieber den Aufzug in den vierten Stock.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Buchungsbestätigung",
+      "form": "die Buchungsbestätigungen",
+      "ar": "تأكيد الحجز",
+      "example": "Bitte zeigen Sie beim Einchecken Ihre Buchungsbestätigung vor.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Stornierung",
+      "form": "die Stornierungen",
+      "ar": "إلغاء الحجز",
+      "example": "Bis 48 Stunden vor Anreise ist eine kostenlose Stornierung möglich.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Beschwerde",
+      "form": "die Beschwerden",
+      "ar": "شكوى",
+      "example": "Der Hotelmanager reagierte sofort und freundlich auf unsere Beschwerde.",
+      "category": "Hotel & Unterkunft · الفندق والإقامة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Reiseziel",
+      "form": "die Reiseziele",
+      "ar": "وجهة السفر",
+      "example": "Welches Reiseziel möchtest du diesen Sommer besuchen?",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Sehenswürdigkeit",
+      "form": "die Sehenswürdigkeiten",
+      "ar": "معلم سياحي",
+      "example": "Wir haben an einem Wochenende alle wichtigen Sehenswürdigkeiten besichtigt.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Stadtführung",
+      "form": "die Stadtführungen",
+      "ar": "جولة سياحية إرشادية بالمدينة",
+      "example": "Die zweistündige Stadtführung durch die Altstadt war sehr spannend.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Reiseführer",
+      "form": "die Reiseführer",
+      "ar": "دليل سياحي (كتاب أو مرشد)",
+      "example": "Vor der Reise habe ich einen aktuellen Reiseführer über Wien gekauft.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Stadtplan",
+      "form": "die Stadtpläne",
+      "ar": "خريطة المدينة",
+      "example": "An der Touristeninformation bekommen Sie kostenlos einen Stadtplan.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Ausflug",
+      "form": "die Ausflüge",
+      "ar": "رحلة قصيرة / نزهة",
+      "example": "Am Samstag machen wir einen Tagesausflug an die Ostsee.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Strand",
+      "form": "die Strände",
+      "ar": "شاطئ",
+      "example": "Abends spazierten wir barfuß am ruhigen Strand entlang.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Insel",
+      "form": "die Inseln",
+      "ar": "جزيرة",
+      "example": "Mit der Fähre fahren wir in einer Stunde auf die kleine Insel.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Grenze",
+      "form": "die Grenzen",
+      "ar": "حدود دولية",
+      "example": "Beim Überqueren der Grenze muss man den Reisepass dabeihaben.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Reiseversicherung",
+      "form": "die Reiseversicherungen",
+      "ar": "تأمين السفر",
+      "example": "Vor einer Auslandsreise schließe ich immer eine Reiseversicherung ab.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Ermäßigung",
+      "form": "die Ermäßigungen",
+      "ar": "خصم / تخفيض (تذاكر)",
+      "example": "Studierende erhalten im Museum eine Ermäßigung auf den Eintritt.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "der Sparpreis",
+      "form": "die Sparpreise",
+      "ar": "سعر التوفير (حجز مبكر)",
+      "example": "Wenn man vier Wochen vorher bucht, bekommt man oft einen günstigen Sparpreis.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "das Souvenir",
+      "form": "die Souvenirs",
+      "ar": "تذكار سياحي",
+      "example": "Ich habe meinen Kollegen kleine Souvenirs aus München mitgebracht.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "die Erholung",
+      "form": "Sg.",
+      "ar": "استجمام / راحة",
+      "example": "Nach den vielen Nachtschichten brauche ich dringend eine Woche Erholung.",
+      "category": "Reiseplanung · التخطيط والسياحة",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "buchen",
+      "form": "hat gebucht",
+      "ar": "يحجز (رحلة/فندق)",
+      "example": "Ich habe gestern ein günstiges Doppelzimmer online gebucht.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "reservieren",
+      "form": "hat reserviert",
+      "ar": "يحجز (مقعد/طاولة)",
+      "example": "Wir sollten zwei Plätze im schnellen ICE reservieren.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "stornieren",
+      "form": "hat storniert",
+      "ar": "يلغي حجزاً",
+      "example": "Wegen einer Krankheit musste ich den Flug leider stornieren.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "umbuchen",
+      "form": "hat umgebucht",
+      "ar": "يعدّل الحجز لوقت آخر",
+      "example": "Könnten Sie mein Ticket auf den späteren Zug umbuchen?",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "abfahren",
+      "form": "fährt ab · ist abgefahren",
+      "ar": "ينطلق (قطار/حافلة)",
+      "example": "Der direkte Zug nach Mainz fährt pünktlich um zehn Uhr ab.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "ankommen",
+      "form": "ist angekommen",
+      "ar": "يصل",
+      "example": "Wann kommt der späte Zug in Frankfurt an?",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "umsteigen",
+      "form": "ist umgestiegen",
+      "ar": "يبدّل القطار / المواصلات",
+      "example": "In Mannheim müssen wir auf Gleis drei umsteigen.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "einsteigen",
+      "form": "ist eingestiegen",
+      "ar": "يركب (قطار/حافلة)",
+      "example": "Bitte steigen Sie schnell ein, die Türen schließen gleich!",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "aussteigen",
+      "form": "ist ausgestiegen",
+      "ar": "ينزل من (قطار/حافلة)",
+      "example": "Wir müssen schon an der nächsten Station aussteigen.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "den Zug verpassen",
+      "form": "hat verpasst",
+      "ar": "يفوته القطار",
+      "example": "Wegen des Staus habe ich leider den frühen Zug verpasst.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "ausfallen",
+      "form": "fällt aus · ist ausgefallen",
+      "ar": "يُلغى (قطار/رحلة)",
+      "example": "Leider ist der Zug um 8:15 Uhr wegen einer Störung ausgefallen.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "sich verspäten",
+      "form": "hat sich verspätet",
+      "ar": "يتأخر",
+      "example": "Tut mir leid, ich verspäte mich um etwa fünfzehn Minuten.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "abfliegen",
+      "form": "ist abgeflogen",
+      "ar": "يُقلع (الطائرة)",
+      "example": "Unsere Maschine ist pünktlich um sechs Uhr abgeflogen.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "landen",
+      "form": "ist gelandet",
+      "ar": "تهبط (الطائرة)",
+      "example": "Wir sind sicher und sogar zehn Minuten früher gelandet.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "einchecken",
+      "form": "hat eingecheckt",
+      "ar": "يسجل الدخول (فندق/مطار)",
+      "example": "Man kann schon vierundzwanzig Stunden vorher online einchecken.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "auschecken",
+      "form": "hat ausgecheckt",
+      "ar": "يسجل المغادرة من الفندق",
+      "example": "Bis elf Uhr morgens müssen die Gäste im Hotel auschecken.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "packen",
+      "form": "hat gepackt",
+      "ar": "يحزم الحقيبة",
+      "example": "Ich packe meinen Koffer immer schon am Abend vor der Abreise.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "übernachten",
+      "form": "hat übernachtet",
+      "ar": "يبيت (في فندق/عند صديق)",
+      "example": "Auf dem Weg nach Österreich haben wir in einem kleinen Hotel übernachtet.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "besichtigen",
+      "form": "hat besichtigt",
+      "ar": "يزور معلماً سياحياً",
+      "example": "Am Nachmittag besichtigen wir das historische Schloss.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "entdecken",
+      "form": "hat entdeckt",
+      "ar": "يكتشف",
+      "example": "Auf Reisen liebe ich es, kleine Cafés und neue Städte zu entdecken.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "sich informieren über + Akk.",
+      "form": "hat sich informiert",
+      "ar": "يستعلم عن",
+      "example": "Informieren Sie sich am Schalter über die nächste Verbindung.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "sich beschweren über + Akk.",
+      "form": "hat sich beschwert",
+      "ar": "يشتكي من",
+      "example": "Der Gast beschwerte sich höflich über die defekte Klimaanlage.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "mitnehmen",
+      "form": "nimmt mit · hat mitgenommen",
+      "ar": "يأخذ معه",
+      "example": "Nimm auf jeden Fall eine warme Jacke für den Abend mit.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "sich erholen",
+      "form": "hat sich erholt",
+      "ar": "يستجم / يرتاح",
+      "example": "Im Urlaub am Meer habe ich mich wunderbar erholt.",
+      "category": "Verben rund ums Reisen · أفعال السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "direkt",
+      "form": "Adjektiv",
+      "ar": "مباشر (بدون تبديل)",
+      "example": "Ich bevorzuge einen direkten Zug ohne Umsteigen.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "bequem",
+      "form": "bequemer · am bequemsten",
+      "ar": "مريح",
+      "example": "Die neuen Sitze im Schnellzug sind wirklich sehr bequem.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "schnell",
+      "form": "schneller · am schnellsten",
+      "ar": "سريع",
+      "example": "Wir fahren mit dem schnellen ICE in drei Stunden nach Berlin.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "preiswert",
+      "form": "preiswerter",
+      "ar": "ذو سعر جيد مقابل القيمة",
+      "example": "Wir haben ein sehr preiswertes Hotel direkt am Bahnhof gefunden.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "ausgebucht",
+      "form": "Adjektiv",
+      "ar": "محجوز بالكامل",
+      "example": "Im August sind viele Hotels an der Küste früh ausgebucht.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "frei",
+      "form": "Adjektiv",
+      "ar": "متاح / فارغ",
+      "example": "Entschuldigung, ist dieser Fensterplatz noch frei?",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "besetzt",
+      "form": "Adjektiv",
+      "ar": "مشغول / محجوز",
+      "example": "Leider sind alle Plätze in diesem Abteil schon besetzt.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "verspätet",
+      "form": "Adjektiv",
+      "ar": "متأخر",
+      "example": "Wegen des verspäteten Zugs kamen wir erst gegen Mitternacht an.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "früh",
+      "form": "früher · am frühesten",
+      "ar": "مبكر",
+      "example": "Morgen nehme ich den frühen Zug um sechs Uhr.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "spät",
+      "form": "später · am spätesten",
+      "ar": "متأخر",
+      "example": "Der späte Flug war deutlich billiger als der Morgenflug.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "gemütlich",
+      "form": "gemütlicher",
+      "ar": "دافئ ومريح",
+      "example": "Wir übernachteten in einer kleinen, gemütlichen Pension.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "hell",
+      "form": "heller",
+      "ar": "مضيء / مشرق",
+      "example": "Unser Hotelzimmer war groß, sauber und sehr hell.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "schwer",
+      "form": "schwerer · am schwersten",
+      "ar": "ثقيل",
+      "example": "Der große Koffer war viel zu schwer für die Treppe.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "leicht",
+      "form": "leichter · am leichtesten",
+      "ar": "خفيف",
+      "example": "Mit einem leichten Rucksack reist es sich viel entspannter.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "historisch",
+      "form": "Adjektiv",
+      "ar": "تاريخي",
+      "example": "Die historische Altstadt hat wunderschöne enge Gassen.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "berühmt",
+      "form": "berühmter",
+      "ar": "مشهور",
+      "example": "Das Brandenburger Tor ist eine weltberühmte Sehenswürdigkeit.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "spannend",
+      "form": "spannender",
+      "ar": "مشوق / مثير للاهتمام",
+      "example": "Die Zugfahrt durch die Schweizer Alpen war unglaublich spannend.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "anstrengend",
+      "form": "anstrengender",
+      "ar": "مرهق / متعب",
+      "example": "Die zwölfstündige Fahrt mit dreimal Umsteigen war ziemlich anstrengend.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "entspannt",
+      "form": "entspannter",
+      "ar": "مسترخٍ / مريح",
+      "example": "Nach einer Woche Urlaub fühle ich mich wieder total entspannt.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    },
+    {
+      "de": "spontan",
+      "form": "spontaner",
+      "ar": "عفوي / بدون تخطيط طويل",
+      "example": "Letztes Wochenende haben wir einen spontanen Ausflug nach Köln gemacht.",
+      "category": "Adjektive zum Reisen · صفات السفر",
+      "source": "Spektrum/A2-Themen · Kapitel 6"
+    }
+  ]
 }

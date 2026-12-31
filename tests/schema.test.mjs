@@ -44,7 +44,7 @@ test('A0 and A1 curriculum completeness: all 3/3 A0 and 12/12 A1 chapters are ri
     assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 100, `${id} should have rich glossary`);
   }
 
-  for (const id of ['A2-1', 'A2-2', 'A2-3', 'A2-4']) {
+  for (const id of ['A2-1', 'A2-2', 'A2-3', 'A2-4', 'A2-5', 'A2-6']) {
     const entry = readJson(`data/chapters/${id}.json`);
     assert.equal(entry.chapter.rich, true, `${id} should be rich`);
     assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 110, `${id} should have >=110 words`);
@@ -132,6 +132,8 @@ test('critical UI fixes, placement review, progress backup/import, and batch aud
   const styleCss = read('dist/style.css');
   assert.ok(styleCss.includes('--g-m:#1D4ED8') && styleCss.includes('--g-f:#BE123C') && styleCss.includes('--g-n:#047857') && styleCss.includes('--g-pl:#B45309'), 'Gender color CSS tokens missing');
   assert.ok(wordlabJs.includes('genderLegend') && wordlabJs.includes('data-gender-mask') && courseJs.includes('data-word-gender') && appJs.includes('WordLab.renderWord'), 'Gender color-coding integration missing');
+  assert.ok(indexHtml.includes('id=themeToggle') && indexHtml.includes('class=mobileBar') && indexHtml.includes('IBM+Plex+Sans+Arabic') && indexHtml.includes('Plus+Jakarta+Sans'), 'UI Milestone 2 HTML elements missing');
+  assert.ok(styleCss.includes('--paper:#FAF8F5') && styleCss.includes('html[data-theme=dark]') && styleCss.includes('.mobileBar') && appJs.includes('deutschweg-theme'), 'UI Milestone 2 CSS/JS missing');
 });
 
 test('public privacy & copyright hygiene: no Google Drive URLs or bundled textbook audio in dist/', () => {
