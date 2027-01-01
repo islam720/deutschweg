@@ -29,6 +29,7 @@ for (const id of chapterIndex) {
 const placement = readJson('placement.json');
 const street = readJson('street.json');
 const catalog = readJson('catalog.json');
+const curriculumMap = readJson('curriculum-map.json');
 
 const chapterDataJs = [
   "'use strict';",
@@ -37,6 +38,7 @@ const chapterDataJs = [
   `const PLACEMENT=${JSON.stringify(placement)};`,
   `const STREET=${JSON.stringify(street)};`,
   `const SOURCE_CATALOG=${JSON.stringify(catalog)};`,
+  `const CURRICULUM_MAP=${JSON.stringify(curriculumMap)};`,
   "const A1_GLOSSAR='';"
 ].join('\n') + '\n';
 fs.writeFileSync(path.join(distDir, 'chapter-data.js'), chapterDataJs);

@@ -127,7 +127,7 @@ test('critical UI fixes, placement review, progress backup/import, batch audio, 
   assert.ok(appJs.includes('progressImportFile'), 'progress JSON import missing');
   assert.ok(appJs.includes('deutschweg-progress-v3'), 'versioned progress export missing');
   assert.ok(appJs.includes("aria-current"), 'sidebar aria-current missing');
-  assert.ok(courseJs.includes('Lösungen im Überblick'), 'placement 24-question review missing');
+  assert.ok(courseJs.includes('Lösungen &amp; Begründungen im Überblick'), 'placement 24-question review missing');
   assert.ok(courseJs.includes('statgrid fourCols'), '4-col placement grid missing');
   assert.ok(shadowJs.includes('shBatchFiles') && shadowJs.includes('data-sh-batch-import'), 'batch local audio import missing');
   assert.ok(shadowJs.includes('shPronounceBox') && shadowJs.includes('compareSpeech') && shadowJs.includes('data-sh-check'), 'M5 shadowing pronunciation check missing in dist/shadow.js');
@@ -170,6 +170,31 @@ test('M5 Shadow.compareSpeech evaluates German word matching accurately', async 
   const empty = Shadow.compareSpeech('Guten Tag!', '');
   assert.equal(empty.score, 0);
   assert.equal(empty.matched, 0);
+});
+
+test('v8 P1–P3: official Spektrum/Aspekte curriculum map, 24 placement explanations, 3-state badges, rubrics, audio separation & simplified mobile header', () => {
+  const cm = readJson('data/curriculum-map.json');
+  assert.equal(cm.A2.chapters.length, 12);
+  assert.equal(cm.A2.chapters[1].title, 'Ausflugsziele');
+  assert.equal(cm.A2.chapters[2].title, 'Essen mit Genuss');
+  assert.equal(cm.B1.chapters.length, 12);
+  assert.equal(cm.B2.chapters.length, 10);
+
+  const placement = readJson('data/placement.json');
+  const allPl = placement.flatMap(g => g.qs);
+  assert.equal(allPl.length, 24);
+  for (const q of allPl) {
+    assert.ok(q.whyDe && q.whyDe.length > 10, `Missing whyDe on placement Q: ${q.stem}`);
+    assert.ok(q.why && q.why.length > 5, `Missing Arabic why on placement Q: ${q.stem}`);
+  }
+
+  const courseJs = read('dist/course.js');
+  const shadowJs = read('dist/shadow.js');
+  const indexHtml = read('dist/index.html');
+  assert.ok(courseJs.includes('CURRICULUM_MAP') && courseJs.includes('stateStrip') && courseJs.includes('rubricBox') && courseJs.includes('dailyPlan') && courseJs.includes('moreTools'), 'v8 course.js P1–P3 features missing');
+  assert.ok(courseJs.includes('Lösungen &amp; Begründungen im Überblick') && courseJs.includes('Grenzen des Tests'), 'v8 placement disclaimer/review missing');
+  assert.ok(shadowJs.includes('shSourcePills') && shadowJs.includes('Natürliches Audio') && shadowJs.includes('Datenschutz &amp; Grenzen'), 'v8 shadow.js audio separation & privacy disclosure missing');
+  assert.ok(indexHtml.includes('arHelpToggleMobile') && indexHtml.includes('themeToggleMobile') && indexHtml.includes('navPrefs'), 'v8 mobile header drawer controls missing');
 });
 
 test('public privacy & copyright hygiene: no Google Drive URLs or bundled textbook audio in dist/', () => {

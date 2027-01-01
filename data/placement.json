@@ -5,64 +5,44 @@
       {
         "stem": "Ich ___ aus Ägypten.",
         "correct": "komme",
-        "options": [
-          "komme",
-          "kommt",
-          "kommen"
-        ],
-        "why": "ich komme."
+        "options": ["komme", "kommt", "kommen"],
+        "whyDe": "Bei „ich“ endet das regelmäßige Verb im Präsens auf „-e“: ich komme.",
+        "why": "مع الضمير ich يأخذ الفعل المنتظم في المضارع النهاية -e: ich komme."
       },
       {
         "stem": "Wir fahren ___ dem Bus.",
         "correct": "mit",
-        "options": [
-          "mit",
-          "für",
-          "ohne"
-        ],
-        "why": "mit + Dativ."
+        "options": ["mit", "für", "ohne"],
+        "whyDe": "Für Verkehrsmittel nutzt man „mit + Dativ“ (der Bus → mit dem Bus); „für“ und „ohne“ verlangen Akkusativ.",
+        "why": "مع وسائل المواصلات نستخدم mit + Dativ (der Bus ← mit dem Bus)، بينما für وohne يأخذان Akkusativ."
       },
       {
         "stem": "Gestern ___ ich nach Hause gegangen.",
         "correct": "bin",
-        "options": [
-          "bin",
-          "habe",
-          "ist"
-        ],
-        "why": "gehen → sein."
+        "options": ["bin", "habe", "ist"],
+        "whyDe": "Bewegungsverben mit Ortswechsel („gehen“) bilden das Perfekt mit „sein“; zu „ich“ passt „bin“.",
+        "why": "أفعال الحركة والانتقال مثل gehen تأخذ الفعل المساعد sein في Perfekt، ومع ich تصبح bin."
       },
       {
         "stem": "Ich kaufe ___ Apfel.",
         "correct": "einen",
-        "options": [
-          "einen",
-          "einem",
-          "eine"
-        ],
-        "why": "der Apfel في Akkusativ."
+        "options": ["einen", "einem", "eine"],
+        "whyDe": "„kaufen“ verlangt Akkusativ; „der Apfel“ (maskulin) wird im unbestimmten Akkusativ zu „einen Apfel“.",
+        "why": "الفعل kaufen يأخذ Akkusativ، والمذكر النكرة (der Apfel) يصبح einen Apfel."
       },
       {
         "stem": "Wann öffnet die Praxis?",
         "correct": "Um neun Uhr.",
-        "options": [
-          "Um neun Uhr.",
-          "Um zehn Uhr.",
-          "Am Sonntag."
-        ],
-        "why": "استخرج الوقت من النص.",
-        "reading": "Die Praxis ist heute von 9 bis 13 Uhr geöffnet."
+        "options": ["Um neun Uhr.", "Um zehn Uhr.", "Am Sonntag."],
+        "whyDe": "Textbeleg: „von 9 bis 13 Uhr geöffnet“ → die Praxis öffnet um neun Uhr.",
+        "why": "الدليل المباشر من النص: von 9 bis 13 Uhr geöffnet أي تفتح الساعة التاسعة."
       },
       {
         "stem": "Was kauft die Frau?",
         "correct": "Brot.",
-        "options": [
-          "Brot.",
-          "Milch.",
-          "Käse."
-        ],
-        "why": "استمع للاسم.",
-        "audio": "Die Frau kauft Brot und geht dann nach Hause."
+        "options": ["Brot.", "Milch.", "Käse."],
+        "whyDe": "Hörbeleg: „Die Frau kauft Brot und geht dann nach Hause.“",
+        "why": "الدليل المباشر من التسجيل: Die Frau kauft Brot (اشترت خبزاً)."
       }
     ]
   },
@@ -72,64 +52,44 @@
       {
         "stem": "Ich bleibe zu Hause, weil ich krank ___.",
         "correct": "bin",
-        "options": [
-          "bin",
-          "sein",
-          "bin ich"
-        ],
-        "why": "weil: الفعل في الأخير."
+        "options": ["bin", "sein", "bin ich"],
+        "whyDe": "„weil“ leitet einen Nebensatz ein: das konjugierte Verb steht ganz am Satzende („… weil ich krank bin“).",
+        "why": "الرابط weil يبدأ جملة تابعة فيذهب الفعل المصرف إلى آخر الجملة: bin."
       },
       {
         "stem": "Ich möchte wissen, ___ der Zug pünktlich ist.",
         "correct": "ob",
-        "options": [
-          "ob",
-          "wo",
-          "dass"
-        ],
-        "why": "نعم/لا غير مباشر."
+        "options": ["ob", "wo", "dass"],
+        "whyDe": "Indirekte Ja/Nein-Fragen („Ist der Zug pünktlich?“) werden immer mit „ob“ eingeleitet.",
+        "why": "السؤال غير المباشر الذي جوابه نعم/لا يبدأ دائماً بالرابط ob."
       },
       {
         "stem": "Das Buch liegt auf ___ Tisch.",
         "correct": "dem",
-        "options": [
-          "dem",
-          "den",
-          "der"
-        ],
-        "why": "Wo + Dativ."
+        "options": ["dem", "den", "der"],
+        "whyDe": "„liegen“ drückt eine Position aus (Wo? → Dativ); „der Tisch“ im Dativ maskulin ist „dem Tisch“.",
+        "why": "الفعل liegen يدل على سكون (Wo?) فيأخذ Dativ، والمذكر der Tisch يصبح dem Tisch."
       },
       {
         "stem": "Ich ___ gern mehr Zeit.",
         "correct": "hätte",
-        "options": [
-          "hätte",
-          "hatte",
-          "haben"
-        ],
-        "why": "Konjunktiv II للرغبة."
+        "options": ["hätte", "hatte", "haben"],
+        "whyDe": "Für Wünsche verwendet man Konjunktiv II von „haben“: „ich hätte gern …“ („hatte“ ist Vergangenheit).",
+        "why": "للتمني نستخدم Konjunktiv II من haben وهو hätte (أما hatte فهو ماضٍ)."
       },
       {
         "stem": "Warum soll man den Bus nehmen?",
         "correct": "Die Bahn fährt heute nicht.",
-        "options": [
-          "Die Bahn fährt heute nicht.",
-          "Der Bus ist kostenlos.",
-          "Die Bahn ist schneller."
-        ],
-        "why": "السبب مذكور.",
-        "reading": "Wegen Bauarbeiten fährt die Straßenbahn heute nicht. Bitte nutzen Sie den Bus."
+        "options": ["Die Bahn fährt heute nicht.", "Der Bus ist kostenlos.", "Die Bahn ist schneller."],
+        "whyDe": "Textbeleg: „Wegen Bauarbeiten fährt die Straßenbahn heute nicht. Bitte nutzen Sie den Bus.“",
+        "why": "الدليل من النص: بسبب أعمال الصيانة الترام لا يعمل اليوم، لذا يُنصح بالباص."
       },
       {
         "stem": "Wann treffen sie sich?",
         "correct": "Am Freitag um sechs.",
-        "options": [
-          "Am Freitag um sechs.",
-          "Heute um fünf.",
-          "Am Samstag um sechs."
-        ],
-        "why": "استمع لتغيير الموعد.",
-        "audio": "Heute kann ich leider nicht. Treffen wir uns am Freitag um sechs vor dem Café?"
+        "options": ["Am Freitag um sechs.", "Heute um fünf.", "Am Samstag um sechs."],
+        "whyDe": "Hörbeleg: „Heute kann ich leider nicht. Treffen wir uns am Freitag um sechs …?“",
+        "why": "الدليل من التسجيل: اليوم غير متاح، واقترح اللقاء يوم الجمعة الساعة السادسة."
       }
     ]
   },
@@ -139,64 +99,44 @@
       {
         "stem": "Sie versucht, jeden Morgen ___. (aufstehen)",
         "correct": "aufzustehen",
-        "options": [
-          "aufzustehen",
-          "zu aufstehen",
-          "aufstehen zu"
-        ],
-        "why": "الفعل المنفصل مع zu."
+        "options": ["aufzustehen", "zu aufstehen", "aufstehen zu"],
+        "whyDe": "Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verbstamm in einem Wort: „auf-zu-stehen“.",
+        "why": "في الأفعال المنفصلة تدخل zu بين البادئة والجذر في كلمة واحدة: aufzustehen."
       },
       {
         "stem": "___ es regnet, fahren wir trotzdem los.",
         "correct": "Obwohl",
-        "options": [
-          "Obwohl",
-          "Deshalb",
-          "Denn"
-        ],
-        "why": "Obwohl للاعتراض."
+        "options": ["Obwohl", "Deshalb", "Denn"],
+        "whyDe": "Gegensatz in einem Nebensatz mit Verb am Ende („es regnet“) verlangt die Konjunktion „Obwohl“.",
+        "why": "للاستدراك والتناقض في جملة تابعة (الفعل بالآخر) نستخدم Obwohl."
       },
       {
         "stem": "Das ist das Buch, ___ ich gesucht habe.",
         "correct": "das",
-        "options": [
-          "das",
-          "dem",
-          "dessen"
-        ],
-        "why": "Relativpronomen Akkusativ neutral."
+        "options": ["das", "dem", "dessen"],
+        "whyDe": "„das Buch“ ist neutrum und im Relativsatz Akkusativobjekt zu „suchen“ → Relativpronomen „das“.",
+        "why": "das Buch محايد ومفعول به (Akkusativ) داخل جملة الوصل ← ضمير الوصل das."
       },
       {
         "stem": "Die Formulare ___ morgen ausgefüllt.",
         "correct": "werden",
-        "options": [
-          "werden",
-          "haben",
-          "sind werden"
-        ],
-        "why": "Passiv Präsens: werden + Partizip II."
+        "options": ["werden", "haben", "sind werden"],
+        "whyDe": "Passiv Präsens (Plural „die Formulare“): „werden + Partizip II (ausgefüllt)“.",
+        "why": "المبني للمجهول في المضارع مع الفاعل الجمع die Formulare: werden + Partizip II."
       },
       {
         "stem": "Welche Einschränkung wird genannt?",
         "correct": "Es gibt nur wenige Plätze.",
-        "options": [
-          "Es gibt nur wenige Plätze.",
-          "Der Kurs ist kostenpflichtig.",
-          "Der Kurs fällt aus."
-        ],
-        "why": "اقرأ الاستثناء.",
-        "reading": "Der kostenlose Kurs findet jeden Dienstag statt. Wegen des kleinen Raums ist die Teilnehmerzahl allerdings begrenzt."
+        "options": ["Es gibt nur wenige Plätze.", "Der Kurs ist kostenpflichtig.", "Der Kurs fällt aus."],
+        "whyDe": "Textbeleg: „Wegen des kleinen Raums ist die Teilnehmerzahl allerdings begrenzt.“ (begrenzt = wenige Plätze).",
+        "why": "الدليل من النص: بسبب صغر القاعة عدد المشاركين محدود (أي مقاعد قليلة)."
       },
       {
         "stem": "Was soll die Person zuerst erledigen?",
         "correct": "Den Antrag ausfüllen.",
-        "options": [
-          "Den Antrag ausfüllen.",
-          "Die Gebühr bezahlen.",
-          "Ein Foto machen."
-        ],
-        "why": "استمع لترتيب الخطوات.",
-        "audio": "Bevor Sie die Gebühr bezahlen, füllen Sie bitte den Antrag aus. Danach können Sie die Unterlagen einreichen."
+        "options": ["Den Antrag ausfüllen.", "Die Gebühr bezahlen.", "Ein Foto machen."],
+        "whyDe": "Hörbeleg: „Bevor Sie die Gebühr bezahlen, füllen Sie bitte den Antrag aus.“ → Antrag zuerst!",
+        "why": "الدليل من التسجيل: قبل دفع الرسوم يرجى ملء الطلب أولاً."
       }
     ]
   },
@@ -206,64 +146,44 @@
       {
         "stem": "Das Missverständnis lässt sich durch eine Rückfrage ___.",
         "correct": "klären",
-        "options": [
-          "klären",
-          "geklärt",
-          "zu klären"
-        ],
-        "why": "sich lassen + Infinitiv."
+        "options": ["klären", "geklärt", "zu klären"],
+        "whyDe": "Passiversatzform „sich lassen + reiner Infinitiv“ (ohne „zu“ und ohne Partizip II): „lässt sich klären“ = kann geklärt werden.",
+        "why": "بديل المبني للمجهول sich lassen يأخذ المصدر المجرد بدون zu: lässt sich klären."
       },
       {
         "stem": "Sie hat ___ Erfahrung noch die nötige Ausbildung.",
         "correct": "weder",
-        "options": [
-          "weder",
-          "sowohl",
-          "einerseits"
-        ],
-        "why": "weder … noch."
+        "options": ["weder", "sowohl", "einerseits"],
+        "whyDe": "Zweiteiliger negativer Konnektor: „weder … noch“ (nicht A und nicht B).",
+        "why": "الرابط المزدوج للنفي المزدوج هو weder … noch (لا هذا ولا ذاك)."
       },
       {
         "stem": "___ er mehr Zeit hätte, würde er einen Kurs besuchen.",
         "correct": "Wenn",
-        "options": [
-          "Wenn",
-          "Als",
-          "Obwohl"
-        ],
-        "why": "شرط افتراضي مع Konjunktiv II."
+        "options": ["Wenn", "Als", "Obwohl"],
+        "whyDe": "Irrealer Bedingungssatz im Konjunktiv II („hätte … würde besuchen“) wird mit „Wenn“ eingeleitet.",
+        "why": "الجملة الشرطية الافتراضية في Konjunktiv II تبدأ بـ Wenn."
       },
       {
         "stem": "Wir müssen eine Entscheidung ___.",
         "correct": "treffen",
-        "options": [
-          "treffen",
-          "machen",
-          "bringen"
-        ],
-        "why": "تعبير ثابت."
+        "options": ["treffen", "machen", "bringen"],
+        "whyDe": "Feste Nomen-Verb-Verbindung (Funktionsverbgefüge): „eine Entscheidung treffen“ (= entscheiden).",
+        "why": "تركيب اسمي فعلي ثابت (Nomen-Verb-Verbindung): eine Entscheidung treffen."
       },
       {
         "stem": "Welche Schlussfolgerung passt?",
         "correct": "Flexibilität braucht klare Vereinbarungen.",
-        "options": [
-          "Flexibilität braucht klare Vereinbarungen.",
-          "Alle arbeiten besser von zu Hause.",
-          "Homeoffice löst sämtliche Probleme."
-        ],
-        "why": "الكاتب يوازن بين المزايا والمتطلبات.",
-        "reading": "Homeoffice ermöglicht flexible Arbeitszeiten. Damit die Zusammenarbeit jedoch nicht leidet, müssen Teams klare Kommunikationsregeln vereinbaren."
+        "options": ["Flexibilität braucht klare Vereinbarungen.", "Alle arbeiten besser von zu Hause.", "Homeoffice löst sämtliche Probleme."],
+        "whyDe": "Textbeleg: Homeoffice bietet Flexibilität, „müssen Teams klare Kommunikationsregeln vereinbaren“.",
+        "why": "النص يوازن بين مرونة العمل عن بُعد وضرورة الاتفاق على قواعد تواصل واضحة."
       },
       {
         "stem": "Welche Haltung vertritt die Sprecherin?",
         "correct": "Sie befürwortet gezielte Weiterbildung.",
-        "options": [
-          "Sie befürwortet gezielte Weiterbildung.",
-          "Sie lehnt Weiterbildung grundsätzlich ab.",
-          "Sie empfiehlt alle Kurse ohne Auswahl."
-        ],
-        "why": "استمع إلى موقفها المتوازن.",
-        "audio": "Weiterbildungen halte ich für sinnvoll, sofern sie tatsächlich zu den beruflichen Zielen passen. Es geht nicht darum, wahllos Zertifikate zu sammeln."
+        "options": ["Sie befürwortet gezielte Weiterbildung.", "Sie lehnt Weiterbildung grundsätzlich ab.", "Sie empfiehlt alle Kurse ohne Auswahl."],
+        "whyDe": "Hörbeleg: „sinnvoll, sofern sie tatsächlich zu den beruflichen Zielen passen“ — gezielt statt wahllos.",
+        "why": "الدليل من التسجيل: تؤيد التدريب المستمر بشرط ارتباطه الفعلي بالأهداف المهنية لا جمع الشهادات عشوائياً."
       }
     ]
   }

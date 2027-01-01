@@ -310,6 +310,67 @@ html[data-theme=dark] .prScore.prLow{background:#4C0519;color:#FDA4AF}
 html[data-theme=dark] .prOk{background:#064E3B;color:#A7F3D0;border-color:#059669}
 html[data-theme=dark] .prMiss{background:#4C0519;color:#FECDD3;border-color:#E11D48}
 
+/* DeutschWeg v8 P1–P3: Clean Mobile Header (Logo + Menü), Drawer Prefs, Official Curriculum Map, 3-State Badges, Daily Plan & Rubrics */
+.navPrefs{display:none;gap:8px;padding:0 0 12px;margin-bottom:10px;border-bottom:1px solid var(--line);max-width:100%}
+.navPrefs button{flex:1;min-width:0;padding:8px 8px;font-size:12.5px;font-weight:700;border-radius:10px;justify-content:center;white-space:normal;line-height:1.25;text-align:center}
+@media(max-width:850px){
+  .desktopOnly{display:none!important}
+  aside{max-width:100%;width:100%;min-width:0;overflow-x:hidden;padding:12px}
+  aside nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%;max-width:100%}
+  aside nav button{min-width:0;max-width:100%;padding:9px 8px;font-size:14px;gap:6px;grid-template-columns:19px minmax(0,1fr)}
+  aside nav button span{font-size:13px;min-width:0;overflow-wrap:anywhere;line-height:1.25}
+  aside nav button small{font-size:11px;min-width:0;overflow-wrap:anywhere}
+  .navPrefs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #navtoggle{width:auto!important;padding:0 14px!important;font-size:14px!important;font-weight:700}
+}
+@media(max-width:600px){
+  .skillTabs{padding:8px 0 12px;margin-bottom:14px}
+}
+@media(max-width:390px){
+  header{padding:0 10px}
+  main{padding:14px 10px 88px}
+  .courseHero,.panel{padding:16px 14px}
+  .dailyGrid,.stateStrip{grid-template-columns:1fr!important}
+  aside{padding:10px}
+  aside nav button{padding:8px 6px}
+  aside nav button span{font-size:12.5px}
+}
+@media(max-width:350px){
+  aside nav{grid-template-columns:minmax(0,1fr)}
+}
+.stateStrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.stateStrip>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.stateStrip b{font-size:22px;color:var(--accent);line-height:1.2}
+.stateStrip span{font-size:13px;color:var(--muted)}
+.stMastered{background:#D1FAE5!important;color:#065F46!important;border-color:#6EE7B7!important}
+.stComplete{background:#CCFBF1!important;color:#0F766E!important;border-color:#5EEAD4!important}
+.stAvail{background:#FEF3C7!important;color:#92400E!important;border-color:#FCD34D!important}
+.currMap summary{cursor:pointer;font-size:15px}
+.currGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:12px}
+.currRow{padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--paper)}
+.currRow p{margin:4px 0;line-height:1.45}
+.currTop{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.currLinks{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.currLinks button{padding:4px 9px;font-size:12px}
+.dailyPlan{margin:14px 0}
+.dailyGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.dailyCard{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--paper)}
+.dailyCard span{font-size:12px;font-weight:700;color:var(--accent)}
+.dailyCard b{font-size:15px;color:var(--ink)}
+.dailyCard small{font-size:12.5px;color:var(--muted)}
+.moreTools summary{cursor:pointer;font-size:15px}
+.rubricBox{margin:12px 0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);display:grid;gap:7px}
+.rubricItem{display:flex;align-items:flex-start;gap:8px;font-size:13.5px;cursor:pointer}
+.rubricItem input{width:17px;height:17px;margin-top:2px;flex-shrink:0;accent-color:var(--accent)}
+.privacyNote{margin:10px 0;padding:10px 12px;border-radius:12px;border:1px solid #99F6E4;background:#F0FDFA;color:#115E59;font-size:13px;line-height:1.5}
+.shSourcePills{margin-bottom:10px}
+html[data-theme=dark] .stateStrip>div,html[data-theme=dark] .currRow,html[data-theme=dark] .dailyCard,html[data-theme=dark] .rubricBox{background:#0E1A18;border-color:var(--line);color:var(--ink)}
+html[data-theme=dark] .stMastered{background:#064E3B!important;color:#A7F3D0!important;border-color:#059669!important}
+html[data-theme=dark] .stComplete{background:#134E4A!important;color:#99F6E4!important;border-color:#14B8A6!important}
+html[data-theme=dark] .stAvail{background:#451A03!important;color:#FCD34D!important;border-color:#B45309!important}
+html[data-theme=dark] .privacyNote{background:#0D2A26;border-color:#1F5951;color:#CCFBF1}
+
+
 
 
 
