@@ -2909,19 +2909,15 @@
   },
   "ausstellung": {
     "root": "stell",
-    "parts": "aus + stell + ung",
+    "parts": "Aus + stell + ung",
     "type": "noun",
     "forms": "die Ausstellung · die Ausstellungen",
-    "prep": "eine Ausstellung besuchen",
-    "example": "Wir besuchen eine Ausstellung.",
-    "tip": "-ung مؤنث.",
+    "prep": "eine Ausstellung eröffnen / besuchen",
+    "example": "Die neue Fotoausstellung im Stadtmuseum ist am Sonntag kostenlos.",
+    "tip": "مؤنثة (die) ومشتقة من الفعل المنفصل ausstellen (يعرض فنياً).",
     "related": [
-      "stellen — يضع",
-      "vorstellen — يقدم",
-      "bestellen — يطلب",
       "ausstellen — يعرض",
-      "die Ausstellung — معرض",
-      "die Stelle — مكان"
+      "das Museum — المتحف"
     ]
   },
   "wegbeschreibung": {
@@ -3712,13 +3708,12 @@
     "parts": "ver + schieben",
     "type": "non",
     "forms": "verschiebt · verschob · hat verschoben",
-    "prep": "etwas (Akk.) auf + Akk. verschieben",
+    "prep": "einen Termin auf + Akk. verschieben",
     "example": "Könnten wir den Termin auf Freitag verschieben?",
-    "tip": "تأجيل الموعد إلى يوم معين يستخدم دائماً حرف الجر auf + Akk.",
+    "tip": "البادئة ver- غير منفصلة (بدون ge- في Perfekt) ← hat verschoben.",
     "related": [
-      "schieben — يدفع",
       "die Verschiebung — التأجيل",
-      "absagen — يلغي"
+      "der Ersatztermin — الموعد البديل"
     ]
   },
   "verspäten": {
@@ -3768,9 +3763,9 @@
     "parts": "ver + ein + baren",
     "type": "non",
     "forms": "vereinbart · vereinbarte · hat vereinbart",
-    "prep": "einen Termin (Akk.) mit + Dat. vereinbaren",
-    "example": "Ich möchte gern einen Termin vereinbaren.",
-    "tip": "البادئة ver- غير منفصلة ← hat vereinbart.",
+    "prep": "einen Termin mit + Dat. vereinbaren",
+    "example": "Ich möchte gern telefonisch einen Termin vereinbaren.",
+    "tip": "فعل رسمي غير منفصل يعني \"يتفق على موعد أو شرط\".",
     "related": [
       "die Vereinbarung — الاتفاق",
       "der Termin — الموعد"
@@ -3792,18 +3787,16 @@
     ]
   },
   "feierabend": {
-    "root": "feier",
+    "root": "abend",
     "parts": "Feier + Abend",
     "type": "noun",
-    "forms": "der Feierabend · meist Singular",
-    "prep": "nach + Dat. (nach Feierabend)",
-    "example": "Nach Feierabend gehe ich nach Hause.",
-    "tip": "الجزء الأخير Abend يحدد الأداة.",
+    "forms": "der Feierabend · die Feierabende",
+    "prep": "nach dem Feierabend / Feierabend machen",
+    "example": "Um 17 Uhr mache ich Feierabend und gehe spazieren.",
+    "tip": "كلمة ألمانية ثقافية شهيرة تعني وقت الراحة بعد انتهاء الدوام (مذكر مثل der Abend).",
     "related": [
-      "feiern — يحتفل",
-      "die Feier — احتفال",
-      "der Feierabend — نهاية الدوام",
-      "der Feiertag — عطلة رسمية"
+      "der Abend — المساء",
+      "die Freizeit — وقت الفراغ"
     ]
   },
   "schenken": {
@@ -5635,12 +5628,12 @@
     "parts": "Fort + Schritt",
     "type": "noun",
     "forms": "der Fortschritt · die Fortschritte",
-    "prep": "Fortschritte machen",
-    "example": "Durch tägliches Üben machst du große Fortschritte.",
-    "tip": "يأخذ أداة der Schritt ← مذكر؛ حرفياً \"خطوة إلى الأمام\".",
+    "prep": "große Fortschritte machen",
+    "example": "Durch tägliches Üben machst du jede Woche spürbare Fortschritte!",
+    "tip": "يأخذ أداة der Schritt ← مذكر، وعبارة Fortschritte machen من أشهر التراكيب.",
     "related": [
       "der Schritt — الخطوة",
-      "der Lernfortschritt — التقدم التعليمي"
+      "das Ziel — الهدف"
     ]
   },
   "fähigkeit": {
@@ -5883,16 +5876,15 @@
   },
   "erlebnis": {
     "root": "leb",
-    "parts": "er + leb + nis",
+    "parts": "Er + leb + nis",
     "type": "noun",
     "forms": "das Erlebnis · die Erlebnisse",
-    "prep": "—",
-    "example": "Das Konzert war ein unvergessliches Erlebnis.",
-    "tip": "أغلب الأسماء المنتهية بـ -nis محايدة (das)، وتضاعف s في الجمع: -nisse.",
+    "prep": "ein unvergessliches Erlebnis sein",
+    "example": "Das Konzert unter freiem Himmel war ein unvergessliches Erlebnis.",
+    "tip": "محايد (das) والجمع بتضعيف الـ s: die Erlebnisse.",
     "related": [
       "erleben — يعيش تجربة",
-      "das Leben — الحياة",
-      "lebendig — حيوي"
+      "unvergesslich — لا يُنسى"
     ]
   },
   "glückwunsch": {
@@ -6502,6 +6494,189 @@
     "related": [
       "die Übergabe — التسليم",
       "der Stromzähler — عداد الكهرباء"
+    ]
+  },
+  "zeitplanung": {
+    "root": "plan",
+    "parts": "Zeit + Plan + ung",
+    "type": "noun",
+    "forms": "die Zeitplanung · Sg.",
+    "prep": "eine gute Zeitplanung haben",
+    "example": "Mit einer realistischen Zeitplanung vermeidet man unnötigen Stress.",
+    "tip": "اللاحقة -ung تجعل الكلمة مؤنثة دائماً (die).",
+    "related": [
+      "die Zeit — الوقت",
+      "planen — يخطط",
+      "der Zeitplan — الجدول الزمني"
+    ]
+  },
+  "rückmeldung": {
+    "root": "meld",
+    "parts": "Rück + Meld + ung",
+    "type": "noun",
+    "forms": "die Rückmeldung · die Rückmeldungen",
+    "prep": "um eine kurze Rückmeldung bitten",
+    "example": "Über eine kurze Rückmeldung bis morgen würde ich mich sehr freuen.",
+    "tip": "مؤنثة (die) لانتهائها بـ -ung، وأساسية في الإيميلات المهنية.",
+    "related": [
+      "sich melden — يتواصل",
+      "zurückmelden — يرد بالإفادة"
+    ]
+  },
+  "überstunde": {
+    "root": "stund",
+    "parts": "Über + Stunde",
+    "type": "noun",
+    "forms": "die Überstunde · die Überstunden",
+    "prep": "Überstunden machen / abbauen",
+    "example": "Diese Woche habe ich vier Überstunden gemacht.",
+    "tip": "تأخذ أداة die Stunde ← مؤنثة، وتُستخدم غالباً بصيغة الجمع.",
+    "related": [
+      "die Stunde — الساعة",
+      "der Schichtdienst — نظام النوبات"
+    ]
+  },
+  "erledigen": {
+    "root": "ledig",
+    "parts": "er + ledig + en",
+    "type": "non",
+    "forms": "erledigt · erledigte · hat erledigt",
+    "prep": "eine Aufgabe (Akk.) erledigen",
+    "example": "Die dringendsten Aufgaben erledige ich gleich am Morgen.",
+    "tip": "البادئة er- غير منفصلة ← hat erledigt (بدون ge-).",
+    "related": [
+      "die Erledigung — الإنجاز",
+      "schaffen — ينجح في إنجاز"
+    ]
+  },
+  "zeitaufwendig": {
+    "root": "wend",
+    "parts": "Zeit + auf + wend + ig",
+    "type": "adj",
+    "forms": "zeitaufwendig · zeitaufwendiger",
+    "prep": "sehr zeitaufwendig sein",
+    "example": "Ohne klare Prioritäten wird die Planung sehr zeitaufwendig.",
+    "tip": "صفة مركبة تعني \"يستهلك وقتاً كثيراً\".",
+    "related": [
+      "der Aufwand — الجهد/التكلفة",
+      "zeitsparend — موفّر للوقت"
+    ]
+  },
+  "kurzfristig": {
+    "root": "frist",
+    "parts": "kurz + Frist + ig",
+    "type": "adj",
+    "forms": "kurzfristig · kurzfristiger",
+    "prep": "kurzfristig absagen / ändern",
+    "example": "Entschuldigung, dass ich den Termin so kurzfristig verschieben muss.",
+    "tip": "تصف ما يحدث قبل الموعد بوقت قصير؛ وعكسها langfristig.",
+    "related": [
+      "die Frist — المهلة",
+      "langfristig — على المدى الطويل"
+    ]
+  },
+  "konzentrieren": {
+    "root": "zentr",
+    "parts": "kon + zentr + ieren",
+    "type": "non",
+    "forms": "konzentriert · konzentrierte · hat sich konzentriert",
+    "prep": "sich auf + Akk. konzentrieren",
+    "example": "Ohne Handy kann ich mich viel besser auf das Lernen konzentrieren.",
+    "tip": "الأفعال المنتهية بـ -ieren لا تأخذ ge- في Perfekt (hat konzentriert) ويرتبط دائماً بـ auf + Akk.",
+    "related": [
+      "die Konzentration — التركيز",
+      "konzentriert — مُركّز"
+    ]
+  },
+  "veranstaltung": {
+    "root": "stalt",
+    "parts": "Ver + an + stalt + ung",
+    "type": "noun",
+    "forms": "die Veranstaltung · die Veranstaltungen",
+    "prep": "eine Veranstaltung besuchen / organisieren",
+    "example": "Am Wochenende finden viele kostenlose kulturelle Veranstaltungen statt.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة (die)، وتشمل الحفلات والمعارض والمهرجانات.",
+    "related": [
+      "stattfinden — يُقام",
+      "der Veranstalter — المنظّم"
+    ]
+  },
+  "stattfinden": {
+    "root": "find",
+    "parts": "statt + finden",
+    "type": "sep",
+    "forms": "findet statt · fand statt · hat stattgefunden",
+    "prep": "am + Tag / in + Dat. stattfinden",
+    "example": "Das Open-Air-Konzert findet am Samstagabend auf dem Marktplatz statt.",
+    "tip": "فعل منفصل شاذ أساسي للفعاليات والمواعيد (لا يُبنى للمجهول!).",
+    "related": [
+      "die Veranstaltung — الفعالية",
+      "eröffnen — يفتتح"
+    ]
+  },
+  "ermäßigung": {
+    "root": "maß",
+    "parts": "Er + mäßig + ung",
+    "type": "noun",
+    "forms": "die Ermäßigung · die Ermäßigungen",
+    "prep": "eine Ermäßigung bekommen",
+    "example": "Mit dem Studentenausweis gibt es 50 Prozent Ermäßigung.",
+    "tip": "مؤنثة (die) وتعني تخفيض سعر التذكرة للطلاب أو المتدربين.",
+    "related": [
+      "ermäßigt — مُخفّض",
+      "kostenlos — مجاني"
+    ]
+  },
+  "ehrenamtlich": {
+    "root": "ehre",
+    "parts": "Ehren + Amt + lich",
+    "type": "adj",
+    "forms": "ehrenamtlich",
+    "prep": "ehrenamtlich arbeiten / helfen",
+    "example": "Das Straßenfest wird von vielen ehrenamtlichen Helfern organisiert.",
+    "tip": "صفة مهمة جداً في الثقافة الألمانية وتعني \"تطوعي بلا مقابل مالي\".",
+    "related": [
+      "das Ehrenamt — العمل التطوعي",
+      "der Helfer — المتطوع"
+    ]
+  },
+  "rückblick": {
+    "root": "blick",
+    "parts": "Rück + Blick",
+    "type": "noun",
+    "forms": "der Rückblick · die Rückblicke",
+    "prep": "im Rückblick auf + Akk.",
+    "example": "Im Rückblick auf das Jahr sehe ich meine großen Fortschritte auf Deutsch.",
+    "tip": "يأخذ أداة der Blick ← مذكر، ويعني \"مراجعة ونظرة إلى ما أنجزناه\".",
+    "related": [
+      "zurückblicken — ينظر للخلف",
+      "der Fortschritt — التقدم"
+    ]
+  },
+  "zusammenfassen": {
+    "root": "fass",
+    "parts": "zusammen + fassen",
+    "type": "sep",
+    "forms": "fasst zusammen · fasste zusammen · hat zusammengefasst",
+    "prep": "etwas (Akk.) kurz zusammenfassen",
+    "example": "Am Ende des Kapitels fassen wir die wichtigsten Regeln zusammen.",
+    "tip": "فعل منفصل منتظم يعني \"يلخّص\"، والاسم منه die Zusammenfassung.",
+    "related": [
+      "die Zusammenfassung — الملخص",
+      "wiederholen — يراجع"
+    ]
+  },
+  "gratulieren": {
+    "root": "gratul",
+    "parts": "gratul + ieren",
+    "type": "non",
+    "forms": "gratuliert · gratulierte · hat gratuliert",
+    "prep": "jemandem (Dat.) zu + Dat. gratulieren",
+    "example": "Ich gratuliere dir herzlich zum bestandenen A2-Abschluss!",
+    "tip": "يأخذ دائماً Dativ للشخص + zu Dativ للمناسبة، وبدون ge- في Perfekt.",
+    "related": [
+      "der Glückwunsch — التهنئة",
+      "bestehen — يجتاز امتحاناً"
     ]
   }
 }

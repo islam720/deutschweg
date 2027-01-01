@@ -4,7 +4,7 @@
     "num": 12,
     "level": "A2.2",
     "title": "Kultur, Schreiben und Rückblick",
-    "ar": "الثقافة والكتابة والمراجعة",
+    "ar": "الثقافة والكتابة والمراجعة الشاملة لـ A2",
     "topics": [
       29,
       30,
@@ -12,88 +12,2192 @@
       18,
       28
     ],
-    "rule": "Indefinitpronomen: jemand/niemand لشخص، etwas/nichts لشيء. Relativsatz يضيف معلومات عن اسم؛ جنس وعدد ضمير الوصل من الاسم، وحالته من وظيفته داخل جملة الوصل، والفعل آخرها: der Mann, den ich kenne. Dativ: dem/der/dem/denen.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "اختم مستوى A2 بالكامل بإتقان **جمل الوصل (Relativsätze)** في حالات Nominativ وAkkusativ وDativ، و**الضمائر غير المحددة** (`jemand / niemand / etwas / nichts + Adjektiv`), ومقدمة **المبني للمجهول (Passiv Präsens)**، وصياغة الرسائل الرسمية والودية باحتراف استعداداً للانطلاق نحو B1!",
+    "rule": "في Relativsatz: نأخذ الجنس والعدد من الاسم السابق (Bezugsnomen)، أما الحالة الإعرابية فتحددها وظيفة الضمير داخل جملة الوصل، ويذهب الفعل المصرف إلى آخر جملة الوصل. انتبه لصيغ Dativ: dem (m/n), der (f), denen (Pl.)! الضمائر غير المحددة: jemand/niemand للأشخاص (فعل مفرد)، etwas/nichts للأشياء، والصفة بعدها تكتب بحرف كبير وتنتهي بـ -es (etwas Interessantes, nichts Neues). المبني للمجهول في المضارع: werden (مصرف) + Partizip II في نهاية الجملة.",
     "words": [
       {
-        "de": "die Veranstaltung, -en",
-        "ar": "فعالية"
+        "de": "die Kultur",
+        "ar": "الثقافة"
       },
       {
-        "de": "das Konzert, -e",
-        "ar": "حفل"
+        "de": "die Veranstaltung",
+        "ar": "فعالية / حدث ثقافي"
+      },
+      {
+        "de": "die Ausstellung",
+        "ar": "معرض فني / متحفي"
+      },
+      {
+        "de": "das Konzert",
+        "ar": "حفل موسيقي"
+      },
+      {
+        "de": "das Theaterstück",
+        "ar": "مسرحية"
+      },
+      {
+        "de": "die Aufführung",
+        "ar": "عرض مسرحي أو موسيقي"
+      },
+      {
+        "de": "die Bühne",
+        "ar": "خشبة المسرح"
+      },
+      {
+        "de": "das Publikum",
+        "ar": "الجمهور"
+      },
+      {
+        "de": "der Applaus",
+        "ar": "التصفيق"
+      },
+      {
+        "de": "der Künstler",
+        "ar": "الفنان"
+      },
+      {
+        "de": "die Kunst",
+        "ar": "الفن"
+      },
+      {
+        "de": "das Gemälde",
+        "ar": "لوحة فنية مرسومة"
+      },
+      {
+        "de": "die Führung",
+        "ar": "جولة إرشادية (في متحف/مدينة)"
+      },
+      {
+        "de": "das Straßenfest",
+        "ar": "مهرجان شعبي في الشارع"
+      },
+      {
+        "de": "die Eintrittskarte",
+        "ar": "تذكرة دخول"
+      },
+      {
+        "de": "der Eintritt",
+        "ar": "رسم الدخول / الدخول"
+      },
+      {
+        "de": "die Ermäßigung",
+        "ar": "تخفيض (للطلاب/المتدربين)"
+      },
+      {
+        "de": "die Lesung",
+        "ar": "أمسية قراءة أدبية (مع المؤلف)"
+      },
+      {
+        "de": "der Roman",
+        "ar": "رواية"
+      },
+      {
+        "de": "die Literatur",
+        "ar": "الأدب"
+      },
+      {
+        "de": "der Filmabend",
+        "ar": "أمسية سينمائية / مشاهدة فيلم"
+      },
+      {
+        "de": "die Tradition",
+        "ar": "تقاليد / تراث"
+      },
+      {
+        "de": "der Rückblick",
+        "ar": "مراجعة شاملة / نظرة للخلف"
+      },
+      {
+        "de": "der Fortschritt",
+        "ar": "تقدّم / تطور"
+      },
+      {
+        "de": "die Zusammenfassung",
+        "ar": "ملخص"
+      },
+      {
+        "de": "der Betreff",
+        "ar": "موضوع الرسالة (في الإيميل)"
+      },
+      {
+        "de": "die Anrede",
+        "ar": "التحية الافتتاحية في الرسالة"
+      },
+      {
+        "de": "die Grußformel",
+        "ar": "عبارة الختام في الرسالة"
+      },
+      {
+        "de": "die Unterschrift",
+        "ar": "التوقيع"
+      },
+      {
+        "de": "der Anhang",
+        "ar": "ملف مرفق (بالبريد الإلكتروني)"
+      },
+      {
+        "de": "die Nachricht",
+        "ar": "رسالة / خبر"
+      },
+      {
+        "de": "die Einladung",
+        "ar": "دعوة (لحفل/مناسبة)"
+      },
+      {
+        "de": "die Entschuldigung",
+        "ar": "اعتذار"
+      },
+      {
+        "de": "der Glückwunsch",
+        "ar": "تهنئة"
+      },
+      {
+        "de": "die Empfehlung",
+        "ar": "توصية"
+      },
+      {
+        "de": "der Eindruck",
+        "ar": "انطباع"
+      },
+      {
+        "de": "das Erlebnis",
+        "ar": "تجربة / موقف مميز"
+      },
+      {
+        "de": "die Atmosphäre",
+        "ar": "الأجواء العامة"
+      },
+      {
+        "de": "der Helfer",
+        "ar": "متطوع / مساعد"
+      },
+      {
+        "de": "die Aufgabe",
+        "ar": "مهمة / تمرين (في الامتحان)"
+      },
+      {
+        "de": "das Zertifikat",
+        "ar": "شهادة رسمية (مثل شهادة جوته)"
+      },
+      {
+        "de": "der Meilenstein",
+        "ar": "محطة إنجاز فارقة"
       },
       {
         "de": "jemand",
-        "ar": "شخص ما"
+        "ar": "شخص ما (للعاقل)"
       },
       {
         "de": "niemand",
-        "ar": "لا أحد"
+        "ar": "لا أحد (للعاقل)"
       },
       {
         "de": "etwas",
-        "ar": "شيء ما"
+        "ar": "شيء ما (لغير العاقل)"
+      },
+      {
+        "de": "nichts",
+        "ar": "لا شيء (لغير العاقل)"
+      },
+      {
+        "de": "alle",
+        "ar": "الجميع / الكل"
+      },
+      {
+        "de": "alles",
+        "ar": "كل شيء"
+      },
+      {
+        "de": "manche",
+        "ar": "البعض"
+      },
+      {
+        "de": "einige",
+        "ar": "بعض / عدة"
+      },
+      {
+        "de": "etwas Neues",
+        "ar": "شيء جديد (الصفة كبيرة بعد etwas)"
+      },
+      {
+        "de": "etwas Besonderes",
+        "ar": "شيء مميز / خاص"
+      },
+      {
+        "de": "nichts Besonderes",
+        "ar": "لا شيء مميزاً / عادي"
+      },
+      {
+        "de": "der / die / das (Relativ)",
+        "ar": "الذي / التي (في حالة الفاعل)"
+      },
+      {
+        "de": "den / die / das (Relativ)",
+        "ar": "الذي / التي (في حالة المفعول به)"
+      },
+      {
+        "de": "dem / der / denen (Relativ)",
+        "ar": "الذي / التي / الذين (في حالة Dativ)"
+      },
+      {
+        "de": "werden + Partizip II",
+        "ar": "المبني للمجهول في المضارع"
+      },
+      {
+        "de": "von + Dat. (im Passiv)",
+        "ar": "مِن قِبل (الفاعل في المبني للمجهول)"
+      },
+      {
+        "de": "stattfinden",
+        "ar": "يُقام / ينعقد (فعالية/حفل)"
+      },
+      {
+        "de": "eröffnen",
+        "ar": "يفتتح (معرضاً/مهرجاناً)"
+      },
+      {
+        "de": "besuchen",
+        "ar": "يزور / يحضر (متحفاً/حفلاً)"
+      },
+      {
+        "de": "organisieren",
+        "ar": "ينظم (فعالية/حفلاً)"
+      },
+      {
+        "de": "vorbereiten",
+        "ar": "يُعدّ / يجهّز"
+      },
+      {
+        "de": "anbieten",
+        "ar": "يعرض / يقدم (خدمة/جولة)"
+      },
+      {
+        "de": "ausstellen",
+        "ar": "يعرض (أعمالاً فنية)"
+      },
+      {
+        "de": "aufführen",
+        "ar": "يقدم عرضاً مسرحياً/موسيقياً"
+      },
+      {
+        "de": "applaudieren",
+        "ar": "يصفق"
+      },
+      {
+        "de": "begeistern",
+        "ar": "يبهر / يثير الحماس"
+      },
+      {
+        "de": "unternehmen",
+        "ar": "يقوم بنشاط / رحلة"
+      },
+      {
+        "de": "genießen",
+        "ar": "يستمتع بـ"
+      },
+      {
+        "de": "entdecken",
+        "ar": "يكتشف"
+      },
+      {
+        "de": "einladen",
+        "ar": "يدعو (لحفل/مناسبة)"
+      },
+      {
+        "de": "zusagen",
+        "ar": "يؤكد الحضور / يوافق على الدعوة"
+      },
+      {
+        "de": "absagen",
+        "ar": "يعتذر عن الحضور / يلغي"
+      },
+      {
+        "de": "gratulieren + Dat.",
+        "ar": "يهنئ (شخصاً)"
+      },
+      {
+        "de": "beschreiben",
+        "ar": "يصف"
+      },
+      {
+        "de": "zusammenfassen",
+        "ar": "يلخّص"
+      },
+      {
+        "de": "wiederholen",
+        "ar": "يراجع / يكرر"
+      },
+      {
+        "de": "korrigieren",
+        "ar": "يصحح (نصاً/أخطاءً)"
+      },
+      {
+        "de": "formulieren",
+        "ar": "يصوغ (جملة/طلباً)"
+      },
+      {
+        "de": "anhängen",
+        "ar": "يرفق ملفاً (بالبريد)"
+      },
+      {
+        "de": "reservieren",
+        "ar": "يحجز (تذاكر/مقاعد)"
+      },
+      {
+        "de": "übersetzen",
+        "ar": "يترجم"
+      },
+      {
+        "de": "bestehen (Prüfung)",
+        "ar": "يجتاز / ينجح في امتحان"
+      },
+      {
+        "de": "kulturell",
+        "ar": "ثقافي"
+      },
+      {
+        "de": "kostenlos",
+        "ar": "مجاني"
+      },
+      {
+        "de": "ermäßigt",
+        "ar": "مُخفّض السعر"
+      },
+      {
+        "de": "ausverkauft",
+        "ar": "نفدت التذاكر بالكامل"
+      },
+      {
+        "de": "ehrenamtlich",
+        "ar": "تطوعي (بلا أجر)"
+      },
+      {
+        "de": "unvergesslich",
+        "ar": "لا يُنسى"
+      },
+      {
+        "de": "beeindruckend",
+        "ar": "مُبهر / مثير للإعجاب"
+      },
+      {
+        "de": "spannend",
+        "ar": "مشوق / مثير للاهتمام"
+      },
+      {
+        "de": "unterhaltsam",
+        "ar": "ممتع / مسلٍّ"
+      },
+      {
+        "de": "vielfältig",
+        "ar": "متنوع / غني"
+      },
+      {
+        "de": "historisch",
+        "ar": "تاريخي"
+      },
+      {
+        "de": "modern",
+        "ar": "حديث / عصري"
+      },
+      {
+        "de": "berühmt",
+        "ar": "مشهور"
+      },
+      {
+        "de": "lebendig",
+        "ar": "حيوي / نابض بالحياة"
+      },
+      {
+        "de": "formell",
+        "ar": "رسمي (أسلوب كتابة)"
+      },
+      {
+        "de": "informell",
+        "ar": "غير رسمي / ودي"
+      },
+      {
+        "de": "persönlich",
+        "ar": "شخصي"
+      },
+      {
+        "de": "öffentlich",
+        "ar": "عام / مفتوح للجمهور"
+      },
+      {
+        "de": "feierlich",
+        "ar": "احتفالي / رسمي بهيج"
+      },
+      {
+        "de": "herzlich",
+        "ar": "حارّ / من القلب (تحية/دعوة)"
+      },
+      {
+        "de": "stolz",
+        "ar": "فخور"
+      },
+      {
+        "de": "sicher",
+        "ar": "واثق / متمكن / آمن"
+      },
+      {
+        "de": "bereit",
+        "ar": "مستعد / جاهز"
+      },
+      {
+        "de": "draußen / unter freiem Himmel",
+        "ar": "في الهواء الطلق"
+      },
+      {
+        "de": "auf jeden Fall",
+        "ar": "بالتأكيد / بكل تأكيد"
+      },
+      {
+        "de": "im Voraus",
+        "ar": "مقدماً (في الشكر أو الحجز)"
+      },
+      {
+        "de": "leider",
+        "ar": "للأسف"
+      },
+      {
+        "de": "stattdessen",
+        "ar": "بدلاً من ذلك"
       }
+    ],
+    "grammarSections": [
+      [
+        "Relativsätze im Nominativ und Akkusativ (جمل الوصل في الفاعل والمفعول)",
+        "تضيف جملة الوصل معلومة دقيقة عن اسم (`Bezugsnomen`) وتوضع بين فاصلتين، ويذهب **الفعل المصرف إلى نهايتها**. كيف تختار ضمير الوصل الصحيح؟\n1) حدد **جنس وعدد** الاسم الذي تصفه (`m / f / n / Pl.`).\n2) حدد **وظيفته داخل جملة الوصل** (فاعل = Nominativ أم مفعول = Akkusativ):\n- **Nom.:** `der` (m) · `die` (f) · `das` (n) · `die` (Pl.)\n- **Akk.:** `den` (m) · `die` (f) · `das` (n) · `die` (Pl.)",
+        "Nom.: Das ist das Straßenfest, das am Sonntag stattfindet. | Akk.: Das ist der Roman, den ich gestern gekauft habe."
+      ],
+      [
+        "Relativsätze im Dativ — Achtung „denen“ im Plural!",
+        "عندما يتطلب الفعل أو حرف الجر داخل جملة الوصل حالة **Dativ** (مثل `helfen`, `gefallen`, `danken`, `schenken`, `mit`, `von`, `in`), تتغير ضمائر الوصل إلى:\n- **Maskulin:** `dem` (`der Kollege, dem ich helfe`)\n- **Feminin:** `der` (`die Kollegin, der das Konzert gefällt`)\n- **Neutrum:** `dem` (`das Museum, in dem die Ausstellung stattfindet`)\n- **Plural:** **`denen`** (وليست `den`! `die Freunde, denen ich schreibe` / `die Helfer, mit denen ich arbeite`).",
+        "Das ist die Nachbarin, der ich oft helfe. | Das sind die Kollegen, denen ich die Karten geschenkt habe. | Das ist das Theater, in dem wir gestern waren."
+      ],
+      [
+        "Indefinitpronomen: jemand / niemand & etwas / nichts (+ großes Adjektiv)",
+        "- للأشخاص: **`jemand`** (شخص ما) و**`niemand`** (لا أحد) — يأخذان دائماً فعلاً في **المفرد (er/sie/es)**: `Jemand klopft.` / `Niemand muss bezahlen.`\n- للأشياء: **`etwas`** (شيء ما) و**`nichts`** (لا شيء).\n- **قاعدة إملائية ذهبية:** أي صفة تأتي بعد `etwas` أو `nichts` تتحول إلى اسم محايد وتُكتب **بحرف أول كبير** وتأخذ النهاية **`-es`**: `etwas Interessantes`, `etwas Neues`, `nichts Besonderes`, `etwas Gutes`.",
+        "Ich möchte am Sonntag etwas Interessantes unternehmen. | Im Museum habe ich etwas Neues gelernt. | Niemand kennt das Ende des Films."
+      ],
+      [
+        "Einführung ins Passiv Präsens: werden + Partizip II (المبني للمجهول)",
+        "نستخدم **المبني للمجهول** عندما يكون **الحدث** أهم من الشخص الذي قام به (شائع جداً في إعلانات الفعاليات والثقافة والتمريض):\n- التركيب: **`werden` (مُصرّف في الموقع 2) + … + `Partizip II` (في نهاية الجملة)**.\n- تصريف `werden`: `ich werde · du wirst · er/sie/es wird · wir werden · ihr werdet · sie/Sie werden`.\n- لإظهار الفاعل نستخدم **`von + Dativ`**: `Das Fest wird von ehrenamtlichen Helfern organisiert.`",
+        "Aktiv: Ehrenamtliche organisieren das Fest. → Passiv: Das Fest wird von Ehrenamtlichen organisiert. | Die Ausstellung wird morgen um 18 Uhr eröffnet."
+      ],
+      [
+        "Formelle vs. informelle E-Mails auf A2-Niveau (قوالب الكتابة للامتحان)",
+        "في امتحان Goethe A2 Schreiben يُختبر التمييز الدقيق بين الأسلوبين:\n1) **غير رسمي (صديق/زميل مقرب):** `Hallo / Liebe(r) …,` · ضمير `du / ihr` · ختام: `Liebe Grüße / Bis bald, [Vorname]`.\n2) **رسمي (متحف/مؤسسة/رئيس عمل):** `Sehr geehrte Damen und Herren,` أو `Sehr geehrte Frau / Sehr geehrter Herr …,` · ضمير `Sie` (بحرف كبير دائماً!) · ختام: `Mit freundlichen Grüßen, [Vor- und Nachname]`.\nتأكد دائماً من الإجابة عن **جميع النقاط الثلاث** المطلوبة في السؤال (مثلاً: شكر/اعتذار + سبب + اقتراح بديل).",
+        "Informell: Hallo Lina, leider kann ich am Samstag nicht kommen… Liebe Grüße, Tariq | Formell: Sehr geehrter Herr Klein, vielen Dank für Ihre Einladung… Mit freundlichen Grüßen, Tariq Haddad"
+      ],
+      [
+        "Einladungen annehmen, höflich absagen & Alternativen vorschlagen",
+        "- **القبول:** `Vielen Dank für deine Einladung! Ich komme sehr gern!` / `Soll ich etwas mitbringen?`\n- **الاعتذار المهذب:** `Vielen Dank für die nette Einladung, aber leider kann ich nicht kommen, weil …` / `Es tut mir sehr leid, dass ich absagen muss.`\n- **اقتراح بديل:** `Könnten wir stattdessen am Sonntag …?` / `Hättest du nächste Woche Zeit, etwas zusammen zu unternehmen?`",
+        "Danke für deine Einladung zum Konzert! Leider habe ich Spätdienst, deshalb kann ich nicht mitkommen. Wollen wir stattdessen am Sonntag ins Museum gehen?"
+      ],
+      [
+        "Großer A2-Gesamtrückblick: Deine 6 Schlüsselstrukturen für B1!",
+        "أنهيت الآن جميع فصول A2 الاثني عشر! هذه هي الركائز الست التي تنقلك بثقة إلى B1:\n1) **الماضي:** `Perfekt` (`haben/sein`) + `Präteritum` (`war, hatte, konnte, musste, wollte`).\n2) **الجمل التابعة (الفعل بالآخر):** `weil, dass, wenn, als, obwohl` + `Relativsätze`.\n3) **الروابط في الموقع 1:** `deshalb / deswegen / trotzdem` (+ الفعل في الموقع 2).\n4) **حروف الجر:** `Wechselpräpositionen` (`Wo? + Dat.` / `Wohin? + Akk.`) + `Verben mit Präpositionen` (`wo(r)- / da(r)-`).\n5) **الأفعال الانعكاسية والمقارنة:** `sich freuen / kümmern`, `Komparativ & Superlativ`, `Adjektivdeklination`.\n6) **اللباقة والتمني والمجهول:** `Konjunktiv II` (`hätte/wäre/könnte/würde`) + `Passiv Präsens` (`wird organisiert`).",
+        "Du hast A0 (3/3), A1 (12/12) und A2 (12/12) gemeistert — jetzt bist du bereit für B1!"
+      ]
+    ],
+    "verbTable": [
+      [
+        "stattfinden",
+        "hat stattgefunden",
+        "يُقام / ينعقد"
+      ],
+      [
+        "eröffnen",
+        "hat eröffnet",
+        "يفتتح"
+      ],
+      [
+        "besuchen",
+        "hat besucht",
+        "يزور / يحضر"
+      ],
+      [
+        "organisieren",
+        "hat organisiert",
+        "ينظّم"
+      ],
+      [
+        "vorbereiten",
+        "hat vorbereitet",
+        "يجهز / يعدّ"
+      ],
+      [
+        "anbieten",
+        "hat angeboten",
+        "يعرض / يقدم"
+      ],
+      [
+        "ausstellen",
+        "hat ausgestellt",
+        "يعرض فنياً"
+      ],
+      [
+        "aufführen",
+        "hat aufgeführt",
+        "يقدم عرضاً مسرحياً"
+      ],
+      [
+        "applaudieren",
+        "hat applaudiert",
+        "يصفق"
+      ],
+      [
+        "begeistern",
+        "hat begeistert",
+        "يبهر / يحمس"
+      ],
+      [
+        "unternehmen",
+        "hat unternommen",
+        "يقوم بنشاط"
+      ],
+      [
+        "genießen",
+        "hat genossen",
+        "يستمتع بـ"
+      ],
+      [
+        "entdecken",
+        "hat entdeckt",
+        "يكتشف"
+      ],
+      [
+        "einladen",
+        "hat eingeladen",
+        "يدعو"
+      ],
+      [
+        "zusagen",
+        "hat zugesagt",
+        "يؤكد الحضور"
+      ],
+      [
+        "absagen",
+        "hat abgesagt",
+        "يعتذر / يلغي"
+      ],
+      [
+        "gratulieren (+ Dat.)",
+        "hat gratuliert",
+        "يهنئ"
+      ],
+      [
+        "beschreiben",
+        "hat beschrieben",
+        "يصف"
+      ],
+      [
+        "zusammenfassen",
+        "hat zusammengefasst",
+        "يلخّص"
+      ],
+      [
+        "wiederholen",
+        "hat wiederholt",
+        "يراجع / يكرر"
+      ],
+      [
+        "korrigieren",
+        "hat korrigiert",
+        "يصحح"
+      ],
+      [
+        "formulieren",
+        "hat formuliert",
+        "يصوغ"
+      ],
+      [
+        "anhängen",
+        "hat angehängt",
+        "يرفق ملفاً"
+      ],
+      [
+        "reservieren",
+        "hat reserviert",
+        "يحجز"
+      ],
+      [
+        "übersetzen",
+        "hat übersetzt",
+        "يترجم"
+      ],
+      [
+        "bestehen",
+        "hat bestanden",
+        "ينجح في امتحان"
+      ],
+      [
+        "werden (Passiv)",
+        "ist geworden",
+        "يُصبِح / فعل مساعد للمجهول"
+      ],
+      [
+        "hinterlassen",
+        "hat hinterlassen",
+        "يترك (انطباعاً/رسالة)"
+      ]
     ],
     "examples": [
       {
-        "de": "Das ist die Kollegin, der ich helfe.",
-        "ar": "هذه الزميلة التي أساعدها."
+        "de": "Das ist die Fotoausstellung, die morgen im Stadtmuseum eröffnet wird.",
+        "ar": "هذا هو معرض الصور الذي سيُفتتح غداً في متحف المدينة."
       },
       {
-        "de": "Ich möchte etwas Interessantes lesen.",
-        "ar": "أريد قراءة شيء ممتع."
+        "de": "Kennst du den Musiker, den wir letzten Sommer im Park gehört haben?",
+        "ar": "هل تعرف الموسيقي الذي سمعناه الصيف الماضي في الحديقة؟"
+      },
+      {
+        "de": "Das sind die ehrenamtlichen Helfer, denen wir herzlich für das tolle Fest danken.",
+        "ar": "هؤلاء هم المتطوعون الذين نشكرهم من القلب على المهرجان الرائع."
+      },
+      {
+        "de": "Ich möchte am Sonntag etwas Interessantes unternehmen – hast du eine Empfehlung?",
+        "ar": "أريد القيام بشيء ممتع يوم الأحد — هل لديك توصية؟"
+      },
+      {
+        "de": "Das Straßenfest wird jedes Jahr von engagierten Nachbarn organisiert.",
+        "ar": "يُنظَّم مهرجان الشارع كل عام من قِبل الجيران المتطوعين."
+      },
+      {
+        "de": "Niemand muss heute eine Eintrittskarte kaufen, denn der Eintritt ist kostenlos!",
+        "ar": "لا أحد يحتاج لشراء تذكرة دخول اليوم، لأن الدخول مجاني!"
       }
     ],
     "quiz": [
       {
-        "stem": "Das ist der Mann, ___ ich gestern gesehen habe.",
+        "stem": "Das ist der Roman, ___ ich gestern im Buchladen gekauft habe.",
         "correct": "den",
         "options": [
           "den",
           "der",
           "dem"
         ],
-        "why": "Mann مذكر ومفعول به داخل Relativsatz: den."
+        "whyDe": "„der Roman“ ist maskulin und im Relativsatz Akkusativobjekt (ich habe den Roman gekauft) → „den“.",
+        "why": "der Roman مذكر ويقع مفعولاً به داخل جملة الوصل ← den."
       },
       {
-        "stem": "___ hat angerufen, aber ich kenne die Person nicht.",
+        "stem": "Am Samstag findet ein Straßenfest statt, ___ bei allen Nachbarn sehr beliebt ist.",
+        "correct": "das",
+        "options": [
+          "das",
+          "der",
+          "dem"
+        ],
+        "whyDe": "„das Straßenfest“ ist neutrum und Subjekt (Nominativ) im Relativsatz → „das“.",
+        "why": "das Straßenfest محايد ويقع فاعلاً في جملة الوصل ← das."
+      },
+      {
+        "stem": "Das ist die Kollegin, ___ ich immer bei schwierigen Dokumentationen helfe.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "whyDe": "„helfen“ verlangt Dativ; „die Kollegin“ feminin im Dativ → „der“.",
+        "why": "الفعل helfen يأخذ Dativ، والمؤنث في Dativ هو der."
+      },
+      {
+        "stem": "Das sind die Freunde, ___ ich die beiden Konzertkarten geschenkt habe.",
+        "correct": "denen",
+        "options": [
+          "denen",
+          "die",
+          "den"
+        ],
+        "whyDe": "„schenken“ verlangt für Personen Dativ; Relativpronomen Dativ Plural ist immer „denen“!",
+        "why": "ضمير الوصل للجمع في حالة Dativ هو دائماً denen."
+      },
+      {
+        "stem": "Wir besuchen morgen das Museum, in ___ gerade eine neue Fotoausstellung läuft.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "das",
+          "der"
+        ],
+        "whyDe": "„Wo läuft die Ausstellung?“ → Dativ neutrum (das Museum → in dem).",
+        "why": "سكون (Wo?) مع das Museum يعطي Dativ محايد: in dem."
+      },
+      {
+        "stem": "Dort steht der Künstler, mit ___ wir nach der Aufführung kurz gesprochen haben.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "„mit“ verlangt immer Dativ; maskulin Singular (der Künstler) → „mit dem“.",
+        "why": "حرف الجر mit يأخذ Dativ دائماً، ومع المذكر يصبح dem."
+      },
+      {
+        "stem": "___ hat vorhin für dich angerufen, aber ich habe den Namen nicht verstanden.",
         "correct": "Jemand",
         "options": [
           "Jemand",
-          "Nichts",
-          "Niemals"
+          "Etwas",
+          "Nichts"
         ],
-        "why": "jemand = شخص ما."
+        "whyDe": "Für eine unbekannte Person verwendet man „jemand“.",
+        "why": "للإشارة إلى شخص ما غير معروف نستخدم jemand."
+      },
+      {
+        "stem": "Der Eintritt ist heute kostenlos – ___ muss eine Eintrittskarte kaufen.",
+        "correct": "niemand",
+        "options": [
+          "niemand",
+          "nichts",
+          "jemand"
+        ],
+        "whyDe": "Verneinung für Personen = „niemand“ (mit Verb im Singular: „muss“).",
+        "why": "النفي للأشخاص هو niemand مع فعل في المفرد."
+      },
+      {
+        "stem": "Ich möchte am Wochenende endlich einmal etwas ___ lesen.",
+        "correct": "Spannendes",
+        "options": [
+          "Spannendes",
+          "spannende",
+          "Spannend"
+        ],
+        "whyDe": "Nach „etwas“ wird das Adjektiv großgeschrieben und bekommt die Endung „-es“: „etwas Spannendes“.",
+        "why": "الصفة بعد etwas تُكتب بحرف كبير وتأخذ النهاية -es: etwas Spannendes."
+      },
+      {
+        "stem": "Was hast du am Sonntag vor? — Ach, nichts ___, ich ruhe mich einfach aus.",
+        "correct": "Besonderes",
+        "options": [
+          "Besonderes",
+          "besonderer",
+          "Besondere"
+        ],
+        "whyDe": "Nach „nichts“ steht das nominalisierte Adjektiv mit großem Anfangsbuchstaben und „-es“: „nichts Besonderes“.",
+        "why": "بعد nichts تأخذ الصفة حرفاً كبيراً ونهاية -es: nichts Besonderes."
+      },
+      {
+        "stem": "Die neue Ausstellung ___ morgen Abend um 18 Uhr feierlich eröffnet.",
+        "correct": "wird",
+        "options": [
+          "wird",
+          "ist",
+          "hat"
+        ],
+        "whyDe": "Passiv Präsens (Singular): „wird + Partizip II (eröffnet)“.",
+        "why": "المبني للمجهول في المضارع مع المفرد يتكون من wird + Partizip II."
+      },
+      {
+        "stem": "In der Pause ___ im Foyer kalte Getränke und Gebäck angeboten.",
+        "correct": "werden",
+        "options": [
+          "werden",
+          "wird",
+          "sind"
+        ],
+        "whyDe": "Passiv Präsens mit Subjekt im Plural („Getränke und Gebäck“): „werden … angeboten“.",
+        "why": "الفاعل جمع (Getränke und Gebäck) ← werden في المبني للمجهول."
+      },
+      {
+        "stem": "Das Straßenfest wird jedes Jahr ___ ehrenamtlichen Helfern organisiert.",
+        "correct": "von",
+        "options": [
+          "von",
+          "bei",
+          "zu"
+        ],
+        "whyDe": "Das Agens (wer es tut) im Passiv wird mit „von + Dativ“ genannt.",
+        "why": "نذكر القائم بالفعل في المبني للمجهول باستخدام von + Dativ."
+      },
+      {
+        "stem": "Das Open-Air-Konzert ___ am Samstagabend auf dem historischen Marktplatz ___.",
+        "correct": "findet · statt",
+        "options": [
+          "findet · statt",
+          "macht · auf",
+          "steht · fest"
+        ],
+        "whyDe": "Trennbares Verb für Veranstaltungen: „stattfinden“ → „findet … statt“.",
+        "why": "الفعل المنفصل لإقامة الفعاليات هو stattfinden ← findet … statt."
+      },
+      {
+        "stem": "Schade, das Konzert ist schon komplett ___ – wir bekommen keine Karten mehr!",
+        "correct": "ausverkauft",
+        "options": [
+          "ausverkauft",
+          "kostenlos",
+          "ermäßigt"
+        ],
+        "whyDe": "Wenn alle Eintrittskarten verkauft sind, ist die Veranstaltung „ausverkauft“.",
+        "why": "نفاد جميع التذاكر يُعبَّر عنه بـ ausverkauft."
+      },
+      {
+        "stem": "Mit dem Studentenausweis bekommt man im Museum eine 50-prozentige ___.",
+        "correct": "Ermäßigung",
+        "options": [
+          "Ermäßigung",
+          "Unterschrift",
+          "Verspätung"
+        ],
+        "whyDe": "Ein günstigerer Preis für bestimmte Gruppen heißt „die Ermäßigung“.",
+        "why": "التخفيض في سعر التذكرة يُسمى die Ermäßigung."
+      },
+      {
+        "stem": "Welche Anrede passt in eine formelle E-Mail an eine unbekannte Ansprechperson?",
+        "correct": "Sehr geehrte Damen und Herren,",
+        "options": [
+          "Sehr geehrte Damen und Herren,",
+          "Hallo zusammen!",
+          "Hi, wie geht’s?"
+        ],
+        "whyDe": "Formelle Standardanrede ohne bekannten Namen: „Sehr geehrte Damen und Herren,“.",
+        "why": "التحية الرسمية القياسية عند عدم معرفة اسم الشخص: Sehr geehrte Damen und Herren."
+      },
+      {
+        "stem": "Welche Grußformel passt zu einer formellen E-Mail ans Kulturamt?",
+        "correct": "Mit freundlichen Grüßen",
+        "options": [
+          "Mit freundlichen Grüßen",
+          "Bis gleich, Kuss!",
+          "Ciao!"
+        ],
+        "whyDe": "Formelle Briefe und E-Mails schließen mit „Mit freundlichen Grüßen“.",
+        "why": "الختام الرسمي المعتمد في الألمانية هو Mit freundlichen Grüßen."
+      },
+      {
+        "stem": "Ich gratuliere ___ ganz herzlich zum bestandenen A2-Abschluss! (du)",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "dein"
+        ],
+        "whyDe": "„gratulieren“ verlangt immer Dativ: du → dir.",
+        "why": "الفعل gratulieren يأخذ Dativ دائماً ← dir."
+      },
+      {
+        "stem": "Samstag passt bei mir leider nicht – wollen wir ___ am Sonntag ins Theater gehen?",
+        "correct": "stattdessen",
+        "options": [
+          "stattdessen",
+          "trotzdem",
+          "deshalb"
+        ],
+        "whyDe": "„stattdessen“ bedeutet „als Alternative dafür“.",
+        "why": "stattdessen تعني \"بدلاً من ذلك\" لاقتراح بديل."
+      },
+      {
+        "stem": "A2-Rückblick: ___ ich nach Deutschland kam, sprach ich noch kein einziges Wort Deutsch.",
+        "correct": "Als",
+        "options": [
+          "Als",
+          "Wenn",
+          "Obwohl"
+        ],
+        "whyDe": "Einmaliges Ereignis in der Vergangenheit → Konjunktion „Als“ (Verb am Ende).",
+        "why": "حدث مرة واحدة في الماضي ← Als."
+      },
+      {
+        "stem": "A2-Rückblick: Ich lerne jeden Tag zwanzig Minuten, ___ ich bald sicher B1 spreche.",
+        "correct": "damit",
+        "options": [
+          "damit",
+          "weil",
+          "als"
+        ],
+        "whyDe": "Ziel/Absicht mit Nebensatz → „damit“ (oder „um … zu“ bei gleichem Subjekt).",
+        "why": "للغرض والهدف في جملة تابعة نستخدم damit."
+      },
+      {
+        "stem": "A2-Rückblick: Es war gestern sehr kalt, ___ sind hunderte Zuschauer zum Straßenfest gekommen.",
+        "correct": "trotzdem",
+        "options": [
+          "trotzdem",
+          "deshalb",
+          "weil"
+        ],
+        "whyDe": "Unerwarteter Gegensatz im Hauptsatz (Position 1 vor dem Verb) → „trotzdem“.",
+        "why": "نتيجة غير متوقعة في الجملة الرئيسية ← trotzdem."
+      },
+      {
+        "stem": "A2-Rückblick: Das Plakat hängt schon an ___ Wand im Eingangsbereich. (die Wand, Wo?)",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "whyDe": "„hängen“ (Wo?) verlangt Dativ; „die Wand“ feminin im Dativ → „an der Wand“.",
+        "why": "سكون (Wo?) مع die Wand يعطي Dativ مؤنث: an der Wand."
+      },
+      {
+        "stem": "A2-Rückblick: Ich schicke Ihnen das ausgefüllte Formular im ___ dieser E-Mail.",
+        "correct": "Anhang",
+        "options": [
+          "Anhang",
+          "Applaus",
+          "Rückblick"
+        ],
+        "whyDe": "Eine mitgeschickte Datei in einer E-Mail nennt man „Anhang“.",
+        "why": "الملف المرفق في البريد الإلكتروني يُسمى der Anhang."
+      },
+      {
+        "stem": "Das begeisterte ___ applaudierte nach der Aufführung mehrere Minuten lang.",
+        "correct": "Publikum",
+        "options": [
+          "Publikum",
+          "Zertifikat",
+          "Gemälde"
+        ],
+        "whyDe": "Die Gesamtheit der Zuschauer im Theater oder Konzert heißt „das Publikum“.",
+        "why": "جمهور العرض أو الحفل يُسمى das Publikum."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Erlebnis im Stadttheater werde ich nie vergessen.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Erlebnis“ ist neutrum (Plural: die Erlebnisse; viele Nomen auf -nis sind neutrum).",
+        "why": "كلمة Erlebnis محايدة (das Erlebnis)."
+      },
+      {
+        "stem": "Alle Aufgaben, ___ wir heute wiederholt haben, kommen auch in der A2-Prüfung vor.",
+        "correct": "die",
+        "options": [
+          "die",
+          "denen",
+          "das"
+        ],
+        "whyDe": "„die Aufgaben“ (Plural) ist Akkusativobjekt im Relativsatz → „die“.",
+        "why": "الجمع في حالة Akkusativ داخل جملة الوصل هو die."
       }
     ],
-    "speaking": "اختر فعالية تحبها وصفها باستخدام جملتي وصل.",
-    "writing": "اكتب رسالة لصديق تعتذر عن عدم حضور مناسبة وتعرض موعدًا بديلًا.",
-    "model": "Hallo Lina, leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Können wir uns am Sonntag treffen? Liebe Grüße!",
-    "listening": "Die Ausstellung, die morgen eröffnet wird, ist kostenlos. Niemand muss eine Eintrittskarte kaufen.",
+    "speaking": "صف لمدة 90 ثانية فعالية ثقافية (معرضاً أو حفلاً أو مهرجاناً) حضرتها أو تتمنى حضورها، باستخدام جملتي وصل (`Relativsätze` إحداهما في `Akkusativ` أو `Dativ`)، وجملة مبنية للمجهول (`wird organisiert / wird angeboten`)، وانطباعك الشخصي.",
+    "writing": "اكتب رسالة لصديقتك أو صديقك (70–95 كلمة) تشكر فيها على الدعوة لحفل أو مهرجان يوم السبت، وتعتذر بأدب لعدم التمكن من الحضور مع ذكر السبب، وتقترح فعالية ثقافية بديلة يوم الأحد باستخدام جملة وصل (`Relativsatz`) و`etwas + Adjektiv`.",
+    "model": "Liebe Lina,\n\nvielen Dank für deine herzliche Einladung zum Straßenfest am Samstag! Es tut mir wirklich sehr leid, aber leider muss ich absagen, weil ich am Samstagvormittag und -nachmittag eine wichtige Schicht in der Klinik habe. Ich weiß, dass das Fest, das deine Nachbarn jedes Jahr organisieren, immer wunderbar ist! Hättest du stattdessen am Sonntagnachmittag Zeit, etwas Schönes zu unternehmen? Im Stadtmuseum wird gerade eine neue Fotoausstellung gezeigt, die sogar kostenlos ist. Sag mir gern kurz Bescheid!\n\nLiebe Grüße\nAmira",
+    "listening": "Kultur-Tipp im Lokalradio:\nModeratorin: Guten Morgen, liebe Hörerinnen und Hörer! Haben Sie am Wochenende noch nichts Besonderes vor? Dann habe ich heute zwei tolle Tipps für Sie, die fast nichts kosten!\nErstens: Am Samstag ab 14 Uhr findet in der Altstadt unser großes Nachbarschafts- und Straßenfest statt, das jedes Jahr von über dreißig ehrenamtlichen Helfern organisiert wird. Auf der kleinen Bühne spielen lokale Bands, und für Kinder werden kostenlose Bastelkurse angeboten.\nZweitens: Im Stadtmuseum wird morgen die Ausstellung „Unsere Stadt vor hundert Jahren“ eröffnet. Wer am Sonntag kommt, zahlt keinen Eintritt – niemand muss eine Karte kaufen! Um 15 Uhr gibt es außerdem eine spannende Führung, die besonders für Sprachlernende leicht verständlich ist. Viel Spaß beim Entdecken!",
     "listenQ": {
-      "stem": "Was kostet der Eintritt?",
-      "correct": "Nichts.",
+      "stem": "Wie viel kostet der Eintritt ins Stadtmuseum am Sonntag?",
+      "correct": "Nichts – der Eintritt ist am Sonntag kostenlos.",
       "options": [
-        "Nichts.",
-        "Zehn Euro.",
-        "Fünf Euro."
+        "Nichts – der Eintritt ist am Sonntag kostenlos.",
+        "Zehn Euro für alle Besucher.",
+        "Sechs Euro ermäßigt."
       ],
-      "why": "الدخول مجاني."
+      "whyDe": "Die Moderatorin sagt: „Wer am Sonntag kommt, zahlt keinen Eintritt – niemand muss eine Karte kaufen!“.",
+      "why": "الدخول مجاني تماماً يوم الأحد ولا يحتاج أحد لشراء تذكرة."
     },
-    "reading": {
-      "text": "Am Wochenende findet ein Straßenfest statt, das von ehrenamtlichen Helfern organisiert wird. Wer etwas mitbringen möchte, kann sich vorher anmelden.",
-      "q": {
-        "stem": "Wer organisiert das Fest?",
-        "correct": "Ehrenamtliche Helfer.",
+    "listenQuestions": [
+      {
+        "stem": "Wer organisiert das Straßenfest in der Altstadt?",
+        "correct": "Über dreißig ehrenamtliche Helfer.",
         "options": [
-          "Ehrenamtliche Helfer.",
-          "Eine Reiseagentur.",
-          "Niemand."
+          "Über dreißig ehrenamtliche Helfer.",
+          "Eine große internationale Firma.",
+          "Das Stadttheater allein."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Das Fest wird jedes Jahr von über dreißig ehrenamtlichen Helfern organisiert.",
+        "why": "ينظمه أكثر من ثلاثين متطوعاً (ehrenamtliche Helfer)."
+      },
+      {
+        "stem": "Für wen ist die Führung am Sonntag um 15 Uhr besonders gut geeignet?",
+        "correct": "Besonders für Sprachlernende, weil sie leicht verständlich ist.",
+        "options": [
+          "Besonders für Sprachlernende, weil sie leicht verständlich ist.",
+          "Nur für Kunstprofessoren.",
+          "Nur für Kinder unter sechs Jahren."
+        ],
+        "whyDe": "Sie betont, die Führung sei „besonders für Sprachlernende leicht verständlich“.",
+        "why": "مناسبة بشكل خاص لمتعلمي اللغة لأنها سهلة الفهم."
+      },
+      {
+        "stem": "Was wird auf dem Straßenfest speziell für Kinder angeboten?",
+        "correct": "Kostenlose Bastelkurse.",
+        "options": [
+          "Kostenlose Bastelkurse.",
+          "Ein teures Theaterstück.",
+          "Eine Prüfungsberatung."
+        ],
+        "whyDe": "Für Kinder werden kostenlose Bastelkurse angeboten.",
+        "why": "تُقدَّم ورش أشغال يدوية مجانية للأطفال."
       }
-    }
+    ],
+    "reading": {
+      "text": "Ein Straßenfest, das das ganze Viertel verbindet\n\nJedes Jahr im Juni verwandelt sich die kleine Lindenstraße in einen bunten Treffpunkt. Am Samstagmorgen werden schon ab acht Uhr lange Tische aufgebaut, bunte Lichter aufgehängt und eine kleine Bühne errichtet. Das Besondere daran: Niemand arbeitet hier für Geld – das gesamte Fest wird von ehrenamtlichen Nachbarn, Vereinen und Jugendlichen aus dem Viertel organisiert.\n\nAm Nachmittag kommen Menschen zusammen, die sich im Alltag sonst kaum sehen: ältere Nachbarn, junge Familien, Studierende und Menschen, die erst vor wenigen Monaten neu nach Deutschland gezogen sind. Auf der Bühne treten Bands auf, deren Musik von klassischer Gitarre bis zu arabischer Laute reicht. An langen Buffets werden Spezialitäten aus über fünfzehn Ländern angeboten – wer etwas mitbringen möchte, meldet sich einfach vorher an. „Für mich ist dieses Fest jedes Jahr etwas ganz Besonderes“, sagt Frau Karim, die seit drei Jahren mitorganisiert. „Man entdeckt neue Kulturen direkt vor der eigenen Haustür!“",
+      "q": {
+        "stem": "Was macht das Straßenfest in der Lindenstraße laut Text besonders?",
+        "correct": "Es wird komplett ehrenamtlich von Nachbarn organisiert und bringt unterschiedliche Menschen und Kulturen zusammen.",
+        "options": [
+          "Es wird komplett ehrenamtlich von Nachbarn organisiert und bringt unterschiedliche Menschen und Kulturen zusammen.",
+          "Die Eintrittskarten sind sehr teuer.",
+          "Es dürfen nur professionelle Musiker kommen."
+        ],
+        "whyDe": "Ehrenamtliche Organisation und interkulturelle Begegnung stehen im Mittelpunkt des Textes.",
+        "why": "يُنظَّم بالكامل تطوعياً من الجيران ويجمع الناس والثقافات المختلفة معاً."
+      },
+      "questions": [
+        {
+          "stem": "Was passiert am Samstagmorgen ab acht Uhr in der Lindenstraße?",
+          "correct": "Es werden Tische aufgebaut, Lichter aufgehängt und eine kleine Bühne errichtet.",
+          "options": [
+            "Es werden Tische aufgebaut, Lichter aufgehängt und eine kleine Bühne errichtet.",
+            "Das Fest wird schon wieder beendet.",
+            "Das Stadtmuseum wird geschlossen."
+          ],
+          "whyDe": "Der erste Absatz nennt im Passiv Tische, Lichter und Bühne ab acht Uhr.",
+          "why": "يتم نصب الطاولات وتعليق الأضواء وتجهيز مسرح صغير."
+        },
+        {
+          "stem": "Wer bezahlt die Organisatoren des Festes?",
+          "correct": "Niemand – alle Helfer arbeiten ehrenamtlich.",
+          "options": [
+            "Niemand – alle Helfer arbeiten ehrenamtlich.",
+            "Die Besucher zahlen 25 Euro Eintritt.",
+            "Ein großes Theater bezahlt sie."
+          ],
+          "whyDe": "Im Text steht klar: „Niemand arbeitet hier für Geld“.",
+          "why": "لا أحد يتقاضى أجراً لأن الجميع يعملون تطوعياً."
+        },
+        {
+          "stem": "Was muss man tun, wenn man etwas zum Buffet mitbringen möchte?",
+          "correct": "Man meldet sich einfach vorher an.",
+          "options": [
+            "Man meldet sich einfach vorher an.",
+            "Man braucht eine offizielle Lizenz.",
+            "Man darf nichts mitbringen."
+          ],
+          "whyDe": "„wer etwas mitbringen möchte, meldet sich einfach vorher an.“",
+          "why": "يكفي التسجيل مسبقاً لإحضار طبق للبوفيه."
+        },
+        {
+          "stem": "Welche Grammatikstrukturen aus Kapitel 12 finden sich gehäuft in diesem Text?",
+          "correct": "Passiv Präsens („werden aufgebaut / wird organisiert“) und Relativsätze („die sich … sehen“).",
+          "options": [
+            "Passiv Präsens („werden aufgebaut / wird organisiert“) und Relativsätze („die sich … sehen“).",
+            "Nur Imperativ.",
+            "Nur Futur II."
+          ],
+          "whyDe": "Der Artikel verbindet Passiv Präsens, Relativsätze und Indefinitpronomen (niemand, etwas Besonderes).",
+          "why": "يجمع النص بين المبني للمجهول وجمل الوصل والضمائر غير المحددة."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Drei Goldene Regeln für deine Goethe-A2-E-Mail",
+        "text": "Viele Lernende haben vor dem Prüfungsteil „Schreiben“ unnötig Angst. Dabei ist eine gute A2-E-Mail kein geheimnisvoller Zaubertrick, sondern ein klares Handwerk mit drei einfachen Schritten.\n\nSchritt 1: Erkenne sofort den Stil! Schreibst du an einen Freund (du → „Hallo … / Liebe Grüße“) oder an ein Büro, einen Vermieter oder eine Lehrerin (Sie → „Sehr geehrte(r) … / Mit freundlichen Grüßen“)? Vermische niemals „du“ und „Sie“ im selben Text!\n\nSchritt 2: Hake jeden Inhaltspunkt ab! In der Prüfung gibt es meistens drei klare Punkte (zum Beispiel: dich entschuldigen, einen Grund nennen, einen Ersatztermin vorschlagen). Schreibe zu jedem Punkt mindestens ein bis zwei saubere Sätze und nutze dabei Abwechslung: einmal „weil“, einmal „deshalb“, einmal „Könnten wir …?“.\n\nSchritt 3: Nimm dir zwei Minuten zum Korrigieren! Prüfe drei Dinge: Steht das Verb im Hauptsatz auf Position 2 und nach „weil / dass / wenn“ ganz am Ende? Sind alle Nomen und „Sie“ großgeschrieben? Stimmen die Verbendungen?",
+        "questions": [
+          {
+            "stem": "Welchen Fehler sollte man laut Schritt 1 in einer E-Mail unbedingt vermeiden?",
+            "correct": "„du“ und „Sie“ im selben Text zu vermischen.",
+            "options": [
+              "„du“ und „Sie“ im selben Text zu vermischen.",
+              "Mehr als drei Sätze zu schreiben.",
+              "Eine Grußformel ans Ende zu setzen."
+            ],
+            "whyDe": "Schritt 1 warnt ausdrücklich davor, informelles „du“ und formelles „Sie“ zu mischen.",
+            "why": "عدم الخلط بين الأسلوب الودي (du) والرسمي (Sie) داخل الرسالة نفسها."
+          },
+          {
+            "stem": "Wie viele Inhaltspunkte enthalten A2-Schreibaufgaben normalerweise?",
+            "correct": "Meistens drei klare Punkte, die alle beantwortet werden müssen.",
+            "options": [
+              "Meistens drei klare Punkte, die alle beantwortet werden müssen.",
+              "Nur einen einzigen Punkt.",
+              "Zehn lange Aufsätze."
+            ],
+            "whyDe": "Schritt 2 erklärt, dass meistens drei Inhaltspunkte abgehakt werden müssen.",
+            "why": "غالباً ثلاث نقاط محددة يجب تغطيتها جميعاً."
+          },
+          {
+            "stem": "Worauf sollte man in den letzten zwei Minuten beim Korrigieren achten?",
+            "correct": "Verbposition (Pos. 2 / Nebensatzende), Großschreibung von Nomen & „Sie“ sowie Verbendungen.",
+            "options": [
+              "Verbposition (Pos. 2 / Nebensatzende), Großschreibung von Nomen & „Sie“ sowie Verbendungen.",
+              "Dass jeder Satz zwanzig Wörter lang ist.",
+              "Dass man keine Kommas benutzt."
+            ],
+            "whyDe": "Schritt 3 nennt genau diese drei schnellen Prüfpunkte.",
+            "why": "موقع الفعل، والحروف الكبيرة للأسماء وSie، ونهايات تصريف الأفعال."
+          },
+          {
+            "stem": "Welche Konnektoren empfiehlt der Text für mehr Abwechslung?",
+            "correct": "„weil“, „deshalb“ und höfliche Fragen mit „Könnten wir …?“.",
+            "options": [
+              "„weil“, „deshalb“ und höfliche Fragen mit „Könnten wir …?“.",
+              "Immer nur „und“ in jedem Satz.",
+              "Nur einzelne Stichwörter ohne Verben."
+            ],
+            "whyDe": "Abwechslung durch Konnektoren und Konjunktiv II hebt die Punktzahl deutlich.",
+            "why": "التنويع باستخدام weil وdeshalb والطلب المهذب بـ Könnten wir."
+          }
+        ]
+      },
+      {
+        "title": "Rückblick von A0 bis A2: Was du jetzt schon alles auf Deutsch kannst!",
+        "text": "Erinnerst du dich noch an deinen allerersten Tag mit DeutschWeg? Damals ging es um das Alphabet, einfache Begrüßungen und die ersten Sätze im Präsens. Heute, am Ende von Kapitel A2-12, hast du einen riesigen Meilenstein erreicht!\n\nDu kannst dich jetzt im Alltag, bei der Wohnungssuche, beim Arzt, am Arbeitsplatz und bei kulturellen Veranstaltungen selbstständig verständigen. Du kannst über die Vergangenheit berichten, deine Meinung begründen, höflich um Gefallen oder Ersatztermine bitten, Informationen mit Relativsätzen präzise verbinden und sowohl persönliche als auch formelle E-Mails schreiben.\n\nWas kommt als Nächstes auf Stufe B1? In B1 vertiefst du genau dieses Fundament: längere Argumentationen, Infinitivsätze mit „zu“, Genitiv, komplexere Texte über Beruf, Gesellschaft und Gesundheit sowie gezieltes Prüfungstraining für das Goethe-Zertifikat. Sei stolz auf deinen Fortschritt – und bleib mit deiner täglichen Routine dran!",
+        "questions": [
+          {
+            "stem": "Welche neuen Fähigkeiten besitzt man laut Text am Ende von A2-12?",
+            "correct": "Man kann sich im Alltag, Beruf und bei Kultur verständigen, Meinungen begründen, höflich bitten und E-Mails schreiben.",
+            "options": [
+              "Man kann sich im Alltag, Beruf und bei Kultur verständigen, Meinungen begründen, höflich bitten und E-Mails schreiben.",
+              "Man kennt erst das Alphabet.",
+              "Man kann nur einzelne Wörter ohne Verben sagen."
+            ],
+            "whyDe": "Der zweite Absatz fasst die konkreten A2-Alltags- und Schreibkompetenzen zusammen.",
+            "why": "التواصل في الحياة والعمل والثقافة، وتبرير الرأي، والطلبات المهذبة، وكتابة الإيميلات."
+          },
+          {
+            "stem": "Welche Themen und Strukturen erwarten die Lernenden als Nächstes auf Stufe B1?",
+            "correct": "Längere Argumentationen, Infinitivsätze mit „zu“, Genitiv und gezieltes Prüfungstraining.",
+            "options": [
+              "Längere Argumentationen, Infinitivsätze mit „zu“, Genitiv und gezieltes Prüfungstraining.",
+              "Noch einmal nur das Alphabet.",
+              "Gar keine Grammatik mehr."
+            ],
+            "whyDe": "Der dritte Absatz gibt einen Ausblick auf die zentralen B1-Bausteine.",
+            "why": "المناقشات الأطول وجمل المصدر بـ zu وGenitiv والتدريب الموجه للامتحان."
+          },
+          {
+            "stem": "Was empfiehlt der Text am Schluss für den weiteren Erfolg?",
+            "correct": "Stolz auf den Fortschritt zu sein und bei der täglichen Lernroutine zu bleiben.",
+            "options": [
+              "Stolz auf den Fortschritt zu sein und bei der täglichen Lernroutine zu bleiben.",
+              "Zwei Monate Pause ohne Deutsch zu machen.",
+              "Alle Vokabeln zu löschen."
+            ],
+            "whyDe": "Der Schlusssatz motiviert zu Stolz und täglicher Routine.",
+            "why": "الفخر بالتقدم والاستمرار على روتين المذاكرة اليومي."
+          },
+          {
+            "stem": "Welches Wort im Text bezeichnet den Abschluss von A2 als wichtigen Erfolgspunkt?",
+            "correct": "„Meilenstein“.",
+            "options": [
+              "„Meilenstein“.",
+              "„Verspätung“.",
+              "„Absage“."
+            ],
+            "whyDe": "Im ersten Absatz steht: „hast du einen riesigen Meilenstein erreicht!“.",
+            "why": "كلمة Meilenstein تعني \"محطة إنجاز فارقة\"."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Nach dem Theaterbesuch (Relativsätze im Gespräch)",
+        "text": "Klara: Und, Sami, wie hat dir das Theaterstück gefallen, das wir heute gesehen haben?\nSami: Ehrlich gesagt war ich total begeistert! Besonders die Hauptdarstellerin, die die Ärztin gespielt hat, war unglaublich überzeugend. Und das Bühnenbild, in dem die ganze Geschichte spielte, wirkte sehr modern!\nKlara: Da stimme ich dir vollkommen zu! Ich fand auch toll, dass die Karten für Auszubildende ermäßigt waren – acht Euro für so eine Qualität ist wirklich fair.\nSami: Auf jeden Fall! Nächsten Monat gibt es eine Lesung mit dem Autor, dessen Roman ich gerade lese. Hättest du Lust, wieder mitzukommen? Ich reserviere uns gern zwei Plätze!\nKlara: Oh ja, sehr gern! Ich sage schon jetzt fest zu!",
+        "questions": [
+          {
+            "stem": "Was hat Sami an dem Theaterstück besonders beeindruckt?",
+            "correct": "Die überzeugende Hauptdarstellerin und das moderne Bühnenbild.",
+            "options": [
+              "Die überzeugende Hauptdarstellerin und das moderne Bühnenbild.",
+              "Dass es kostenlos war.",
+              "Dass das Stück nur zehn Minuten dauerte."
+            ],
+            "whyDe": "Sami lobt besonders die Hauptdarstellerin und das moderne Bühnenbild.",
+            "why": "أُعجب بالممثلة الرئيسية المقنعة وتصميم المسرح العصري."
+          },
+          {
+            "stem": "Wie viel hat eine ermäßigte Theaterkarte für Auszubildende gekostet?",
+            "correct": "Acht Euro.",
+            "options": [
+              "Acht Euro.",
+              "Zwanzig Euro.",
+              "Fünfzehn Euro."
+            ],
+            "whyDe": "Klara erwähnt acht Euro für die ermäßigte Karte.",
+            "why": "ثمانية يورو بتخفيض المتدربين."
+          },
+          {
+            "stem": "Wozu lädt Sami Klara für nächsten Monat ein?",
+            "correct": "Zu einer Lesung mit einem Autor, dessen Roman er gerade liest.",
+            "options": [
+              "Zu einer Lesung mit einem Autor, dessen Roman er gerade liest.",
+              "Zu einem Fußballturnier.",
+              "Zu einer Wohnungsbesichtigung."
+            ],
+            "whyDe": "Er schlägt eine Autorenlesung vor und will zwei Plätze reservieren.",
+            "why": "يدعوها لأمسية قراءة أدبية مع مؤلف الرواية التي يقرؤها حالياً."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Einladung zur A2-Abschlussfeier",
+        "text": "Lehrer: Liebe Gruppe, ich gratuliere euch allen ganz herzlich! Ihr habt alle zwölf A2-Kapitel geschafft, und darauf könnt ihr wirklich stolz sein!\nNadia: Vielen Dank für Ihre Geduld und Ihre tollen Erklärungen! Ohne Ihre Hilfe wären Relativsätze und Wechselpräpositionen noch immer ein Rätsel für mich.\nLehrer: Sehr gern! Nächsten Freitag um 17 Uhr organisieren wir im Kulturcafé eine kleine Abschlussfeier. Die Getränke werden von der Sprachschule bezahlt, und wer etwas Selbstgebackenes mitbringen möchte, ist herzlich willkommen. Schreibt mir bitte bis Mittwoch kurz, wer kommt!\nYoussef: Ich sage sofort zu – ich bringe etwas Süßes aus meiner Heimat mit!",
+        "questions": [
+          {
+            "stem": "Wann und wo findet die kleine A2-Abschlussfeier statt?",
+            "correct": "Nächsten Freitag um 17 Uhr im Kulturcafé.",
+            "options": [
+              "Nächsten Freitag um 17 Uhr im Kulturcafé.",
+              "Am Sonntagmorgen im Museum.",
+              "Am Mittwoch im Krankenhaus."
+            ],
+            "whyDe": "Der Lehrer nennt Freitag um 17 Uhr im Kulturcafé.",
+            "why": "يوم الجمعة القادم الساعة الخامسة مساءً في Kulturcafé."
+          },
+          {
+            "stem": "Wer bezahlt die Getränke bei der Abschlussfeier?",
+            "correct": "Die Sprachschule.",
+            "options": [
+              "Die Sprachschule.",
+              "Youssef allein.",
+              "Niemand, jeder muss 20 Euro zahlen."
+            ],
+            "whyDe": "Im Passiv heißt es: „Die Getränke werden von der Sprachschule bezahlt.“",
+            "why": "مدرسة اللغة هي التي تدفع ثمن المشروبات."
+          },
+          {
+            "stem": "Was möchte Youssef zur Feier mitbringen?",
+            "correct": "Etwas Süßes aus seiner Heimat.",
+            "options": [
+              "Etwas Süßes aus seiner Heimat.",
+              "Neue Lehrbücher.",
+              "Eintrittskarten fürs Konzert."
+            ],
+            "whyDe": "Youssef sagt zu und bringt etwas Süßes mit.",
+            "why": "حلوى تقليدية من بلده."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Formelle E-Mail: Anfrage für eine Museumsführung auf einfachem Deutsch",
+        "prompt": "اكتب بريداً إلكترونياً رسمياً إلى متحف المدينة (65–85 كلمة) تسأل فيه عن مواعيد الجولات الإرشادية باللغة الألمانية البسيطة، وسعر التذكرة المخفضة لمجموعة من 6 طلاب، وإمكانية الحجز المسبق.",
+        "model": "Sehr geehrte Damen und Herren,\n\nich besuche derzeit einen Deutschkurs auf A2-Niveau und möchte mit fünf Kursteilnehmern am kommenden Sonntag Ihr Stadtmuseum besuchen. Auf Ihrer Website habe ich gelesen, dass eine Führung auf einfachem Deutsch angeboten wird. Könnten Sie mir bitte mitteilen, um wie viel Uhr diese Führung beginnt und ob es eine Ermäßigung für Sprachschüler gibt? Außerdem möchten wir wissen, ob wir die Eintrittskarten im Voraus reservieren müssen. Vielen Dank im Voraus für Ihre freundliche Rückmeldung!\n\nMit freundlichen Grüßen\nKarim Nabil",
+        "check": "أسلوب رسمي متسق بـ Sie · تغطية 3 أسئلة واضحة · تحية وختام رسميان."
+      },
+      {
+        "title": "Mein persönlicher A2-Rückblick",
+        "prompt": "اكتب فقرة شخصية (60–80 كلمة) تلخص فيها تقدمك من A0 حتى نهاية A2: ما الذي كان صعباً في البداية، ما أكثر قاعدة أتقنتها، وما هدفك في B1؟ استخدم جملة وصل (`Relativsatz`) و`trotzdem` أو `weil`.",
+        "model": "Wenn ich auf die letzten Monate zurückblicke, bin ich wirklich stolz auf meinen Fortschritt. Am Anfang waren die Artikel und die langen Nebensätze sehr schwierig, trotzdem habe ich jeden Tag zwanzig Minuten geübt. Besonders geholfen haben mir die kurzen Hörtexte, die ich beim Shadowing laut nachgesprochen habe. Jetzt verstehe ich im Alltag schon viel mehr, und im nächsten Schritt möchte ich auf B1-Niveau noch freier über Beruf und Gesundheit diskutieren!",
+        "check": "مراجعة ذاتية واضحة · استخدام Relativsatz وtrotzdem بدقة."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Kultur-Empfehlung mit Relativsätzen (90 Sekunden)",
+        "prompt": "رشّح لصديقك كتاباً أو فيلماً أو معرضاً أو حفلاً أعجبك: استخدم 3 جمل وصل (`der/die/das`, `den`, `in dem / mit denen`) واذكر سبب التوصية.",
+        "model": "Ich möchte dir unbedingt das kleine Stadtmuseum empfehlen, das direkt neben dem Marktplatz liegt! Letzte Woche habe ich dort eine Fotoausstellung besucht, die ich absolut beeindruckend fand. Besonders toll war die Führung, bei der uns eine freundliche Historikerin alte Geschichten über die Stadt erzählt hat. Und das Beste: Am Sonntag zahlt niemand Eintritt – es ist also für jeden etwas Interessantes dabei!",
+        "check": "استخدام سليم لثلاث جمل وصل (Nom./Akk./Dat.) مع نطق واضح."
+      },
+      {
+        "title": "Passiv-Schnelltraining: Kultur- und Klinik-Ankündigungen",
+        "prompt": "حوّل 4 جمل من المعلوم إلى المجهول بصوت عالٍ (`werden + Partizip II`): تنظيم المهرجان، افتتاح المعرض، تقديم المشروبات، قياس الضغط.",
+        "model": "Das Straßenfest wird von ehrenamtlichen Helfern organisiert. Die Ausstellung wird am Freitag um 18 Uhr feierlich eröffnet. In der Pause werden kostenlose Getränke angeboten. Auf der Station wird der Blutdruck jeden Morgen pünktlich gemessen!",
+        "check": "تصريف صحيح لـ wird / werden مع Partizip II في نهاية الجملة."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Kultur",
+      "form": "die Kulturen",
+      "ar": "الثقافة",
+      "example": "In einer neuen Stadt lernt man über Musik und Theater die Kultur am schnellsten kennen.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Veranstaltung",
+      "form": "die Veranstaltungen",
+      "ar": "فعالية / حدث ثقافي",
+      "example": "Am Wochenende finden in der Altstadt viele kostenlose Veranstaltungen statt.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Ausstellung",
+      "form": "die Ausstellungen",
+      "ar": "معرض فني / متحفي",
+      "example": "Die Ausstellung, die morgen eröffnet wird, zeigt historische Fotografien der Stadt.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Konzert",
+      "form": "die Konzerte",
+      "ar": "حفل موسيقي",
+      "example": "Das Konzert, das wir gestern besucht haben, war einfach unvergesslich.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Theaterstück",
+      "form": "die Theaterstücke",
+      "ar": "مسرحية",
+      "example": "Kennst du ein modernes Theaterstück, das man auch auf A2-Niveau gut versteht?",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Aufführung",
+      "form": "die Aufführungen",
+      "ar": "عرض مسرحي أو موسيقي",
+      "example": "Die Aufführung beginnt pünktlich um 19:30 Uhr im Stadttheater.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Bühne",
+      "form": "die Bühnen",
+      "ar": "خشبة المسرح",
+      "example": "Nach dem letzten Lied standen alle Musiker gemeinsam auf der Bühne.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Publikum",
+      "form": "Sg.",
+      "ar": "الجمهور",
+      "example": "Das begeisterte Publikum applaudierte fast fünf Minuten lang.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Applaus",
+      "form": "Sg.",
+      "ar": "التصفيق",
+      "example": "Die Schauspielerinnen bedankten sich lächelnd für den warmen Applaus.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Künstler",
+      "form": "die Künstler",
+      "ar": "الفنان",
+      "example": "Das ist der Künstler, dessen Gemälde in diesem Museum ausgestellt werden.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Kunst",
+      "form": "die Künste",
+      "ar": "الفن",
+      "example": "Moderne Kunst regt oft zu spannenden Gesprächen über die Gesellschaft an.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Gemälde",
+      "form": "die Gemälde",
+      "ar": "لوحة فنية مرسومة",
+      "example": "Dieses berühmte Gemälde zieht jedes Jahr tausende Besucher an.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Führung",
+      "form": "die Führungen",
+      "ar": "جولة إرشادية (في متحف/مدينة)",
+      "example": "Am Sonntag wird im Museum eine Führung auf einfachem Deutsch angeboten.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Straßenfest",
+      "form": "die Straßenfeste",
+      "ar": "مهرجان شعبي في الشارع",
+      "example": "Unser jährliches Straßenfest wird von ehrenamtlichen Nachbarn organisiert.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Eintrittskarte",
+      "form": "die Eintrittskarten",
+      "ar": "تذكرة دخول",
+      "example": "Niemand muss eine Eintrittskarte kaufen, denn der Eintritt ist heute frei.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Eintritt",
+      "form": "Sg.",
+      "ar": "رسم الدخول / الدخول",
+      "example": "Für Studierende und Auszubildende ist der Eintritt ins Museum ermäßigt.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Ermäßigung",
+      "form": "die Ermäßigungen",
+      "ar": "تخفيض (للطلاب/المتدربين)",
+      "example": "Mit dem Schüler- oder Studentenausweis bekommt man 50 Prozent Ermäßigung.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Lesung",
+      "form": "die Lesungen",
+      "ar": "أمسية قراءة أدبية (مع المؤلف)",
+      "example": "In der Stadtbibliothek gibt es am Donnerstag eine Lesung mit einer bekannten Autorin.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Roman",
+      "form": "die Romane",
+      "ar": "رواية",
+      "example": "Ich suche einen leichten deutschen Roman, den ich abends im Bett lesen kann.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Literatur",
+      "form": "Sg.",
+      "ar": "الأدب",
+      "example": "Kurze Geschichten sind ein toller Einstieg in die deutschsprachige Literatur.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Filmabend",
+      "form": "die Filmabende",
+      "ar": "أمسية سينمائية / مشاهدة فيلم",
+      "example": "Einmal im Monat organisiert unsere Kursgruppe einen Filmabend mit deutschen Untertiteln.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Tradition",
+      "form": "die Traditionen",
+      "ar": "تقاليد / تراث",
+      "example": "Jede Region in Deutschland hat eigene Feste und lebendige Traditionen.",
+      "category": "Kultur & Veranstaltungen · الثقافة والفعاليات",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Rückblick",
+      "form": "die Rückblicke",
+      "ar": "مراجعة شاملة / نظرة للخلف",
+      "example": "Im Rückblick auf das A2-Niveau merke ich, wie viel sicherer ich geworden bin.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Fortschritt",
+      "form": "die Fortschritte",
+      "ar": "تقدّم / تطور",
+      "example": "Wenn ich meine ersten Texte lese, sehe ich sofort meinen großen Fortschritt!",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Zusammenfassung",
+      "form": "die Zusammenfassungen",
+      "ar": "ملخص",
+      "example": "Vor der Prüfung lese ich noch einmal die kurze Zusammenfassung jedes Kapitels.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Betreff",
+      "form": "die Betreffs",
+      "ar": "موضوع الرسالة (في الإيميل)",
+      "example": "Ein klarer Betreff hilft dem Empfänger sofort zu verstehen, worum es geht.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Anrede",
+      "form": "die Anreden",
+      "ar": "التحية الافتتاحية في الرسالة",
+      "example": "In einer formellen E-Mail lautet die Anrede „Sehr geehrte Frau …“.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Grußformel",
+      "form": "die Grußformeln",
+      "ar": "عبارة الختام في الرسالة",
+      "example": "„Mit freundlichen Grüßen“ ist die klassische formelle Grußformel.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Unterschrift",
+      "form": "die Unterschriften",
+      "ar": "التوقيع",
+      "example": "Am Ende eines offiziellen Briefes stehen Datum und eigenhändige Unterschrift.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Anhang",
+      "form": "die Anhänge",
+      "ar": "ملف مرفق (بالبريد الإلكتروني)",
+      "example": "Im Anhang sende ich Ihnen meine Kursbescheinigung als PDF.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Nachricht",
+      "form": "die Nachrichten",
+      "ar": "رسالة / خبر",
+      "example": "Danke für deine liebe Nachricht – ich antworte dir sofort!",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Einladung",
+      "form": "die Einladungen",
+      "ar": "دعوة (لحفل/مناسبة)",
+      "example": "Vielen Dank für die herzliche Einladung zu eurem Sommerfest!",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Entschuldigung",
+      "form": "die Entschuldigungen",
+      "ar": "اعتذار",
+      "example": "Bitte nimm meine Entschuldigung an – ich habe den Termin leider verwechselt.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Glückwunsch",
+      "form": "die Glückwünsche",
+      "ar": "تهنئة",
+      "example": "Herzlichen Glückwunsch zum bestandenen A2-Abschluss!",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Empfehlung",
+      "form": "die Empfehlungen",
+      "ar": "توصية",
+      "example": "Hast du eine gute Empfehlung für ein Konzert oder ein Museum am Wochenende?",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Eindruck",
+      "form": "die Eindrücke",
+      "ar": "انطباع",
+      "example": "Die historische Ausstellung hat bei allen Besuchern einen tiefen Eindruck hinterlassen.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Erlebnis",
+      "form": "die Erlebnisse",
+      "ar": "تجربة / موقف مميز",
+      "example": "Das gemeinsame Konzert im Park war das schönste Erlebnis des Sommers.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Atmosphäre",
+      "form": "Sg.",
+      "ar": "الأجواء العامة",
+      "example": "Bei dem Straßenfest herrschte eine wunderbare, freundliche Atmosphäre.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Helfer",
+      "form": "die Helfer",
+      "ar": "متطوع / مساعد",
+      "example": "Das Fest wird von zwanzig ehrenamtlichen Helfern liebevoll vorbereitet.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "die Aufgabe",
+      "form": "die Aufgaben",
+      "ar": "مهمة / تمرين (في الامتحان)",
+      "example": "Lies jede Aufgabe in der Prüfung genau durch, bevor du antwortest.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "das Zertifikat",
+      "form": "die Zertifikate",
+      "ar": "شهادة رسمية (مثل شهادة جوته)",
+      "example": "Mit dem A2-Zertifikat bist du bestens auf den Start in B1 vorbereitet!",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der Meilenstein",
+      "form": "die Meilensteine",
+      "ar": "محطة إنجاز فارقة",
+      "example": "Der Abschluss von A2 ist ein echter Meilenstein auf deinem Weg zu B2.",
+      "category": "Schreiben & Rückblick · الكتابة والمراجعة الشاملة",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "jemand",
+      "form": "Indefinitpronomen",
+      "ar": "شخص ما (للعاقل)",
+      "example": "Jemand hat vorhin angerufen, aber er hat keine Nachricht hinterlassen.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "niemand",
+      "form": "Indefinitpronomen",
+      "ar": "لا أحد (للعاقل)",
+      "example": "Heute ist der Eintritt frei – niemand muss eine Karte kaufen.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "etwas",
+      "form": "Indefinitpronomen",
+      "ar": "شيء ما (لغير العاقل)",
+      "example": "Ich möchte am Wochenende etwas Interessantes unternehmen.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "nichts",
+      "form": "Indefinitpronomen",
+      "ar": "لا شيء (لغير العاقل)",
+      "example": "Die Ausstellung kostet nichts, und es gibt sogar kostenlosen Kaffee.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "alle",
+      "form": "Indefinitpronomen (Pl.)",
+      "ar": "الجميع / الكل",
+      "example": "Alle, die Lust haben, können am Samstag zum Straßenfest kommen.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "alles",
+      "form": "Indefinitpronomen (Sg.)",
+      "ar": "كل شيء",
+      "example": "Alles, was wir für das Fest brauchen, steht schon auf der Liste.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "manche",
+      "form": "Indefinitpronomen (Pl.)",
+      "ar": "البعض",
+      "example": "Manche Besucher kommen jedes Jahr extra aus anderen Städten zum Festival.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "einige",
+      "form": "Indefinitpronomen (Pl.)",
+      "ar": "بعض / عدة",
+      "example": "Einige Kollegen aus meiner Abteilung gehen heute Abend gemeinsam ins Konzert.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "etwas Neues",
+      "form": "Nominalisiertes Adj.",
+      "ar": "شيء جديد (الصفة كبيرة بعد etwas)",
+      "example": "Im Museum lerne ich immer etwas Neues über die Geschichte der Region.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "etwas Besonderes",
+      "form": "Nominalisiertes Adj.",
+      "ar": "شيء مميز / خاص",
+      "example": "Das Freilichtkonzert im Schlosspark war wirklich etwas Besonderes.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "nichts Besonderes",
+      "form": "Nominalisiertes Adj.",
+      "ar": "لا شيء مميزاً / عادي",
+      "example": "Was machst du am Sonntag? — Ach, nichts Besonderes, nur etwas lesen.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "der / die / das (Relativ)",
+      "form": "Relativpronomen Nom.",
+      "ar": "الذي / التي (في حالة الفاعل)",
+      "example": "Das ist die Ausstellung, die morgen im Stadtmuseum eröffnet wird.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "den / die / das (Relativ)",
+      "form": "Relativpronomen Akk.",
+      "ar": "الذي / التي (في حالة المفعول به)",
+      "example": "Das ist der Film, den ich dir letzte Woche empfohlen habe.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "dem / der / denen (Relativ)",
+      "form": "Relativpronomen Dat.",
+      "ar": "الذي / التي / الذين (في حالة Dativ)",
+      "example": "Das sind die Freunde, denen ich die Konzertkarten geschenkt habe.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "werden + Partizip II",
+      "form": "Passiv Präsens",
+      "ar": "المبني للمجهول في المضارع",
+      "example": "Das Straßenfest wird jedes Jahr im Juli von Freiwilligen organisiert.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "von + Dat. (im Passiv)",
+      "form": "Agens im Passiv",
+      "ar": "مِن قِبل (الفاعل في المبني للمجهول)",
+      "example": "Die Führung wird von einer sehr freundlichen Kunsthistorikerin geleitet.",
+      "category": "Indefinitpronomen & Relativsätze · الضمائر غير المحددة والوصل",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "stattfinden",
+      "form": "hat stattgefunden",
+      "ar": "يُقام / ينعقد (فعالية/حفل)",
+      "example": "Das Open-Air-Konzert findet am Samstagabend auf dem Marktplatz statt.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "eröffnen",
+      "form": "hat eröffnet",
+      "ar": "يفتتح (معرضاً/مهرجاناً)",
+      "example": "Die neue Fotoausstellung wird am Freitag um 18 Uhr feierlich eröffnet.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "besuchen",
+      "form": "hat besucht",
+      "ar": "يزور / يحضر (متحفاً/حفلاً)",
+      "example": "Letztes Jahr haben wir drei verschiedene Museen in Berlin besucht.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "organisieren",
+      "form": "hat organisiert",
+      "ar": "ينظم (فعالية/حفلاً)",
+      "example": "Das Straßenfest wird seit zehn Jahren vom Kulturverein organisiert.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "vorbereiten",
+      "form": "hat vorbereitet",
+      "ar": "يُعدّ / يجهّز",
+      "example": "Viele Helfer bereiten seit dem frühen Morgen die Bühne und die Stände vor.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "anbieten",
+      "form": "hat angeboten",
+      "ar": "يعرض / يقدم (خدمة/جولة)",
+      "example": "In der Pause werden im Foyer kostenlose Getränke angeboten.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "ausstellen",
+      "form": "hat ausgestellt",
+      "ar": "يعرض (أعمالاً فنية)",
+      "example": "In dieser Galerie werden junge Künstler aus ganz Europa ausgestellt.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "aufführen",
+      "form": "hat aufgeführt",
+      "ar": "يقدم عرضاً مسرحياً/موسيقياً",
+      "example": "Im Sommer wird Shakespeares Stück direkt im Schlosshof aufgeführt.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "applaudieren",
+      "form": "hat applaudiert",
+      "ar": "يصفق",
+      "example": "Nach dem letzten Stück applaudierte das gesamte Publikum im Stehen.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "begeistern",
+      "form": "hat begeistert",
+      "ar": "يبهر / يثير الحماس",
+      "example": "Die Musik der jungen Band hat Jung und Alt gleichermaßen begeistert.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "unternehmen",
+      "form": "hat unternommen",
+      "ar": "يقوم بنشاط / رحلة",
+      "example": "Wollen wir am Sonntag gemeinsam etwas Schönes unternehmen?",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "genießen",
+      "form": "hat genossen",
+      "ar": "يستمتع بـ",
+      "example": "Wir haben die entspannte Atmosphäre auf dem Konzert sehr genossen.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "entdecken",
+      "form": "hat entdeckt",
+      "ar": "يكتشف",
+      "example": "Bei der Stadtführung habe ich viele versteckte Ecken meiner Stadt entdeckt.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "einladen",
+      "form": "hat eingeladen",
+      "ar": "يدعو (لحفل/مناسبة)",
+      "example": "Alle Nachbarn sind herzlich zum großen Sommerfest eingeladen.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "zusagen",
+      "form": "hat zugesagt",
+      "ar": "يؤكد الحضور / يوافق على الدعوة",
+      "example": "Fast zwanzig Freunde haben schon für unsere Abschlussfeier zugesagt!",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "absagen",
+      "form": "hat abgesagt",
+      "ar": "يعتذر عن الحضور / يلغي",
+      "example": "Leider muss ich deine Einladung absagen, weil ich Spätdienst habe.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "gratulieren + Dat.",
+      "form": "hat gratuliert",
+      "ar": "يهنئ (شخصاً)",
+      "example": "Ich gratuliere dir von Herzen zum erfolgreichen Abschluss von A2!",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "beschreiben",
+      "form": "hat beschrieben",
+      "ar": "يصف",
+      "example": "Beschreibe eine Veranstaltung, die dir besonders gut gefallen hat.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "zusammenfassen",
+      "form": "hat zusammengefasst",
+      "ar": "يلخّص",
+      "example": "Am Ende des Kurses fassen wir alle wichtigen A2-Regeln kurz zusammen.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "wiederholen",
+      "form": "hat wiederholt",
+      "ar": "يراجع / يكرر",
+      "example": "Ich wiederhole jeden Abend zehn Minuten lang meine schwierigsten Karten.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "korrigieren",
+      "form": "hat korrigiert",
+      "ar": "يصحح (نصاً/أخطاءً)",
+      "example": "Nach dem Schreiben lese ich meine E-Mail noch einmal durch und korrigiere Fehler.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "formulieren",
+      "form": "hat formuliert",
+      "ar": "يصوغ (جملة/طلباً)",
+      "example": "In formellen Briefen sollte man Bitten klar und höflich formulieren.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "anhängen",
+      "form": "hat angehängt",
+      "ar": "يرفق ملفاً (بالبريد)",
+      "example": "Ich habe meine Anmeldung direkt als PDF-Datei an die E-Mail angehängt.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "reservieren",
+      "form": "hat reserviert",
+      "ar": "يحجز (تذاكر/مقاعد)",
+      "example": "Wir sollten die Theaterkarten schon heute online reservieren.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "übersetzen",
+      "form": "hat übersetzt",
+      "ar": "يترجم",
+      "example": "Versuche auf A2-Niveau, direkte deutsche Sätze zu bilden, statt Wort für Wort zu übersetzen.",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "bestehen (Prüfung)",
+      "form": "hat bestanden",
+      "ar": "يجتاز / ينجح في امتحان",
+      "example": "Mit regelmäßigem Training wirst du die Goethe-A2-Prüfung sicher bestehen!",
+      "category": "Verben · أفعال الثقافة والكتابة والمبني للمجهول",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "kulturell",
+      "form": "Adjektiv",
+      "ar": "ثقافي",
+      "example": "Meine Stadt hat ein sehr vielfältiges kulturelles Angebot.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "kostenlos",
+      "form": "Adjektiv",
+      "ar": "مجاني",
+      "example": "Am ersten Sonntag im Monat ist der Eintritt in viele Museen kostenlos.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "ermäßigt",
+      "form": "Adjektiv",
+      "ar": "مُخفّض السعر",
+      "example": "Eine ermäßigte Eintrittskarte kostet nur sechs statt zwölf Euro.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "ausverkauft",
+      "form": "Adjektiv",
+      "ar": "نفدت التذاكر بالكامل",
+      "example": "Schade, das Konzert am Samstag ist leider schon komplett ausverkauft!",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "ehrenamtlich",
+      "form": "Adjektiv",
+      "ar": "تطوعي (بلا أجر)",
+      "example": "Das Stadtteilfest wird von vielen ehrenamtlichen Helfern organisiert.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "unvergesslich",
+      "form": "Adjektiv",
+      "ar": "لا يُنسى",
+      "example": "Der Abend im historischen Konzerthaus war ein unvergessliches Erlebnis.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "beeindruckend",
+      "form": "beeindruckender",
+      "ar": "مُبهر / مثير للإعجاب",
+      "example": "Die Architektur der alten Oper ist wirklich beeindruckend.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "spannend",
+      "form": "spannender",
+      "ar": "مشوق / مثير للاهتمام",
+      "example": "Wir haben eine sehr spannende Lesung über das Leben in Berlin gehört.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "unterhaltsam",
+      "form": "unterhaltsamer",
+      "ar": "ممتع / مسلٍّ",
+      "example": "Das Theaterstück war nicht nur klug, sondern auch sehr unterhaltsam.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "vielfältig",
+      "form": "vielfältiger",
+      "ar": "متنوع / غني",
+      "example": "Das Programm des Kulturfestivals ist bunt und vielfältig.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "historisch",
+      "form": "Adjektiv",
+      "ar": "تاريخي",
+      "example": "Die Führung durch das historische Rathaus dauerte eine knappe Stunde.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "modern",
+      "form": "moderner",
+      "ar": "حديث / عصري",
+      "example": "Neben klassischen Konzerten mag ich auch moderne Fotografie.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "berühmt",
+      "form": "berühmter",
+      "ar": "مشهور",
+      "example": "Das ist der berühmte Komponist, dessen Musik weltweit gespielt wird.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "lebendig",
+      "form": "lebendiger",
+      "ar": "حيوي / نابض بالحياة",
+      "example": "Im Sommer ist die ganze Innenstadt dank der Straßenmusik sehr lebendig.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "formell",
+      "form": "formeller",
+      "ar": "رسمي (أسلوب كتابة)",
+      "example": "An Behörden, Vermieter oder Chefs schreibt man immer formell mit „Sie“.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "informell",
+      "form": "informeller",
+      "ar": "غير رسمي / ودي",
+      "example": "An Freunde und enge Kollegen schreibt man informell mit „Hallo …“ und „Liebe Grüße“.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "persönlich",
+      "form": "persönlicher",
+      "ar": "شخصي",
+      "example": "Ich möchte mich noch einmal persönlich für deine Einladung bedanken.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "öffentlich",
+      "form": "Adjektiv",
+      "ar": "عام / مفتوح للجمهور",
+      "example": "Die Lesung findet in der öffentlichen Stadtbibliothek statt.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "feierlich",
+      "form": "Adjektiv",
+      "ar": "احتفالي / رسمي بهيج",
+      "example": "Mit einer kleinen Rede wurde das Jubiläumsfest feierlich eröffnet.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "herzlich",
+      "form": "herzlicher",
+      "ar": "حارّ / من القلب (تحية/دعوة)",
+      "example": "Wir laden euch alle herzlich zu unserem kleinen Kursfest ein!",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "stolz",
+      "form": "stolzer",
+      "ar": "فخور",
+      "example": "Du kannst wirklich stolz auf deinen Fortschritt von A0 bis Ende A2 sein!",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "sicher",
+      "form": "sicherer",
+      "ar": "واثق / متمكن / آمن",
+      "example": "Durch tägliches Üben fühle ich mich beim Sprechen schon viel sicherer.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "bereit",
+      "form": "Adjektiv",
+      "ar": "مستعد / جاهز",
+      "example": "Nach Kapitel 12 bist du bestens bereit für die Stufe B1!",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "draußen / unter freiem Himmel",
+      "form": "Ausdruck",
+      "ar": "في الهواء الطلق",
+      "example": "Im Juli finden viele Konzerte unter freiem Himmel im Stadtpark statt.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "auf jeden Fall",
+      "form": "Ausdruck",
+      "ar": "بالتأكيد / بكل تأكيد",
+      "example": "Diese neue Ausstellung möchte ich mir auf jeden Fall ansehen!",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "im Voraus",
+      "form": "Ausdruck",
+      "ar": "مقدماً (في الشكر أو الحجز)",
+      "example": "Vielen Dank im Voraus für Ihre Mühe und Ihre rasche Antwort!",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "leider",
+      "form": "Adverb",
+      "ar": "للأسف",
+      "example": "Leider kann ich am Samstag nicht kommen, weil ich Dienst habe.",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    },
+    {
+      "de": "stattdessen",
+      "form": "Adverb",
+      "ar": "بدلاً من ذلك",
+      "example": "Samstag passt leider nicht – wollen wir stattdessen am Sonntag ins Museum gehen?",
+      "category": "Eigenschaften & Stil · الصفات والأسلوب",
+      "source": "Spektrum/A2-Themen · Kapitel 12"
+    }
+  ]
 }

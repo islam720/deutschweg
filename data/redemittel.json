@@ -1824,29 +1824,145 @@
     "A2-11": [
       {
         "id": "A2-11-red-0",
-        "use": "تنظيم الوقت",
-        "de": "Zuerst …, anschließend …",
-        "example": "Zuerst lerne ich, anschließend mache ich Feierabend."
+        "use": "طلب مهذب بـ Konjunktiv II",
+        "de": "Könnten Sie mir bitte … / Hätten Sie vielleicht …?",
+        "example": "Hätten Sie vielleicht einen kurzen Augenblick Zeit für eine Rückfrage?",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
       },
       {
         "id": "A2-11-red-1",
-        "use": "تأجيل",
-        "de": "Können wir den Termin verschieben?",
-        "example": "Leider muss ich arbeiten. Können wir den Termin verschieben?"
+        "use": "طلب تأجيل موعد بلباقة",
+        "de": "Wäre es möglich, den Termin auf … zu verschieben?",
+        "example": "Wäre es möglich, unseren Termin von Mittwoch auf Donnerstagnachmittag zu verschieben?",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-2",
+        "use": "التعبير عن أمنية غير متحققة",
+        "de": "Wenn ich mehr Zeit hätte, würde ich …",
+        "example": "Wenn ich mehr Freizeit hätte, würde ich jeden Morgen eine halbe Stunde schwimmen.",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-3",
+        "use": "تقديم نصيحة لطيفة",
+        "de": "An deiner Stelle würde ich … / Du solltest …",
+        "example": "An deiner Stelle würde ich heute drei klare Prioritäten setzen und rechtzeitig Pause machen.",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-4",
+        "use": "الاعتذار عن التغيير المفاجئ",
+        "de": "Ich entschuldige mich für die kurzfristige Änderung.",
+        "example": "Ich entschuldige mich herzlich für die kurzfristige Verschiebung unseres Gesprächs.",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-5",
+        "use": "التطلع إلى حدث مستقبلي",
+        "de": "Ich freue mich sehr auf … / darauf, dass …",
+        "example": "Ich freue mich schon riesig darauf, bald mit dem B1-Kurs zu starten!",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-6",
+        "use": "السؤال عن شيء (wo(r)-) vs شخص",
+        "de": "Worauf wartest du? / Auf wen wartest du?",
+        "example": "Worauf wartest du? — Auf den Bus. Und auf wen wartet Sara? — Auf ihre Kollegin.",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-7",
+        "use": "تولي مهمة وطمأنة الآخر",
+        "de": "Keine Sorge, ich kümmere mich gleich darum!",
+        "example": "Wer bucht den Raum für morgen? — Keine Sorge, ich kümmere mich gleich darum!",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-8",
+        "use": "تحديد مهلة قصوى للرد أو التسليم",
+        "de": "Ich schicke es Ihnen spätestens bis …",
+        "example": "Ich schicke Ihnen die vollständigen Unterlagen spätestens bis Freitag um 16 Uhr.",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
+      },
+      {
+        "id": "A2-11-red-9",
+        "use": "الشكر المهذب على التفهم والرد",
+        "de": "Über eine kurze Rückmeldung würde ich mich sehr freuen. Vielen Dank für Ihr Verständnis!",
+        "example": "Über eine kurze Rückmeldung bis morgen Mittag würde ich mich sehr freuen!",
+        "source": "Spektrum/A2-Themen · Kapitel 11"
       }
     ],
     "A2-12": [
       {
         "id": "A2-12-red-0",
-        "use": "اقتراح نشاط",
-        "de": "Ich schlage vor, dass …",
-        "example": "Ich schlage vor, dass wir das Museum besuchen."
+        "use": "وصف فعالية أو مكان بجملة وصل",
+        "de": "Das ist die Veranstaltung, die … / Das ist das Museum, in dem …",
+        "example": "Das ist die Fotoausstellung, die am Sonntag kostenlos im Stadtmuseum gezeigt wird.",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
       },
       {
         "id": "A2-12-red-1",
-        "use": "رسالة ختامية",
-        "de": "Ich würde mich über eine Antwort freuen.",
-        "example": "Vielen Dank. Ich würde mich über eine Antwort freuen."
+        "use": "ذكر أشخاص بجملة وصل في Dativ Plural",
+        "de": "Das sind die Freunde / Helfer, denen wir …",
+        "example": "Das sind die ehrenamtlichen Helfer, denen wir herzlich für das tolle Straßenfest danken.",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-2",
+        "use": "اقتراح نشاط بـ etwas + صفة كبيرة",
+        "de": "Hast du Lust, am Wochenende etwas Interessantes / Schönes zu unternehmen?",
+        "example": "Wenn du am Sonntag noch nichts Besonderes vorhast, lass uns etwas Schönes unternehmen!",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-3",
+        "use": "وصف حدث بالمبني للمجهول (Passiv)",
+        "de": "… wird von … organisiert / eröffnet / angeboten.",
+        "example": "Das jährliche Kulturfest wird von engagierten Nachbarn ehrenamtlich organisiert.",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-4",
+        "use": "التحية والختام الرسمي في الإيميل",
+        "de": "Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen",
+        "example": "Sehr geehrte Damen und Herren, ich interessiere mich für Ihre Führung am Sonntag. Mit freundlichen Grüßen, …",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-5",
+        "use": "التحية والختام الودي للأصدقاء",
+        "de": "Liebe(r) …, … Liebe Grüße!",
+        "example": "Liebe Lina, vielen Dank für deine herzliche Einladung! Liebe Grüße, Amira",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-6",
+        "use": "الاعتذار عن دعوة مع بديل",
+        "de": "Leider muss ich absagen, weil … Wollen wir stattdessen …?",
+        "example": "Leider muss ich am Samstag absagen, weil ich Spätdienst habe. Wollen wir stattdessen am Sonntag ins Kino gehen?",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-7",
+        "use": "التهنئة الحارة بإنجاز",
+        "de": "Ich gratuliere dir / Ihnen ganz herzlich zu … (+ Dat.)!",
+        "example": "Ich gratuliere dir von Herzen zum bestandenen A2-Abschluss!",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-8",
+        "use": "الإشارة لمرفق في بريد إلكتروني",
+        "de": "Im Anhang sende ich Ihnen …",
+        "example": "Im Anhang sende ich Ihnen meine Kursanmeldung als PDF-Datei.",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
+      },
+      {
+        "id": "A2-12-red-9",
+        "use": "تقييم إيجابي لتجربة ثقافية",
+        "de": "Es war ein unvergessliches Erlebnis – ich kann es auf jeden Fall empfehlen!",
+        "example": "Das Konzert unter freiem Himmel war wirklich etwas Besonderes – ich kann es auf jeden Fall empfehlen!",
+        "source": "Spektrum/A2-Themen · Kapitel 12"
       }
     ],
     "B1-1": [

@@ -291,6 +291,25 @@ nav button{grid-template-columns:22px 1fr;gap:9px;align-items:center}
 .courseLevels .courseLevel.chosen:before{opacity:1;background:#5EEAD4}
 @media(prefers-reduced-motion:reduce){.flash,.richFlash{animation:none!important}}
 
+/* Feature Milestone 5: Shadowing Studio Live Pronunciation Check */
+.shPronounce{margin:16px 0;padding:16px;background:var(--surface2);border:1px solid var(--line);border-radius:14px}
+.shPronounce h3{margin:0 0 6px}
+.prHeader{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 8px}
+.prScore{display:inline-flex;align-items:center;padding:3px 11px;border-radius:999px;font-weight:800;font-size:14px}
+.prScore.prHigh{background:#D1FAE5;color:#065F46}
+.prScore.prMid{background:#FEF3C7;color:#92400E}
+.prScore.prLow{background:#FFE4E6;color:#9F1239}
+.prWords{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.6}
+.prOk{background:#DCFCE7;color:#166534;padding:2px 8px;border-radius:8px;font-weight:700;border:1px solid #86EFAC}
+.prMiss{background:#FFE4E6;color:#9F1239;padding:2px 8px;border-radius:8px;font-weight:700;border:1px solid #FDA4AF;text-decoration:underline wavy rgba(190,18,60,.45)}
+.prSpoken{margin:8px 0 0;font-size:14px;color:var(--muted)}
+html[data-theme=dark] .shPronounce{background:#0E1A18;border-color:var(--line)}
+html[data-theme=dark] .prScore.prHigh{background:#064E3B;color:#A7F3D0}
+html[data-theme=dark] .prScore.prMid{background:#451A03;color:#FDE68A}
+html[data-theme=dark] .prScore.prLow{background:#4C0519;color:#FDA4AF}
+html[data-theme=dark] .prOk{background:#064E3B;color:#A7F3D0;border-color:#059669}
+html[data-theme=dark] .prMiss{background:#4C0519;color:#FECDD3;border-color:#E11D48}
+
 
 
 

@@ -44,7 +44,9 @@ test('A0 and A1 curriculum completeness: all 3/3 A0 and 12/12 A1 chapters are ri
     assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 100, `${id} should have rich glossary`);
   }
 
-  for (const id of ['A2-1', 'A2-2', 'A2-3', 'A2-4', 'A2-5', 'A2-6', 'A2-7', 'A2-8', 'A2-9', 'A2-10']) {
+  const a2Ids = index.filter((id) => id.startsWith('A2-'));
+  assert.equal(a2Ids.length, 12);
+  for (const id of a2Ids) {
     const entry = readJson(`data/chapters/${id}.json`);
     assert.equal(entry.chapter.rich, true, `${id} should be rich`);
     assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 110, `${id} should have >=110 words`);
@@ -113,7 +115,7 @@ test('no leftover dot/ChatGPT strings, doubled headers, or audited typos in comp
   }
 });
 
-test('critical UI fixes, placement review, progress backup/import, and batch audio import are present in dist/', () => {
+test('critical UI fixes, placement review, progress backup/import, batch audio, and M5 pronunciation check are present in dist/', () => {
   const indexHtml = read('dist/index.html');
   const appJs = read('dist/app.js');
   const courseJs = read('dist/course.js');
@@ -128,12 +130,46 @@ test('critical UI fixes, placement review, progress backup/import, and batch aud
   assert.ok(courseJs.includes('Lösungen im Überblick'), 'placement 24-question review missing');
   assert.ok(courseJs.includes('statgrid fourCols'), '4-col placement grid missing');
   assert.ok(shadowJs.includes('shBatchFiles') && shadowJs.includes('data-sh-batch-import'), 'batch local audio import missing');
+  assert.ok(shadowJs.includes('shPronounceBox') && shadowJs.includes('compareSpeech') && shadowJs.includes('data-sh-check'), 'M5 shadowing pronunciation check missing in dist/shadow.js');
   assert.ok(wordlabJs.includes('fmtRelated'), 'Wortfamilie Arabic toggle helper missing');
   const styleCss = read('dist/style.css');
   assert.ok(styleCss.includes('--g-m:#1D4ED8') && styleCss.includes('--g-f:#BE123C') && styleCss.includes('--g-n:#047857') && styleCss.includes('--g-pl:#B45309'), 'Gender color CSS tokens missing');
+  assert.ok(styleCss.includes('.shPronounce') && styleCss.includes('.prOk') && styleCss.includes('.prMiss'), 'M5 pronunciation check CSS classes missing');
   assert.ok(wordlabJs.includes('genderLegend') && wordlabJs.includes('data-gender-mask') && courseJs.includes('data-word-gender') && appJs.includes('WordLab.renderWord'), 'Gender color-coding integration missing');
   assert.ok(indexHtml.includes('id=themeToggle') && indexHtml.includes('class=mobileBar') && indexHtml.includes('class=navIc') && indexHtml.includes('IBM+Plex+Sans+Arabic') && indexHtml.includes('Plus+Jakarta+Sans'), 'UI Milestone 2/4 HTML elements missing');
   assert.ok(styleCss.includes('--paper:#F4F9F7') && styleCss.includes('--accent:#0F766E') && styleCss.includes('dwCardFlip') && styleCss.includes('html[data-theme=dark]') && styleCss.includes('.mobileBar') && appJs.includes('deutschweg-theme'), 'Black Forest Teal / UI Milestone 4 CSS/JS missing');
+});
+
+test('M5 Shadow.compareSpeech evaluates German word matching accurately', async () => {
+  const vm = await import('node:vm');
+  const ctx = {
+    window: {},
+    document: { addEventListener() {}, querySelectorAll: () => [], querySelector: () => null },
+    state: {},
+    SHADOW_TRACKS: [],
+    COURSE: { chapters: [] },
+    esc: (s) => String(s),
+    $: () => null
+  };
+  vm.createContext(ctx);
+  const Shadow = vm.runInContext(read('dist/shadow.js') + '\nShadow;', ctx);
+  assert.equal(typeof Shadow.compareSpeech, 'function');
+
+  const full = Shadow.compareSpeech('Arzt: Könnten Sie bitte pünktlich kommen?', 'könnten sie bitte pünktlich kommen');
+  assert.equal(full.score, 100);
+  assert.equal(full.matched, 5);
+  assert.equal(full.total, 5);
+  assert.ok(full.tokens.every((t) => t.ok === true));
+
+  const partial = Shadow.compareSpeech('Ich freue mich sehr auf morgen!', 'ich freue mich auf');
+  assert.equal(partial.matched, 4);
+  assert.equal(partial.total, 6);
+  assert.equal(partial.score, 67);
+  assert.equal(partial.tokens.filter((t) => t.ok === false).length, 2);
+
+  const empty = Shadow.compareSpeech('Guten Tag!', '');
+  assert.equal(empty.score, 0);
+  assert.equal(empty.matched, 0);
 });
 
 test('public privacy & copyright hygiene: no Google Drive URLs or bundled textbook audio in dist/', () => {

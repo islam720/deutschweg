@@ -11,88 +11,2192 @@
       34,
       26
     ],
-    "rule": "Konjunktiv II للتمني والطلب المهذب: hätte, wäre، würde + Infinitiv، könnte. تعلم الفعل مع حرف الجر والحالة، wie warten auf + Akk.، sich beschäftigen mit + Dat. في الاستفهام عن شيء wo(r)+Präposition، وفي الإشارة da(r)+Präposition.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "أتقن صيغة التمني والطلب المهذب (`Konjunktiv II: hätte / wäre / könnte / würde + Infinitiv`)، واحفظ أهم الأفعال المرتبطة بحروف الجر وحالاتها (`warten auf + Akk.`, `sich beschäftigen mit + Dat.`)، وفرق بدقة بين السؤال عن غير العاقل (`wo(r)-`) والعاقل (`Präposition + wen/wem`) مع `da(r)-`.",
+    "rule": "Konjunktiv II يعبر عن الأمنيات غير المتحققة، والطلبات المهذبة، والنصائح: hätte (لو كان عندي)، wäre (لو كنت/لو كان)، könnte (هل يمكن)، sollte (ينبغي)، würde + Infinitiv. في الأفعال ذات حروف الجر: لغير العاقل نستخدم wo(r)+Präposition في السؤال وda(r)+Präposition في الإجابة (نضيف r قبل حروف العلة: worauf / darauf)، أما للأشخاص فنستخدم Präposition + wen/wem وPräposition + Pronomen (Auf wen? — Auf meinen Bruder / Auf ihn).",
     "words": [
       {
         "de": "die Zeitplanung",
         "ar": "تنظيم الوقت"
       },
       {
-        "de": "der Feierabend",
-        "ar": "نهاية الدوام"
+        "de": "der Zeitdruck",
+        "ar": "ضغط الوقت"
       },
       {
-        "de": "zeitaufwendig",
-        "ar": "يستهلك وقتًا"
+        "de": "der Zeitmangel",
+        "ar": "نقص / ضيق الوقت"
+      },
+      {
+        "de": "die Zeitverschwendung",
+        "ar": "إضاعة الوقت"
+      },
+      {
+        "de": "der Feierabend",
+        "ar": "نهاية الدوام / وقت الراحة بعد العمل"
+      },
+      {
+        "de": "die Freizeit",
+        "ar": "وقت الفراغ"
+      },
+      {
+        "de": "der Terminkalender",
+        "ar": "مفكرة المواعيد"
+      },
+      {
+        "de": "die Priorität",
+        "ar": "أولوية"
+      },
+      {
+        "de": "die Frist",
+        "ar": "الموعد النهائي / المهلة المحددة"
+      },
+      {
+        "de": "der Abgabetermin",
+        "ar": "موعد التسليم"
+      },
+      {
+        "de": "der Ersatztermin",
+        "ar": "موعد بديل"
+      },
+      {
+        "de": "die Verspätung",
+        "ar": "تأخير (قطار/موعد)"
+      },
+      {
+        "de": "die Pünktlichkeit",
+        "ar": "الدقة في المواعيد / الانضباط الزمني"
+      },
+      {
+        "de": "der Zeitplan",
+        "ar": "الجدول الزمني"
+      },
+      {
+        "de": "die Tagesplanung",
+        "ar": "تخطيط اليوم"
+      },
+      {
+        "de": "die Erholung",
+        "ar": "الراحة والاستجمام"
+      },
+      {
+        "de": "die Auszeit",
+        "ar": "استراحة مؤقتة / فصل من الضغط"
+      },
+      {
+        "de": "die Routine",
+        "ar": "روتين منتظم"
+      },
+      {
+        "de": "der Augenblick",
+        "ar": "لحظة"
+      },
+      {
+        "de": "die Geduld",
+        "ar": "الصبر"
+      },
+      {
+        "de": "der Wunsch",
+        "ar": "أمنية / رغبة"
+      },
+      {
+        "de": "der Traum",
+        "ar": "حلم"
+      },
+      {
+        "de": "die Vorstellung",
+        "ar": "تصور / فكرة في الخيال"
+      },
+      {
+        "de": "die Bitte",
+        "ar": "طلب مهذب / رجاء"
+      },
+      {
+        "de": "der Gefallen",
+        "ar": "معروف / خدمة ودية"
+      },
+      {
+        "de": "die Höflichkeit",
+        "ar": "اللباقة والأدب"
+      },
+      {
+        "de": "die Möglichkeit",
+        "ar": "إمكانية / فرصة"
+      },
+      {
+        "de": "die Alternative",
+        "ar": "بديل"
+      },
+      {
+        "de": "die Lösung",
+        "ar": "حل"
+      },
+      {
+        "de": "die Unterstützung",
+        "ar": "دعم / مساندة"
+      },
+      {
+        "de": "das Verständnis",
+        "ar": "التفهم"
+      },
+      {
+        "de": "die Rückmeldung",
+        "ar": "رد / إفادة راجعة"
+      },
+      {
+        "de": "die Erinnerung",
+        "ar": "تذكير / ذكرى"
+      },
+      {
+        "de": "die Verabredung",
+        "ar": "موعد لقاء (مع صديق)"
+      },
+      {
+        "de": "die Überstunde",
+        "ar": "ساعة عمل إضافية"
+      },
+      {
+        "de": "die Urlaubsplanung",
+        "ar": "تخطيط الإجازة"
+      },
+      {
+        "de": "der Ratschlag",
+        "ar": "نصيحة"
+      },
+      {
+        "de": "das Ziel",
+        "ar": "هدف"
+      },
+      {
+        "de": "warten auf + Akk.",
+        "ar": "ينتظر (شخصاً/شيئاً)"
       },
       {
         "de": "sich konzentrieren auf + Akk.",
         "ar": "يركز على"
       },
       {
-        "de": "warten auf + Akk.",
-        "ar": "ينتظر"
+        "de": "sich freuen auf + Akk.",
+        "ar": "يتطلع بشوق إلى (مستقبل)"
+      },
+      {
+        "de": "sich freuen über + Akk.",
+        "ar": "يفرح بـ (حاضر/ماضٍ)"
+      },
+      {
+        "de": "denken an + Akk.",
+        "ar": "يفكر في / يتذكر"
+      },
+      {
+        "de": "sich erinnern an + Akk.",
+        "ar": "يتذكر (شيئاً من الماضي)"
+      },
+      {
+        "de": "sich interessieren für + Akk.",
+        "ar": "يهتم بـ"
+      },
+      {
+        "de": "sich bedanken für + Akk.",
+        "ar": "يشكر على"
+      },
+      {
+        "de": "sich entschuldigen für + Akk.",
+        "ar": "يعتذر عن"
+      },
+      {
+        "de": "sich ärgern über + Akk.",
+        "ar": "يغضب / ينزعج من"
+      },
+      {
+        "de": "sprechen über + Akk.",
+        "ar": "يتحدث عن (موضوع)"
+      },
+      {
+        "de": "diskutieren über + Akk.",
+        "ar": "يناقش (موضوعاً)"
+      },
+      {
+        "de": "bitten um + Akk.",
+        "ar": "يطلب / يلتمس"
+      },
+      {
+        "de": "sich kümmern um + Akk.",
+        "ar": "يعتني بـ / يهتم بإنجاز"
+      },
+      {
+        "de": "sich beschäftigen mit + Dat.",
+        "ar": "ينشغل بـ / يدرس بعمق"
+      },
+      {
+        "de": "sprechen mit + Dat.",
+        "ar": "يتحدث مع (شخص)"
+      },
+      {
+        "de": "telefonieren mit + Dat.",
+        "ar": "يتصل هاتفياً بـ"
+      },
+      {
+        "de": "träumen von + Dat.",
+        "ar": "يحلم بـ"
+      },
+      {
+        "de": "erzählen von + Dat.",
+        "ar": "يحكي عن"
+      },
+      {
+        "de": "abhängen von + Dat.",
+        "ar": "يتوقف على / يعتمد على"
+      },
+      {
+        "de": "teilnehmen an + Dat.",
+        "ar": "يشارك في (دورة/فعالية)"
+      },
+      {
+        "de": "fragen nach + Dat.",
+        "ar": "يسأل عن (معلومة)"
+      },
+      {
+        "de": "suchen nach + Dat.",
+        "ar": "يبحث عن"
+      },
+      {
+        "de": "sich gewöhnen an + Akk.",
+        "ar": "يتعود على"
+      },
+      {
+        "de": "achten auf + Akk.",
+        "ar": "ينتبه إلى / يراعي"
+      },
+      {
+        "de": "gehören zu + Dat.",
+        "ar": "ينتمي إلى / يُعد جزءاً من"
+      },
+      {
+        "de": "verschieben",
+        "ar": "يؤجل (موعداً)"
+      },
+      {
+        "de": "vereinbaren",
+        "ar": "يتفق على (موعد)"
+      },
+      {
+        "de": "einhalten",
+        "ar": "يلتزم بـ (موعد/مهلة)"
+      },
+      {
+        "de": "verpassen",
+        "ar": "يفوته (قطار/موعد/فرصة)"
+      },
+      {
+        "de": "sparen (Zeit)",
+        "ar": "يوفر (وقتاً/مالاً)"
+      },
+      {
+        "de": "verschwenden",
+        "ar": "يهدر / يضيع"
+      },
+      {
+        "de": "erledigen",
+        "ar": "ينجز / يُنهي (مهمة)"
+      },
+      {
+        "de": "planen",
+        "ar": "يخطط"
+      },
+      {
+        "de": "sich beeilen",
+        "ar": "يستعجل / يسرع"
+      },
+      {
+        "de": "sich erholen",
+        "ar": "يستريح / يستعيد نشاطه"
+      },
+      {
+        "de": "sich wünschen",
+        "ar": "يتمنى لنفسه"
+      },
+      {
+        "de": "tauschen",
+        "ar": "يبدّل (شيفت/موعداً)"
+      },
+      {
+        "de": "unterbrechen",
+        "ar": "يقاطع / يوقف مؤقتاً"
+      },
+      {
+        "de": "schaffen",
+        "ar": "ينجح في إنجاز / يتمكن من"
+      },
+      {
+        "de": "worauf",
+        "ar": "على ماذا / ماذا (لغير العاقل مع auf)"
+      },
+      {
+        "de": "darauf",
+        "ar": "على ذلك / لذلك"
+      },
+      {
+        "de": "woran",
+        "ar": "في ماذا / بمَ (مع an)"
+      },
+      {
+        "de": "daran",
+        "ar": "في ذلك / بذلك"
+      },
+      {
+        "de": "worüber",
+        "ar": "عن ماذا / ممَّ (مع über)"
+      },
+      {
+        "de": "darüber",
+        "ar": "عن ذلك / بذلك"
+      },
+      {
+        "de": "wofür",
+        "ar": "لأجل ماذا / بماذا (مع für)"
+      },
+      {
+        "de": "dafür",
+        "ar": "لذلك / على ذلك"
+      },
+      {
+        "de": "womit",
+        "ar": "بماذا (مع mit)"
+      },
+      {
+        "de": "damit",
+        "ar": "بذلك"
+      },
+      {
+        "de": "wovon",
+        "ar": "عن ماذا / بمَ (مع von)"
+      },
+      {
+        "de": "davon",
+        "ar": "عن ذلك / من ذلك"
+      },
+      {
+        "de": "worum",
+        "ar": "حول ماذا (مع um)"
+      },
+      {
+        "de": "darum",
+        "ar": "بشأن ذلك / به"
+      },
+      {
+        "de": "wonach",
+        "ar": "عن ماذا (مع nach)"
+      },
+      {
+        "de": "danach",
+        "ar": "بعد ذلك / عنه"
+      },
+      {
+        "de": "zeitaufwendig",
+        "ar": "يستهلك وقتاً طويلاً"
+      },
+      {
+        "de": "rechtzeitig",
+        "ar": "في الوقت المناسب (قبل فوات الأوان)"
+      },
+      {
+        "de": "kurzfristig",
+        "ar": "في وقت قصير / فجأة قبل الموعد بقليل"
+      },
+      {
+        "de": "langfristig",
+        "ar": "على المدى الطويل"
+      },
+      {
+        "de": "dringend",
+        "ar": "عاجل / ملحّ"
+      },
+      {
+        "de": "höflich",
+        "ar": "مهذب / لبق"
+      },
+      {
+        "de": "entspannt",
+        "ar": "مسترخٍ / هادئ بدون توتر"
+      },
+      {
+        "de": "gestresst",
+        "ar": "مضغوط / متوتر"
+      },
+      {
+        "de": "flexibel",
+        "ar": "مرن"
+      },
+      {
+        "de": "pünktlich",
+        "ar": "منضبط في الموعد / في تمام الوقت"
+      },
+      {
+        "de": "beschäftigt",
+        "ar": "مشغول"
+      },
+      {
+        "de": "erreichbar",
+        "ar": "متاح للتواصل / يمكن الوصول إليه"
+      },
+      {
+        "de": "unrealistisch",
+        "ar": "غير واقعي"
+      },
+      {
+        "de": "sinnvoll",
+        "ar": "ذو جدوى / مفيد وعملي"
+      },
+      {
+        "de": "kostbar",
+        "ar": "ثمين / قيّم"
+      },
+      {
+        "de": "spätestens",
+        "ar": "على أقصى تقدير / في موعد أقصاه"
+      },
+      {
+        "de": "frühestens",
+        "ar": "في أقرب تقدير / ليس قبل"
+      },
+      {
+        "de": "zwischendurch",
+        "ar": "أثناء ذلك / في الأثناء"
       }
+    ],
+    "grammarSections": [
+      [
+        "Konjunktiv II der Gegenwart: hätte, wäre, könnte, sollte, würde + Infinitiv",
+        "نستخدم **Konjunktiv II** في أربعة مواقف أساسية في الحياة اليومية والمهنية:\n1) **أمنيات وتخيلات (Wünsche):** `Ich hätte gern mehr Freizeit.` / `Ich wäre jetzt gern am Meer.` / `Ich würde gern eine Weltreise machen.`\n2) **طلبات مهذبة جداً (Höfliche Bitten):** `Könnten Sie mir bitte helfen?` / `Hätten Sie am Donnerstag Zeit?`\n3) **نصائح لطيفة (Ratschläge):** `Du solltest früher schlafen gehen.` / `An deiner Stelle würde ich eine Pause machen.`\n4) **اقتراحات:** `Wir könnten den Termin auf Freitag verschieben.`",
+        "sein → wäre (ich wäre, du wärst, wir wären) | haben → hätte (ich hätte, du hättest, wir hätten) | können → könnte | sollen → sollte | werden → würde + Infinitiv"
+      ],
+      [
+        "Höfliche Bitten & Terminverschiebung im Beruf (اللباقة المهنية)",
+        "في ألمانيا، استخدام صيغة الأمر المباشر (`Geben Sie mir einen neuen Termin!`) يبدو جافاً جداً. بدلاً منها استخدم دائماً `Konjunktiv II + bitte / vielleicht`:\n- `Könnten Sie bitte …?` (هل تتفضل بـ…؟)\n- `Wäre es möglich, den Termin zu verschieben?` (هل يكون من الممكن تأجيل الموعد؟)\n- `Hätten Sie vielleicht einen Ersatztermin für mich?` (هل لديكم موعد بديل لي؟)\n- `Würden Sie mir bitte kurz Rückmeldung geben?`",
+        "Direkt: Verschieben Sie den Termin! → Höflich: Könnten wir den Termin vielleicht auf Freitag verschieben? Dann hätte ich deutlich mehr Zeit."
+      ],
+      [
+        "Verben mit festen Präpositionen + Kasus (الأفعال مع حروف الجر الثابتة)",
+        "كثير من الأفعال الألمانية ترتبط بحرف جر محدد وحالة إعرابية ثابتة (يجب حفظ الفعل مع حرفه وحالته ككتلة واحدة):\n- **+ Akkusativ:** `warten auf`, `sich konzentrieren auf`, `sich freuen auf` (مستقبل), `sich freuen über` (حاضر/ماضٍ), `denken an`, `sich erinnern an`, `sich interessieren für`, `sich bedanken für`, `sich entschuldigen für`, `sich ärgern über`, `sprechen über`, `bitten um`, `sich kümmern um`.\n- **+ Dativ:** `sich beschäftigen mit`, `sprechen mit`, `telefonieren mit`, `träumen von`, `erzählen von`, `abhängen von`, `teilnehmen an`, `fragen nach`, `suchen nach`, `gehören zu`.",
+        "Ich freue mich auf den Urlaub (Zukunft, Akk.). | Ich freue mich über das Geschenk (jetzt, Akk.). | Ich träume von einer ruhigen Woche (Dat.)."
+      ],
+      [
+        "Fragewörter: Sachen „wo(r)-“ vs. Personen „Präposition + wen / wem“",
+        "التمييز بين **الشيء (غير العاقل)** و**الشخص (العاقل)** هو أكثر موضع يخطئ فيه المتعلمون في امتحان A2 وB1:\n- **عن شيء/موضوع (Sache):** `wo + Präposition`، ونضيف **`r`** إذا بدأ حرف الجر بحرف علة (`a, e, i, o, u`): `worauf, woran, worüber, worum`، وبدون `r` مع الحروف الساكنة: `wofür, womit, wovon, wonach`.\n- **عن شخص (Person):** لا نستخدم `wo-` أبداً! بل `Präposition + wen (Akk.) / wem (Dat.)`: `Auf wen wartest du?` / `Mit wem telefonierst du?` / `Von wem träumst du?`",
+        "Sache: Worauf wartest du? — Auf den Bus. | Person: Auf wen wartest du? — Auf meine Kollegin. | Sache: Womit beschäftigst du dich? | Person: Mit wem sprichst du?"
+      ],
+      [
+        "Pronominaladverbien „da(r)-“ (الإشارة إلى شيء أو جملة بـ dass / zu + Infinitiv)",
+        "عند الإجابة أو الإشارة مرة أخرى إلى شيء غير عاقل أو جملة كاملة، نستخدم **`da(r) + Präposition`**: `darauf, daran, darüber, darum, dafür, damit, davon, danach`.\nويعمل `da(r)-` أيضاً كجسر يربط الفعل بجملة **`dass`** أو **`zu + Infinitiv`**:\n- `Ich freue mich darauf, dass du kommst.`\n- `Ich freue mich darauf, dich bald wiederzusehen.`\n- `Ich achte darauf, pünktlich zu sein.`\nأما للأشخاص فنستخدم **`Präposition + Personalpronomen`**: `Ich warte auf ihn / sie.` (وليس `darauf`!).",
+        "Wartest du auf die E-Mail? — Ja, ich warte schon seit gestern darauf! | Wartest du auf Ali? — Ja, ich warte auf ihn."
+      ],
+      [
+        "Bedingungssätze im Konjunktiv II: „Wenn ich mehr Zeit hätte, würde ich …“",
+        "للتعبير عن أمنية مشروطة بـ `wenn` (لو): يذهب `hätte / wäre / könnte` إلى نهاية جملة `wenn`، ثم تبدأ الجملة الرئيسية مباشرة بالفعل (`würde / hätte / wäre / könnte`):\n- `Wenn ich mehr Freizeit hätte, würde ich jeden Morgen schwimmen gehen.`\n- `Wenn morgen Sonntag wäre, könnte ich endlich ausschlafen.`\nويمكن بدء الجملة بالنتيجة: `Ich würde gern länger schlafen, wenn ich keinen Frühdienst hätte.`",
+        "Wenn ich einen freien Tag hätte, würde ich in Ruhe lesen. | Ich wäre viel entspannter, wenn ich weniger Zeitdruck hätte."
+      ],
+      [
+        "Zeitangaben für Fristen: „spätestens / frühestens / bis / innerhalb von / rechtzeitig“",
+        "لضبط المواعيد والمهل بدقة في البريد الإلكتروني والمكالمات:\n- **`spätestens bis + Termin`:** في موعد أقصاه (`spätestens bis Freitag`).\n- **`frühestens ab + Termin`:** ليس قبل (`frühestens ab 15 Uhr`).\n- **`rechtzeitig`:** في الوقت المناسب قبل فوات الأوان.\n- **`kurzfristig` vs. `langfristig`:** على المدى القصير/بشكل عاجل مقابل على المدى الطويل.",
+        "Ich schicke dir den Plan spätestens bis 18 Uhr. | Frühestens ab Montag bin ich wieder im Büro erreichbar."
+      ]
+    ],
+    "verbTable": [
+      [
+        "warten auf (+ Akk.)",
+        "hat gewartet",
+        "ينتظر"
+      ],
+      [
+        "sich konzentrieren auf (+ Akk.)",
+        "hat sich konzentriert",
+        "يركز على"
+      ],
+      [
+        "sich freuen auf (+ Akk.)",
+        "hat sich gefreut",
+        "يتطلع بشوق لـ (مستقبل)"
+      ],
+      [
+        "sich freuen über (+ Akk.)",
+        "hat sich gefreut",
+        "يفرح بـ (حاضر/ماضٍ)"
+      ],
+      [
+        "denken an (+ Akk.)",
+        "hat gedacht",
+        "يفكر في"
+      ],
+      [
+        "sich erinnern an (+ Akk.)",
+        "hat sich erinnert",
+        "يتذكر"
+      ],
+      [
+        "sich interessieren für (+ Akk.)",
+        "hat sich interessiert",
+        "يهتم بـ"
+      ],
+      [
+        "sich bedanken für (+ Akk.)",
+        "hat sich bedankt",
+        "يشكر على"
+      ],
+      [
+        "sich entschuldigen für (+ Akk.)",
+        "hat sich entschuldigt",
+        "يعتذر عن"
+      ],
+      [
+        "sich ärgern über (+ Akk.)",
+        "hat sich geärgert",
+        "ينزعج من"
+      ],
+      [
+        "sprechen über (+ Akk.)",
+        "hat gesprochen",
+        "يتحدث عن موضوع"
+      ],
+      [
+        "diskutieren über (+ Akk.)",
+        "hat diskutiert",
+        "يناقش موضوعاً"
+      ],
+      [
+        "bitten um (+ Akk.)",
+        "hat gebeten",
+        "يلتمس / يطلب"
+      ],
+      [
+        "sich kümmern um (+ Akk.)",
+        "hat sich gekümmert",
+        "يعتني بـ / يتولى أمراً"
+      ],
+      [
+        "sich beschäftigen mit (+ Dat.)",
+        "hat sich beschäftigt",
+        "ينشغل بـ"
+      ],
+      [
+        "sprechen mit (+ Dat.)",
+        "hat gesprochen",
+        "يتحدث مع شخص"
+      ],
+      [
+        "träumen von (+ Dat.)",
+        "hat geträumt",
+        "يحلم بـ"
+      ],
+      [
+        "abhängen von (+ Dat.)",
+        "hat abgehangen",
+        "يتوقف على"
+      ],
+      [
+        "teilnehmen an (+ Dat.)",
+        "hat teilgenommen",
+        "يشارك في"
+      ],
+      [
+        "fragen nach (+ Dat.)",
+        "hat gefragt",
+        "يسأل عن"
+      ],
+      [
+        "suchen nach (+ Dat.)",
+        "hat gesucht",
+        "يبحث عن"
+      ],
+      [
+        "sich gewöhnen an (+ Akk.)",
+        "hat sich gewöhnt",
+        "يتعود على"
+      ],
+      [
+        "achten auf (+ Akk.)",
+        "hat geachtet",
+        "ينتبه إلى"
+      ],
+      [
+        "verschieben",
+        "hat verschoben",
+        "يؤجل موعداً"
+      ],
+      [
+        "vereinbaren",
+        "hat vereinbart",
+        "يتفق على موعد"
+      ],
+      [
+        "einhalten",
+        "hat eingehalten",
+        "يلتزم بمهلة/موعد"
+      ],
+      [
+        "erledigen",
+        "hat erledigt",
+        "ينجز مهمة"
+      ],
+      [
+        "sich erholen",
+        "hat sich erholt",
+        "يستريح ويستعيد نشاطه"
+      ]
     ],
     "examples": [
       {
-        "de": "Ich hätte gern einen freien Tag.",
-        "ar": "أتمنى يوم إجازة."
+        "de": "Ich hätte gern einen zusätzlichen freien Tag für meine Familie.",
+        "ar": "أتمنى لو كان عندي يوم إجازة إضافي لعائلتي."
       },
       {
-        "de": "Worauf wartest du? – Auf den Bus.",
-        "ar": "ماذا تنتظر؟ الحافلة."
+        "de": "Könnten wir unseren Termin vielleicht auf Donnerstag um 15 Uhr verschieben?",
+        "ar": "هل يمكننا تأجيل موعدنا إلى يوم الخميس الساعة الثالثة عصراً من فضلك؟"
+      },
+      {
+        "de": "Worauf wartest du? — Ich warte auf die E-Mail vom Kursbüro. — Und auf wen wartet Lena? — Auf ihren Bruder.",
+        "ar": "ماذا تنتظر؟ — أنتظر البريد الإلكتروني من مكتب الدورة. — ومن تنتظر لينا؟ — أخاها."
+      },
+      {
+        "de": "Wenn ich weniger Zeitdruck hätte, wäre ich abends viel entspannter.",
+        "ar": "لو كان لدي ضغط وقت أقل، لكنت مساءً أكثر استرخاءً بكثير."
+      },
+      {
+        "de": "Ich freue mich schon sehr darauf, bald das B1-Niveau zu beginnen.",
+        "ar": "أتطلع بشوق كبير لبدء مستوى B1 قريباً."
+      },
+      {
+        "de": "Womit beschäftigst du dich nach dem Feierabend? — Ich beschäftige mich mit meiner Zeitplanung.",
+        "ar": "بمَ تنشغل بعد نهاية الدوام؟ — أنشغل بتنظيم وقتي."
       }
     ],
     "quiz": [
       {
-        "stem": "Ich ___ gern mehr Freizeit.",
+        "stem": "Ich ___ gern mehr Freizeit am Wochenende. (haben, Konjunktiv II)",
         "correct": "hätte",
         "options": [
           "hätte",
-          "habe gehabt",
-          "hattest"
+          "habe",
+          "hatte"
         ],
-        "why": "hätte تعبر عن رغبة."
+        "whyDe": "Wunsch im Konjunktiv II von „haben“ (1. Person Singular): „ich hätte“.",
+        "why": "صيغة التمني من haben في Konjunktiv II مع ich هي hätte."
       },
       {
-        "stem": "Ich warte ___ den Bus.",
+        "stem": "Wenn morgen Sonntag ___, könnten wir den ganzen Tag ans Meer fahren. (sein, Konjunktiv II)",
+        "correct": "wäre",
+        "options": [
+          "wäre",
+          "war",
+          "bin"
+        ],
+        "whyDe": "Irreale Bedingung mit „sein“ im Konjunktiv II: „wäre“.",
+        "why": "الشرط غير المتحقق مع sein في Konjunktiv II هو wäre."
+      },
+      {
+        "stem": "___ Sie mir bitte kurz das Fenster öffnen? (können, höfliche Bitte)",
+        "correct": "Könnten",
+        "options": [
+          "Könnten",
+          "Konnten",
+          "Könnt"
+        ],
+        "whyDe": "Sehr höfliche Bitte im Konjunktiv II mit „Sie“: „Könnten Sie …?“.",
+        "why": "للطلب المهذب بصيغة الاحترام Sie نستخدم Könnten."
+      },
+      {
+        "stem": "Nach dem Feierabend ___ ich gern eine Stunde spazieren gehen. (werden, Konjunktiv II)",
+        "correct": "würde",
+        "options": [
+          "würde",
+          "werde",
+          "wurde"
+        ],
+        "whyDe": "Konjunktiv II mit Infinitiv am Satzende: „würde … gehen“.",
+        "why": "للتمني مع فعل في المصدر بنهاية الجملة نستخدم würde."
+      },
+      {
+        "stem": "Du siehst total erschöpft aus – du ___ heute Abend wirklich früh schlafen gehen!",
+        "correct": "solltest",
+        "options": [
+          "solltest",
+          "musstest",
+          "darfst"
+        ],
+        "whyDe": "Freundlicher Ratschlag im Konjunktiv II: „du solltest …“.",
+        "why": "للنصيحة اللطيفة بـ Konjunktiv II نستخدم solltest."
+      },
+      {
+        "stem": "An deiner Stelle ___ ich mir klare Prioritäten für die Woche setzen.",
+        "correct": "würde",
+        "options": [
+          "würde",
+          "wäre",
+          "hätte"
+        ],
+        "whyDe": "Ratschlag mit Vollverb „setzen“ im Infinitiv: „würde … setzen“.",
+        "why": "لأن الفعل الأصلي setzen في المصدر آخر الجملة نستخدم würde."
+      },
+      {
+        "stem": "Ich warte schon zwanzig Minuten ___ den Regionalzug.",
         "correct": "auf",
         "options": [
           "auf",
           "mit",
-          "bei"
+          "über"
         ],
-        "why": "warten auf + Akk."
+        "whyDe": "Feste Präposition: „warten auf + Akkusativ“ (auf den Zug).",
+        "why": "الفعل warten يأخذ حرف الجر auf + Akkusativ."
+      },
+      {
+        "stem": "Ich freue mich schon riesig ___ unseren Urlaub im nächsten Monat! (Zukunft)",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "über",
+          "von"
+        ],
+        "whyDe": "Für etwas Zukünftiges verwendet man „sich freuen auf + Akkusativ“.",
+        "why": "للفرح والتطلع إلى شيء في المستقبل نستخدم sich freuen auf."
+      },
+      {
+        "stem": "Ich habe mich gestern sehr ___ deine nette Nachricht gefreut! (Vergangenheit)",
+        "correct": "über",
+        "options": [
+          "über",
+          "auf",
+          "nach"
+        ],
+        "whyDe": "Für etwas Gegenwärtiges oder Vergangenes steht „sich freuen über + Akkusativ“.",
+        "why": "للفرح بشيء حدث بالفعل نستخدم sich freuen über."
+      },
+      {
+        "stem": "In der Bibliothek kann ich mich am besten ___ das Lesen konzentrieren.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "an",
+          "für"
+        ],
+        "whyDe": "Feste Verbindung: „sich konzentrieren auf + Akkusativ“.",
+        "why": "الفعل sich konzentrieren يرتبط دائماً بـ auf + Akkusativ."
+      },
+      {
+        "stem": "Womit beschäftigst du dich? — Ich beschäftige mich ___ der deutschen Grammatik.",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "um",
+          "auf"
+        ],
+        "whyDe": "„sich beschäftigen mit + Dativ“ (mit der Grammatik).",
+        "why": "الفعل sich beschäftigen يأخذ mit + Dativ."
+      },
+      {
+        "stem": "Ich möchte mich herzlich ___ Ihre schnelle Hilfe bedanken.",
+        "correct": "für",
+        "options": [
+          "für",
+          "über",
+          "von"
+        ],
+        "whyDe": "„sich bedanken für + Akkusativ“.",
+        "why": "الفعل sich bedanken يأخذ für + Akkusativ."
+      },
+      {
+        "stem": "Ich bitte Sie höflich ___ einen Ersatztermin am Donnerstagnachmittag.",
+        "correct": "um",
+        "options": [
+          "um",
+          "für",
+          "an"
+        ],
+        "whyDe": "„bitten um + Akkusativ“ (um einen Termin bitten).",
+        "why": "الفعل bitten يرتبط بـ um + Akkusativ."
+      },
+      {
+        "stem": "Nächste Woche nehme ich ___ einem wichtigen Seminar über Zeitplanung teil.",
+        "correct": "an",
+        "options": [
+          "an",
+          "in",
+          "mit"
+        ],
+        "whyDe": "„teilnehmen an + Dativ“ (an einem Seminar teilnehmen).",
+        "why": "الفعل teilnehmen يأخذ an + Dativ."
+      },
+      {
+        "stem": "___ wartest du denn hier draußen? — Auf den Bus zum Krankenhaus. (Sache)",
+        "correct": "Worauf",
+        "options": [
+          "Worauf",
+          "Auf wen",
+          "Wofür"
+        ],
+        "whyDe": "Frage nach einer Sache mit „auf“ (beginnt mit Vokal) → „Worauf“.",
+        "why": "سؤال عن غير عاقل مع auf (يبدأ بحرف علة) ← Worauf."
+      },
+      {
+        "stem": "___ wartest du vor der Klinik? — Auf meine neue Kollegin. (Person)",
+        "correct": "Auf wen",
+        "options": [
+          "Auf wen",
+          "Worauf",
+          "Auf wem"
+        ],
+        "whyDe": "Person im Akkusativ bei „warten auf“ → „Auf wen?“ (nie „worauf“ für Personen!).",
+        "why": "للعاقل نستخدم حرف الجر + wen/wem، وهنا auf يأخذ Akkusativ ← Auf wen."
+      },
+      {
+        "stem": "___ träumst du gerade? — Von einer ruhigen Woche am Meer. (Sache)",
+        "correct": "Wovon",
+        "options": [
+          "Wovon",
+          "Von wem",
+          "Worauf"
+        ],
+        "whyDe": "Frage nach einer Sache mit „von“ (beginnt mit Konsonant) → „Wovon“.",
+        "why": "سؤال عن شيء مع von ← Wovon."
+      },
+      {
+        "stem": "___ hast du eben telefoniert? — Mit der Stationsleitung. (Person)",
+        "correct": "Mit wem",
+        "options": [
+          "Mit wem",
+          "Womit",
+          "Mit wen"
+        ],
+        "whyDe": "Person bei „telefonieren mit + Dativ“ → „Mit wem?“.",
+        "why": "للعاقل مع mit + Dativ نستخدم Mit wem."
+      },
+      {
+        "stem": "Hast du an den Abgabetermin gedacht? — Ja, ich habe rechtzeitig ___ gedacht!",
+        "correct": "daran",
+        "options": [
+          "daran",
+          "an ihn",
+          "darauf"
+        ],
+        "whyDe": "„denken an + Sache“ → Pronominaladverb mit „r“ vor Vokal: „daran“.",
+        "why": "الإشارة إلى شيء مع denken an تكون بـ daran."
+      },
+      {
+        "stem": "Wer kümmert sich um die Raumreservierung? — Keine Sorge, ich kümmere mich ___!",
+        "correct": "darum",
+        "options": [
+          "darum",
+          "dafür",
+          "damit"
+        ],
+        "whyDe": "„sich kümmern um + Sache“ → „darum“.",
+        "why": "الفعل sich kümmern um يشير للشيء بـ darum."
+      },
+      {
+        "stem": "Erinnerst du dich noch an deinen ersten Lehrer? — Ja, ich erinnere mich sehr gut ___!",
+        "correct": "an ihn",
+        "options": [
+          "an ihn",
+          "daran",
+          "an ihm"
+        ],
+        "whyDe": "Für Personen nutzt man „Präposition + Pronomen“ (Akkusativ maskulin: „an ihn“), nicht „daran“.",
+        "why": "للأشخاص نستخدم حرف الجر + الضمير (an ihn) ولا نستخدم daran."
+      },
+      {
+        "stem": "Ich freue mich sehr ___, dass wir den Termin verschieben konnten.",
+        "correct": "darüber",
+        "options": [
+          "darüber",
+          "davor",
+          "danach"
+        ],
+        "whyDe": "„sich freuen über + dass-Satz“ (etwas ist schon passiert) → Korrelat „darüber“.",
+        "why": "الفرح بأمر تحقق فعلاً قبل جملة dass يتطلب darüber."
+      },
+      {
+        "stem": "Wir achten immer ___, unsere Fristen pünktlich einzuhalten.",
+        "correct": "darauf",
+        "options": [
+          "darauf",
+          "daran",
+          "davon"
+        ],
+        "whyDe": "„achten auf + Infinitivsatz“ → Korrelat „darauf“.",
+        "why": "الفعل achten auf يرتبط بـ darauf قبل جملة المصدر."
+      },
+      {
+        "stem": "Wenn ich keinen Spätdienst ___, ___ ich heute Abend gern mitkommen.",
+        "correct": "hätte · würde",
+        "options": [
+          "hätte · würde",
+          "habe · werde",
+          "hatte · wäre"
+        ],
+        "whyDe": "Irrealer Bedingungssatz: „hätte“ im wenn-Satz, „würde“ + Infinitiv im Hauptsatz.",
+        "why": "جملة شرط غير متحققة: hätte في جملة wenn وwürde قبل المصدر في الرئيسية."
+      },
+      {
+        "stem": "Ich schicke dir die Unterlagen ___ bis Freitag um 16 Uhr.",
+        "correct": "spätestens",
+        "options": [
+          "spätestens",
+          "zeitaufwendig",
+          "kurzfristig"
+        ],
+        "whyDe": "„spätestens bis …“ gibt die oberste zeitliche Grenze an.",
+        "why": "spätestens تعني \"في موعد أقصاه\"."
+      },
+      {
+        "stem": "Ob wir am Sonntag wandern gehen, hängt stark vom Wetter ___.",
+        "correct": "ab",
+        "options": [
+          "ab",
+          "auf",
+          "an"
+        ],
+        "whyDe": "Trennbares Verb: „abhängen von + Dativ“ → „hängt … ab“.",
+        "why": "الفعل المنفصل abhängen von ينفصل جزؤه ab إلى آخر الجملة."
+      },
+      {
+        "stem": "Welches Adjektiv passt? „Ohne digitale Liste ist die Planung sehr ___.“",
+        "correct": "zeitaufwendig",
+        "options": [
+          "zeitaufwendig",
+          "pünktlich",
+          "erreichbar"
+        ],
+        "whyDe": "Etwas, das viel Zeit kostet, ist „zeitaufwendig“.",
+        "why": "ما يستهلك وقتاً طويلاً يُوصف بـ zeitaufwendig."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Zeitdruck war heute auf der Station besonders groß.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Zeitdruck“ übernimmt den Artikel von „der Druck“ (maskulin).",
+        "why": "تأخذ أداة الجزء الأخير der Druck ← مذكر."
       }
     ],
-    "speaking": "اشرح ماذا ستفعل لو عندك يوم إجازة إضافي.",
-    "writing": "اكتب طلبًا مهذبًا لتغيير موعد.",
-    "model": "Guten Tag, ich hätte gern einen neuen Termin. Könnten wir uns am Donnerstag treffen?",
-    "listening": "Frau Weber arbeitet bis fünf. Danach würde sie gern spazieren gehen, aber sie wartet noch auf einen Anruf.",
+    "speaking": "تحدث لمدة 90 ثانية عن يوم إجازة إضافي تتمنى الحصول عليه (`Wenn ich einen zusätzlichen freien Tag hätte, würde ich …`): اذكر 3 أشياء ستفعلها بصيغة `Konjunktiv II` واستخدم فعلين مع حروف الجر (`sich freuen auf`, `träumen von`, `sich beschäftigen mit`).",
+    "writing": "اكتب بريداً إلكترونياً رسمياً ومهذباً (70–90 كلمة) لتأجيل موعد مقابلة أو اختبار في مكتب أو عيادة: اعتذر عن التأجيل (`sich entschuldigen für`), اشرح السبب بإيجاز، اقترح موعدين بديلين بـ `Könnten wir … / Wäre es möglich …`, واطلب رداً قصيراً.",
+    "model": "Sehr geehrte Frau Weber,\n\nich bitte Sie herzlich um Entschuldigung für meine kurzfristige Nachricht, aber leider muss ich unseren vereinbarten Termin am Mittwoch um 10 Uhr verschieben, da ich unerwartet zum Frühdienst eingeteilt wurde. Wäre es vielleicht möglich, das Gespräch auf Donnerstag nach 15 Uhr oder auf Freitagvormittag zu verlegen? An beiden Tagen bin ich zeitlich sehr flexibel. Über eine kurze Rückmeldung würde ich mich sehr freuen und bedanke mich im Voraus für Ihr Verständnis.\n\nMit freundlichen Grüßen\nYoussef Mansour",
+    "listening": "Telefongespräch zwischen Frau Weber (Sprachschule) und Tariq:\nFrau Weber: Sprachschule Nord, Weber am Apparat, guten Tag!\nTariq: Guten Tag, Frau Weber, hier spricht Tariq Haddad aus dem A2-Abendkurs. Hätten Sie vielleicht einen kurzen Augenblick Zeit?\nFrau Weber: Sehr gern, Herr Haddad! Worum geht es denn?\nTariq: Ich habe am Donnerstag um 14 Uhr einen Beratungstermin für die B1-Anmeldung bei Ihnen. Leider muss ich Sie bitten, den Termin zu verschieben, weil mein Dienstplan kurzfristig geändert wurde.\nFrau Weber: Kein Problem, das kommt im Schichtdienst vor! Wann hätten Sie denn stattdessen Zeit?\nTariq: Am Freitag ab 16 Uhr oder am Montagvormittag wäre es für mich ideal. Könnten wir vielleicht Freitag um 16:30 Uhr vereinbaren?\nFrau Weber: Einen Moment, ich schaue in den Terminkalender… Ja, Freitag um 16:30 Uhr passt wunderbar! Ich trage Sie sofort ein. Vergessen Sie bitte nicht Ihren Ausweis und das A2-Zertifikat!\nTariq: Vielen Dank für Ihr Verständnis, Frau Weber! Ich achte darauf, alles pünktlich mitzubringen. Bis Freitag!",
     "listenQ": {
-      "stem": "Worauf wartet Frau Weber?",
-      "correct": "Auf einen Anruf.",
+      "stem": "Warum möchte Tariq seinen Beratungstermin am Donnerstag verschieben?",
+      "correct": "Weil sein Dienstplan kurzfristig geändert wurde.",
       "options": [
-        "Auf einen Anruf.",
-        "Auf einen Zug.",
-        "Auf einen Kaffee."
+        "Weil sein Dienstplan kurzfristig geändert wurde.",
+        "Weil er den Kurs abbrechen möchte.",
+        "Weil er im Urlaub ist."
       ],
-      "why": "تنتظر اتصالًا."
+      "whyDe": "Tariq erklärt, dass sein Dienstplan kurzfristig geändert wurde.",
+      "why": "لأن جدول نوباته (Dienstplan) تغيّر بشكل مفاجئ."
     },
-    "reading": {
-      "text": "Morgen habe ich zwei Termine und muss danach arbeiten. Könnten wir das Treffen auf Freitag verschieben? Dann hätte ich mehr Zeit.",
-      "q": {
-        "stem": "Warum möchte die Person verschieben?",
-        "correct": "Morgen ist sie zu beschäftigt.",
+    "listenQuestions": [
+      {
+        "stem": "Auf welchen Ersatztermin einigen sich Frau Weber und Tariq?",
+        "correct": "Freitag um 16:30 Uhr.",
         "options": [
-          "Morgen ist sie zu beschäftigt.",
-          "Freitag ist sie im Urlaub.",
-          "Sie kennt den Treffpunkt nicht."
+          "Freitag um 16:30 Uhr.",
+          "Donnerstag um 14:00 Uhr.",
+          "Montagabend um 19:00 Uhr."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Frau Weber bestätigt Freitag um 16:30 Uhr im Terminkalender.",
+        "why": "اتفقا على يوم الجمعة الساعة 16:30."
+      },
+      {
+        "stem": "Was soll Tariq zum neuen Termin unbedingt mitbringen?",
+        "correct": "Seinen Ausweis und das A2-Zertifikat.",
+        "options": [
+          "Seinen Ausweis und das A2-Zertifikat.",
+          "Seinen Mietvertrag.",
+          "Einen neuen Terminkalender."
+        ],
+        "whyDe": "Frau Weber erinnert ihn an Ausweis und A2-Zertifikat.",
+        "why": "بطاقة الهوية وشهادة مستوى A2."
+      },
+      {
+        "stem": "Mit welcher höflichen Formulierung beginnt Tariq das Gespräch?",
+        "correct": "„Hätten Sie vielleicht einen kurzen Augenblick Zeit?“",
+        "options": [
+          "„Hätten Sie vielleicht einen kurzen Augenblick Zeit?“",
+          "„Geben Sie mir sofort einen Termin!“",
+          "„Ich habe keine Zeit für Sie.“"
+        ],
+        "whyDe": "Er nutzt Konjunktiv II („Hätten Sie …“) für einen sehr höflichen Einstieg.",
+        "why": "استخدم صيغة Konjunktiv II المهذبة: Hätten Sie vielleicht einen kurzen Augenblick Zeit?"
       }
-    }
+    ],
+    "reading": {
+      "text": "Vier einfache Regeln gegen ständigen Zeitdruck\n\nViele Berufstätige haben das Gefühl, dass der Tag viel zu wenige Stunden hat. „Wenn mein Tag dreißig Stunden hätte, würde ich endlich alles schaffen!“, sagen viele. Doch Zeitmanagement-Trainer betonen: Das Problem ist selten die Uhr, sondern fehlende Prioritäten.\n\nErstens: Plane realistisch! Wer zehn große Aufgaben auf eine Tagesliste schreibt, ist schon mittags gestresst. Besser sind drei klare Hauptaufgaben pro Tag. Zweitens: Vermeide stille Zeitfresser. Ständiges Prüfen von Nachrichten unterbricht die Konzentration – nach jeder Unterbrechung braucht das Gehirn mehrere Minuten, um sich wieder voll auf die Arbeit zu konzentrieren. Drittens: Schaffe feste Routinen. Wer jeden Morgen zwanzig Minuten Deutsch lernt, spart langfristig viel Energie, weil er nicht mehr diskutieren muss, wann er lernt. Viertens: Plane bewusst Pausen ein! Eine kurze Auszeit von zehn Minuten ist keine Zeitverschwendung, sondern schützt Gesundheit und Leistungsfähigkeit.",
+      "q": {
+        "stem": "Was ist laut Zeitmanagement-Trainern meist die eigentliche Ursache für Zeitdruck?",
+        "correct": "Fehlende Prioritäten und unrealistische Planung, nicht zu wenige Stunden.",
+        "options": [
+          "Fehlende Prioritäten und unrealistische Planung, nicht zu wenige Stunden.",
+          "Dass Menschen zu viele Pausen machen.",
+          "Dass man morgens keine Routinen haben sollte."
+        ],
+        "whyDe": "Der Text erklärt, dass fehlende Prioritäten – nicht die Uhr – das Hauptproblem sind.",
+        "why": "المشكلة الأساسية هي غياب الأولويات والتخطيط غير الواقعي وليست عدد ساعات اليوم."
+      },
+      "questions": [
+        {
+          "stem": "Wie viele Hauptaufgaben empfiehlt der Artikel für eine realistische Tagesliste?",
+          "correct": "Drei klare Hauptaufgaben pro Tag.",
+          "options": [
+            "Drei klare Hauptaufgaben pro Tag.",
+            "Mindestens zehn große Aufgaben.",
+            "Gar keine Aufgaben."
+          ],
+          "whyDe": "Statt zehn großer Aufgaben empfiehlt der Text drei klare Hauptaufgaben.",
+          "why": "ثلاث مهام رئيسية واضحة فقط في اليوم."
+        },
+        {
+          "stem": "Warum sind ständige Handy-Nachrichten laut Text ein Problem?",
+          "correct": "Sie unterbrechen die Konzentration, und das Gehirn braucht Minuten zum Wiedereinstieg.",
+          "options": [
+            "Sie unterbrechen die Konzentration, und das Gehirn braucht Minuten zum Wiedereinstieg.",
+            "Sie machen den Terminkalender kaputt.",
+            "Sie verlängern die Arbeitszeit um fünf Stunden."
+          ],
+          "whyDe": "Jede Unterbrechung stört die Konzentration spürbar.",
+          "why": "تقطع التركيز ويحتاج الدماغ دقائق للعودة للتركيز الكامل."
+        },
+        {
+          "stem": "Warum hilft eine feste Lernroutine von zwanzig Minuten am Morgen?",
+          "correct": "Man spart Energie, weil man nicht ständig neu entscheiden muss, wann man lernt.",
+          "options": [
+            "Man spart Energie, weil man nicht ständig neu entscheiden muss, wann man lernt.",
+            "Man braucht dann keine Prüfungen mehr.",
+            "Man muss keine Vokabeln mehr wiederholen."
+          ],
+          "whyDe": "Feste Routinen nehmen Entscheidungsstress weg und wirken langfristig.",
+          "why": "توفر الطاقة الذهنية لأن المتعلم لا يضطر كل يوم لاتخاذ قرار جديد حول وقت المذاكرة."
+        },
+        {
+          "stem": "Wie bewertet der Text kurze Pausen von zehn Minuten?",
+          "correct": "Sie sind keine Zeitverschwendung, sondern schützen Gesundheit und Leistungsfähigkeit.",
+          "options": [
+            "Sie sind keine Zeitverschwendung, sondern schützen Gesundheit und Leistungsfähigkeit.",
+            "Sie sind unnötig und unrealistisch.",
+            "Sie sind nur im Urlaub sinnvoll."
+          ],
+          "whyDe": "Im letzten Satz werden kurze Auszeiten ausdrücklich als Schutz für Gesundheit und Leistung bezeichnet.",
+          "why": "ليست إضاعة وقت بل تحمي الصحة والقدرة على الأداء."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Was würdest du tun, wenn du ein ganzes Jahr frei hättest?",
+        "text": "In einer Straßenumfrage in Leipzig haben wir drei Menschen nach ihrem größten Traum gefragt, falls Geld und Zeit einmal keine Rolle spielten.\n\nNadia (29, Krankenschwester) lacht sofort: „Ich würde zuerst einen ganzen Monat einfach ohne Wecker ausschlafen! Danach würde ich ein halbes Jahr durch Südamerika reisen, Spanisch lernen und viele neue Gerichte kochen. Im letzten Teil des Jahres würde ich gern ehrenamtlich in einem Gesundheitsprojekt mithelfen.“\n\nMarkus (44, Tischler) hat eine ganz andere Vorstellung: „Ich wäre am liebsten in einer kleinen Werkstatt in den Alpen. Dort hätte ich endlich genug Ruhe, um eigene Holzmöbel zu entwerfen, statt ständig unter Zeitdruck Standardaufträge zu erledigen.“\n\nBeide Antworten zeigen: Hinter fast jedem Wunsch steckt das Bedürfnis nach mehr Ruhe, Freiheit und Zeit für Dinge, die uns wirklich am Herzen liegen.",
+        "questions": [
+          {
+            "stem": "Was wäre Nadias allererster Wunsch in einem freien Jahr?",
+            "correct": "Einen ganzen Monat ohne Wecker ausschlafen.",
+            "options": [
+              "Einen ganzen Monat ohne Wecker ausschlafen.",
+              "Eine Werkstatt in den Alpen bauen.",
+              "Sofort zwölf Stunden pro Tag arbeiten."
+            ],
+            "whyDe": "Nadia sagt zuerst, sie würde einen Monat ohne Wecker ausschlafen.",
+            "why": "أن تنام شهراً كاملاً دون منبه."
+          },
+          {
+            "stem": "Was möchte Markus in seiner eigenen Werkstatt tun?",
+            "correct": "In Ruhe eigene Holzmöbel entwerfen statt unter Zeitdruck Standardaufträge zu erledigen.",
+            "options": [
+              "In Ruhe eigene Holzmöbel entwerfen statt unter Zeitdruck Standardaufträge zu erledigen.",
+              "Nach Südamerika reisen und Spanisch lernen.",
+              "Einen neuen Terminkalender programmieren."
+            ],
+            "whyDe": "Er wünscht sich Ruhe für eigene kreative Möbelentwürfe.",
+            "why": "تصميم أثاث خشبي خاص به بهدوء بعيداً عن ضغط الوقت."
+          },
+          {
+            "stem": "Was verbindet laut Fazit die Wünsche von Nadia und Markus?",
+            "correct": "Das Bedürfnis nach mehr Ruhe, Freiheit und Zeit für persönlich wichtige Dinge.",
+            "options": [
+              "Das Bedürfnis nach mehr Ruhe, Freiheit und Zeit für persönlich wichtige Dinge.",
+              "Beide wollen im selben Beruf bleiben.",
+              "Beide möchten gar nicht reisen."
+            ],
+            "whyDe": "Der letzte Satz fasst Ruhe, Freiheit und persönlich bedeutsame Zeit als gemeinsamen Kern zusammen.",
+            "why": "الحاجة المشتركة للهدوء والحرية ووقت للأشياء ذات القيمة الشخصية."
+          },
+          {
+            "stem": "Welche Grammatikform dominiert in den Zitaten von Nadia und Markus?",
+            "correct": "Konjunktiv II (würde, wäre, hätte).",
+            "options": [
+              "Konjunktiv II (würde, wäre, hätte).",
+              "Imperativ.",
+              "Passiv Präteritum."
+            ],
+            "whyDe": "Für irreale Träume und Wünsche nutzen beide Konjunktiv II.",
+            "why": "صيغة Konjunktiv II للتعبير عن الأحلام والأمنيات."
+          }
+        ]
+      },
+      {
+        "title": "Höflichkeit am Telefon und per E-Mail: Kleine Wörter, große Wirkung",
+        "text": "Wer Deutsch lernt, beherrscht oft schon alle wichtigen Wörter – und wundert sich trotzdem, warum manche Sätze auf Muttersprachler etwas direkt wirken. Der Unterschied liegt häufig in drei kleinen Strategien.\n\nErstens: Der Konjunktiv II verwandelt Forderungen in höfliche Bitten. Statt „Schicken Sie mir das Formular!“ sagt man besser: „Könnten Sie mir bitte das Formular schicken?“ Zweitens: Weichmacher wie „vielleicht“, „kurz“ oder „gern“ nehmen den Druck aus einer Frage: „Hätten Sie vielleicht kurz Zeit?“ Drittens: Ein klarer Dank am Ende („Vielen Dank im Voraus für Ihr Verständnis“) öffnet Türen – besonders wenn man kurzfristig um einen Gefallen oder einen Ersatztermin bittet.",
+        "questions": [
+          {
+            "stem": "Welche drei Strategien machen deutsche Bitten laut Text deutlich höflicher?",
+            "correct": "Konjunktiv II, Weichmacher (vielleicht/kurz/gern) und ein klarer Dank am Ende.",
+            "options": [
+              "Konjunktiv II, Weichmacher (vielleicht/kurz/gern) und ein klarer Dank am Ende.",
+              "Sehr lautes Sprechen und kurze Imperative.",
+              "Möglichst lange Sätze ohne Grußformel."
+            ],
+            "whyDe": "Der Text nennt Konjunktiv II, Weichmacher und Dank am Ende.",
+            "why": "استخدام Konjunktiv II، وكلمات التلطيف مثل vielleicht وkurz، والشكر الواضح في الختام."
+          },
+          {
+            "stem": "Welcher Satz ist laut Text die bessere Formulierung?",
+            "correct": "„Könnten Sie mir bitte das Formular schicken?“",
+            "options": [
+              "„Könnten Sie mir bitte das Formular schicken?“",
+              "„Schicken Sie mir das Formular!“",
+              "„Ich will das Formular jetzt!“"
+            ],
+            "whyDe": "Konjunktiv II + „bitte“ macht die Bitte höflich und professionell.",
+            "why": "السؤال بـ Könnten + bitte أكثر لباقة واحترافية."
+          },
+          {
+            "stem": "Welche Funktion haben Wörter wie „vielleicht“ oder „kurz“ in einer Bitte?",
+            "correct": "Sie wirken als Weichmacher und nehmen den Druck aus der Frage.",
+            "options": [
+              "Sie wirken als Weichmacher und nehmen den Druck aus der Frage.",
+              "Sie zeigen, dass man keine Zeit hat.",
+              "Sie machen den Satz ungrammatisch."
+            ],
+            "whyDe": "Weichmacher mildern den Ton und machen Fragen angenehmer.",
+            "why": "تخفف حدة الطلب وتزيل الضغط عن المستمع."
+          },
+          {
+            "stem": "Wann ist der Satz „Vielen Dank im Voraus für Ihr Verständnis“ besonders hilfreich?",
+            "correct": "Wenn man kurzfristig um einen Gefallen oder einen Ersatztermin bittet.",
+            "options": [
+              "Wenn man kurzfristig um einen Gefallen oder einen Ersatztermin bittet.",
+              "Nur wenn man eine Beschwerde schreibt.",
+              "Nur unter engen Freunden."
+            ],
+            "whyDe": "Der letzte Satz empfiehlt diese Formel bei kurzfristigen Bitten oder Terminänderungen.",
+            "why": "عند طلب خدمة عاجلة أو تأجيل موعد في وقت قصير."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Diensttausch unter Kollegen (Höfliche Bitte)",
+        "text": "Amira: Hallo Lukas, hättest du vielleicht eine Minute? Ich hätte eine große Bitte an dich.\nLukas: Klar, Amira! Worum geht es denn?\nAmira: Meine Schwester heiratet nächsten Samstag, und ich bin leider für den Frühdienst eingeteilt. Würdest du vielleicht den Samstag mit mir tauschen? Dafür könnte ich nächsten Mittwoch deinen Spätdienst übernehmen!\nLukas: Lass mich kurz in meinen Terminkalender schauen… Samstag habe ich eigentlich nichts Dringendes vor, und am Mittwoch wäre mir der freie Abend sogar ganz recht! Ja, ich tausche gern mit dir.\nAmira: Oh, das ist wirklich lieb von dir! Ich bedanke mich tausendmal für diesen Gefallen und kümmere mich gleich um das Formular bei der Stationsleitung.",
+        "questions": [
+          {
+            "stem": "Warum möchte Amira ihren Frühdienst am Samstag tauschen?",
+            "correct": "Weil ihre Schwester nächsten Samstag heiratet.",
+            "options": [
+              "Weil ihre Schwester nächsten Samstag heiratet.",
+              "Weil sie krank ist.",
+              "Weil sie eine Prüfung hat."
+            ],
+            "whyDe": "Sie erklärt, dass ihre Schwester am nächsten Samstag heiratet.",
+            "why": "لأن أختها ستتزوج يوم السبت القادم."
+          },
+          {
+            "stem": "Was bietet Amira Lukas im Gegenzug an?",
+            "correct": "Sie übernimmt am nächsten Mittwoch seinen Spätdienst.",
+            "options": [
+              "Sie übernimmt am nächsten Mittwoch seinen Spätdienst.",
+              "Sie kauft ihm eine neue Uhr.",
+              "Sie macht zwei Wochen Nachtdienst."
+            ],
+            "whyDe": "Sie bietet an, am Mittwoch seinen Spätdienst zu übernehmen.",
+            "why": "عرضت أن تأخذ عنه نوبته المسائية يوم الأربعاء."
+          },
+          {
+            "stem": "Wer kümmert sich um das Formular bei der Stationsleitung?",
+            "correct": "Amira.",
+            "options": [
+              "Amira.",
+              "Lukas.",
+              "Die Schwester."
+            ],
+            "whyDe": "Amira sagt: „ich kümmere mich gleich um das Formular“.",
+            "why": "أميرة هي التي ستتولى استمارة التبديل لدى رئيس القسم."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Worüber sprechen wir im Kurs? (wo(r)- & da(r)- Training)",
+        "text": "Lehrerin: Heute üben wir Verben mit Präpositionen! Samira, worauf freust du dich diese Woche am meisten?\nSamira: Ich freue mich vor allem auf den Samstagabend, weil ich mit meiner Familie telefoniere. Und ich freue mich auch schon darauf, bald alle zwölf A2-Kapitel abzuschließen!\nLehrerin: Wunderbar! Und Omar, worüber ärgerst du dich im Alltag manchmal?\nOmar: Ehrlich gesagt ärgere ich mich am meisten über verspätete Busse. Wenn ich morgens unter Zeitdruck bin, warte ich oft zehn Minuten darauf – das kostet Nerven!\nLehrerin: Das kennen wir alle! Und wovon träumst du nach der Prüfung?\nOmar: Ich träume von einem ruhigen Wochenende am See – einfach abschalten und mich gut erholen!",
+        "questions": [
+          {
+            "stem": "Worauf freut sich Samira diese Woche?",
+            "correct": "Auf den Samstagabend mit der Familie und auf den Abschluss aller A2-Kapitel.",
+            "options": [
+              "Auf den Samstagabend mit der Familie und auf den Abschluss aller A2-Kapitel.",
+              "Auf eine verspätete Straßenbahn.",
+              "Auf drei Überstunden."
+            ],
+            "whyDe": "Sie nennt das Telefonat mit ihrer Familie und den Abschluss des A2-Niveaus.",
+            "why": "تتطلع للسبت مع أسرتها ولإنهاء جميع فصول مستوى A2."
+          },
+          {
+            "stem": "Worüber ärgert sich Omar im Alltag am meisten?",
+            "correct": "Über verspätete Busse, besonders morgens unter Zeitdruck.",
+            "options": [
+              "Über verspätete Busse, besonders morgens unter Zeitdruck.",
+              "Über zu viele Pausen.",
+              "Über das Wetter im Sommer."
+            ],
+            "whyDe": "Er ärgert sich über verspätete Busse am Morgen.",
+            "why": "ينزعج من تأخر الحافلات صباحاً مع ضغط الوقت."
+          },
+          {
+            "stem": "Wovon träumt Omar nach seiner Prüfung?",
+            "correct": "Von einem ruhigen Wochenende am See zur Erholung.",
+            "options": [
+              "Von einem ruhigen Wochenende am See zur Erholung.",
+              "Von einem neuen Handy.",
+              "Von einem Umzug ins Ausland."
+            ],
+            "whyDe": "Er träumt von einem erholsamen Wochenende am See.",
+            "why": "يحلم بعطلة نهاية أسبوع هادئة على البحيرة للاستجمام."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Kollegiale Nachricht: Bitte um einen Diensttausch",
+        "prompt": "اكتب رسالة قصيرة ولطيفة لزميلك في العمل (60–80 كلمة) تطلب منه تبديل نوبة عمل بسبب مناسبة عائلية، مستخدماً `Hättest du …`, `Könntest du …`, و`Ich würde dafür …` و`sich bedanken für`.",
+        "model": "Hallo Jonas, ich hätte eine große Bitte an dich! Nächsten Sonntag hat meine Mutter Geburtstag, aber ich bin leider für den Spätdienst eingeteilt. Könntest du vielleicht diesen Sonntag mit mir tauschen? Ich würde dafür sehr gern deinen Dienst am kommenden Donnerstag übernehmen. Falls es nicht klappt, habe ich natürlich volles Verständnis! Ich bedanke mich schon im Voraus für deine schnelle Rückmeldung. Liebe Grüße, Nadia",
+        "check": "طلب مهذب بـ Konjunktiv II · عرض بديل واضح · شكر وتفهم."
+      },
+      {
+        "title": "Mein Traumtag ohne Zeitdruck",
+        "prompt": "اكتب فقرة (65–85 كلمة) تصف فيها يومك المثالي لو لم يكن لديك عمل أو مواعيد غداً، باستخدام `Wenn ich … hätte / wäre`, `würde …` وفعلين مع `da(r)-` (`darauf`, `davon`, `darüber`).",
+        "model": "Wenn ich morgen völlig frei hätte und kein Wecker klingeln würde, wäre das ein echter Traumtag! Morgens würde ich lange ausschlafen und in Ruhe auf dem Balkon frühstücken. Danach würde ich an den See fahren, weil ich schon die ganze Woche davon träume, einfach am Wasser zu lesen. Nachmittags würde ich mich mit meinen besten Freunden treffen – ich freue mich jetzt schon darauf, endlich wieder ohne Zeitdruck mit ihnen zu reden und zu lachen.",
+        "check": "جمل Konjunktiv II صحيحة · استخدام davon وdarauf بدقة."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Einen Arzt- oder Kurstermin höflich verschieben",
+        "prompt": "درّب نفسك بصوت عالٍ على مكالمة من 5 جمل لتأجيل موعدك: عرّف بنفسك، اعتذر بـ `Es tut mir leid / Ich entschuldige mich für …`, اطلب التأجيل بـ `Könnten wir … verschieben?`, واقترح بديلاً.",
+        "model": "Guten Tag, hier spricht Rami Khalil. Hätten Sie vielleicht einen kurzen Augenblick Zeit? Ich habe morgen um 11 Uhr einen Termin bei Ihnen, aber leider muss ich ihn wegen meiner Arbeit kurzfristig verschieben. Wäre es möglich, stattdessen am Freitag um 15 Uhr zu kommen? Vielen Dank für Ihr Verständnis!",
+        "check": "لباقة واضحة باستخدام Hätten Sie / Wäre es möglich / Vielen Dank für Ihr Verständnis."
+      },
+      {
+        "title": "Schnellrunde: Sache (wo(r)-) vs. Person (Präposition + wen/wem)",
+        "prompt": "انطق 4 ثنائيات بصوت عالٍ للتفريق التلقائي بين الشيء والشخص: (Worauf / Auf wen · Womit / Mit wem · Woran / An wen · Wovon / Von wem).",
+        "model": "Worauf wartest du? Auf den Zug! — Auf wen wartest du? Auf meinen Bruder! Womit beschäftigst du dich? Mit der Grammatik! — Mit wem sprichst du? Mit meiner Lehrerin! Woran denkst du? An die Prüfung! — An wen denkst du? An meine Eltern! Wovon träumst du? Vom Urlaub! — Von wem erzählst du? Von meiner besten Freundin!",
+        "check": "تفريق فوري وصحيح بين wo(r)- للأشياء وPräposition+wen/wem للأشخاص."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Zeitplanung",
+      "form": "Sg.",
+      "ar": "تنظيم الوقت",
+      "example": "Mit einer klaren Zeitplanung schaffe ich Lernen, Schichtdienst und Freizeit ohne Panik.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Zeitdruck",
+      "form": "Sg.",
+      "ar": "ضغط الوقت",
+      "example": "Unter starkem Zeitdruck passieren bei der Übergabe leichter kleine Fehler.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Zeitmangel",
+      "form": "Sg.",
+      "ar": "نقص / ضيق الوقت",
+      "example": "Wegen Zeitmangels konnte ich die Hausaufgaben erst am Sonntag erledigen.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Zeitverschwendung",
+      "form": "die Zeitverschwendungen",
+      "ar": "إضاعة الوقت",
+      "example": "Stundenlanges Scrollen am Handy ist für mich pure Zeitverschwendung.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Feierabend",
+      "form": "die Feierabende",
+      "ar": "نهاية الدوام / وقت الراحة بعد العمل",
+      "example": "Nach einem langen Spätdienst genieße ich meinen ruhigen Feierabend auf dem Balkon.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Freizeit",
+      "form": "Sg.",
+      "ar": "وقت الفراغ",
+      "example": "Wenn ich mehr Freizeit hätte, würde ich noch öfter ans Meer fahren.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Terminkalender",
+      "form": "die Terminkalender",
+      "ar": "مفكرة المواعيد",
+      "example": "Ich trage jeden Arzt- und Kurstermin sofort in meinen Terminkalender ein.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Priorität",
+      "form": "die Prioritäten",
+      "ar": "أولوية",
+      "example": "Bei vielen Aufgaben muss man zuerst klare Prioritäten setzen.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Frist",
+      "form": "die Fristen",
+      "ar": "الموعد النهائي / المهلة المحددة",
+      "example": "Die Frist für die Prüfungsanmeldung endet schon nächsten Freitag.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Abgabetermin",
+      "form": "die Abgabetermine",
+      "ar": "موعد التسليم",
+      "example": "Könnten wir den Abgabetermin für den Bericht um zwei Tage verschieben?",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Ersatztermin",
+      "form": "die Ersatztermine",
+      "ar": "موعد بديل",
+      "example": "Da ich am Dienstag arbeite, schlage ich Ihnen gern einen Ersatztermin vor.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Verspätung",
+      "form": "die Verspätungen",
+      "ar": "تأخير (قطار/موعد)",
+      "example": "Entschuldigung für die Verspätung – die Straßenbahn hatte eine technische Störung.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Pünktlichkeit",
+      "form": "Sg.",
+      "ar": "الدقة في المواعيد / الانضباط الزمني",
+      "example": "Bei beruflichen Gesprächen ist Pünktlichkeit in Deutschland besonders wichtig.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Zeitplan",
+      "form": "die Zeitpläne",
+      "ar": "الجدول الزمني",
+      "example": "Unser Zeitplan für die Prüfungsvorbereitung ist streng, aber realistisch.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Tagesplanung",
+      "form": "die Tagesplanungen",
+      "ar": "تخطيط اليوم",
+      "example": "Morgens mache ich in fünf Minuten eine einfache Tagesplanung mit drei Zielen.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Erholung",
+      "form": "Sg.",
+      "ar": "الراحة والاستجمام",
+      "example": "Nach drei Nachtschichten brauche ich unbedingt zwei Tage echte Erholung.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Auszeit",
+      "form": "die Auszeiten",
+      "ar": "استراحة مؤقتة / فصل من الضغط",
+      "example": "Manchmal hilft schon eine kurze Auszeit von fünfzehn Minuten ohne Bildschirm.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Routine",
+      "form": "die Routinen",
+      "ar": "روتين منتظم",
+      "example": "Eine feste Lernroutine von zwanzig Minuten pro Tag bringt mehr als sporadisches Pauken.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Augenblick",
+      "form": "die Augenblicke",
+      "ar": "لحظة",
+      "example": "Hätten Sie vielleicht einen Augenblick Zeit für eine kurze Rückfrage?",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Geduld",
+      "form": "Sg.",
+      "ar": "الصبر",
+      "example": "Beim Sprachenlernen braucht man vor allem Geduld und tägliche Übung.",
+      "category": "Zeitmanagement & Alltag · تنظيم الوقت والحياة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Wunsch",
+      "form": "die Wünsche",
+      "ar": "أمنية / رغبة",
+      "example": "Mein größter Wunsch ist es, bald sicher auf Deutsch mit Patienten zu sprechen.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Traum",
+      "form": "die Träume",
+      "ar": "حلم",
+      "example": "Ein kleines Haus mit Garten am See wäre mein persönlicher Traum.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Vorstellung",
+      "form": "die Vorstellungen",
+      "ar": "تصور / فكرة في الخيال",
+      "example": "Welche Vorstellungen hast du von deinem idealen Arbeitstag?",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Bitte",
+      "form": "die Bitten",
+      "ar": "طلب مهذب / رجاء",
+      "example": "Ich hätte noch eine kleine Bitte: Könnten Sie das Fenster kurz schließen?",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Gefallen",
+      "form": "die Gefallen",
+      "ar": "معروف / خدمة ودية",
+      "example": "Könntest du mir einen Gefallen tun und heute meinen Dienst tauschen?",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Höflichkeit",
+      "form": "Sg.",
+      "ar": "اللباقة والأدب",
+      "example": "Mit dem Konjunktiv II klingt jede Bitte deutlich freundlicher – das ist echte Höflichkeit.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Möglichkeit",
+      "form": "die Möglichkeiten",
+      "ar": "إمكانية / فرصة",
+      "example": "Gäbe es die Möglichkeit, den Termin auf Donnerstagnachmittag zu verlegen?",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Alternative",
+      "form": "die Alternativen",
+      "ar": "بديل",
+      "example": "Falls Montag nicht passt, hätte ich Mittwoch als gute Alternative.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Lösung",
+      "form": "die Lösungen",
+      "ar": "حل",
+      "example": "Gemeinsam finden wir bestimmt eine faire Lösung für alle im Team.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Unterstützung",
+      "form": "Sg.",
+      "ar": "دعم / مساندة",
+      "example": "Vielen Dank für Ihre schnelle Unterstützung bei der Terminänderung!",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "das Verständnis",
+      "form": "Sg.",
+      "ar": "التفهم",
+      "example": "Ich danke Ihnen herzlich für Ihr Verständnis und Ihre Flexibilität.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Rückmeldung",
+      "form": "die Rückmeldungen",
+      "ar": "رد / إفادة راجعة",
+      "example": "Über eine kurze Rückmeldung bis morgen Mittag würde ich mich sehr freuen.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Erinnerung",
+      "form": "die Erinnerungen",
+      "ar": "تذكير / ذكرى",
+      "example": "Ich habe mir eine Erinnerung im Handy eingestellt, damit ich den Anruf nicht vergesse.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Verabredung",
+      "form": "die Verabredungen",
+      "ar": "موعد لقاء (مع صديق)",
+      "example": "Leider muss ich unsere Verabredung heute Abend wegen einer Überstunde absagen.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Überstunde",
+      "form": "die Überstunden",
+      "ar": "ساعة عمل إضافية",
+      "example": "Diese Woche habe ich vier Überstunden gemacht, deshalb nehme ich Freitag frei.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "die Urlaubsplanung",
+      "form": "die Urlaubsplanungen",
+      "ar": "تخطيط الإجازة",
+      "example": "Bei der Urlaubsplanung sprechen wir uns im Team schon im Januar ab.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "der Ratschlag",
+      "form": "die Ratschläge",
+      "ar": "نصيحة",
+      "example": "An deiner Stelle würde ich diesen praktischen Ratschlag sofort ausprobieren.",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "هدف",
+      "example": "Welches Ziel möchtest du bis zum Ende dieses Jahres erreichen?",
+      "category": "Wünsche & Bitten · الأمنيات والطلبات المهذبة",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "warten auf + Akk.",
+      "form": "hat gewartet",
+      "ar": "ينتظر (شخصاً/شيئاً)",
+      "example": "Worauf wartest du noch? — Ich warte auf die Bestätigung aus der Klinik.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich konzentrieren auf + Akk.",
+      "form": "hat sich konzentriert",
+      "ar": "يركز على",
+      "example": "In einer ruhigen Bibliothek kann ich mich viel besser auf den Text konzentrieren.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich freuen auf + Akk.",
+      "form": "hat sich gefreut",
+      "ar": "يتطلع بشوق إلى (مستقبل)",
+      "example": "Ich freue mich schon riesig auf meinen freien Tag am Samstag!",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich freuen über + Akk.",
+      "form": "hat sich gefreut",
+      "ar": "يفرح بـ (حاضر/ماضٍ)",
+      "example": "Ich habe mich sehr über deine schnelle Rückmeldung gefreut.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "denken an + Akk.",
+      "form": "hat gedacht",
+      "ar": "يفكر في / يتذكر",
+      "example": "Woran denkst du gerade? — Ich denke an unsere geplante Reise nach München.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich erinnern an + Akk.",
+      "form": "hat sich erinnert",
+      "ar": "يتذكر (شيئاً من الماضي)",
+      "example": "Erinnerst du dich noch an unseren ersten Deutschkurs?",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich interessieren für + Akk.",
+      "form": "hat sich interessiert",
+      "ar": "يهتم بـ",
+      "example": "Wofür interessierst du dich neben deiner Arbeit am meisten?",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich bedanken für + Akk.",
+      "form": "hat sich bedankt",
+      "ar": "يشكر على",
+      "example": "Ich möchte mich herzlich für Ihre Geduld und Hilfe bedanken.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich entschuldigen für + Akk.",
+      "form": "hat sich entschuldigt",
+      "ar": "يعتذر عن",
+      "example": "Ich entschuldige mich für die kurzfristige Verschiebung unseres Termins.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich ärgern über + Akk.",
+      "form": "hat sich geärgert",
+      "ar": "يغضب / ينزعج من",
+      "example": "Worüber ärgerst du dich? — Über den ständigen Stau auf dem Arbeitsweg.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sprechen über + Akk.",
+      "form": "hat gesprochen",
+      "ar": "يتحدث عن (موضوع)",
+      "example": "Worüber habt ihr heute in der Teambesprechung gesprochen?",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "diskutieren über + Akk.",
+      "form": "hat diskutiert",
+      "ar": "يناقش (موضوعاً)",
+      "example": "Wir haben lange über gerechtere Dienstpläne diskutiert.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "bitten um + Akk.",
+      "form": "hat gebeten",
+      "ar": "يطلب / يلتمس",
+      "example": "Ich bitte Sie höflich um einen neuen Termin am Donnerstag.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich kümmern um + Akk.",
+      "form": "hat sich gekümmert",
+      "ar": "يعتني بـ / يهتم بإنجاز",
+      "example": "Keine Sorge, ich kümmere mich heute Nachmittag um die Buchung.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich beschäftigen mit + Dat.",
+      "form": "hat sich beschäftigt",
+      "ar": "ينشغل بـ / يدرس بعمق",
+      "example": "Womit beschäftigst du dich in deiner Freizeit? — Mit deutscher Grammatik und Musik.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sprechen mit + Dat.",
+      "form": "hat gesprochen",
+      "ar": "يتحدث مع (شخص)",
+      "example": "Mit wem hast du wegen des Diensttauschs gesprochen? — Mit der Stationsleitung.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "telefonieren mit + Dat.",
+      "form": "hat telefoniert",
+      "ar": "يتصل هاتفياً بـ",
+      "example": "Am Abend telefoniere ich gern zwanzig Minuten mit meiner Familie.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "träumen von + Dat.",
+      "form": "hat geträumt",
+      "ar": "يحلم بـ",
+      "example": "Wovon träumst du? — Ich träume von einem langen Sommerurlaub in den Bergen.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "erzählen von + Dat.",
+      "form": "hat erzählt",
+      "ar": "يحكي عن",
+      "example": "Sie hat begeistert von ihrem neuen Job in Hamburg erzählt.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "abhängen von + Dat.",
+      "form": "hat abgehangen",
+      "ar": "يتوقف على / يعتمد على",
+      "example": "Ob wir am Samstag wandern gehen, hängt vom Wetter ab.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "teilnehmen an + Dat.",
+      "form": "hat teilgenommen",
+      "ar": "يشارك في (دورة/فعالية)",
+      "example": "Woran nimmst du teil? — Ich nehme an einem Intensivkurs für Deutsch teil.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "fragen nach + Dat.",
+      "form": "hat gefragt",
+      "ar": "يسأل عن (معلومة)",
+      "example": "Wonach hat der Patient gefragt? — Nach der Uhrzeit der Visite.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "suchen nach + Dat.",
+      "form": "hat gesucht",
+      "ar": "يبحث عن",
+      "example": "Ich suche schon seit Tagen nach einer besseren Lösung für meinen Lernplan.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich gewöhnen an + Akk.",
+      "form": "hat sich gewöhnt",
+      "ar": "يتعود على",
+      "example": "Am Anfang war der Frühdienst hart, aber ich habe mich schnell daran gewöhnt.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "achten auf + Akk.",
+      "form": "hat geachtet",
+      "ar": "ينتبه إلى / يراعي",
+      "example": "Achte bitte darauf, die Frist nicht zu verpassen!",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "gehören zu + Dat.",
+      "form": "hat gehört",
+      "ar": "ينتمي إلى / يُعد جزءاً من",
+      "example": "Genug Schlaf gehört unbedingt zu einer gesunden Lebensweise.",
+      "category": "Verben mit Präpositionen · أفعال مرتبطة بحروف جر",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "verschieben",
+      "form": "hat verschoben",
+      "ar": "يؤجل (موعداً)",
+      "example": "Könnten wir unser Gespräch bitte von Mittwoch auf Freitag verschieben?",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "vereinbaren",
+      "form": "hat vereinbart",
+      "ar": "يتفق على (موعد)",
+      "example": "Ich möchte gern telefonisch einen Beratungstermin vereinbaren.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "einhalten",
+      "form": "hat eingehalten",
+      "ar": "يلتزم بـ (موعد/مهلة)",
+      "example": "Wir sollten alle vereinbarten Fristen zuverlässig einhalten.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "verpassen",
+      "form": "hat verpasst",
+      "ar": "يفوته (قطار/موعد/فرصة)",
+      "example": "Wenn ich mich nicht beeile, verpasse ich den Regionalzug.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sparen (Zeit)",
+      "form": "hat gespart",
+      "ar": "يوفر (وقتاً/مالاً)",
+      "example": "Online-Check-in spart am Flughafen mindestens zwanzig Minuten Zeit.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "verschwenden",
+      "form": "hat verschwendet",
+      "ar": "يهدر / يضيع",
+      "example": "Ich möchte meine kostbare Lernzeit nicht mit Ablenkungen verschwenden.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "erledigen",
+      "form": "hat erledigt",
+      "ar": "ينجز / يُنهي (مهمة)",
+      "example": "Am liebsten erledige ich die schwierigste Aufgabe gleich am Morgen.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "planen",
+      "form": "hat geplant",
+      "ar": "يخطط",
+      "example": "Ich plane meine Lernwoche immer am Sonntagabend in Ruhe.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich beeilen",
+      "form": "hat sich beeilt",
+      "ar": "يستعجل / يسرع",
+      "example": "Wir müssen uns beeilen, sonst kommen wir zu spät zum Unterricht.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich erholen",
+      "form": "hat sich erholt",
+      "ar": "يستريح / يستعيد نشاطه",
+      "example": "Am Wochenende möchte ich mich endlich einmal richtig erholen.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sich wünschen",
+      "form": "hat sich gewünscht",
+      "ar": "يتمنى لنفسه",
+      "example": "Ich wünsche mir mehr Ruhe für das Lesen am Abend.",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "tauschen",
+      "form": "hat getauscht",
+      "ar": "يبدّل (شيفت/موعداً)",
+      "example": "Würdest du nächsten Samstag vielleicht den Frühdienst mit mir tauschen?",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "unterbrechen",
+      "form": "hat unterbrochen",
+      "ar": "يقاطع / يوقف مؤقتاً",
+      "example": "Entschuldigen Sie, wenn ich Sie kurz unterbreche – hätten Sie eine Minute?",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "schaffen",
+      "form": "hat geschafft",
+      "ar": "ينجح في إنجاز / يتمكن من",
+      "example": "Mit einem klaren Plan schaffen wir das gesamte A2-Niveau problemlos!",
+      "category": "Planung & Handeln · أفعال التخطيط والمواعيد",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "worauf",
+      "form": "Fragewort (Sache)",
+      "ar": "على ماذا / ماذا (لغير العاقل مع auf)",
+      "example": "Worauf wartest du? — Auf den Bus. (للعاقل: Auf wen wartest du?)",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "darauf",
+      "form": "Pronominaladverb",
+      "ar": "على ذلك / لذلك",
+      "example": "Ich habe meine Prüfung bestanden und freue mich sehr darauf, bald B1 zu starten!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "woran",
+      "form": "Fragewort (Sache)",
+      "ar": "في ماذا / بمَ (مع an)",
+      "example": "Woran denkst du gerade? — An meinen Urlaub im Juli.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "daran",
+      "form": "Pronominaladverb",
+      "ar": "في ذلك / بذلك",
+      "example": "Ich erinnere mich noch sehr gut daran, wie ich mein erstes Wort auf Deutsch sprach.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "worüber",
+      "form": "Fragewort (Sache)",
+      "ar": "عن ماذا / ممَّ (مع über)",
+      "example": "Worüber habt ihr so lange diskutiert? — Über den neuen Dienstplan.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "darüber",
+      "form": "Pronominaladverb",
+      "ar": "عن ذلك / بذلك",
+      "example": "Du hast die Stelle bekommen? Darüber freue ich mich riesig!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "wofür",
+      "form": "Fragewort (Sache)",
+      "ar": "لأجل ماذا / بماذا (مع für)",
+      "example": "Wofür bedankst du dich? — Für deine großartige Hilfe gestern!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "dafür",
+      "form": "Pronominaladverb",
+      "ar": "لذلك / على ذلك",
+      "example": "Du hast mir den Dienst getauscht – ich bin dir wirklich dankbar dafür!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "womit",
+      "form": "Fragewort (Sache)",
+      "ar": "بماذا (مع mit)",
+      "example": "Womit beschäftigst du dich am Wochenende? — Mit meinem Deutschkurs.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "damit",
+      "form": "Pronominaladverb",
+      "ar": "بذلك",
+      "example": "Hast du schon mit der neuen App geübt? — Ja, ich lerne jeden Tag damit.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "wovon",
+      "form": "Fragewort (Sache)",
+      "ar": "عن ماذا / بمَ (مع von)",
+      "example": "Wovon träumst du? — Von einer langen Reise durch Österreich und die Schweiz.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "davon",
+      "form": "Pronominaladverb",
+      "ar": "عن ذلك / من ذلك",
+      "example": "Ein ruhiges Wochenende ohne Wecker – davon träume ich schon die ganze Woche!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "worum",
+      "form": "Fragewort (Sache)",
+      "ar": "حول ماذا (مع um)",
+      "example": "Worum geht es in dem Artikel? — Um besseres Zeitmanagement im Alltag.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "darum",
+      "form": "Pronominaladverb",
+      "ar": "بشأن ذلك / به",
+      "example": "Wer reserviert den Raum? — Ich kümmere mich gleich darum!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "wonach",
+      "form": "Fragewort (Sache)",
+      "ar": "عن ماذا (مع nach)",
+      "example": "Wonach suchst du? — Nach meinem Terminkalender.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "danach",
+      "form": "Pronominaladverb",
+      "ar": "بعد ذلك / عنه",
+      "example": "Erst beenden wir das Kapitel, und danach trinken wir in Ruhe Kaffee.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "zeitaufwendig",
+      "form": "zeitaufwendiger",
+      "ar": "يستهلك وقتاً طويلاً",
+      "example": "Handschriftliche Listen sind sehr zeitaufwendig; eine digitale App geht schneller.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "rechtzeitig",
+      "form": "Adjektiv/Adv.",
+      "ar": "في الوقت المناسب (قبل فوات الأوان)",
+      "example": "Bitte gib mir rechtzeitig Bescheid, falls du den Termin verschieben musst.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "kurzfristig",
+      "form": "Adjektiv/Adv.",
+      "ar": "في وقت قصير / فجأة قبل الموعد بقليل",
+      "example": "Entschuldigung, dass ich so kurzfristig absagen muss!",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "langfristig",
+      "form": "Adjektiv/Adv.",
+      "ar": "على المدى الطويل",
+      "example": "Langfristig zahlt sich tägliches Hören und Sprechen enorm aus.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "dringend",
+      "form": "dringender",
+      "ar": "عاجل / ملحّ",
+      "example": "Das ist eine dringende Aufgabe, deshalb erledige ich sie zuerst.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "höflich",
+      "form": "höflicher",
+      "ar": "مهذب / لبق",
+      "example": "„Könnten Sie mir bitte helfen?“ klingt viel höflicher als „Helfen Sie mir!“.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "entspannt",
+      "form": "entspannter",
+      "ar": "مسترخٍ / هادئ بدون توتر",
+      "example": "Ohne Zeitdruck kann man viel entspannter und konzentrierter arbeiten.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "gestresst",
+      "form": "gestresster",
+      "ar": "مضغوط / متوتر",
+      "example": "Wenn ich zu viele Termine an einem Tag habe, bin ich abends völlig gestresst.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "flexibel",
+      "form": "flexibler",
+      "ar": "مرن",
+      "example": "Am Nachmittag bin ich zeitlich sehr flexibel – schlag gern eine Uhrzeit vor.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "pünktlich",
+      "form": "pünktlicher",
+      "ar": "منضبط في الموعد / في تمام الوقت",
+      "example": "Der Zug kam heute auf die Minute pünktlich in Berlin an.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "beschäftigt",
+      "form": "Adjektiv",
+      "ar": "مشغول",
+      "example": "Morgen Vormittag bin ich leider sehr beschäftigt, aber ab 15 Uhr habe ich Zeit.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "erreichbar",
+      "form": "Adjektiv",
+      "ar": "متاح للتواصل / يمكن الوصول إليه",
+      "example": "Telefonisch bin ich heute bis 18 Uhr jederzeit erreichbar.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "unrealistisch",
+      "form": "Adjektiv",
+      "ar": "غير واقعي",
+      "example": "Fünfhundert neue Wörter an einem einzigen Abend zu lernen ist völlig unrealistisch.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "sinnvoll",
+      "form": "sinnvoller",
+      "ar": "ذو جدوى / مفيد وعملي",
+      "example": "Es wäre sinnvoll, nach jeder Stunde eine kurze Pause von zehn Minuten zu machen.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "kostbar",
+      "form": "kostbarer",
+      "ar": "ثمين / قيّم",
+      "example": "Zeit mit Familie und guten Freunden ist besonders kostbar.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "spätestens",
+      "form": "Adverb",
+      "ar": "على أقصى تقدير / في موعد أقصاه",
+      "example": "Ich schicke Ihnen die Unterlagen spätestens bis Donnerstagabend.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "frühestens",
+      "form": "Adverb",
+      "ar": "في أقرب تقدير / ليس قبل",
+      "example": "Nach dem Spätdienst kann ich frühestens um 22 Uhr zu Hause sein.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    },
+    {
+      "de": "zwischendurch",
+      "form": "Adverb",
+      "ar": "أثناء ذلك / في الأثناء",
+      "example": "Zwischendurch mache ich fünf Minuten Atemübungen, um den Kopf frei zu bekommen.",
+      "category": "wo(r)- / da(r)- & Adjektive · أدوات الربط والصفات",
+      "source": "Spektrum/A2-Themen · Kapitel 11"
+    }
+  ]
 }
