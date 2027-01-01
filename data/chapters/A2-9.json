@@ -10,88 +10,2192 @@
       28,
       18
     ],
-    "rule": "deshalb نتيجة وtrotzdem نتيجة غير متوقعة؛ كلاهما يليهما الفعل في الجملة الرئيسية. عند فعل بمفعولين مثل geben: Dativ للشخص، Akkusativ للشيء؛ غالبًا الاسم في Dativ قبل اسم Akkusativ، والضمير المفعول Akkusativ قبل الاسم أو ضمير الداتيف.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "عبّر عن رأيك وحججك بطلاقة حول الرياضة والصحة مستخدماً `deshalb` (نتيجة منطقية) مقابل `trotzdem` (نتيجة غير متوقعة)، وأتقن ترتيب المفعولين (`Dativ + Akkusativ`) مع الأسماء والضمائر، وفرق بين روابط الجملة الرئيسية والتابعة (`weil / obwohl / denn`).",
+    "rule": "deshalb يعرض نتيجة منطقية وtrotzdem يعرض نتيجة غير متوقعة/مضادة؛ كلاهما يقفان في الموقع 1 ويليهما الفعل المصرف مباشرة (Position 2). في الأفعال ذات المفعولين (geben, zeigen, leihen, schenken, empfehlen): Dativ للشخص وAkkusativ للشيء. مع اسمين: Dativ قبل Akkusativ (Ich gebe dem Kind den Ball)؛ مع ضمير Akkusativ: يتقدم الضمير أولاً (Ich gebe ihn dem Kind / Ich gebe ihn ihm).",
     "words": [
       {
-        "de": "die Ausdauer",
-        "ar": "قدرة التحمل"
+        "de": "die Sportart",
+        "ar": "نوع رياضة"
       },
       {
-        "de": "die Leistung, -en",
-        "ar": "الأداء"
+        "de": "die Mannschaftssportart",
+        "ar": "رياضة جماعية"
+      },
+      {
+        "de": "der Einzelsport",
+        "ar": "رياضة فردية"
+      },
+      {
+        "de": "die Ausdauer",
+        "ar": "قدرة التحمل / اللياقة الهوائية"
+      },
+      {
+        "de": "die Kraft",
+        "ar": "القوة العضلية / الطاقة"
+      },
+      {
+        "de": "die Beweglichkeit",
+        "ar": "المرونة الجسدية"
+      },
+      {
+        "de": "das Training",
+        "ar": "التدريب الرياضي"
+      },
+      {
+        "de": "das Fitnessstudio",
+        "ar": "صالة ألعاب رياضية (جيم)"
+      },
+      {
+        "de": "der Sportplatz",
+        "ar": "ملعب رياضي خارجي"
+      },
+      {
+        "de": "die Sporthalle",
+        "ar": "صالة رياضية مغطاة"
+      },
+      {
+        "de": "das Schwimmbad",
+        "ar": "حمام سباحة"
+      },
+      {
+        "de": "das Stadion",
+        "ar": "استاد رياضي"
+      },
+      {
+        "de": "die Mannschaft",
+        "ar": "فريق رياضي"
+      },
+      {
+        "de": "der Teamgeist",
+        "ar": "روح الفريق"
+      },
+      {
+        "de": "der Trainer",
+        "ar": "المدرب"
+      },
+      {
+        "de": "der Schiedsrichter",
+        "ar": "حكم المباراة"
+      },
+      {
+        "de": "der Zuschauer",
+        "ar": "متفرج / مشاهد"
+      },
+      {
+        "de": "die Sportkleidung",
+        "ar": "ملابس رياضية"
+      },
+      {
+        "de": "der Laufschuh",
+        "ar": "حذاء جري"
+      },
+      {
+        "de": "die Umkleidekabine",
+        "ar": "غرفة تغيير الملابس"
+      },
+      {
+        "de": "der Wettkampf",
+        "ar": "منافسة / بطولة رياضية"
+      },
+      {
+        "de": "das Turnier",
+        "ar": "دورة / بطولة"
+      },
+      {
+        "de": "die Leistung",
+        "ar": "الأداء / الإنجاز"
+      },
+      {
+        "de": "der Sieg",
+        "ar": "فوز / انتصار"
+      },
+      {
+        "de": "die Niederlage",
+        "ar": "هزيمة / خسارة"
+      },
+      {
+        "de": "das Unentschieden",
+        "ar": "تعادل"
+      },
+      {
+        "de": "das Tor",
+        "ar": "هدف (في كرة القدم)"
+      },
+      {
+        "de": "der Punkt",
+        "ar": "نقطة"
+      },
+      {
+        "de": "die Medaille",
+        "ar": "ميدالية"
+      },
+      {
+        "de": "der Rekord",
+        "ar": "رقم قياسي"
+      },
+      {
+        "de": "das Vorbild",
+        "ar": "قدوة / مثل أعلى"
+      },
+      {
+        "de": "die Regel",
+        "ar": "قاعدة (لعبة/قانون)"
+      },
+      {
+        "de": "die Verletzung",
+        "ar": "إصابة رياضية"
+      },
+      {
+        "de": "der Muskelkater",
+        "ar": "ألم عضلي بعد التمرين"
+      },
+      {
+        "de": "die Dehnung",
+        "ar": "إطالة عضلية (تمدد)"
+      },
+      {
+        "de": "der Kreislauf",
+        "ar": "الدورة الدموية"
+      },
+      {
+        "de": "der Stressabbau",
+        "ar": "تفريغ التوتر والضغط"
+      },
+      {
+        "de": "das Risiko",
+        "ar": "مخاطرة / خطر"
+      },
+      {
+        "de": "die Meinung",
+        "ar": "رأي"
+      },
+      {
+        "de": "die Ansicht",
+        "ar": "وجهة نظر"
+      },
+      {
+        "de": "der Standpunkt",
+        "ar": "موقف / رأي محدد"
+      },
+      {
+        "de": "das Argument",
+        "ar": "حجة / دليل منطقي"
+      },
+      {
+        "de": "der Grund",
+        "ar": "سبب"
+      },
+      {
+        "de": "die Folge",
+        "ar": "نتيجة / عاقبة"
+      },
+      {
+        "de": "die Zustimmung",
+        "ar": "موافقة / تأييد"
+      },
+      {
+        "de": "die Kritik",
+        "ar": "نقد"
+      },
+      {
+        "de": "der Kompromiss",
+        "ar": "حل وسط"
+      },
+      {
+        "de": "der Vorschlag",
+        "ar": "اقتراح"
+      },
+      {
+        "de": "die Diskussion",
+        "ar": "مناقشة"
+      },
+      {
+        "de": "die Erfahrung",
+        "ar": "خبرة / تجربة"
+      },
+      {
+        "de": "der Vergleich",
+        "ar": "مقارنة"
+      },
+      {
+        "de": "der Unterschied",
+        "ar": "فرق / اختلاف"
+      },
+      {
+        "de": "die Ausnahme",
+        "ar": "استثناء"
+      },
+      {
+        "de": "die Entscheidung",
+        "ar": "قرار"
+      },
+      {
+        "de": "die Begeisterung",
+        "ar": "حماس شديد"
+      },
+      {
+        "de": "der Zweifel",
+        "ar": "شك"
+      },
+      {
+        "de": "trainieren",
+        "ar": "يتدرب"
+      },
+      {
+        "de": "sich aufwärmen",
+        "ar": "يقوم بالإحماء"
+      },
+      {
+        "de": "sich dehnen",
+        "ar": "يقوم بتمارين الإطالة"
+      },
+      {
+        "de": "sich bewegen",
+        "ar": "يتحرك / يمارس نشاطاً بدنياً"
+      },
+      {
+        "de": "gewinnen",
+        "ar": "يفوز"
+      },
+      {
+        "de": "verlieren",
+        "ar": "يخسر"
+      },
+      {
+        "de": "sich verletzen",
+        "ar": "يُصاب"
+      },
+      {
+        "de": "aufgeben",
+        "ar": "يستسلم"
+      },
+      {
+        "de": "durchhalten",
+        "ar": "يصمد / يستمر حتى النهاية"
+      },
+      {
+        "de": "zustimmen + Dat.",
+        "ar": "يوافق على رأي"
+      },
+      {
+        "de": "widersprechen + Dat.",
+        "ar": "يعارض / يخالف الرأي"
+      },
+      {
+        "de": "überzeugen",
+        "ar": "يقنع"
+      },
+      {
+        "de": "begründen",
+        "ar": "يعلل / يبرر رأيه بأسباب"
+      },
+      {
+        "de": "geben (Dat. + Akk.)",
+        "ar": "يعطي (شخصاً شيئاً)"
+      },
+      {
+        "de": "zeigen (Dat. + Akk.)",
+        "ar": "يُري (شخصاً شيئاً)"
+      },
+      {
+        "de": "leihen (Dat. + Akk.)",
+        "ar": "يُقرض / يُعير (شخصاً شيئاً)"
+      },
+      {
+        "de": "schenken (Dat. + Akk.)",
+        "ar": "يهدي (شخصاً شيئاً)"
+      },
+      {
+        "de": "empfehlen (Dat. + Akk.)",
+        "ar": "يوصي (شخصاً بشيء)"
+      },
+      {
+        "de": "erklären (Dat. + Akk.)",
+        "ar": "يشرح (لشخص شيئاً)"
+      },
+      {
+        "de": "schicken (Dat. + Akk.)",
+        "ar": "يرسل (لشخص شيئاً)"
+      },
+      {
+        "de": "mitbringen (Dat. + Akk.)",
+        "ar": "يحضر معه (لشخص شيئاً)"
+      },
+      {
+        "de": "anfeuern",
+        "ar": "يشجع (فريقاً/لاعباً)"
+      },
+      {
+        "de": "sich anmelden",
+        "ar": "يسجل نفسه (في نادٍ/سباق)"
+      },
+      {
+        "de": "mitmachen",
+        "ar": "يشارك / ينضم للنشاط"
+      },
+      {
+        "de": "sportlich",
+        "ar": "رياضي / نشيط بدنياً"
+      },
+      {
+        "de": "fit",
+        "ar": "لائق بدنياً"
+      },
+      {
+        "de": "erschöpft",
+        "ar": "مُنهك / متعب جداً"
+      },
+      {
+        "de": "fair",
+        "ar": "عادل / نزيه (روح رياضية)"
+      },
+      {
+        "de": "gefährlich",
+        "ar": "خطير"
+      },
+      {
+        "de": "gesund",
+        "ar": "صحي"
+      },
+      {
+        "de": "anstrengend",
+        "ar": "مُجهد / شاق"
+      },
+      {
+        "de": "gemeinsam",
+        "ar": "معاً / بشكل مشترك"
       },
       {
         "de": "regelmäßig",
         "ar": "بانتظام"
       },
       {
-        "de": "das Vorbild, -er",
-        "ar": "قدوة"
+        "de": "deshalb",
+        "ar": "لذلك (نتيجة منطقية)"
       },
       {
-        "de": "die Niederlage, -n",
-        "ar": "هزيمة"
+        "de": "trotzdem",
+        "ar": "ومع ذلك (نتيجة غير متوقعة)"
+      },
+      {
+        "de": "deswegen",
+        "ar": "لهذا السبب (= deshalb)"
+      },
+      {
+        "de": "allerdings",
+        "ar": "غير أن / لكن (استدراك)"
+      },
+      {
+        "de": "übrigens",
+        "ar": "بالمناسبة"
+      },
+      {
+        "de": "meiner Meinung nach",
+        "ar": "في رأيي"
+      },
+      {
+        "de": "vollkommen",
+        "ar": "تماماً / بالكامل"
+      },
+      {
+        "de": "die Laufgruppe",
+        "ar": "مجموعة جري"
+      },
+      {
+        "de": "die Wasserflasche",
+        "ar": "زجاجة ماء"
+      },
+      {
+        "de": "die Strecke",
+        "ar": "مسار / مسافة السباق"
+      },
+      {
+        "de": "das Ziel",
+        "ar": "خط النهاية / الهدف"
+      },
+      {
+        "de": "der Monatsbeitrag",
+        "ar": "الاشتراك الشهري (للنادي)"
+      },
+      {
+        "de": "die Halbzeit",
+        "ar": "شوط المباراة"
+      },
+      {
+        "de": "die Pause",
+        "ar": "استراحة بين الأشواط/التمارين"
+      },
+      {
+        "de": "der Rücken",
+        "ar": "الظهر"
+      },
+      {
+        "de": "das Gelenk",
+        "ar": "مفصل"
+      },
+      {
+        "de": "der Puls",
+        "ar": "النبض"
+      },
+      {
+        "de": "die Atmung",
+        "ar": "التنفس"
+      },
+      {
+        "de": "die Einladung",
+        "ar": "دعوة"
+      },
+      {
+        "de": "die Zusage",
+        "ar": "تأكيد الحضور / الموافقة"
+      },
+      {
+        "de": "die Absage",
+        "ar": "اعتذار عن الحضور / إلغاء"
+      },
+      {
+        "de": "die Stimmung",
+        "ar": "الجو العام / الحالة المعنوية"
+      },
+      {
+        "de": "das Fairplay",
+        "ar": "اللعب النظيف / الروح الرياضية"
       }
+    ],
+    "grammarSections": [
+      [
+        "„deshalb / deswegen“ vs. „trotzdem“ (الموقع 1 + الفعل فوراً)",
+        "**`deshalb` / `deswegen`** (لذلك) تعبّر عن نتيجة منطقية متوقعة، بينما **`trotzdem`** (ومع ذلك) تعبّر عن نتيجة مخالفة للمتوقع. القاعدة الذهبية للترتيب: كلاهما ظرفان رابطان يأخذان **الموقع 1** في الجملة الثانية، فيأتي **الفعل المصرف مباشرة في الموقع 2** ثم الفاعل!",
+        "Es regnet stark, deshalb bleiben wir in der Halle. (logische Folge) | Ich bin müde, trotzdem gehe ich eine halbe Stunde laufen. (Gegensatz)"
+      ],
+      [
+        "Vergleich: „weil / obwohl“ (Nebensatz) vs. „deshalb / trotzdem“ (Hauptsatz)",
+        "تأكد من الفرق بين الجملة التابعة والرئيسية: مع **`weil`** (لأن) و**`obwohl`** (بالرغم من أن) يذهب الفعل المصرف إلى **نهاية الجملة**. أما مع **`deshalb`** و**`trotzdem`** فيأتي الفعل المصرف **مباشرة بعدهما في الموقع 2**.",
+        "Obwohl ich müde bin, gehe ich joggen. = Ich bin müde, trotzdem gehe ich joggen. | Weil ich Rückenschmerzen habe, schwimme ich. = Ich habe Rückenschmerzen, deshalb schwimme ich."
+      ],
+      [
+        "Verben mit Dativ und Akkusativ (الأفعال ذات المفعولين)",
+        "أفعال كثيرة في التواصل اليومي تأخذ مفعولين: **الشخص المتلقي = Dativ (`Wem?`)** و**الشيء = Akkusativ (`Was?`)**. من أشهرها: `geben, zeigen, schenken, leihen, schicken, erklären, empfehlen, mitbringen`.",
+        "Ich gebe dem Kind (Dat.) einen Ball (Akk.). | Der Trainer zeigt meinem Freund (Dat.) die Übung (Akk.). | Die Ärztin empfiehlt mir (Dat.) Schwimmen (Akk.)."
+      ],
+      [
+        "Wortstellung bei zwei Objekten (ترتيب Dativ و Akkusativ: أسماء vs ضمائر)",
+        "احفظ القواعد الثلاث الذهبية لترتيب المفعولين:\n1) **اسمان:** `Dativ` قبل `Akkusativ` (`Ich leihe meinem Freund das Fahrrad.`).\n2) **ضمير واحد واسم واحد:** **الضمير يتقدم دائماً** (`Ich leihe ihm das Fahrrad.` / `Ich leihe es meinem Freund.`).\n3) **ضميران:** **`Akkusativ` قبل `Dativ`** (`Ich leihe es ihm.`).",
+        "Name + Name: Ich zeige meiner Kollegin das Foto. | Pronomen + Name: Ich zeige es meiner Kollegin. | Pronomen + Pronomen: Ich zeige es ihr."
+      ],
+      [
+        "Meinung sagen, zustimmen und höflich widersprechen",
+        "لإبداء الرأي بمستوى A2.2 احترافي نستخدم تراكيب واضحة مع `dass` (الفعل آخر الجملة) أو `Meiner Meinung nach + Verb`: **`Meiner Meinung nach ist …`**, **`Ich finde, dass …`**, **`Ich bin der Ansicht, dass …`**. وللموافقة: `Da stimme ich dir zu (+ Dat.)`، وللمعارضة بأدب: `Ich verstehe deinen Standpunkt, aber …` / `Da muss ich dir widersprechen`.",
+        "Meiner Meinung nach ist Teamsport motivierender. | Ich finde, dass jeder Sport ohne Druck machen sollte. | Da stimme ich dir vollkommen zu!"
+      ],
+      [
+        "Reflexive Verben beim Sport (sich aufwärmen, sich dehnen, sich verletzen)",
+        "أفعال رياضية أساسية تكون انعكاسية: `sich aufwärmen` (يُحمي)، `sich dehnen` (يتمدد)، `sich bewegen` (يتحرك)، `sich verletzen` (يُصاب)، `sich anmelden` (يسجل). انتبه لانفصال البادئة مع الضمير: `Ich wärme mich vor dem Lauf auf.`",
+        "Wir wärmen uns zehn Minuten auf. | Hast du dich beim Fußball verletzt? | Ich melde mich für den Stadtlauf an."
+      ],
+      [
+        "Einladungen & Verabredungen (دعوة وقبول واعتذار للنشاط الرياضي)",
+        "لتنظيم نشاط رياضي جماعي استخدم صيغاً طبيعية: `Hast du Lust, am Sonntag … zu spielen?`, `Möchtest du mitkommen?`, `Ich komme sehr gern mit!`, `Leider kann ich nicht, weil …`, `Wollen wir uns um 10 Uhr am Sportplatz treffen?`",
+        "Hast du Lust, am Samstag Volleyball zu spielen? — Ja, sehr gern! Ich bringe euch genug Wasser mit."
+      ]
+    ],
+    "verbTable": [
+      [
+        "trainieren",
+        "hat trainiert",
+        "يتدرب"
+      ],
+      [
+        "sich aufwärmen",
+        "hat sich aufgewärmt",
+        "يقوم بالإحماء"
+      ],
+      [
+        "sich dehnen",
+        "hat sich gedehnt",
+        "يقوم بالإطالة"
+      ],
+      [
+        "sich bewegen",
+        "hat sich bewegt",
+        "يتحرك / يمارس نشاطاً"
+      ],
+      [
+        "gewinnen",
+        "hat gewonnen",
+        "يفوز"
+      ],
+      [
+        "verlieren",
+        "hat verloren",
+        "يخسر"
+      ],
+      [
+        "sich verletzen",
+        "hat sich verletzt",
+        "يُصاب"
+      ],
+      [
+        "aufgeben",
+        "hat aufgegeben",
+        "يستسلم"
+      ],
+      [
+        "durchhalten",
+        "hat durchgehalten",
+        "يصمد حتى النهاية"
+      ],
+      [
+        "zustimmen (+ Dat.)",
+        "hat zugestimmt",
+        "يوافق على رأي"
+      ],
+      [
+        "widersprechen (+ Dat.)",
+        "hat widersprochen",
+        "يعارض الرأي"
+      ],
+      [
+        "überzeugen",
+        "hat überzeugt",
+        "يقنع"
+      ],
+      [
+        "begründen",
+        "hat begründet",
+        "يعلّل رأيه"
+      ],
+      [
+        "geben (Dat.+Akk.)",
+        "hat gegeben",
+        "يعطي"
+      ],
+      [
+        "zeigen (Dat.+Akk.)",
+        "hat gezeigt",
+        "يُري / يعرض"
+      ],
+      [
+        "leihen (Dat.+Akk.)",
+        "hat geliehen",
+        "يعير / يقرض"
+      ],
+      [
+        "schenken (Dat.+Akk.)",
+        "hat geschenkt",
+        "يهدي"
+      ],
+      [
+        "empfehlen (Dat.+Akk.)",
+        "hat empfohlen",
+        "يوصي بـ"
+      ],
+      [
+        "erklären (Dat.+Akk.)",
+        "hat erklärt",
+        "يشرح لـ"
+      ],
+      [
+        "schicken (Dat.+Akk.)",
+        "hat geschickt",
+        "يرسل لـ"
+      ],
+      [
+        "mitbringen (Dat.+Akk.)",
+        "hat mitgebracht",
+        "يحضر معه لـ"
+      ],
+      [
+        "anfeuern",
+        "hat angefeuert",
+        "يشجع بحماس"
+      ],
+      [
+        "mitmachen",
+        "hat mitgemacht",
+        "يشارك في نشاط"
+      ],
+      [
+        "sich anmelden",
+        "hat sich angemeldet",
+        "يسجل نفسه"
+      ],
+      [
+        "pausieren",
+        "hat pausiert",
+        "يتوقف مؤقتاً للاستراحة"
+      ],
+      [
+        "schützen",
+        "hat geschützt",
+        "يحمي"
+      ],
+      [
+        "stärken",
+        "hat gestärkt",
+        "يقوّي"
+      ],
+      [
+        "loben",
+        "hat gelobt",
+        "يمدح / يشيد بـ"
+      ]
     ],
     "examples": [
       {
-        "de": "Ich bin müde, trotzdem gehe ich spazieren.",
-        "ar": "أنا متعب ومع ذلك أتمشى."
+        "de": "Es regnet heute stark, deshalb trainieren wir in der Sporthalle.",
+        "ar": "تمطر بغزارة اليوم، لذلك نتدرب في الصالة الرياضية."
       },
       {
-        "de": "Ich zeige meinem Freund das Foto.",
-        "ar": "أري صديقي الصورة."
+        "de": "Ich war nach der Schicht müde, trotzdem bin ich zwanzig Minuten geschwommen.",
+        "ar": "كنت متعباً بعد الشيفت، ومع ذلك سبحت عشرين دقيقة."
+      },
+      {
+        "de": "Der Trainer zeigt dem neuen Spieler die richtige Dehnübung.",
+        "ar": "يُري المدرب اللاعب الجديد تمرين الإطالة الصحيح."
+      },
+      {
+        "de": "Kannst du mir deinen Ball leihen? — Ja, ich leihe ihn dir gern!",
+        "ar": "هل يمكنك إعارتي كرتك؟ — نعم، أعيرك إياها بكل سرور!"
+      },
+      {
+        "de": "Meiner Meinung nach fördert Mannschaftssport den Teamgeist besonders stark.",
+        "ar": "في رأيي تعزز الرياضة الجماعية روح الفريق بقوة."
+      },
+      {
+        "de": "Obwohl wir verloren haben, waren wir mit unserer Leistung zufrieden.",
+        "ar": "بالرغم من أننا خسرنا، كنا راضين عن أدائنا."
       }
     ],
     "quiz": [
       {
-        "stem": "Es regnet, ___ bleiben wir zu Hause.",
+        "stem": "Es regnet in Strömen, ___ verlegen wir das Training in die Sporthalle.",
         "correct": "deshalb",
         "options": [
           "deshalb",
           "trotzdem",
-          "weil"
+          "obwohl"
         ],
-        "why": "النتيجة من المطر: deshalb."
+        "whyDe": "Logische Folge im Hauptsatz (Position 1 vor dem Verb): „deshalb“.",
+        "why": "نتيجة منطقية في الجملة الرئيسية ← deshalb."
       },
       {
-        "stem": "Ich gebe ___ Kind einen Ball.",
+        "stem": "Tim hat heute wenig Zeit, ___ geht er eine halbe Stunde joggen.",
+        "correct": "trotzdem",
+        "options": [
+          "trotzdem",
+          "deshalb",
+          "weil"
+        ],
+        "whyDe": "Unerwartete Folge / Gegensatz im Hauptsatz: „trotzdem“.",
+        "why": "نتيجة غير متوقعة رغم ضيق الوقت ← trotzdem."
+      },
+      {
+        "stem": "___ wir das Spiel verloren haben, war der Trainer mit unserem Teamgeist zufrieden.",
+        "correct": "Obwohl",
+        "options": [
+          "Obwohl",
+          "Trotzdem",
+          "Deshalb"
+        ],
+        "whyDe": "Nebensatz mit Verb am Ende („verloren haben“) für einen Gegensatz → „Obwohl“.",
+        "why": "الفعل في نهاية الجملة الأولى (جملة تابعة استدراكية) ← Obwohl."
+      },
+      {
+        "stem": "Ich gehe dreimal pro Woche schwimmen, ___ es meine Gelenke schont.",
+        "correct": "weil",
+        "options": [
+          "weil",
+          "deshalb",
+          "trotzdem"
+        ],
+        "whyDe": "Kausaler Nebensatz mit Verb am Ende („schont“) → „weil“.",
+        "why": "جملة سببية تابعة والفعل في آخرها ← weil."
+      },
+      {
+        "stem": "Er hat eine Knieverletzung, ___ kann er diese Woche nicht mitspielen.",
+        "correct": "deswegen",
+        "options": [
+          "deswegen",
+          "obwohl",
+          "trotzdem"
+        ],
+        "whyDe": "„deswegen“ (wie „deshalb“) drückt eine logische Folge vor dem konjugierten Verb aus.",
+        "why": "deswegen (= deshalb) تذكر النتيجة المنطقية ويليها الفعل مباشرة."
+      },
+      {
+        "stem": "Ich gebe ___ Kind einen neuen Fußball. (das Kind)",
         "correct": "dem",
         "options": [
           "dem",
           "das",
           "den"
         ],
-        "why": "المتلقي Dativ: dem Kind."
+        "whyDe": "Person/Empfänger bei „geben“ steht im Dativ: das Kind → dem Kind.",
+        "why": "المتلقي (das Kind) يأتي في حالة Dativ ← dem Kind."
+      },
+      {
+        "stem": "Der Trainer zeigt ___ Spielerin eine bessere Technik. (die Spielerin)",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "whyDe": "Empfängerin im Dativ (feminin): die Spielerin → der Spielerin.",
+        "why": "المتلقي مؤنث في Dativ ← der Spielerin."
+      },
+      {
+        "stem": "Die Ärztin empfiehlt ___ Patienten regelmäßiges Radfahren. (der Patient, N-Deklination)",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "Dativ maskulin Singular: der Patient → dem Patienten.",
+        "why": "مذكر مفرد في Dativ ← dem Patienten."
+      },
+      {
+        "stem": "Wem gehört die Wasserflasche? — Ich gebe ___ meinem Kollegen. (die Wasserflasche)",
+        "correct": "sie",
+        "options": [
+          "sie",
+          "ihr",
+          "ihn"
+        ],
+        "whyDe": "Ein Pronomen steht vor dem Nomen; „die Wasserflasche“ im Akkusativ ist „sie“.",
+        "why": "الضمير يتقدم على الاسم، وdie Wasserflasche في Akkusativ هي sie."
+      },
+      {
+        "stem": "Hast du deinem Freund das Foto gezeigt? — Ja, ich habe ___ schon gezeigt.",
+        "correct": "es ihm",
+        "options": [
+          "es ihm",
+          "ihm es",
+          "ihn ihm"
+        ],
+        "whyDe": "Bei zwei Pronomen steht Akkusativ (es = das Foto) immer vor Dativ (ihm).",
+        "why": "مع ضميرين يتقدم ضمير Akkusativ دائماً على ضمير Dativ: es ihm."
+      },
+      {
+        "stem": "Kannst du mir deinen Ball leihen? — Klar, ich leihe ___ gern!",
+        "correct": "ihn dir",
+        "options": [
+          "ihn dir",
+          "dir ihn",
+          "es dir"
+        ],
+        "whyDe": "„der Ball“ (Akk.) = „ihn“, Person (Dat.) = „dir“ → Akkusativ vor Dativ: „ihn dir“.",
+        "why": "der Ball ← ihn (Akk.) قبل dir (Dat.): ihn dir."
+      },
+      {
+        "stem": "___ Meinung nach ist regelmäßige Bewegung die beste Medizin.",
+        "correct": "Meiner",
+        "options": [
+          "Meiner",
+          "Meine",
+          "Meinem"
+        ],
+        "whyDe": "Feste Wendung im Dativ feminin: „Meiner Meinung nach …“.",
+        "why": "تعبير ثابت في Dativ المؤنث: Meiner Meinung nach."
+      },
+      {
+        "stem": "Meiner Meinung nach ___ Sport in einer Gruppe viel mehr Spaß.",
+        "correct": "macht",
+        "options": [
+          "macht",
+          "machen",
+          "gemacht"
+        ],
+        "whyDe": "„Meiner Meinung nach“ steht auf Position 1 → Verb direkt auf Position 2: „macht“.",
+        "why": "العبارة تأخذ الموقع 1 فيأتي الفعل المصرف في الموقع 2 مباشرة: macht."
+      },
+      {
+        "stem": "Ich bin der Ansicht, dass Fairplay wichtiger ___ als jeder Sieg.",
+        "correct": "ist",
+        "options": [
+          "ist",
+          "sein",
+          "wird sein"
+        ],
+        "whyDe": "Nach „dass“ steht das konjugierte Verb am Nebensatzende: „ist“.",
+        "why": "بعد dass يأتي الفعل المصرف في نهاية الجملة التابعة: ist."
+      },
+      {
+        "stem": "Da stimme ich ___ vollkommen zu! (du)",
+        "correct": "dir",
+        "options": [
+          "dir",
+          "dich",
+          "dein"
+        ],
+        "whyDe": "„zustimmen“ verlangt immer Dativ: du → dir.",
+        "why": "الفعل zustimmen يأخذ Dativ دائماً: dir."
+      },
+      {
+        "stem": "In diesem Punkt muss ich ___ leider widersprechen. (der Kollege)",
+        "correct": "dem Kollegen",
+        "options": [
+          "dem Kollegen",
+          "den Kollegen",
+          "der Kollege"
+        ],
+        "whyDe": "„widersprechen“ verlangt immer Dativ: dem Kollegen.",
+        "why": "الفعل widersprechen يأخذ Dativ دائماً: dem Kollegen."
+      },
+      {
+        "stem": "Vor jedem Lauf wärmen wir ___ zehn Minuten gründlich auf.",
+        "correct": "uns",
+        "options": [
+          "uns",
+          "sich",
+          "euch"
+        ],
+        "whyDe": "Reflexivpronomen für „wir“ ist „uns“ (wir wärmen uns auf).",
+        "why": "الضمير الانعكاسي مع wir هو uns."
+      },
+      {
+        "stem": "Nach dem intensiven Training hatte ich gestern starken ___.",
+        "correct": "Muskelkater",
+        "options": [
+          "Muskelkater",
+          "Schiedsrichter",
+          "Standpunkt"
+        ],
+        "whyDe": "Schmerzende Muskeln nach ungewohntem Sport nennt man „Muskelkater“.",
+        "why": "ألم العضلات بعد التمرين الشديد يسمى Muskelkater."
+      },
+      {
+        "stem": "Das Fußballspiel endete 1 zu 1. Es war ein faires ___.",
+        "correct": "Unentschieden",
+        "options": [
+          "Unentschieden",
+          "Vorbild",
+          "Turnier"
+        ],
+        "whyDe": "Gleichstand am Spielende (1:1) = „das Unentschieden“.",
+        "why": "التعادل في نتيجة المباراة يسمى das Unentschieden."
+      },
+      {
+        "stem": "Ich war sehr erschöpft, aber ich habe bis ins Ziel ___. (durchhalten)",
+        "correct": "durchgehalten",
+        "options": [
+          "durchgehalten",
+          "gedurchhalten",
+          "durchhielt"
+        ],
+        "whyDe": "Trennbares Verb im Perfekt: „durch- + ge- + halten“.",
+        "why": "فعل منفصل في Perfekt تدخل ge بين البادئة والجذر: durchgehalten."
+      },
+      {
+        "stem": "Das Studio ist sehr modern, ___ ist der Monatsbeitrag ziemlich hoch.",
+        "correct": "allerdings",
+        "options": [
+          "allerdings",
+          "deshalb",
+          "weil"
+        ],
+        "whyDe": "„allerdings“ leitet eine höfliche Einschränkung im Hauptsatz ein.",
+        "why": "allerdings تفيد الاستدراك (غير أن) في الجملة الرئيسية."
+      },
+      {
+        "stem": "Hast du Lust, am Sonntag bei unserer Laufgruppe ___?",
+        "correct": "mitzumachen",
+        "options": [
+          "mitzumachen",
+          "zu mitmachen",
+          "mitmachen"
+        ],
+        "whyDe": "Nach „Lust haben“ steht „zu + Infinitiv“; bei trennbaren Verben steht „zu“ in der Mitte: „mit-zu-machen“.",
+        "why": "مع الفعل المنفصل تدخل zu بين البادئة والجذر: mitzumachen."
+      },
+      {
+        "stem": "Was trainiert man vor allem durch regelmäßiges Joggen oder Schwimmen?",
+        "correct": "Die Ausdauer und den Kreislauf",
+        "options": [
+          "Die Ausdauer und den Kreislauf",
+          "Die Niederlage",
+          "Die Absage"
+        ],
+        "whyDe": "Laufen und Schwimmen sind klassische Ausdauersportarten für Herz und Kreislauf.",
+        "why": "الجري والسباحة يقوّيان قدرة التحمل (Ausdauer) والدورة الدموية (Kreislauf)."
+      },
+      {
+        "stem": "Welches Wort passt? „Sie hat ihren persönlichen ___ auf fünf Kilometern verbessert.“",
+        "correct": "Rekord",
+        "options": [
+          "Rekord",
+          "Zweifel",
+          "Monatsbeitrag"
+        ],
+        "whyDe": "Eine persönliche Bestleistung im Sport nennt man „Rekord“.",
+        "why": "أفضل رقم شخصي في الرياضة يسمى Rekord."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Niederlage hat das Team noch stärker gemacht.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "„die Niederlage“ ist feminin (Plural: die Niederlagen).",
+        "why": "die Niederlage مؤنثة وجمعها die Niederlagen."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Vorbild motiviert junge Sportler.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Vorbild“ übernimmt den Artikel von „das Bild“ (neutral).",
+        "why": "تأخذ أداة الجزء الأخير das Bild ← محايد."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Teamgeist ist im Volleyball entscheidend.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Teamgeist“ übernimmt den Artikel von „der Geist“ (maskulin).",
+        "why": "تأخذ أداة الجزء الأخير der Geist ← مذكر."
+      },
+      {
+        "stem": "Ich schicke ___ heute Abend die Adresse vom Sportplatz. (ihr)",
+        "correct": "euch",
+        "options": [
+          "euch",
+          "ihr",
+          "uns"
+        ],
+        "whyDe": "Dativ von „ihr“ ist „euch“ (Ich schicke euch die Adresse).",
+        "why": "حالة Dativ من الضمير ihr هي euch."
       }
     ],
-    "speaking": "عبر عن رأيك في الرياضة مع سبب ونتيجة واعتراض.",
-    "writing": "اكتب دعوة لنشاط رياضي جماعي.",
-    "model": "Hallo, am Sonntag spiele ich Fußball. Möchtest du mitkommen? Wir treffen uns um zehn Uhr.",
-    "listening": "Tim hat heute wenig Zeit. Trotzdem geht er eine halbe Stunde laufen. Sport ist ihm wichtig.",
+    "speaking": "تحدث لمدة 90 ثانية عن رأيك في الرياضة الجماعية مقابل الرياضة الفردية: اذكر رأيك (`Meiner Meinung nach …`), سبباً (`weil`), نتيجة (`deshalb`) واستدراكاً (`trotzdem` أو `obwohl`) ومثالاً عن تجربتك الشخصية.",
+    "writing": "اكتب دعوة ودية لزملائك (65–90 كلمة) للمشاركة في نشاط رياضي جماعي يوم الأحد (جري أو كرة طائرة في الحديقة). اذكر الزمان والمكان وما يجب إحضاره، واستخدم `deshalb`, `trotzdem` وجملة بمفعولين (`Dativ + Akkusativ`).",
+    "model": "Liebe Kolleginnen und Kollegen, unsere Woche auf der Station war ziemlich anstrengend, deshalb möchte ich für Sonntag einen entspannten Sportvormittag im Stadtpark organisieren! Wir treffen uns um 10 Uhr direkt am großen Sportplatz und spielen gemütlich Volleyball – auch Anfänger sind herzlich willkommen. Obwohl manche vielleicht etwas müde sind, tut Bewegung an der frischen Luft trotzdem richtig gut für den Stressabbau. Ich bringe euch gern den Ball und kalte Getränke mit. Schickt mir bitte bis Freitag eine kurze Zusage, ob ihr mitmacht! Viele Grüße, Tariq",
+    "listening": "Gespräch im Pausenraum zwischen Tim und Sara:\nSara: Hallo Tim, du hast ja deine Sporttasche dabei! Gehst du nach dieser langen Frühschicht wirklich noch trainieren?\nTim: Ja, genau! Ich bin zwar müde, trotzdem gehe ich jetzt eine halbe Stunde im Park laufen. Ohne Sport bekomme ich schnell Rückenschmerzen, deshalb versuche ich, dreimal pro Woche aktiv zu bleiben.\nSara: Das finde ich beeindruckend! Mir fällt es allein oft schwer, mich zu motivieren. Nach der Arbeit bleibe ich meistens auf dem Sofa.\nTim: Dann komm doch nächste Woche einfach mit zu unserer Laufgruppe! Wir laufen ganz entspannt, niemand muss Rekorde brechen, und der Teamgeist hilft enorm. Ich schicke dir nachher den Treffpunkt und leihe dir gern meine alte Pulsuhr zum Ausprobieren!\nSara: Oh, das ist ein super Vorschlag! Wenn das Tempo gemütlich ist, mache ich am Dienstag gern mit.",
     "listenQ": {
-      "stem": "Was macht Tim trotzdem?",
-      "correct": "Er geht laufen.",
+      "stem": "Warum geht Tim trotz Müdigkeit nach der Frühschicht noch laufen?",
+      "correct": "Weil er ohne Sport schnell Rückenschmerzen bekommt und dreimal pro Woche aktiv bleiben möchte.",
       "options": [
-        "Er geht laufen.",
-        "Er schläft.",
-        "Er liest ein Buch."
+        "Weil er ohne Sport schnell Rückenschmerzen bekommt und dreimal pro Woche aktiv bleiben möchte.",
+        "Weil er am Sonntag einen Marathon gewinnen muss.",
+        "Weil das Schwimmbad geschlossen ist."
       ],
-      "why": "يمارس الجري رغم ضيق الوقت."
+      "whyDe": "Er erklärt, dass er ohne Sport Rückenschmerzen bekommt und regelmäßig aktiv bleiben will.",
+      "why": "لأنه يصاب بآلام الظهر بدون رياضة ويريد الحفاظ على نشاطه ثلاث مرات أسبوعياً."
     },
-    "reading": {
-      "text": "Unser Team hat das Spiel verloren. Trotzdem sind wir zufrieden, denn wir haben gut zusammengearbeitet. Nächste Woche trainieren wir wieder.",
-      "q": {
-        "stem": "Warum ist das Team zufrieden?",
-        "correct": "Die Zusammenarbeit war gut.",
+    "listenQuestions": [
+      {
+        "stem": "Warum macht Sara bisher nach der Arbeit selten Sport?",
+        "correct": "Es fällt ihr allein schwer, sich zu motivieren.",
         "options": [
-          "Die Zusammenarbeit war gut.",
-          "Es hat gewonnen.",
-          "Das Training fällt aus."
+          "Es fällt ihr allein schwer, sich zu motivieren.",
+          "Sie hat eine schwere Knieverletzung.",
+          "Sie mag keine Parks."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Sara sagt, allein falle es ihr schwer, sich zu motivieren.",
+        "why": "تجد صعوبة في تحفيز نفسها للتمرين بمفردها."
+      },
+      {
+        "stem": "Was bietet Tim Sara für nächste Woche an?",
+        "correct": "Sie kann bei seiner entspannten Laufgruppe mitmachen und er leiht ihr seine alte Pulsuhr.",
+        "options": [
+          "Sie kann bei seiner entspannten Laufgruppe mitmachen und er leiht ihr seine alte Pulsuhr.",
+          "Er schenkt ihr ein teures Fahrrad.",
+          "Er meldet sie im Fitnessstudio an."
+        ],
+        "whyDe": "Er lädt sie zur Laufgruppe ein, schickt ihr den Treffpunkt und leiht ihr seine Pulsuhr.",
+        "why": "يدعوها لمجموعة الجري ويعيرها ساعة قياس النبض الخاصة به."
+      },
+      {
+        "stem": "Wann möchte Sara das Training ausprobieren?",
+        "correct": "Am Dienstag.",
+        "options": [
+          "Am Dienstag.",
+          "Heute Abend.",
+          "Erst nächsten Monat."
+        ],
+        "whyDe": "Am Ende sagt Sara: „mache ich am Dienstag gern mit.“",
+        "why": "وافقت على التجربة يوم الثلاثاء القادم."
       }
-    }
+    ],
+    "reading": {
+      "text": "Mannschaftssport oder Einzelsport? Zwei Meinungen aus dem Alltag\n\nIn einer Umfrage unserer Stadtzeitung haben wir Berufstätige gefragt, wie sie sich neben der Arbeit fit halten. Die Antworten zeigen: Es gibt nicht die eine perfekte Sportart, sondern unterschiedliche Bedürfnisse.\n\nAmir (31, Krankenpfleger) schwört auf Mannschaftssport: „Meiner Meinung nach ist Volleyball im Verein unschlagbar. Nach einer stressigen Woche freue ich mich auf meine Kollegen, wir lachen viel und feuern uns gegenseitig an. Selbst wenn wir ein Spiel verlieren, gehen wir trotzdem gut gelaunt nach Hause. Außerdem ist der feste Termin am Donnerstag ein tolles Argument gegen Ausreden.“\n\nLena (28, Informatikerin) sieht das etwas anders: „Ich verstehe Amirs Standpunkt, allerdings arbeite ich oft zu unregelmäßigen Zeiten. Deshalb passt Einzelsport wie Schwimmen oder Laufen viel besser zu mir. Ich kann mein Tempo selbst wählen, den Kopf frei bekommen und brauche keinen festen Spielplan. Wichtig ist am Ende nur, dass man eine Bewegung findet, die langfristig Spaß macht.“",
+      "q": {
+        "stem": "Was ist das gemeinsame Fazit der beiden Meinungen im Text?",
+        "correct": "Wichtig ist vor allem, eine Sportart zu finden, die zum Alltag passt und langfristig Spaß macht.",
+        "options": [
+          "Wichtig ist vor allem, eine Sportart zu finden, die zum Alltag passt und langfristig Spaß macht.",
+          "Nur Mannschaftssport ist gesund.",
+          "Einzelsport ist immer zu teuer."
+        ],
+        "whyDe": "Beide Ansätze funktionieren, entscheidend sind Alltagstauglichkeit und Freude.",
+        "why": "الأهم هو اختيار رياضة تناسب نمط الحياة وتمنح متعة للاستمرار على المدى الطويل."
+      },
+      "questions": [
+        {
+          "stem": "Welche Vorteile nennt Amir für Volleyball im Verein?",
+          "correct": "Gemeinschaft, gute Laune, gegenseitiges Anfeuern und ein fester Termin gegen Ausreden.",
+          "options": [
+            "Gemeinschaft, gute Laune, gegenseitiges Anfeuern und ein fester Termin gegen Ausreden.",
+            "Dass man nie verliert.",
+            "Dass man kein Training braucht."
+          ],
+          "whyDe": "Amir betont Gemeinschaft, Teamgeist und den festen wöchentlichen Termin.",
+          "why": "الصحبة وروح الفريق والتشجيع المتبادل والموعد الثابت الذي يمنع الأعذار."
+        },
+        {
+          "stem": "Warum bevorzugt Lena Einzelsportarten wie Schwimmen oder Laufen?",
+          "correct": "Sie arbeitet oft zu unregelmäßigen Zeiten und möchte ihr Tempo flexibel selbst bestimmen.",
+          "options": [
+            "Sie arbeitet oft zu unregelmäßigen Zeiten und möchte ihr Tempo flexibel selbst bestimmen.",
+            "Sie mag keine Menschen.",
+            "In ihrer Stadt gibt es keine Sporthalle."
+          ],
+          "whyDe": "Unregelmäßige Arbeitszeiten und Flexibilität beim Tempo sind ihre Hauptgründe.",
+          "why": "لأن أوقات عملها غير منتظمة وتفضل اختيار وقتها وسرعتها بحرية."
+        },
+        {
+          "stem": "Wie reagiert Amir, wenn seine Mannschaft ein Spiel verliert?",
+          "correct": "Sie gehen trotzdem gut gelaunt nach Hause.",
+          "options": [
+            "Sie gehen trotzdem gut gelaunt nach Hause.",
+            "Er gibt den Sport sofort auf.",
+            "Er streitet mit dem Schiedsrichter."
+          ],
+          "whyDe": "Im Text steht: „gehen wir trotzdem gut gelaunt nach Hause“.",
+          "why": "يعودون إلى البيت بمزاج جيد رغم الخسارة."
+        },
+        {
+          "stem": "Wie beginnt Lena ihre Antwort auf Amirs Meinung?",
+          "correct": "Höflich zustimmend mit Einschränkung („Ich verstehe Amirs Standpunkt, allerdings …“).",
+          "options": [
+            "Höflich zustimmend mit Einschränkung („Ich verstehe Amirs Standpunkt, allerdings …“).",
+            "Mit sehr harter Kritik.",
+            "Ohne ein eigenes Argument."
+          ],
+          "whyDe": "Sie würdigt zuerst seinen Standpunkt und ergänzt dann mit „allerdings“.",
+          "why": "تتفهم وجهة نظره أولاً ثم تستدرك بأدب باستخدام allerdings."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Bewegung trotz Schichtdienst: Fünf einfache Tipps für Pflegekräfte",
+        "text": "Wer im Krankenhaus im Schichtdienst arbeitet, legt zwar jeden Tag viele tausend Schritte zurück, leidet aber trotzdem häufig unter verspannten Schultern und Rückenschmerzen. Der Grund ist einfach: Schweres Heben und langes Stehen belasten den Körper einseitig.\n\nPhysiotherapeuten empfehlen deshalb gezielten Ausgleichssport statt extremem Leistungstraining. Erstens: Schon zweimal zwanzig Minuten Rückenschwimmen oder leichtes Krafttraining pro Woche stärken die tiefe Rumpfmuskulatur. Zweitens: Vor und nach kurzen Läufen sollte man sich fünf Minuten aufwärmen und dehnen, um Verletzungen zu vermeiden. Drittens: Wer mit einer Kollegin einen festen Termin vereinbart, hält viel leichter durch. Viertens: Lieber regelmäßig kurz trainieren als einmal im Monat bis zur völligen Erschöpfung!",
+        "questions": [
+          {
+            "stem": "Warum haben viele Pflegekräfte trotz vieler Schritte pro Tag Rückenschmerzen?",
+            "correct": "Weil schweres Heben und langes Stehen den Körper einseitig belasten.",
+            "options": [
+              "Weil schweres Heben und langes Stehen den Körper einseitig belasten.",
+              "Weil sie sich im Dienst gar nicht bewegen.",
+              "Weil sie zu viel schwimmen."
+            ],
+            "whyDe": "Einseitige körperliche Belastung führt zu Verspannungen und Rückenschmerzen.",
+            "why": "بسبب التحميل غير المتوازن على الجسم من الرفع الثقيل والوقوف الطويل."
+          },
+          {
+            "stem": "Was empfehlen Physiotherapeuten als idealen Ausgleich?",
+            "correct": "Zweimal zwanzig Minuten Rückenschwimmen oder leichtes Krafttraining pro Woche.",
+            "options": [
+              "Zweimal zwanzig Minuten Rückenschwimmen oder leichtes Krafttraining pro Woche.",
+              "Jeden Tag drei Stunden Extremsport.",
+              "Gar keinen Sport mehr zu machen."
+            ],
+            "whyDe": "Gezielter, moderater Ausgleichssport stärkt die Rumpfmuskulatur.",
+            "why": "السباحة على الظهر أو تمارين قوة خفيفة مرتين أسبوعياً."
+          },
+          {
+            "stem": "Warum sollte man sich vor und nach dem Sport aufwärmen und dehnen?",
+            "correct": "Um Verletzungen zu vermeiden.",
+            "options": [
+              "Um Verletzungen zu vermeiden.",
+              "Um schneller Muskelkater zu bekommen.",
+              "Um den Monatsbeitrag zu sparen."
+            ],
+            "whyDe": "Aufwärmen und Dehnen schützen vor Verletzungen.",
+            "why": "للوقاية من الإصابات الرياضية."
+          },
+          {
+            "stem": "Welche Trainingsstrategie funktioniert laut dem Text am besten?",
+            "correct": "Regelmäßig kurz trainieren statt selten bis zur völligen Erschöpfung.",
+            "options": [
+              "Regelmäßig kurz trainieren statt selten bis zur völligen Erschöpfung.",
+              "Einmal im Jahr an einem Marathon teilnehmen.",
+              "Nur allein ohne Plan trainieren."
+            ],
+            "whyDe": "Der letzte Tipp betont Regelmäßigkeit in kurzen Einheiten.",
+            "why": "التمرين المنتظم لفترات قصيرة أفضل من الإرهاق الشديد المتباعد."
+          }
+        ]
+      },
+      {
+        "title": "Der deutsche Sportverein: Mehr als nur Training",
+        "text": "In Deutschland gibt es fast neunzigtausend Sportvereine mit Millionen Mitgliedern – vom kleinen Dorffußballclub bis zum großen Turn- und Schwimmverein in der Großstadt. Im Vergleich zu privaten Fitnessstudios sind Sportvereine oft deutlich günstiger, weil viele Trainer und Organisatoren ehrenamtlich arbeiten.\n\nBesonders für Menschen, die neu in einer Stadt sind, ist ein Verein eine hervorragende Chance: Man verbessert nicht nur seine Fitness, sondern lernt Nachbarn kennen, übt ganz nebenbei Deutsch und erlebt echten Teamgeist. Fast jeder Verein bietet ein kostenloses Probetraining an – man kann also ohne Risiko vorbeischauen und ausprobieren, ob einem die Gruppe und die Sportart gefallen.",
+        "questions": [
+          {
+            "stem": "Warum sind deutsche Sportvereine meistens günstiger als private Fitnessstudios?",
+            "correct": "Weil viele Trainer und Organisatoren dort ehrenamtlich arbeiten.",
+            "options": [
+              "Weil viele Trainer und Organisatoren dort ehrenamtlich arbeiten.",
+              "Weil sie keine Sporthallen haben.",
+              "Weil man dort nur einmal im Jahr trainieren darf."
+            ],
+            "whyDe": "Ehrenamtliche Mitarbeit hält die Mitgliedsbeiträge niedrig.",
+            "why": "لأن كثيراً من المدربين والمنظمين يعملون تطوعياً."
+          },
+          {
+            "stem": "Wie kann man einen Sportverein risikofrei kennenlernen?",
+            "correct": "Über ein kostenloses Probetraining.",
+            "options": [
+              "Über ein kostenloses Probetraining.",
+              "Man muss sofort einen Zweijahresvertrag unterschreiben.",
+              "Man darf erst nach einer Prüfung mitmachen."
+            ],
+            "whyDe": "Fast jeder Verein bietet ein kostenloses Probetraining an.",
+            "why": "عن طريق حصة تجريبية مجانية (Probetraining)."
+          },
+          {
+            "stem": "Welchen sozialen Vorteil nennt der Text für Neuankömmlinge?",
+            "correct": "Man lernt Nachbarn kennen, übt Deutsch und erlebt Teamgeist.",
+            "options": [
+              "Man lernt Nachbarn kennen, übt Deutsch und erlebt Teamgeist.",
+              "Man bekommt kostenlose Laufschuhe.",
+              "Man braucht keine Sportkleidung."
+            ],
+            "whyDe": "Vereine fördern Kontakte, Sprachpraxis und Gemeinschaft.",
+            "why": "التعرف على الجيران وممارسة الألمانية وروح الفريق."
+          },
+          {
+            "stem": "Wie viele Sportvereine gibt es ungefähr in Deutschland?",
+            "correct": "Fast neunzigtausend.",
+            "options": [
+              "Fast neunzigtausend.",
+              "Ungefähr fünfhundert.",
+              "Nur in Großstädten etwa hundert."
+            ],
+            "whyDe": "Der erste Satz nennt fast neunzigtausend Sportvereine.",
+            "why": "قرابة تسعين ألف نادٍ رياضي."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Diskussion über Extremsportarten",
+        "text": "Moderator: Braucht man heute immer gefährlichere Extremsportarten? Was meinen Sie?\nAnruferin: Meiner Meinung nach sind Extremsportarten wie Freeclimbing oder Basejumping viel zu gefährlich. Ein kleiner Fehler kann schwere Verletzungen zur Folge haben, und am Ende müssen Rettungsteams ihr eigenes Leben riskieren.\nAnrufer: Da muss ich Ihnen teilweise widersprechen! Klar gibt es Risiken, allerdings bereiten sich seriöse Sportler jahrelang vor und kennen ihre Grenzen sehr genau. Trotzdem stimme ich Ihnen in einem Punkt zu: Für die meisten Menschen sind normale Sportarten wie Wandern oder Radfahren sicherer und genauso schön.",
+        "questions": [
+          {
+            "stem": "Welches Argument nennt die Anruferin gegen Extremsportarten?",
+            "correct": "Hohe Verletzungsgefahr und Risiko für Rettungsteams.",
+            "options": [
+              "Hohe Verletzungsgefahr und Risiko für Rettungsteams.",
+              "Sie sind zu langweilig.",
+              "Sie dauern nur fünf Minuten."
+            ],
+            "whyDe": "Sie warnt vor schweren Verletzungen und Gefahren für Rettungsteams.",
+            "why": "خطر الإصابات الشديدة وتعريض فرق الإنقاذ للخطر."
+          },
+          {
+            "stem": "Wie widerspricht der Anrufer der Anruferin?",
+            "correct": "Er sagt, seriöse Sportler bereiten sich jahrelang vor und kennen ihre Grenzen.",
+            "options": [
+              "Er sagt, seriöse Sportler bereiten sich jahrelang vor und kennen ihre Grenzen.",
+              "Er behauptet, es gebe gar keine Risiken.",
+              "Er findet Wandern gefährlich."
+            ],
+            "whyDe": "Er weist auf lange Vorbereitung und Risikobewusstsein hin.",
+            "why": "يوضح أن الرياضيين الجادين يتدربون لسنوات ويعرفون حدودهم."
+          },
+          {
+            "stem": "Worin stimmt der Anrufer ihr am Ende trotzdem zu?",
+            "correct": "Dass normale Sportarten für die meisten Menschen sicherer und genauso schön sind.",
+            "options": [
+              "Dass normale Sportarten für die meisten Menschen sicherer und genauso schön sind.",
+              "Dass man Sport ganz verbieten sollte.",
+              "Dass Radfahren zu teuer ist."
+            ],
+            "whyDe": "Er stimmt zu, dass Wandern oder Radfahren für die meisten sicherer sind.",
+            "why": "أن الرياضات العادية أكثر أماناً وممتعة بنفس القدر لأغلب الناس."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Einladung zum Probetraining im Sportverein",
+        "text": "Trainer: Hallo Rami, schön, dass du dich für unsere Volleyballgruppe interessierst! Hast du Lust, diesen Donnerstag um 19 Uhr zum kostenlosen Probetraining zu kommen?\nRami: Sehr gern! Ich habe zwar seit zwei Jahren nicht mehr gespielt, trotzdem möchte ich wieder regelmäßig anfangen. Was soll ich mitbringen?\nTrainer: Bring einfach Hallenschuhe mit heller Sohle, Sportkleidung und eine Wasserflasche mit. Einen Ball brauchst du nicht – ich gebe dir einen von unseren Vereinsbällen. Wir wärmen uns gemeinsam fünfzehn Minuten auf und spielen danach ganz entspannt.\nRami: Super, danke! Ich schicke dir morgen noch kurz eine Bestätigung.",
+        "questions": [
+          {
+            "stem": "Wann findet das kostenlose Probetraining statt?",
+            "correct": "Am Donnerstag um 19 Uhr.",
+            "options": [
+              "Am Donnerstag um 19 Uhr.",
+              "Am Sonntag um 10 Uhr.",
+              "Am Dienstag um 18 Uhr."
+            ],
+            "whyDe": "Der Trainer lädt für Donnerstag um 19 Uhr ein.",
+            "why": "يوم الخميس الساعة السابعة مساءً."
+          },
+          {
+            "stem": "Was muss Rami NICHT selbst mitbringen?",
+            "correct": "Einen Volleyball.",
+            "options": [
+              "Einen Volleyball.",
+              "Hallenschuhe mit heller Sohle.",
+              "Eine Wasserflasche."
+            ],
+            "whyDe": "Der Trainer gibt ihm einen Vereinsball.",
+            "why": "لا يحتاج إحضار كرة لأن المدرب سيعطيه كرة من النادي."
+          },
+          {
+            "stem": "Wie beginnt das Training laut dem Trainer?",
+            "correct": "Mit fünfzehn Minuten gemeinsamem Aufwärmen.",
+            "options": [
+              "Mit fünfzehn Minuten gemeinsamem Aufwärmen.",
+              "Sofort mit einem schweren Wettkampf.",
+              "Mit einer theoretischen Prüfung."
+            ],
+            "whyDe": "Sie wärmen sich zuerst fünfzehn Minuten gemeinsam auf.",
+            "why": "بإحماء مشترك لمدة خمس عشرة دقيقة."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Forumsbeitrag: Braucht man ein Fitnessstudio, um fit zu bleiben?",
+        "prompt": "اكتب رأيك في منتدى (65–85 كلمة) حول السؤال: هل نحتاج صالة جيم لنبقى لائقين بدنياً؟ استخدم `Meiner Meinung nach`, `deshalb`, `trotzdem`, و`allerdings`.",
+        "model": "Meiner Meinung nach braucht man kein teures Fitnessstudio, um fit und gesund zu bleiben. Im Park kann man kostenlos joggen, spazieren gehen oder einfache Übungen für den Rücken machen. Allerdings ist ein Studio im kalten Winter sehr praktisch, weil man dort unabhängig vom Wetter trainieren kann. Ich persönlich habe keinen Vertrag im Studio, trotzdem bewege ich mich viermal pro Woche mit dem Fahrrad und im Schwimmbad. Entscheidend ist nicht der Ort, sondern die regelmäßige Routine!",
+        "check": "إبداء رأي واضح · استخدام Meiner Meinung nach / allerdings / trotzdem / weil."
+      },
+      {
+        "title": "Zusage oder höfliche Absage auf eine Sporteinladung",
+        "prompt": "اكتب رداً قصيراً (55–75 كلمة) لصديق دعاك لسباق جري يوم السبت، واعتذر بأدب بسبب شيفت العمل واقترح موعداً بديلاً يوم الأحد، مع استخدام فعل بمفعولين (`leihen / mitbringen / schicken`).",
+        "model": "Lieber Lukas, vielen Dank für deine nette Einladung zum Stadtlauf am Samstag! Ich würde sehr gern mitmachen, leider habe ich am Samstagvormittag Frühdienst in der Klinik, deshalb muss ich diesmal absagen. Hättest du stattdessen am Sonntagnachmittag Zeit für eine gemeinsame Runde im Park? Ich kann dir dann auch endlich dein Buch mitbringen und dir die Fotos vom letzten Ausflug zeigen. Sag mir kurz Bescheid! Liebe Grüße, Nora",
+        "check": "شكر واعتذار بـ deshalb · اقتراح بديل · استخدام فعلين بمفعولين (dir dein Buch / dir die Fotos)."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Diskussion: Ist Sport im Beruf Pflicht oder Privatsache?",
+        "prompt": "تحدث لمدة دقيقة بوضوح: ابدأ برأيك (`Ich bin der Ansicht, dass …`), اعرض حجة مؤيدة، ثم استدرك بـ `trotzdem` أو `allerdings`، واختم بتوصية عملية.",
+        "model": "Ich bin der Ansicht, dass Sport zwar Privatsache bleiben sollte, aber Arbeitgeber trotzdem gute Angebote machen sollten. Wer zum Beispiel im Krankenhaus arbeitet, hat viel körperlichen Stress, deshalb helfen kostenlose Rückenkurs-Angebote enorm. Allerdings darf niemand zum Sport gezwungen werden, denn Bewegung macht nur Spaß, wenn man selbst motiviert ist.",
+        "check": "رأي واضح مع dass · استخدام trotzdem / deshalb / allerdings."
+      },
+      {
+        "title": "Kurzer Dialog: Sportausrüstung ausleihen (Dativ + Akkusativ)",
+        "prompt": "درّب نفسك بصوت عالٍ على 5 جمل طبيعية باستخدام المفعولين والضمائر (`Kannst du mir deinen Ball leihen? — Ja, ich leihe ihn dir gern!` / `Zeigst du mir die Übung? — Ich zeige sie dir sofort!`).",
+        "model": "Hallo Sami, ich habe meine Trinkflasche vergessen – kannst du mir kurz deine Ersatzflasche leihen? — Klar, ich leihe sie dir gern! — Super, danke! Und zeigst du mir nachher noch die neue Dehnübung für den Rücken? — Natürlich, ich zeige sie dir gleich nach dem Aufwärmen!",
+        "check": "ترتيب سليم لضميري Akkusativ قبل Dativ (sie dir / ihn dir)."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Sportart",
+      "form": "die Sportarten",
+      "ar": "نوع رياضة",
+      "example": "Welche Sportart macht dir am meisten Spaß: Schwimmen, Laufen oder Fußball?",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Mannschaftssportart",
+      "form": "die Mannschaftssportarten",
+      "ar": "رياضة جماعية",
+      "example": "Volleyball ist eine Mannschaftssportart, bei der Teamgeist zählt.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Einzelsport",
+      "form": "Sg.",
+      "ar": "رياضة فردية",
+      "example": "Beim Einzelsport wie Schwimmen oder Joggen trainiert man im eigenen Tempo.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Ausdauer",
+      "form": "Sg.",
+      "ar": "قدرة التحمل / اللياقة الهوائية",
+      "example": "Regelmäßiges Laufen verbessert die Ausdauer und stärkt das Herz.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Kraft",
+      "form": "die Kräfte",
+      "ar": "القوة العضلية / الطاقة",
+      "example": "Für Rücken und Gelenke ist ein leichtes Training für mehr Kraft sinnvoll.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Beweglichkeit",
+      "form": "Sg.",
+      "ar": "المرونة الجسدية",
+      "example": "Stretching und Yoga erhalten die Beweglichkeit im Alltag.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Training",
+      "form": "die Trainings",
+      "ar": "التدريب الرياضي",
+      "example": "Unser Fußballtraining findet jeden Dienstag und Donnerstag um 19 Uhr statt.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Fitnessstudio",
+      "form": "die Fitnessstudios",
+      "ar": "صالة ألعاب رياضية (جيم)",
+      "example": "Im Winter trainiere ich zweimal pro Woche im Fitnessstudio.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Sportplatz",
+      "form": "die Sportplätze",
+      "ar": "ملعب رياضي خارجي",
+      "example": "Sonntagmorgens treffen sich viele Nachbarn auf dem Sportplatz.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Sporthalle",
+      "form": "die Sporthallen",
+      "ar": "صالة رياضية مغطاة",
+      "example": "Bei starkem Regen verlegen wir das Training in die Sporthalle.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Schwimmbad",
+      "form": "die Schwimmbäder",
+      "ar": "حمام سباحة",
+      "example": "Nach dem Frühdienst gehe ich gern dreißig Minuten ins Schwimmbad.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Stadion",
+      "form": "die Stadien",
+      "ar": "استاد رياضي",
+      "example": "Am Samstag waren fünfzigtausend Fans im Stadion.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Mannschaft",
+      "form": "die Mannschaften",
+      "ar": "فريق رياضي",
+      "example": "Unsere Mannschaft hat zwar verloren, aber toll zusammengearbeitet.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Teamgeist",
+      "form": "Sg.",
+      "ar": "روح الفريق",
+      "example": "Ohne echten Teamgeist kann keine Mannschaft langfristig gewinnen.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Trainer",
+      "form": "die Trainer",
+      "ar": "المدرب",
+      "example": "Unser Trainer achtet sehr darauf, dass wir uns vor dem Spiel aufwärmen.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Schiedsrichter",
+      "form": "die Schiedsrichter",
+      "ar": "حكم المباراة",
+      "example": "Der Schiedsrichter hat die Entscheidung ruhig und fair erklärt.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Zuschauer",
+      "form": "die Zuschauer",
+      "ar": "متفرج / مشاهد",
+      "example": "Die Zuschauer jubelten laut, als das entscheidende Tor fiel.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Sportkleidung",
+      "form": "Sg.",
+      "ar": "ملابس رياضية",
+      "example": "Vergiss nicht, bequeme Sportkleidung und genug Wasser mitzubringen.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Laufschuh",
+      "form": "die Laufschuhe",
+      "ar": "حذاء جري",
+      "example": "Gute Laufschuhe schützen die Knie auf hartem Asphalt.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Umkleidekabine",
+      "form": "die Umkleidekabinen",
+      "ar": "غرفة تغيير الملابس",
+      "example": "Die Duschen befinden sich direkt neben der Umkleidekabine.",
+      "category": "Sportarten & Bewegung · أنواع الرياضة والحركة",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Wettkampf",
+      "form": "die Wettkämpfe",
+      "ar": "منافسة / بطولة رياضية",
+      "example": "Viele Menschen machen Sport für die Gesundheit, nicht für den Wettkampf.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Turnier",
+      "form": "die Turniere",
+      "ar": "دورة / بطولة",
+      "example": "Nächsten Monat organisiert unsere Klinik ein kleines Fußballturnier.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Leistung",
+      "form": "die Leistungen",
+      "ar": "الأداء / الإنجاز",
+      "example": "Die Trainerin lobte unsere starke Leistung in der zweiten Halbzeit.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Sieg",
+      "form": "die Siege",
+      "ar": "فوز / انتصار",
+      "example": "Nach dem überraschenden Sieg feierte das ganze Team gemeinsam.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Niederlage",
+      "form": "die Niederlagen",
+      "ar": "هزيمة / خسارة",
+      "example": "Auch aus einer bitteren Niederlage kann eine Mannschaft viel lernen.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Unentschieden",
+      "form": "die Unentschieden",
+      "ar": "تعادل",
+      "example": "Das spannende Spiel endete 2 zu 2 mit einem gerechten Unentschieden.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Tor",
+      "form": "die Tore",
+      "ar": "هدف (في كرة القدم)",
+      "example": "In der letzten Minute schoss unsere Stürmerin das entscheidende Tor.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Punkt",
+      "form": "die Punkte",
+      "ar": "نقطة",
+      "example": "Wir haben das Volleyballspiel mit zwei Punkten Vorsprung gewonnen.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Medaille",
+      "form": "die Medaillen",
+      "ar": "ميدالية",
+      "example": "Jeder Teilnehmer bekam nach dem Stadtlauf eine kleine Medaille.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Rekord",
+      "form": "die Rekorde",
+      "ar": "رقم قياسي",
+      "example": "Sie hat heute ihren persönlichen Rekord auf fünf Kilometern gebrochen.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Vorbild",
+      "form": "die Vorbilder",
+      "ar": "قدوة / مثل أعلى",
+      "example": "Für viele Kinder sind faire Sportler wichtige Vorbilder.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Regel",
+      "form": "die Regeln",
+      "ar": "قاعدة (لعبة/قانون)",
+      "example": "Fairplay bedeutet, alle Regeln ehrlich einzuhalten.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Verletzung",
+      "form": "die Verletzungen",
+      "ar": "إصابة رياضية",
+      "example": "Wegen einer Knieverletzung musste er vier Wochen pausieren.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Muskelkater",
+      "form": "Sg.",
+      "ar": "ألم عضلي بعد التمرين",
+      "example": "Nach dem ersten Training seit Monaten hatte ich starken Muskelkater.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Dehnung",
+      "form": "die Dehnungen",
+      "ar": "إطالة عضلية (تمدد)",
+      "example": "Eine kurze Dehnung nach dem Joggen entspannt die Beinmuskeln.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Kreislauf",
+      "form": "Sg.",
+      "ar": "الدورة الدموية",
+      "example": "Bewegung an der frischen Luft bringt den Kreislauf morgens in Schwung.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Stressabbau",
+      "form": "Sg.",
+      "ar": "تفريغ التوتر والضغط",
+      "example": "Für mich ist Schwimmen der wirksamste Stressabbau nach einer langen Schicht.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Risiko",
+      "form": "die Risiken",
+      "ar": "مخاطرة / خطر",
+      "example": "Extremsportarten sind zwar aufregend, aber sie haben auch hohe Risiken.",
+      "category": "Wettkampf & Leistung · المنافسة والأداء",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Meinung",
+      "form": "die Meinungen",
+      "ar": "رأي",
+      "example": "Meiner Meinung nach sollte jeder Mensch mindestens zweimal pro Woche Sport treiben.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Ansicht",
+      "form": "die Ansichten",
+      "ar": "وجهة نظر",
+      "example": "Ich bin der Ansicht, dass Gesundheit wichtiger ist als Medaillen.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Standpunkt",
+      "form": "die Standpunkte",
+      "ar": "موقف / رأي محدد",
+      "example": "Ich verstehe deinen Standpunkt, trotzdem sehe ich das etwas anders.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Argument",
+      "form": "die Argumente",
+      "ar": "حجة / دليل منطقي",
+      "example": "Das ist ein starkes Argument für Sport im Verein.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Grund",
+      "form": "die Gründe",
+      "ar": "سبب",
+      "example": "Der wichtigste Grund für mein Training ist ein gesunder Rücken.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Folge",
+      "form": "die Folgen",
+      "ar": "نتيجة / عاقبة",
+      "example": "Zu wenig Bewegung hat oft Rückenschmerzen und Müdigkeit zur Folge.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Zustimmung",
+      "form": "Sg.",
+      "ar": "موافقة / تأييد",
+      "example": "Ihr Vorschlag für eine Laufgruppe im Team bekam sofort große Zustimmung.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Kritik",
+      "form": "die Kritiken",
+      "ar": "نقد",
+      "example": "Konstruktive Kritik hilft uns, im Spiel noch besser zusammenzuarbeiten.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Kompromiss",
+      "form": "die Kompromisse",
+      "ar": "حل وسط",
+      "example": "Am Ende fanden wir einen fairen Kompromiss zwischen Spaß und Training.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Vorschlag",
+      "form": "die Vorschläge",
+      "ar": "اقتراح",
+      "example": "Dein Vorschlag, am Sonntag zusammen zu radeln, gefällt mir sehr.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Diskussion",
+      "form": "die Diskussionen",
+      "ar": "مناقشة",
+      "example": "In der Diskussion über Extremsport gab es sehr unterschiedliche Meinungen.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Erfahrung",
+      "form": "die Erfahrungen",
+      "ar": "خبرة / تجربة",
+      "example": "Meiner Erfahrung nach fällt Sport in einer Gruppe viel leichter.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Vergleich",
+      "form": "die Vergleiche",
+      "ar": "مقارنة",
+      "example": "Im Vergleich zum Fitnessstudio ist Joggen im Park kostenlos.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Unterschied",
+      "form": "die Unterschiede",
+      "ar": "فرق / اختلاف",
+      "example": "Was ist für dich der größte Unterschied zwischen Einzel- und Teamsport?",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Ausnahme",
+      "form": "die Ausnahmen",
+      "ar": "استثناء",
+      "example": "Ich trainiere fast jeden Dienstag – nur bei Krankheit mache ich eine Ausnahme.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Entscheidung",
+      "form": "die Entscheidungen",
+      "ar": "قرار",
+      "example": "Es war eine gute Entscheidung, mich im Schwimmverein anzumelden.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Begeisterung",
+      "form": "Sg.",
+      "ar": "حماس شديد",
+      "example": "Mit großer Begeisterung verfolgten die Fans das Finale.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Zweifel",
+      "form": "die Zweifel",
+      "ar": "شك",
+      "example": "Ohne Zweifel ist regelmäßige Bewegung gut für Körper und Psyche.",
+      "category": "Meinung & Diskussion · الرأي والنقاش",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "trainieren",
+      "form": "hat trainiert",
+      "ar": "يتدرب",
+      "example": "Sie trainiert dreimal pro Woche für den Zehn-Kilometer-Lauf.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "sich aufwärmen",
+      "form": "hat sich aufgewärmt",
+      "ar": "يقوم بالإحماء",
+      "example": "Vor jedem Spiel wärmen wir uns zehn Minuten gründlich auf.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "sich dehnen",
+      "form": "hat sich gedehnt",
+      "ar": "يقوم بتمارين الإطالة",
+      "example": "Nach dem Laufen dehne ich mich immer kurz, um Muskelkater zu vermeiden.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "sich bewegen",
+      "form": "hat sich bewegt",
+      "ar": "يتحرك / يمارس نشاطاً بدنياً",
+      "example": "Wer im Büro viel sitzt, sollte sich abends ausreichend bewegen.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "gewinnen",
+      "form": "hat gewonnen",
+      "ar": "يفوز",
+      "example": "Unsere Mannschaft hat das Spiel verdient mit 3 zu 1 gewonnen.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "verlieren",
+      "form": "hat verloren",
+      "ar": "يخسر",
+      "example": "Trotzdem wir heute verloren haben, war die Stimmung im Team super.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "sich verletzen",
+      "form": "hat sich verletzt",
+      "ar": "يُصاب",
+      "example": "Zum Glück hat sich bei dem Sturz niemand ernsthaft verletzt.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "aufgeben",
+      "form": "hat aufgegeben",
+      "ar": "يستسلم",
+      "example": "Auch wenn der Anfang schwer ist: Gib nicht sofort auf!",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "durchhalten",
+      "form": "hat durchgehalten",
+      "ar": "يصمد / يستمر حتى النهاية",
+      "example": "Es war sehr anstrengend, aber ich habe bis ins Ziel durchgehalten.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "zustimmen + Dat.",
+      "form": "hat zugestimmt",
+      "ar": "يوافق على رأي",
+      "example": "Da stimme ich dir vollkommen zu: Gesundheit geht immer vor!",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "widersprechen + Dat.",
+      "form": "hat widersprochen",
+      "ar": "يعارض / يخالف الرأي",
+      "example": "In diesem Punkt muss ich dir leider freundlich widersprechen.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "überzeugen",
+      "form": "hat überzeugt",
+      "ar": "يقنع",
+      "example": "Deine Argumente haben mich wirklich überzeugt!",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "begründen",
+      "form": "hat begründet",
+      "ar": "يعلل / يبرر رأيه بأسباب",
+      "example": "Im Gespräch sollte man seine Meinung immer kurz begründen.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "geben (Dat. + Akk.)",
+      "form": "hat gegeben",
+      "ar": "يعطي (شخصاً شيئاً)",
+      "example": "Ich gebe dem Kind den Ball. → Ich gebe ihn dem Kind.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "zeigen (Dat. + Akk.)",
+      "form": "hat gezeigt",
+      "ar": "يُري (شخصاً شيئاً)",
+      "example": "Der Trainer zeigt meinem Freund die richtige Übung.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "leihen (Dat. + Akk.)",
+      "form": "hat geliehen",
+      "ar": "يُقرض / يُعير (شخصاً شيئاً)",
+      "example": "Kannst du mir bitte deinen Tennisschläger leihen?",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "schenken (Dat. + Akk.)",
+      "form": "hat geschenkt",
+      "ar": "يهدي (شخصاً شيئاً)",
+      "example": "Wir schenken unserer Kollegin neue Laufschuhe zum Geburtstag.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "empfehlen (Dat. + Akk.)",
+      "form": "hat empfohlen",
+      "ar": "يوصي (شخصاً بشيء)",
+      "example": "Der Physiotherapeut empfiehlt mir leichtes Rückenschwimmen.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "erklären (Dat. + Akk.)",
+      "form": "hat erklärt",
+      "ar": "يشرح (لشخص شيئاً)",
+      "example": "Der Schiedsrichter erklärt den Spielern die neue Regel.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "schicken (Dat. + Akk.)",
+      "form": "hat geschickt",
+      "ar": "يرسل (لشخص شيئاً)",
+      "example": "Ich schicke dir gleich den Treffpunkt für unser Training.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "mitbringen (Dat. + Akk.)",
+      "form": "hat mitgebracht",
+      "ar": "يحضر معه (لشخص شيئاً)",
+      "example": "Bringst du mir bitte eine Flasche Wasser mit?",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "anfeuern",
+      "form": "hat angefeuert",
+      "ar": "يشجع (فريقاً/لاعباً)",
+      "example": "Am Streckenrand feuerten hunderte Zuschauer die Läufer an.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "sich anmelden",
+      "form": "hat sich angemeldet",
+      "ar": "يسجل نفسه (في نادٍ/سباق)",
+      "example": "Wir haben uns als Team für den Firmenlauf angemeldet.",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "mitmachen",
+      "form": "hat mitgemacht",
+      "ar": "يشارك / ينضم للنشاط",
+      "example": "Hast du Lust, am Sonntag bei unserer Wandergruppe mitzumachen?",
+      "category": "Verben · أفعال الرياضة والرأي والمفعولين",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "sportlich",
+      "form": "sportlicher",
+      "ar": "رياضي / نشيط بدنياً",
+      "example": "Auch wer nicht besonders sportlich ist, kann täglich zügig spazieren gehen.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "fit",
+      "form": "fitter · am fittesten",
+      "ar": "لائق بدنياً",
+      "example": "Durch das regelmäßige Radfahren bleibe ich das ganze Jahr fit.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "erschöpft",
+      "form": "Adjektiv",
+      "ar": "مُنهك / متعب جداً",
+      "example": "Nach dem Zehn-Kilometer-Lauf war ich erschöpft, aber sehr glücklich.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "fair",
+      "form": "fairer",
+      "ar": "عادل / نزيه (روح رياضية)",
+      "example": "Mir ist ein faires Spiel viel wichtiger als ein knapper Sieg.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "gefährlich",
+      "form": "gefährlicher",
+      "ar": "خطير",
+      "example": "Ohne Helm und gute Vorbereitung kann Klettern gefährlich sein.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "gesund",
+      "form": "gesünder · am gesündesten",
+      "ar": "صحي",
+      "example": "Schwimmen ist besonders gesund für die Gelenke und die Wirbelsäule.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "anstrengend",
+      "form": "anstrengender",
+      "ar": "مُجهد / شاق",
+      "example": "Das Training war anstrengend, trotzdem fühle ich mich jetzt wach und stark.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "gemeinsam",
+      "form": "Adjektiv/Adv.",
+      "ar": "معاً / بشكل مشترك",
+      "example": "Gemeinsam zu trainieren macht mehr Spaß und stärkt die Motivation.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "regelmäßig",
+      "form": "Adjektiv/Adv.",
+      "ar": "بانتظام",
+      "example": "Regelmäßig dreißig Minuten Bewegung senken Stress deutlich.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "deshalb",
+      "form": "Konjunktionaladverb",
+      "ar": "لذلك (نتيجة منطقية)",
+      "example": "Es regnet stark, deshalb trainieren wir heute in der Sporthalle.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "trotzdem",
+      "form": "Konjunktionaladverb",
+      "ar": "ومع ذلك (نتيجة غير متوقعة)",
+      "example": "Ich war nach dem Dienst müde, trotzdem bin ich zwanzig Minuten gejoggt.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "deswegen",
+      "form": "Konjunktionaladverb",
+      "ar": "لهذا السبب (= deshalb)",
+      "example": "Er hat eine Knieverletzung, deswegen kann er heute nicht mitspielen.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "allerdings",
+      "form": "Konjunktionaladverb",
+      "ar": "غير أن / لكن (استدراك)",
+      "example": "Das Fitnessstudio ist modern, allerdings ist der Monatsbeitrag ziemlich hoch.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "übrigens",
+      "form": "Adverb",
+      "ar": "بالمناسبة",
+      "example": "Übrigens: Nächsten Sonntag startet unsere neue Laufgruppe im Park!",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "meiner Meinung nach",
+      "form": "Redemittel",
+      "ar": "في رأيي",
+      "example": "Meiner Meinung nach sollte Schulsport vielfältiger sein.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "vollkommen",
+      "form": "Adverb",
+      "ar": "تماماً / بالكامل",
+      "example": "In diesem Punkt gebe ich dir vollkommen recht.",
+      "category": "Eigenschaften & Konnektoren · الصفات والروابط",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Laufgruppe",
+      "form": "die Laufgruppen",
+      "ar": "مجموعة جري",
+      "example": "In unserer Laufgruppe joggen Anfänger und Fortgeschrittene zusammen.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Wasserflasche",
+      "form": "die Wasserflaschen",
+      "ar": "زجاجة ماء",
+      "example": "Ich habe meine Wasserflasche zu Hause vergessen – kannst du mir etwas Wasser geben?",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Strecke",
+      "form": "die Strecken",
+      "ar": "مسار / مسافة السباق",
+      "example": "Die fünf Kilometer lange Strecke führt am Fluss entlang.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "خط النهاية / الهدف",
+      "example": "Nach 32 Minuten erreichte ich glücklich das Ziel.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Monatsbeitrag",
+      "form": "die Monatsbeiträge",
+      "ar": "الاشتراك الشهري (للنادي)",
+      "example": "Der Monatsbeitrag im Sportverein ist viel günstiger als im Fitnessstudio.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Halbzeit",
+      "form": "die Halbzeiten",
+      "ar": "شوط المباراة",
+      "example": "In der zweiten Halbzeit spielte unsere Mannschaft deutlich mutiger.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Pause",
+      "form": "die Pausen",
+      "ar": "استراحة بين الأشواط/التمارين",
+      "example": "Zwischen den Übungen machen wir jeweils sechzig Sekunden Pause.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Rücken",
+      "form": "die Rücken",
+      "ar": "الظهر",
+      "example": "Pflegekräfte sollten regelmäßig Übungen für einen starken Rücken machen.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Gelenk",
+      "form": "die Gelenke",
+      "ar": "مفصل",
+      "example": "Schwimmen und Radfahren schonen die Gelenke besonders gut.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "der Puls",
+      "form": "die Pulse",
+      "ar": "النبض",
+      "example": "Beim Ausdauertraining achte ich auf einen ruhigen, gleichmäßigen Puls.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Atmung",
+      "form": "Sg.",
+      "ar": "التنفس",
+      "example": "Eine ruhige Atmung hilft beim Laufen enorm.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Einladung",
+      "form": "die Einladungen",
+      "ar": "دعوة",
+      "example": "Danke für deine Einladung zum Volleyballspiel am Samstag!",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Zusage",
+      "form": "die Zusagen",
+      "ar": "تأكيد الحضور / الموافقة",
+      "example": "Bis Freitag brauche ich deine feste Zusage für das Turnier.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Absage",
+      "form": "die Absagen",
+      "ar": "اعتذار عن الحضور / إلغاء",
+      "example": "Bitte schick mir rechtzeitig eine Absage, falls du nicht kommen kannst.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "die Stimmung",
+      "form": "die Stimmungen",
+      "ar": "الجو العام / الحالة المعنوية",
+      "example": "Obwohl es regnete, war die Stimmung beim Stadtlauf großartig.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    },
+    {
+      "de": "das Fairplay",
+      "form": "Sg.",
+      "ar": "اللعب النظيف / الروح الرياضية",
+      "example": "Im Sport zählen Respekt und Fairplay mehr als jeder Pokal.",
+      "category": "Sportalltag · تفاصيل الرياضة اليومية",
+      "source": "Spektrum/A2-Themen · Kapitel 9"
+    }
+  ]
 }

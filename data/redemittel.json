@@ -1680,29 +1680,145 @@
     "A2-9": [
       {
         "id": "A2-9-red-0",
-        "use": "رأي",
-        "de": "Meiner Meinung nach …",
-        "example": "Meiner Meinung nach ist Bewegung wichtig."
+        "use": "إبداء الرأي بـ Meiner Meinung nach",
+        "de": "Meiner Meinung nach ist …",
+        "example": "Meiner Meinung nach ist regelmäßiger Sport der beste Ausgleich zum Schichtdienst.",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
       },
       {
         "id": "A2-9-red-1",
-        "use": "انتظام",
-        "de": "Ich versuche, … zu …",
-        "example": "Ich versuche, regelmäßig Sport zu machen."
+        "use": "تقديم وجهة نظر مع dass",
+        "de": "Ich bin der Ansicht, dass …",
+        "example": "Ich bin der Ansicht, dass Fairplay wichtiger ist als ein knapper Sieg.",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-2",
+        "use": "الموافقة الكاملة على الرأي",
+        "de": "Da stimme ich dir vollkommen zu!",
+        "example": "Sport in der Gruppe motiviert wirklich mehr – da stimme ich dir vollkommen zu!",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-3",
+        "use": "المعارضة بأدب واحترام",
+        "de": "Ich verstehe deinen Standpunkt, allerdings …",
+        "example": "Ich verstehe deinen Standpunkt, allerdings trainiere ich wegen meiner Arbeitszeiten lieber allein.",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-4",
+        "use": "الاعتراض المهذب على نقطة محددة",
+        "de": "In diesem Punkt muss ich dir leider widersprechen.",
+        "example": "In diesem Punkt muss ich dir leider widersprechen: Extremsport bleibt sehr riskant.",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-5",
+        "use": "الربط بنتيجة غير متوقعة",
+        "de": "… , trotzdem …",
+        "example": "Ich war nach dem Dienst ziemlich müde, trotzdem bin ich dreißig Minuten geschwommen.",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-6",
+        "use": "تقديم حجة قوية",
+        "de": "Ein starkes Argument dafür / dagegen ist, dass …",
+        "example": "Ein starkes Argument für den Sportverein ist, dass der Beitrag sehr günstig ist.",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-7",
+        "use": "دعوة صديق لنشاط رياضي",
+        "de": "Hast du Lust, am … mitzumachen?",
+        "example": "Hast du Lust, am Sonntagvormittag bei unserer Laufgruppe im Park mitzumachen?",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-8",
+        "use": "إعارة أو تقديم غرض (مفعولان)",
+        "de": "Ich leihe / bringe es dir gern mit.",
+        "example": "Du hast deinen Ball vergessen? Kein Problem, ich bringe ihn dir gern mit!",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
+      },
+      {
+        "id": "A2-9-red-9",
+        "use": "التشجيع على الاستمرار",
+        "de": "Gib nicht auf – du hältst das durch!",
+        "example": "Die letzten fünfhundert Meter schaffst du auch noch: Gib nicht auf!",
+        "source": "Spektrum/A2-Themen · Kapitel 9"
       }
     ],
     "A2-10": [
       {
         "id": "A2-10-red-0",
-        "use": "إعلان سكن",
-        "de": "Ich interessiere mich für Ihre Wohnung.",
-        "example": "Guten Tag, ich interessiere mich für Ihre Wohnung."
+        "use": "الاستفسار عن شقة في إعلان",
+        "de": "Ich interessiere mich sehr für die Wohnung in …",
+        "example": "Guten Tag, ich interessiere mich sehr für die helle Zweizimmerwohnung in der Schillerstraße.",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
       },
       {
         "id": "A2-10-red-1",
-        "use": "طلب موعد معاينة",
-        "de": "Wäre eine Besichtigung am … möglich?",
-        "example": "Wäre eine Besichtigung am Dienstag möglich?"
+        "use": "السؤال عن الإيجار والتكاليف الإضافية",
+        "de": "Wie hoch sind die Kaltmiete, die Nebenkosten und die Kaution?",
+        "example": "Könnten Sie mir bitte sagen, wie hoch die Nebenkosten und die Kaution sind?",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-2",
+        "use": "السؤال عن التجهيز والمطبخ",
+        "de": "Ist die Wohnung möbliert, und gibt es eine Einbauküche?",
+        "example": "Ist das Zimmer möbliert oder unmöbliert, und gehört eine Einbauküche zur Wohnung?",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-3",
+        "use": "طلب موعد معاينة شقة",
+        "de": "Wäre diese Woche ein Besichtigungstermin möglich?",
+        "example": "Hätten Sie am Donnerstag nach 16 Uhr Zeit für eine kurze Besichtigung?",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-4",
+        "use": "السؤال عن موعد السكن والعقد",
+        "de": "Ab wann ist die Wohnung frei, und ist der Mietvertrag unbefristet?",
+        "example": "Ab wann genau kann man einziehen, und handelt es sich um einen unbefristeten Vertrag?",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-5",
+        "use": "التخطيط لترتيب الأثاث (Wohin)",
+        "de": "Wohin stellen / legen / hängen wir …?",
+        "example": "Wohin stellen wir das Regal, und wohin hängen wir den Spiegel im Flur?",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-6",
+        "use": "وصف موقع الأثاث (Wo)",
+        "de": "… steht / liegt / hängt neben / auf / an / zwischen …",
+        "example": "Der Schreibtisch steht direkt vor dem Fenster, und der Teppich liegt unter dem Tisch.",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-7",
+        "use": "الإبلاغ عن عطل للمؤجر أو المشرف",
+        "de": "Leider funktioniert … nicht richtig / tropft …",
+        "example": "Guten Tag, leider tropft der Wasserhahn in der Küche – könnten Sie bitte den Hausmeister informieren?",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-8",
+        "use": "توثيق محضر الاستلام",
+        "de": "Wir sollten die Zählerstände und Schäden im Übergabeprotokoll notieren.",
+        "example": "Lass uns direkt bei der Übergabe alle Zählerstände fotografieren und im Protokoll festhalten.",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
+      },
+      {
+        "id": "A2-10-red-9",
+        "use": "تمنّي سكن سعيد بعد الانتقال",
+        "de": "Alles Gute in der neuen Wohnung!",
+        "example": "Herzlichen Glückwunsch zum Umzug – ich wünsche euch alles Gute in der neuen Wohnung!",
+        "source": "Spektrum/A2-Themen · Kapitel 10"
       }
     ],
     "A2-11": [

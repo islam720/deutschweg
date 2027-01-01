@@ -10,88 +10,2192 @@
       9,
       11
     ],
-    "rule": "Wechselpräpositionen: Wo? موقع ثابت أو حركة ضمن مكان → Dativ. Wohin? اتجاه إلى مكان/تغيير موقع → Akkusativ. stellen/legen/hängen (نضع) مع الاتجاه؛ stehen/liegen/hängen (توجد) مع الموقع. فرق einziehen/ausziehen/umziehen.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "أتقن لغة البحث عن شقة وعقد الإيجار في ألمانيا (`Kaltmiete / Warmmiete / Nebenkosten / Kaution / Kündigungsfrist`)، وسيطر تماماً على ثنائيات الأفعال المكانية (`stellen/stehen`, `legen/liegen`, `hängen/hängen`, `setzen/sitzen`) مع حروف الجر التسعة المتغيرة (`Wo? Dativ` مقابل `Wohin? Akkusativ`).",
+    "rule": "Wechselpräpositionen (in, an, auf, neben, vor, hinter, über, unter, zwischen): الموقع الثابت (Wo?) ← Dativ، والاتجاه/الحركة لتغيير الموقع (Wohin?) ← Akkusativ. أفعال الحركة المتعدية (stellen, legen, setzen, hängen — hat gehängt) تأخذ Akkusativ؛ وأفعال الثبات اللازمة (stehen, liegen, sitzen, hängen — hat gehangen) تأخذ Dativ. ميّز: umziehen (ينتقل لسكن آخر)، einziehen (يسكن الجديد)، ausziehen (يُخلي القديم).",
     "words": [
       {
-        "de": "die Wohnung, -en",
-        "ar": "شقة"
+        "de": "die Wohnungssuche",
+        "ar": "البحث عن شقة"
+      },
+      {
+        "de": "die Wohnungsanzeige",
+        "ar": "إعلان شقة للإيجار"
+      },
+      {
+        "de": "die Besichtigung",
+        "ar": "معاينة الشقة"
+      },
+      {
+        "de": "der Mietvertrag",
+        "ar": "عقد الإيجار"
+      },
+      {
+        "de": "die Kaltmiete",
+        "ar": "الإيجار الأساسي بدون فواتير/تدفئة"
+      },
+      {
+        "de": "die Warmmiete",
+        "ar": "الإيجار الشامل للتدفئة والتكاليف الإضافية"
       },
       {
         "de": "die Nebenkosten",
-        "ar": "تكاليف إضافية"
+        "ar": "التكاليف الإضافية (ماء/قمامة/تدفئة)"
       },
       {
-        "de": "der Umzug, Umzüge",
-        "ar": "انتقال سكن"
+        "de": "die Kaution",
+        "ar": "تأمين الشقة المسترد"
       },
       {
-        "de": "die Miete",
-        "ar": "إيجار"
+        "de": "der Vermieter",
+        "ar": "المؤجّر / صاحب الشقة"
+      },
+      {
+        "de": "die Vermieterin",
+        "ar": "المؤجّرة / صاحبة الشقة"
+      },
+      {
+        "de": "der Mieter",
+        "ar": "المستأجر"
+      },
+      {
+        "de": "die Wohngemeinschaft (WG)",
+        "ar": "سكن مشترك بين عدة أشخاص"
+      },
+      {
+        "de": "der Mitbewohner",
+        "ar": "زميل السكن"
+      },
+      {
+        "de": "die Kündigungsfrist",
+        "ar": "مهلة إخطار إنهاء عقد الإيجار"
+      },
+      {
+        "de": "die Hausordnung",
+        "ar": "لائحة نظام العمارة"
+      },
+      {
+        "de": "die Ruhezeit",
+        "ar": "أوقات الهدوء في المبنى"
+      },
+      {
+        "de": "der Hausmeister",
+        "ar": "مشرف الصيانة/بواب العمارة"
+      },
+      {
+        "de": "das Übergabeprotokoll",
+        "ar": "محضر استلام/تسليم الشقة"
+      },
+      {
+        "de": "der Stromzähler",
+        "ar": "عداد الكهرباء"
+      },
+      {
+        "de": "die Wohnfläche",
+        "ar": "مساحة السكن بالمتر المربع"
+      },
+      {
+        "de": "das Erdgeschoss",
+        "ar": "الطابق الأرضي"
+      },
+      {
+        "de": "das Dachgeschoss",
+        "ar": "الطابق العلوي تحت السقف"
+      },
+      {
+        "de": "das Stockwerk",
+        "ar": "طابق / دور"
+      },
+      {
+        "de": "der Aufzug",
+        "ar": "مصعد (أسانسير)"
+      },
+      {
+        "de": "das Treppenhaus",
+        "ar": "بير السلم / الدرج"
+      },
+      {
+        "de": "der Keller",
+        "ar": "القبو / المخزن السفلي"
+      },
+      {
+        "de": "der Balkon",
+        "ar": "شرفة / بلكونة"
+      },
+      {
+        "de": "der Flur",
+        "ar": "الممر / الطرقة الداخلية"
+      },
+      {
+        "de": "das Arbeitszimmer",
+        "ar": "غرفة مكتب/مذاكرة"
+      },
+      {
+        "de": "die Einbauküche (EBK)",
+        "ar": "مطبخ مجهز بالكامل"
+      },
+      {
+        "de": "der Altbau",
+        "ar": "مبنى قديم (أسقف عالية)"
+      },
+      {
+        "de": "der Neubau",
+        "ar": "مبنى حديث البناء"
+      },
+      {
+        "de": "die Heizung",
+        "ar": "التدفئة / الدفاية"
+      },
+      {
+        "de": "der Wasserhahn",
+        "ar": "صنبور الماء / الحنفية"
+      },
+      {
+        "de": "die Steckdose",
+        "ar": "مقبس كهرباء (فيشة الحائط)"
+      },
+      {
+        "de": "die Wand",
+        "ar": "حائط / جدار"
+      },
+      {
+        "de": "die Decke",
+        "ar": "سقف الغرفة / بطانية"
+      },
+      {
+        "de": "der Fußboden",
+        "ar": "أرضية الغرفة"
+      },
+      {
+        "de": "der Umzug",
+        "ar": "الانتقال إلى سكن جديد"
+      },
+      {
+        "de": "der Umzugskarton",
+        "ar": "كرتونة نقل الأثاث"
+      },
+      {
+        "de": "der Transporter",
+        "ar": "عربة نقل صغيرة (فان)"
+      },
+      {
+        "de": "die Umzugsfirma",
+        "ar": "شركة نقل أثاث"
+      },
+      {
+        "de": "die Einrichtung",
+        "ar": "الأثاث / التأثيث الداخلي"
+      },
+      {
+        "de": "das Regal",
+        "ar": "رف / مكتبة أرفف"
+      },
+      {
+        "de": "der Kleiderschrank",
+        "ar": "دولاب ملابس"
+      },
+      {
+        "de": "die Kommode",
+        "ar": "خزانة أدراج (كومودينو كبير)"
+      },
+      {
+        "de": "der Sessel",
+        "ar": "كرسي بذراعين مريح"
+      },
+      {
+        "de": "der Teppich",
+        "ar": "سجادة"
+      },
+      {
+        "de": "der Vorhang",
+        "ar": "ستارة"
+      },
+      {
+        "de": "die Stehlampe",
+        "ar": "أباجورة أرضية طويلة"
+      },
+      {
+        "de": "die Zimmerpflanze",
+        "ar": "نبتة منزلية"
+      },
+      {
+        "de": "die Fensterbank",
+        "ar": "عتبة الشباك الداخلية"
+      },
+      {
+        "de": "die Waschmaschine",
+        "ar": "غسالة ملابس"
+      },
+      {
+        "de": "das Werkzeug",
+        "ar": "أدوات صيانة / عدة"
+      },
+      {
+        "de": "die Bohrmaschine",
+        "ar": "شنيور / مثقاب"
+      },
+      {
+        "de": "der Nachsendeauftrag",
+        "ar": "طلب تحويل البريد للعنوان الجديد"
+      },
+      {
+        "de": "umziehen",
+        "ar": "ينتقل لسكن جديد"
+      },
+      {
+        "de": "einziehen",
+        "ar": "يسكن في شقة جديدة"
+      },
+      {
+        "de": "ausziehen",
+        "ar": "يُخلي الشقة القديمة"
+      },
+      {
+        "de": "besichtigen",
+        "ar": "يعاين شقة"
+      },
+      {
+        "de": "mieten",
+        "ar": "يستأجر"
+      },
+      {
+        "de": "vermieten",
+        "ar": "يؤجّر (صاحب الملك)"
+      },
+      {
+        "de": "kündigen",
+        "ar": "يُنهي عقد الإيجار"
+      },
+      {
+        "de": "einrichten",
+        "ar": "يؤثّث / يرتّب الشقة"
+      },
+      {
+        "de": "renovieren",
+        "ar": "يجدّد / يرمّم الشقة"
+      },
+      {
+        "de": "streichen",
+        "ar": "يدهن الحائط"
+      },
+      {
+        "de": "einpacken",
+        "ar": "يحزم / يعبّئ الأغراض في كراتين"
+      },
+      {
+        "de": "auspacken",
+        "ar": "يفرّغ الكراتين بعد الانتقال"
+      },
+      {
+        "de": "aufbauen",
+        "ar": "يركّب أثاثاً"
+      },
+      {
+        "de": "abbauen",
+        "ar": "يفكّ أثاثاً قبل النقل"
+      },
+      {
+        "de": "stellen (Wohin + Akk.)",
+        "ar": "يضع عمودياً (واقفاً)"
+      },
+      {
+        "de": "stehen (Wo + Dat.)",
+        "ar": "يوجد / يقف عمودياً"
+      },
+      {
+        "de": "legen (Wohin + Akk.)",
+        "ar": "يضع أفقياً (مسطحاً)"
+      },
+      {
+        "de": "liegen (Wo + Dat.)",
+        "ar": "يوجد موضوعاً أفقياً"
+      },
+      {
+        "de": "hängen (Wohin + Akk.)",
+        "ar": "يعلّق شيئاً (حركة)"
+      },
+      {
+        "de": "hängen (Wo + Dat.)",
+        "ar": "يكون معلقاً (ثبات)"
+      },
+      {
+        "de": "stecken",
+        "ar": "يدخل شيئاً داخل فتحة / يكون مغروساً"
+      },
+      {
+        "de": "lüften",
+        "ar": "يهوّي الغرفة (يفتح الشباك)"
+      },
+      {
+        "de": "heizen",
+        "ar": "يشغّل التدفئة"
+      },
+      {
+        "de": "reparieren",
+        "ar": "يصلح عطلاً"
       },
       {
         "de": "möbliert",
         "ar": "مفروش"
+      },
+      {
+        "de": "unmöbliert",
+        "ar": "غير مفروش"
+      },
+      {
+        "de": "hell",
+        "ar": "مضيء / مشمس"
+      },
+      {
+        "de": "dunkel",
+        "ar": "مظلم / قليل الإضاءة"
+      },
+      {
+        "de": "geräumig",
+        "ar": "فسيح / واسع"
+      },
+      {
+        "de": "eng",
+        "ar": "ضيق"
+      },
+      {
+        "de": "gemütlich",
+        "ar": "مريح ودافئ الجو"
+      },
+      {
+        "de": "zentral",
+        "ar": "مركزي (قريب من الوسط)"
+      },
+      {
+        "de": "ruhig",
+        "ar": "هادئ"
+      },
+      {
+        "de": "modern",
+        "ar": "عصري / حديث"
+      },
+      {
+        "de": "renovierungsbedürftig",
+        "ar": "يحتاج إلى تجديد/ترميم"
+      },
+      {
+        "de": "barrierefrei",
+        "ar": "بلا عوائق / مجهز بمصعد"
+      },
+      {
+        "de": "befristet",
+        "ar": "محدد المدة (عقد مؤقت)"
+      },
+      {
+        "de": "unbefristet",
+        "ar": "غير محدد المدة (عقد مفتوح)"
+      },
+      {
+        "de": "inklusive",
+        "ar": "شامل / متضمناً"
+      },
+      {
+        "de": "haustierfreundlich",
+        "ar": "يسمح بالحيوانات الأليفة"
+      },
+      {
+        "de": "der Schaden",
+        "ar": "ضرر / تلف"
+      },
+      {
+        "de": "der Schimmel",
+        "ar": "عفن الرطوبة"
+      },
+      {
+        "de": "die Reparatur",
+        "ar": "إصلاح / صيانة"
+      },
+      {
+        "de": "der Schlüssel",
+        "ar": "مفتاح"
+      },
+      {
+        "de": "die Klingel",
+        "ar": "جرس الباب"
+      },
+      {
+        "de": "das Namensschild",
+        "ar": "لافتة الاسم على الجرس/البريد"
+      },
+      {
+        "de": "der Stromanbieter",
+        "ar": "شركة مزوّد الكهرباء"
+      },
+      {
+        "de": "der Internetanschluss",
+        "ar": "وصلة الإنترنت المنزلي"
+      },
+      {
+        "de": "der Hinterhof",
+        "ar": "الفناء الخلفي للعمارة"
+      },
+      {
+        "de": "der Stellplatz",
+        "ar": "موقف سيارة مخصص للشقة"
+      },
+      {
+        "de": "das Haustier",
+        "ar": "حيوان أليف"
+      },
+      {
+        "de": "die Gehaltsabrechnung",
+        "ar": "كشف الراتب الشهري"
+      },
+      {
+        "de": "die Einweihungsparty",
+        "ar": "حفلة افتتاح السكن الجديد"
+      },
+      {
+        "de": "der Quadratmeter",
+        "ar": "متر مربع (m²)"
+      },
+      {
+        "de": "die Lage",
+        "ar": "الموقع (جغرافياً داخل المدينة)"
+      },
+      {
+        "de": "die Zwischenmiete",
+        "ar": "إيجار فرعي مؤقت"
       }
+    ],
+    "grammarSections": [
+      [
+        "Die 9 Wechselpräpositionen: Wo? (Dativ) vs. Wohin? (Akkusativ)",
+        "حروف الجر التسعة المتغيرة (`in, an, auf, neben, vor, hinter, über, unter, zwischen`) تحدد حالتها بسؤال واحد بسيط:\n• **`Wo?`** (أين يوجد الشيء بثبات؟) → **Dativ** (`auf dem Tisch`, `an der Wand`, `im Flur`).\n• **`Wohin?`** (إلى أين نضعه/نحركه؟) → **Akkusativ** (`auf den Tisch`, `an die Wand`, `in den Flur`).",
+        "Wo liegt der Teppich? — Unter dem Tisch (Dat.). | Wohin legst du den Teppich? — Unter den Tisch (Akk.)."
+      ],
+      [
+        "Verbenpaare im Präsens & Perfekt (stellen/stehen, legen/liegen, hängen)",
+        "انتبه لتصريف **Perfekt** بين الزوجين (المنتظم للحركة مقابل الشاذ للثبات!):\n• `stellen → hat gestellt` (Wohin + Akk.) vs. `stehen → hat gestanden` (Wo + Dat.)\n• `legen → hat gelegt` (Wohin + Akk.) vs. `liegen → hat gelegen` (Wo + Dat.)\n• `setzen → hat gesetzt` (Wohin + Akk.) vs. `sitzen → hat gesessen` (Wo + Dat.)\n• `hängen → hat gehängt` (يعلّق — Akk.) vs. `hängen → hat gehangen` (معلق — Dat.)",
+        "Ich habe das Bild an die Wand gehängt. (Akk.) → Das Bild hat jahrelang an der Wand gehangen. (Dat.)"
+      ],
+      [
+        "Bedeutungsunterschied: umziehen, einziehen, ausziehen",
+        "ثلاثة أفعال منفصلة أساسية مع **`sein`** في Perfekt:\n• **`umziehen`** (ينتقل من سكن لآخر: `Wir sind nach Köln umgezogen.`)\n• **`einziehen`** (يدخل للسكن الجديد + `in + Akk.`: `Wir ziehen am 1. Mai in die Wohnung ein.`)\n• **`ausziehen`** (يغادر السكن القديم + `aus + Dat.`: `Sie ist gestern aus der WG ausgezogen.`)",
+        "Am 30. April ziehen wir aus der alten Wohnung aus und am 1. Mai in die neue Wohnung ein."
+      ],
+      [
+        "Wohnungsanzeigen & Abkürzungen in Deutschland verstehen",
+        "في إعلانات الشقق الألمانية تظهر اختصارات ثابتة يجب معرفتها: **`2-Zi.-Whg.`** (شقة غرفتين)، **`60 m²`** (المساحة)، **`KM`** (`Kaltmiete`)، **`NK`** (`Nebenkosten`)، **`WM`** (`Warmmiete`)، **`KT`** (`Kaution`)، **`EBK`** (`Einbauküche`)، **`EG`** (`Erdgeschoss`)، **`DG`** (`Dachgeschoss`)، **`OG`** (`Obergeschoss`)، **`WG`** (`Wohngemeinschaft`).",
+        "Helle 2-Zi.-Whg., 58 m², 2. OG mit Aufzug, EBK, Balkon, KM 620 € + NK 140 €, KT 3 KM, ab 01.05. frei."
+      ],
+      [
+        "Relativsätze im Nominativ & Akkusativ (وصف الشقة بدقة — A2.2)",
+        "لوصف شقة أو أثاث بأسلوب ألماني طبيعي، نستخدم الجملة الموصولة (`der, die, das, die`) مع وضع **الفعل المصرف في نهاية الجملة الموصولة**. جنس الضمير يتبع الاسم الموصوف، وحالته تتبع دوره داخل الجملة الموصولة.",
+        "Das ist die Wohnung, die (Nom.) einen großen Balkon hat. | Der Schrank, den (Akk.) wir gestern aufgebaut haben, steht im Schlafzimmer."
+      ],
+      [
+        "Höfliche Anfragen & Mängelmeldung an den Vermieter",
+        "عند الاستفسار عن شقة أو الإبلاغ عن عطل للمؤجر استخدم جملاً مهذبة وواضحة: `Ich interessiere mich sehr für die Wohnung …`, `Wäre ein Besichtigungstermin möglich?`, `Leider funktioniert die Heizung / tropft der Wasserhahn …`, `Könnten Sie bitte den Hausmeister informieren?`",
+        "Sehr geehrter Herr Braun, leider tropft der Wasserhahn in der Küche. Könnten Sie bitte den Hausmeister vorbeischicken?"
+      ],
+      [
+        "Präpositionen bei Terminen & Fristen (ab, bis zum, innerhalb von)",
+        "في عقود الإيجار والانتقال نستخدم حروف الجر الزمنية الدقيقة: **`ab`** (ابتداءً من: `ab dem 1. April` / `ab sofort`), **`bis zum`** (حتى تاريخ: `bis zum 31. März`), **`seit`** (منذ + Dativ), **`vor`** (قبل + Dativ: `vor dem Einzug`).",
+        "Die Wohnung ist ab dem 1. Mai frei. | Den alten Vertrag müssen wir bis zum 31. Januar kündigen."
+      ]
+    ],
+    "verbTable": [
+      [
+        "umziehen",
+        "ist umgezogen",
+        "ينتقل لسكن جديد"
+      ],
+      [
+        "einziehen",
+        "ist eingezogen",
+        "يدخل السكن الجديد"
+      ],
+      [
+        "ausziehen",
+        "ist ausgezogen",
+        "يخلي السكن القديم"
+      ],
+      [
+        "besichtigen",
+        "hat besichtigt",
+        "يعاين شقة"
+      ],
+      [
+        "mieten",
+        "hat gemietet",
+        "يستأجر"
+      ],
+      [
+        "vermieten",
+        "hat vermietet",
+        "يؤجّر"
+      ],
+      [
+        "kündigen",
+        "hat gekündigt",
+        "ينهي عقد الإيجار"
+      ],
+      [
+        "einrichten",
+        "hat eingerichtet",
+        "يؤثّث الشقة"
+      ],
+      [
+        "renovieren",
+        "hat renoviert",
+        "يرمّم / يجدد"
+      ],
+      [
+        "streichen",
+        "hat gestrichen",
+        "يدهن الجدار"
+      ],
+      [
+        "einpacken",
+        "hat eingepackt",
+        "يعبئ الكراتين"
+      ],
+      [
+        "auspacken",
+        "hat ausgepackt",
+        "يفرغ الكراتين"
+      ],
+      [
+        "aufbauen",
+        "hat aufgebaut",
+        "يركب أثاثاً"
+      ],
+      [
+        "abbauen",
+        "hat abgebaut",
+        "يفك أثاثاً"
+      ],
+      [
+        "stellen",
+        "hat gestellt",
+        "يضع واقفاً (Akk.)"
+      ],
+      [
+        "stehen",
+        "hat gestanden",
+        "يقف/يوجد عمودياً (Dat.)"
+      ],
+      [
+        "legen",
+        "hat gelegt",
+        "يضع مسطحاً (Akk.)"
+      ],
+      [
+        "liegen",
+        "hat gelegen",
+        "يوجد مسطحاً (Dat.)"
+      ],
+      [
+        "setzen",
+        "hat gesetzt",
+        "يجلس (Akk.)"
+      ],
+      [
+        "sitzen",
+        "hat gesessen",
+        "يجلس (Dat.)"
+      ],
+      [
+        "hängen (Akk.)",
+        "hat gehängt",
+        "يعلّق شيئاً"
+      ],
+      [
+        "hängen (Dat.)",
+        "hat gehangen",
+        "يكون معلقاً"
+      ],
+      [
+        "stecken",
+        "hat gesteckt",
+        "يدخل/يكون مغروساً"
+      ],
+      [
+        "lüften",
+        "hat gelüftet",
+        "يهوّي الغرفة"
+      ],
+      [
+        "heizen",
+        "hat geheizt",
+        "يدفّئ الغرفة"
+      ],
+      [
+        "reparieren",
+        "hat repariert",
+        "يصلح عطلاً"
+      ],
+      [
+        "bohren",
+        "hat gebohrt",
+        "يثقب الحائط"
+      ],
+      [
+        "beschriften",
+        "hat beschriftet",
+        "يكتب علامة على الكرتونة"
+      ]
     ],
     "examples": [
       {
-        "de": "Ich stelle die Pflanze auf den Tisch.",
-        "ar": "أضع النبتة على الطاولة."
+        "de": "Ich stelle die grüne Zimmerpflanze auf die helle Fensterbank.",
+        "ar": "أضع النبتة المنزلية الخضراء على عتبة الشباك المضيئة."
       },
       {
-        "de": "Die Pflanze steht auf dem Tisch.",
-        "ar": "النبتة موجودة على الطاولة."
+        "de": "Die Zimmerpflanze steht schon auf der hellen Fensterbank.",
+        "ar": "النبتة المنزلية موضوعة بالفعل على عتبة الشباك المضيئة."
+      },
+      {
+        "de": "Ich habe das neue Bild an die weiße Wand gehängt.",
+        "ar": "علّقت اللوحة الجديدة على الحائط الأبيض."
+      },
+      {
+        "de": "Die Kaltmiete beträgt 550 Euro und die Nebenkosten liegen bei 120 Euro.",
+        "ar": "الإيجار الأساسي 550 يورو والتكاليف الإضافية 120 يورو."
+      },
+      {
+        "de": "Am 1. Mai ziehen wir in unsere neue Zweizimmerwohnung im zweiten Stock ein.",
+        "ar": "في الأول من مايو نسكن في شقتنا الجديدة ذات الغرفتين في الطابق الثاني."
+      },
+      {
+        "de": "Das ist die gemütliche Wohnung, die wir gestern besichtigt haben.",
+        "ar": "هذه هي الشقة المريحة التي عايناها بالأمس."
       }
     ],
     "quiz": [
       {
-        "stem": "Der Schlüssel liegt auf ___ Tisch.",
+        "stem": "Der Wohnungsschlüssel liegt auf ___ kleinen Kommode. (die Kommode)",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "dem"
+        ],
+        "whyDe": "„liegen“ antwortet auf „Wo?“ → Dativ feminin: die Kommode → auf der Kommode.",
+        "why": "الفعل liegen يدل على الثبات (Wo?) ← Dativ مؤنث: der Kommode."
+      },
+      {
+        "stem": "Ich lege den Schlüssel immer auf ___ kleine Kommode im Flur. (die Kommode)",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "den"
+        ],
+        "whyDe": "„legen“ antwortet auf „Wohin?“ → Akkusativ feminin: auf die Kommode.",
+        "why": "الفعل legen يدل على الحركة (Wohin?) ← Akkusativ مؤنث: die Kommode."
+      },
+      {
+        "stem": "Wir stellen das Bücherregal direkt neben ___ Fenster. (das Fenster)",
+        "correct": "das",
+        "options": [
+          "das",
+          "dem",
+          "den"
+        ],
+        "whyDe": "„stellen“ = Wohin? → Akkusativ neutral: neben das Fenster.",
+        "why": "stellen (Wohin?) يأخذ Akkusativ محايد: das Fenster."
+      },
+      {
+        "stem": "Das Bücherregal steht jetzt direkt neben ___ Fenster. (das Fenster)",
         "correct": "dem",
         "options": [
           "dem",
-          "den",
-          "der"
+          "das",
+          "den"
         ],
-        "why": "Wo? Dativ."
+        "whyDe": "„stehen“ = Wo? → Dativ neutral: neben dem Fenster.",
+        "why": "stehen (Wo?) يأخذ Dativ محايد: dem Fenster."
       },
       {
-        "stem": "Ich hänge das Bild an ___ Wand.",
+        "stem": "Ich hänge das große Bild an ___ Wand über das Sofa. (die Wand)",
         "correct": "die",
         "options": [
           "die",
           "der",
           "dem"
         ],
-        "why": "Wohin? Akkusativ مؤنث."
+        "whyDe": "„hängen“ (aktiv aufhängen, Wohin?) → Akkusativ: an die Wand.",
+        "why": "تعليق اللوحة حركة (Wohin?) ← Akkusativ: an die Wand."
+      },
+      {
+        "stem": "Der neue Spiegel hängt schon an ___ Wand im Flur. (die Wand)",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "whyDe": "„hängen“ (Zustand, Wo?) → Dativ: an der Wand.",
+        "why": "المرآة معلقة بثبات (Wo?) ← Dativ: an der Wand."
+      },
+      {
+        "stem": "Ich habe den runden Teppich gestern unter den Tisch ___. (legen)",
+        "correct": "gelegt",
+        "options": [
+          "gelegt",
+          "gelegen",
+          "gestellt"
+        ],
+        "whyDe": "„unter den Tisch“ (Akk.) braucht das transitive Verb „legen“ → Partizip II: „gelegt“.",
+        "why": "مع الحركة (unter den Tisch) نستخدم legen ← التصريف الثالث gelegt."
+      },
+      {
+        "stem": "Früher hat ein blauer Teppich unter dem Tisch ___. (liegen)",
+        "correct": "gelegen",
+        "options": [
+          "gelegen",
+          "gelegt",
+          "gestanden"
+        ],
+        "whyDe": "„unter dem Tisch“ (Dat.) braucht das Positionsverb „liegen“ → Partizip II: „gelegen“.",
+        "why": "مع الثبات (unter dem Tisch) نستخدم liegen ← التصريف الثالث gelegen."
+      },
+      {
+        "stem": "Wo hat das Bild vorher ___? (hängen, Wo?)",
+        "correct": "gehangen",
+        "options": [
+          "gehangen",
+          "gehängt",
+          "hängte"
+        ],
+        "whyDe": "Intransitives „hängen“ (Wo? Zustand) ist stark: „hat gehangen“.",
+        "why": "الفعل hängen بمعنى الثبات شاذ في Perfekt: hat gehangen."
+      },
+      {
+        "stem": "Wir haben die Lampe genau über den Esstisch ___. (hängen, Wohin?)",
+        "correct": "gehängt",
+        "options": [
+          "gehängt",
+          "gehangen",
+          "gelegt"
+        ],
+        "whyDe": "Transitives „hängen“ (Wohin? Aktion) ist regelmäßig: „hat gehängt“.",
+        "why": "الفعل hängen بمعنى الحركة (يعلّق) منتظم في Perfekt: hat gehängt."
+      },
+      {
+        "stem": "Am 1. April ___ wir endlich in die neue Wohnung eingezogen.",
+        "correct": "sind",
+        "options": [
+          "sind",
+          "haben",
+          "waren"
+        ],
+        "whyDe": "„einziehen“ (Ortswechsel) bildet das Perfekt mit „sein“: sind eingezogen.",
+        "why": "einziehen يأخذ sein في Perfekt: sind eingezogen."
+      },
+      {
+        "stem": "Bis Ende März müssen wir aus der alten Wohnung ___.",
+        "correct": "ausziehen",
+        "options": [
+          "ausziehen",
+          "einziehen",
+          "renovieren"
+        ],
+        "whyDe": "Eine alte Wohnung verlassen = „ausziehen aus + Dativ“.",
+        "why": "إخلاء السكن القديم = ausziehen aus + Dativ."
+      },
+      {
+        "stem": "Was bedeutet „Kaltmiete“ in einer deutschen Wohnungsanzeige?",
+        "correct": "Die Grundmiete ohne Heizung und Nebenkosten",
+        "options": [
+          "Die Grundmiete ohne Heizung und Nebenkosten",
+          "Die Miete inklusive Strom und Internet",
+          "Die Kaution für drei Monate"
+        ],
+        "whyDe": "Kaltmiete ist die reine Miete für die Wohnfläche ohne Nebenkosten/Heizung.",
+        "why": "Kaltmiete هي الإيجار الأساسي بدون التدفئة والتكاليف الإضافية."
+      },
+      {
+        "stem": "Wie hoch darf die Kaution für eine Wohnung in Deutschland gesetzlich höchstens sein?",
+        "correct": "Maximal drei Kaltmieten",
+        "options": [
+          "Maximal drei Kaltmieten",
+          "Maximal zehn Warmmieten",
+          "Mindestens sechs Kaltmieten"
+        ],
+        "whyDe": "Nach deutschem Mietrecht beträgt die Kaution maximal drei Nettokaltmieten.",
+        "why": "وفق القانون الألماني لا يجوز أن يتجاوز التأمين ثلاث مرات الإيجار الأساسي (3 Kaltmieten)."
+      },
+      {
+        "stem": "Wofür steht die Abkürzung „EBK“ in einer Wohnungsanzeige?",
+        "correct": "Einbauküche",
+        "options": [
+          "Einbauküche",
+          "Erdgeschoss-Balkon",
+          "Elektrische Klingel"
+        ],
+        "whyDe": "EBK bedeutet „Einbauküche“ (Küche mit Geräten/Schränken ist bereits vorhanden).",
+        "why": "الاختصار EBK يعني مطبخ مجهز (Einbauküche)."
+      },
+      {
+        "stem": "Was hält man bei der Schlüsselübergabe im „Übergabeprotokoll“ fest?",
+        "correct": "Zählerstände, Schlüsselanzahl und eventuelle Schäden",
+        "options": [
+          "Zählerstände, Schlüsselanzahl und eventuelle Schäden",
+          "Nur die Namen der Nachbarn",
+          "Das Lieblingsrezept des Vermieters"
+        ],
+        "whyDe": "Das Übergabeprotokoll dokumentiert Zählerstände, Schlüssel und vorhandene Mängel.",
+        "why": "محضر الاستلام يوثق قراءات العدادات وعدد المفاتيح وأي عيوب موجودة قبل السكن."
+      },
+      {
+        "stem": "Wie verhindert man im Winter am besten Schimmel an den Wänden?",
+        "correct": "Durch regelmäßiges kurzes Stoßlüften und richtiges Heizen",
+        "options": [
+          "Durch regelmäßiges kurzes Stoßlüften und richtiges Heizen",
+          "Die Fenster den ganzen Winter nie öffnen",
+          "Die Heizung komplett ausschalten"
+        ],
+        "whyDe": "Kurzes, kräftiges Stoßlüften lässt feuchte Luft entweichen und schützt vor Schimmel.",
+        "why": "التهوية السريعة المنتظمة مع التدفئة المناسبة تمنع العفن (Schimmel)."
+      },
+      {
+        "stem": "Das ist die helle Wohnung, ___ einen großen Südbalkon hat.",
+        "correct": "die",
+        "options": [
+          "die",
+          "der",
+          "das"
+        ],
+        "whyDe": "Relativpronomen für „die Wohnung“ im Nominativ feminin → „die“.",
+        "why": "ضمير الوصل لـ die Wohnung في حالة الفاعل (Nominativ) هو die."
+      },
+      {
+        "stem": "Der große Kleiderschrank, ___ wir gestern aufgebaut haben, passt perfekt.",
+        "correct": "den",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "whyDe": "„aufbauen“ verlangt Akkusativ, „der Kleiderschrank“ ist maskulin → „den“.",
+        "why": "الفعل aufbauen يأخذ Akkusativ وder Kleiderschrank مذكر ← den."
+      },
+      {
+        "stem": "Das WG-Zimmer kostet 460 Euro ___ Nebenkosten und Internet.",
+        "correct": "inklusive",
+        "options": [
+          "inklusive",
+          "befristet",
+          "unmöbliert"
+        ],
+        "whyDe": "„inklusive“ bedeutet, dass Nebenkosten im Preis bereits enthalten sind.",
+        "why": "inklusive تعني «شاملاً» التكاليف الإضافية في السعر."
+      },
+      {
+        "stem": "Vor dem Umzug haben wir den großen Schrank abgebaut und in der neuen Wohnung wieder ___.",
+        "correct": "aufgebaut",
+        "options": [
+          "aufgebaut",
+          "eingepackt",
+          "gekündigt"
+        ],
+        "whyDe": "Gegenteil von „abbauen“ (zerlegen) ist „aufbauen“ (montieren).",
+        "why": "عكس abbauen (يفك) هو aufbauen (يركّب)."
+      },
+      {
+        "stem": "Den alten Mietvertrag muss man schriftlich und drei Monate vor dem Auszug ___.",
+        "correct": "kündigen",
+        "options": [
+          "kündigen",
+          "vermieten",
+          "lüften"
+        ],
+        "whyDe": "Einen Mietvertrag offiziell beenden = „kündigen“.",
+        "why": "إنهاء عقد الإيجار رسمياً يسمى kündigen."
+      },
+      {
+        "stem": "Der Sessel steht genau ___ dem Regal und dem Fenster.",
+        "correct": "zwischen",
+        "options": [
+          "zwischen",
+          "auf",
+          "über"
+        ],
+        "whyDe": "Position in der Mitte von zwei Objekten (Wo? Dativ) → „zwischen“.",
+        "why": "الموقع بين شيئين يأخذ حرف الجر zwischen + Dativ."
+      },
+      {
+        "stem": "Wenn der Wasserhahn in der Küche tropft, informiert man am besten ___.",
+        "correct": "den Hausmeister oder Vermieter",
+        "options": [
+          "den Hausmeister oder Vermieter",
+          "die Umzugsfirma",
+          "den Stromanbieter"
+        ],
+        "whyDe": "Für Reparaturen in der Mietwohnung sind Vermieter oder Hausmeister zuständig.",
+        "why": "المسؤول عن إصلاح أعطال الشقة هو مشرف العمارة (Hausmeister) أو المؤجر."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Umzug hat nur einen Tag gedauert.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "„der Umzug“ ist maskulin (Plural: die Umzüge).",
+        "why": "der Umzug مذكر وجمعه die Umzüge."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Kaution wird nach dem Auszug zurückgezahlt.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "Alle Nomen auf „-tion“ sind feminin: die Kaution.",
+        "why": "كل الأسماء المنتهية بـ -tion مؤنثة دائماً: die Kaution."
+      },
+      {
+        "stem": "Welcher Artikel ist richtig? „___ Erdgeschoss hat direkten Zugang zum Garten.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "„das Erdgeschoss“ übernimmt den Artikel von „das Geschoss“ (neutral).",
+        "why": "تأخذ أداة الجزء الأخير das Geschoss ← محايد."
+      },
+      {
+        "stem": "Die neue Wohnung ist schon ab ___ 1. Mai bezugsfrei.",
+        "correct": "dem",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "whyDe": "„ab“ steht bei Datumsangaben mit Dativ maskulin: „ab dem 1. Mai“.",
+        "why": "مع التاريخ بعد ab نستخدم Dativ المذكر: ab dem 1. Mai."
       }
     ],
-    "speaking": "صف شقتك الحالية وكيف تحب ترتيب الأثاث.",
-    "writing": "اكتب استفسارًا عن شقة مع سؤال حول الإيجار والتكاليف.",
-    "model": "Guten Tag, ich interessiere mich für die Wohnung. Wie hoch sind die Miete und die Nebenkosten? Ist die Wohnung möbliert?",
-    "listening": "Die Wohnung hat zwei Zimmer. Sie kostet 550 Euro kalt. Die Nebenkosten betragen 90 Euro.",
+    "speaking": "صف شقتك الحالية أو الشقة التي تحلم بها لمدة 90 ثانية: الغرف، الطابق، المزايا، وكيف رتبت الأثاث مستخدماً 4 جمل صحيحة بـ `stellen/stehen`, `legen/liegen`, `hängen` وحروف الجر المتغيرة (`an, auf, neben, zwischen, über`).",
+    "writing": "اكتب رسالة استفسار احترافية (70–95 كلمة) لمؤجّر شقة أعجبتك في إعلان: عرّف بنفسك ومهنتك، اسأل عن الإيجار الشامل (`Warmmiete / Nebenkosten`), وجود مطبخ (`EBK`), وتاريخ الانتقال، واطلب موعد معاينة (`Besichtigungstermin`).",
+    "model": "Sehr geehrte Frau Weber, ich habe Ihre Anzeige für die helle Zweizimmerwohnung im zweiten Stock gelesen und interessiere mich sehr dafür. Ich bin 28 Jahre alt, arbeite unbefristet als Krankenpfleger in der Stadtklinik und bin ruhiger Nichtraucher ohne Haustiere. Könnten Sie mir bitte kurz sagen, ob die Heizkosten schon in den Nebenkosten von 130 Euro enthalten sind und ob die Wohnung über eine Einbauküche verfügt? Außerdem möchte ich gern fragen, ob ein Besichtigungstermin diese Woche nachmittags möglich wäre. Meine Gehaltsabrechnungen bringe ich selbstverständlich mit. Mit freundlichen Grüßen, Youssef Farid",
+    "listening": "Telefongespräch über eine Wohnungsbesichtigung:\nVermieter: Guten Tag, hier spricht Herr Lindner. Sie haben mir wegen der Zweizimmerwohnung in der Schillerstraße geschrieben.\nInteressentin: Guten Tag, Herr Lindner! Vielen Dank für Ihren Rückruf! Die Wohnung klingt wirklich toll. Darf ich kurz nach den Kosten fragen? In der Anzeige standen 550 Euro kalt.\nVermieter: Genau, die Kaltmiete beträgt 550 Euro, und dazu kommen 110 Euro Nebenkosten für Wasser, Hausreinigung und Heizung – also 660 Euro warm. Strom und Internet melden Sie selbst an. Die Kaution sind zwei Kaltmieten.\nInteressentin: Verstanden, das passt sehr gut in mein Budget! Ist die Wohnung möbliert oder unmöbliert?\nVermieter: Sie ist unmöbliert, aber eine gepflegte Einbauküche ist schon drin. Hätten Sie am Donnerstag um 17 Uhr Zeit für eine Besichtigung?",
     "listenQ": {
-      "stem": "Wie hoch sind die Nebenkosten?",
-      "correct": "90 Euro.",
+      "stem": "Wie hoch ist die monatliche Warmmiete der Wohnung?",
+      "correct": "660 Euro (550 Euro kalt plus 110 Euro Nebenkosten).",
       "options": [
-        "90 Euro.",
-        "550 Euro.",
-        "640 Euro."
+        "660 Euro (550 Euro kalt plus 110 Euro Nebenkosten).",
+        "550 Euro inklusive Strom und Internet.",
+        "110 Euro pro Woche."
       ],
-      "why": "التكاليف الإضافية 90 يورو."
+      "whyDe": "Herr Lindner rechnet vor: 550 € Kaltmiete + 110 € Nebenkosten = 660 € Warmmiete.",
+      "why": "الإيجار الشامل 660 يورو (550 أساسياً + 110 تكاليف إضافية)."
     },
-    "reading": {
-      "text": "Das WG-Zimmer ist ab April frei. Es kostet 460 Euro inklusive Nebenkosten. Haustiere sind nicht erlaubt.",
-      "q": {
-        "stem": "Sind Nebenkosten im Preis enthalten?",
-        "correct": "Ja.",
+    "listenQuestions": [
+      {
+        "stem": "Welche Kosten muss die Mieterin zusätzlich selbst anmelden?",
+        "correct": "Strom und Internet.",
         "options": [
-          "Ja.",
-          "Nein.",
-          "Nur im Winter."
+          "Strom und Internet.",
+          "Wasser und Heizung.",
+          "Hausreinigung."
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Strom und Internet meldet man selbst an.",
+        "why": "الكهرباء والإنترنت تسجل لهما المستأجرة بنفسها."
+      },
+      {
+        "stem": "Was gilt für die Ausstattung der Wohnung?",
+        "correct": "Sie ist unmöbliert, hat aber bereits eine gepflegte Einbauküche.",
+        "options": [
+          "Sie ist unmöbliert, hat aber bereits eine gepflegte Einbauküche.",
+          "Sie ist komplett möbliert ohne Küche.",
+          "Sie hat kein Badezimmer."
+        ],
+        "whyDe": "Sie ist unmöbliert mit vorhandener Einbauküche.",
+        "why": "الشقة غير مفروشة لكن بها مطبخ مجهز بحالة جيدة."
+      },
+      {
+        "stem": "Wann schlägt Herr Lindner den Besichtigungstermin vor?",
+        "correct": "Am Donnerstag um 17 Uhr.",
+        "options": [
+          "Am Donnerstag um 17 Uhr.",
+          "Am Montag um 9 Uhr.",
+          "Am Samstagabend."
+        ],
+        "whyDe": "Er fragt nach Donnerstag um 17 Uhr.",
+        "why": "يوم الخميس الساعة الخامسة مساءً."
       }
-    }
+    ],
+    "reading": {
+      "text": "Checkliste für den Umzug in Deutschland: Stressfrei in die neue Wohnung\n\nEndlich ist der neue Mietvertrag unterschrieben! Damit der Umzug ohne Chaos klappt, hilft eine klare Checkliste. Vier bis sechs Wochen vor dem Umzugstag sollte man den alten Mietvertrag rechtzeitig gekündigt haben, einen Transporter oder eine Umzugsfirma reservieren und beim neuen Internetanbieter den Anschluss bestellen – denn auf einen Technikertermin wartet man oft mehrere Wochen.\n\nAm Tag der Schlüsselübergabe ist das Übergabeprotokoll besonders wichtig: Gemeinsam mit dem Vermieter prüft man alle Räume, notiert eventuelle Schäden an Wänden oder Fußböden und liest die Stände von Strom-, Wasser- und Heizungszähler ab. So vermeidet man später Missverständnisse bei der Rückzahlung der Kaution. Direkt nach dem Einzug klebt man seinen Namen an Klingel und Briefkasten, richtet einen Nachsendeauftrag bei der Post ein und meldet die neue Adresse innerhalb von zwei Wochen beim Bürgeramt an.",
+      "q": {
+        "stem": "Warum sollte man den Internetanschluss schon Wochen vor dem Umzug bestellen?",
+        "correct": "Weil man auf einen Technikertermin oft mehrere Wochen warten muss.",
+        "options": [
+          "Weil man auf einen Technikertermin oft mehrere Wochen warten muss.",
+          "Weil es sonst verboten ist einzuziehen.",
+          "Weil der Vermieter sonst die Kaution behält."
+        ],
+        "whyDe": "Im ersten Absatz wird auf lange Wartezeiten für Technikertermine hingewiesen.",
+        "why": "لأن موعد الفني قد يستغرق عدة أسابيع."
+      },
+      "questions": [
+        {
+          "stem": "Was dokumentiert man im Übergabeprotokoll am Tag der Schlüsselübergabe?",
+          "correct": "Eventuelle Schäden sowie die Stände von Strom-, Wasser- und Heizungszähler.",
+          "options": [
+            "Eventuelle Schäden sowie die Stände von Strom-, Wasser- und Heizungszähler.",
+            "Nur die Farbe der Vorhänge.",
+            "Die Preise aller neuen Möbel."
+          ],
+          "whyDe": "Schäden und Zählerstände werden gemeinsam schriftlich festgehalten.",
+          "why": "أي أعطال/أضرار موجودة وقراءات عدادات الكهرباء والماء والتدفئة."
+        },
+        {
+          "stem": "Wobei hilft ein sorgfältiges Übergabeprotokoll später?",
+          "correct": "Es vermeidet Missverständnisse bei der Rückzahlung der Kaution.",
+          "options": [
+            "Es vermeidet Missverständnisse bei der Rückzahlung der Kaution.",
+            "Es ersetzt den Mietvertrag.",
+            "Es senkt die Kaltmiete."
+          ],
+          "whyDe": "Durch klare Dokumentation gibt es beim Auszug keinen Streit um alte Schäden.",
+          "why": "يمنع أي خلافات لاحقاً عند استرداد مبلغ التأمين (Kaution)."
+        },
+        {
+          "stem": "Was sollte man direkt nach dem Einzug an Klingel und Briefkasten tun?",
+          "correct": "Seinen Namen ordentlich anbringen.",
+          "options": [
+            "Seinen Namen ordentlich anbringen.",
+            "Einen Schlüssel dort liegen lassen.",
+            "Die Hausordnung abnehmen."
+          ],
+          "whyDe": "Name an Klingel und Briefkasten ist nötig, damit Post ankommt.",
+          "why": "وضع الاسم بوضوح على الجرس وصندوق البريد لتصل الخطابات."
+        },
+        {
+          "stem": "Innerhalb welcher Frist meldet man sich nach dem Einzug beim Bürgeramt an?",
+          "correct": "Innerhalb von zwei Wochen.",
+          "options": [
+            "Innerhalb von zwei Wochen.",
+            "Innerhalb von sechs Monaten.",
+            "Erst nach einem Jahr."
+          ],
+          "whyDe": "Der letzte Satz nennt die Zwei-Wochen-Frist beim Bürgeramt.",
+          "why": "خلال أسبوعين من تاريخ الانتقال."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "WG-Zimmer oder eigene Wohnung? Erfahrungen aus der Praxis",
+        "text": "Wer neu in eine deutsche Stadt zieht, steht oft vor der Wahl: eine eigene kleine Wohnung oder ein Zimmer in einer Wohngemeinschaft (WG)? Ein WG-Zimmer ist meistens sofort günstiger – oft zahlt man zwischen 400 und 550 Euro inklusive Nebenkosten, Strom und WLAN. Außerdem ist das Zimmer häufig schon teilmöbliert, und man hat sofort Mitbewohner, mit denen man Deutsch sprechen und die Stadt entdecken kann.\n\nEine eigene Wohnung kostet zwar mehr Kaution, Miete und eigene Verträge für Strom und Internet, bietet aber maximale Ruhe und Privatsphäre – besonders wichtig für Menschen im Schichtdienst, die auch tagsüber ungestört schlafen müssen. Viele Neuankömmlinge starten deshalb die ersten sechs Monate in einer WG zur Zwischenmiete und suchen danach in Ruhe ihre eigene Wohnung.",
+        "questions": [
+          {
+            "stem": "Welche Vorteile bietet ein WG-Zimmer für Neuankömmlinge?",
+            "correct": "Niedrigere All-inclusive-Kosten, oft Möbel vorhanden und direkte soziale Kontakte.",
+            "options": [
+              "Niedrigere All-inclusive-Kosten, oft Möbel vorhanden und direkte soziale Kontakte.",
+              "Gar keine Hausordnung.",
+              "Kein Bedarf an Anmeldung."
+            ],
+            "whyDe": "WG-Zimmer sind günstiger und erleichtern soziale Kontakte und Sprachpraxis.",
+            "why": "تكلفة شاملة أقل وغالباً شبه مفروش وتواصل مباشر لممارسة الألمانية."
+          },
+          {
+            "stem": "Warum bevorzugen viele Menschen im Schichtdienst irgendwann eine eigene Wohnung?",
+            "correct": "Wegen maximaler Ruhe und Privatsphäre, besonders zum Schlafen am Tag.",
+            "options": [
+              "Wegen maximaler Ruhe und Privatsphäre, besonders zum Schlafen am Tag.",
+              "Weil WGs in Deutschland verboten sind.",
+              "Weil sie keine Fenster möchten."
+            ],
+            "whyDe": "Ungestörter Schlaf nach Nachtschichten ist in einer eigenen Wohnung leichter.",
+            "why": "للخصوصية والهدوء التام خاصة للنوم نهاراً بعد المناوبات الليلية."
+          },
+          {
+            "stem": "Welche clevere Übergangslösung wählen viele am Anfang?",
+            "correct": "Sechs Monate in einer WG zur Zwischenmiete und dann in Ruhe eine eigene Wohnung suchen.",
+            "options": [
+              "Sechs Monate in einer WG zur Zwischenmiete und dann in Ruhe eine eigene Wohnung suchen.",
+              "Sofort ein Haus kaufen.",
+              "Im Bahnhof übernachten."
+            ],
+            "whyDe": "Zwischenmiete nimmt den Zeitdruck bei der Wohnungssuche.",
+            "why": "البدء بسكن مشترك مؤقت لستة أشهر ثم البحث بهدوء عن شقة مستقلة."
+          },
+          {
+            "stem": "Was ist im WG-Preis von 400–550 Euro oft schon enthalten?",
+            "correct": "Nebenkosten, Strom und WLAN.",
+            "options": [
+              "Nebenkosten, Strom und WLAN.",
+              "Lebensmittel für den ganzen Monat.",
+              "Die Monatskarte für den Zug."
+            ],
+            "whyDe": "Im ersten Absatz werden Nebenkosten, Strom und WLAN genannt.",
+            "why": "التكاليف الإضافية والكهرباء والإنترنت."
+          }
+        ]
+      },
+      {
+        "title": "Kleine Regeln für ein gutes Zusammenleben: Hausordnung & Stoßlüften",
+        "text": "In fast jedem Mehrfamilienhaus in Deutschland hängt im Treppenhaus eine Hausordnung. Zwei Punkte überraschen neue Mieter besonders häufig: Erstens die Ruhezeiten. Zwischen 22 Uhr abends und 6 oder 7 Uhr morgens sowie an Sonn- und Feiertagen gilt strenge Ruhe – Bohren, laute Musik oder Staubsaugen sollte man auf Werktagszeiten legen.\n\nZweitens das richtige Lüften im Winter: Viele lassen das Fenster stundenlang gekippt, was Energie verschwendet und die Wand auskühlt. Besser ist das sogenannte „Stoßlüften“: Man dreht die Heizung kurz herunter, öffnet die Fenster zweimal täglich für fünf bis zehn Minuten ganz weit und schließt sie danach wieder. So bleibt die Luft frisch, die Heizkosten bleiben niedrig und Schimmel hat keine Chance!",
+        "questions": [
+          {
+            "stem": "Wann sollte man in einem deutschen Mehrfamilienhaus NICHT bohren oder laut staubsaugen?",
+            "correct": "Zwischen 22 und 6/7 Uhr sowie an Sonn- und Feiertagen.",
+            "options": [
+              "Zwischen 22 und 6/7 Uhr sowie an Sonn- und Feiertagen.",
+              "Am Dienstagnachmittag um 15 Uhr.",
+              "Am Donnerstagvormittag um 10 Uhr."
+            ],
+            "whyDe": "Nachtruhe sowie Sonn- und Feiertage sind geschützte Ruhezeiten.",
+            "why": "أثناء ساعات الهدوء الليلية وفي أيام الآحاد والعطلات الرسمية."
+          },
+          {
+            "stem": "Warum ist stundenlanges Kippen der Fenster im Winter ungünstig?",
+            "correct": "Es verschwendet Heizenergie und kühlt die Wände aus.",
+            "options": [
+              "Es verschwendet Heizenergie und kühlt die Wände aus.",
+              "Es macht das Zimmer zu dunkel.",
+              "Es verstößt gegen den Mietvertrag für Haustiere."
+            ],
+            "whyDe": "Gekippte Fenster führen zu Wärmeverlust und kalten Wänden (Schimmelgefahr).",
+            "why": "يهدر طاقة التدفئة ويبرد الحوائط مما يسبب الرطوبة."
+          },
+          {
+            "stem": "Wie funktioniert das empfohlene „Stoßlüften“?",
+            "correct": "Fenster zweimal täglich für 5–10 Minuten ganz weit öffnen und danach schließen.",
+            "options": [
+              "Fenster zweimal täglich für 5–10 Minuten ganz weit öffnen und danach schließen.",
+              "Fenster im Winter komplett zukleben.",
+              "Die Heizung auf Maximum stellen und Fenster offen lassen."
+            ],
+            "whyDe": "Kurzes, weites Öffnen tauscht die feuchte Luft schnell aus.",
+            "why": "فتح النوافذ بالكامل مرتين يومياً لمدة 5 إلى 10 دقائق ثم غلقها."
+          },
+          {
+            "stem": "Wo hängt in vielen Mehrfamilienhäusern die Hausordnung?",
+            "correct": "Im Treppenhaus.",
+            "options": [
+              "Im Treppenhaus.",
+              "Im Keller neben den Reifen.",
+              "Auf dem Balkon."
+            ],
+            "whyDe": "Der erste Satz sagt: „hängt im Treppenhaus eine Hausordnung“.",
+            "why": "تكون معلقة في بير السلم (Treppenhaus)."
+          }
+        ]
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2: Möbel im Wohnzimmer einrichten (Wo? vs. Wohin?)",
+        "text": "Karim: Endlich sind alle Möbel oben! Wohin sollen wir das neue Bücherregal stellen?\nMona: Stell es am besten zwischen das Fenster und die Tür – da ist genau genug Platz. Und das Sofa stellen wir direkt an die lange weiße Wand.\nKarim: Prima! Und wohin legen wir den großen runden Teppich?\nMona: Leg ihn einfach vor das Sofa unter den Couchtisch. Das große Bild hänge ich später genau über das Sofa an die Wand. Und stellst du die Zimmerpflanze bitte auf die Fensterbank, damit sie genug Licht bekommt?\nKarim: Schon erledigt! Jetzt sieht das Wohnzimmer richtig gemütlich aus!",
+        "questions": [
+          {
+            "stem": "Wohin soll Karim das Bücherregal stellen?",
+            "correct": "Zwischen das Fenster und die Tür.",
+            "options": [
+              "Zwischen das Fenster und die Tür.",
+              "In den Flur.",
+              "Auf den Balkon."
+            ],
+            "whyDe": "Mona sagt: „Stell es am besten zwischen das Fenster und die Tür.“",
+            "why": "بين الشباك والباب."
+          },
+          {
+            "stem": "Wohin kommt der große runde Teppich?",
+            "correct": "Vor das Sofa unter den Couchtisch.",
+            "options": [
+              "Vor das Sofa unter den Couchtisch.",
+              "In das Badezimmer.",
+              "Hinter den Kleiderschrank."
+            ],
+            "whyDe": "Er soll vor das Sofa unter den Couchtisch gelegt werden.",
+            "why": "أمام الأريكة وتحت طاولة القهوة."
+          },
+          {
+            "stem": "Warum soll die Zimmerpflanze auf die Fensterbank?",
+            "correct": "Damit sie genug Licht bekommt.",
+            "options": [
+              "Damit sie genug Licht bekommt.",
+              "Weil auf dem Boden kein Platz mehr ist.",
+              "Weil sie sonst zu warm wird."
+            ],
+            "whyDe": "Auf der Fensterbank bekommt die Pflanze ausreichend Licht.",
+            "why": "لكي تحصل على إضاءة كافية."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3: Eine kleine Reparatur beim Hausmeister melden",
+        "text": "Mieter: Guten Tag, Herr Schulz! Hier ist Omar aus dem dritten Stock, Wohnung 3B. Störe ich gerade?\nHausmeister: Hallo Herr Omar, gar kein Problem! Worum geht es?\nMieter: Seit gestern Abend tropft leider der Wasserhahn in unserer Küche ziemlich stark, und im Schlafzimmer wird die Heizung trotz Stufe fünf kaum warm.\nHausmeister: Danke, dass Sie sofort Bescheid sagen! Ich habe morgen Vormittag um zehn Uhr Zeit und schaue mir beides an – meistens müssen wir nur eine Dichtung wechseln und die Heizung kurz entlüften. Sind Sie da zu Hause?\nMieter: Ja, morgen habe ich frei und bin den ganzen Vormittag da. Vielen Dank für Ihre schnelle Hilfe!",
+        "questions": [
+          {
+            "stem": "Welche zwei Probleme meldet Omar dem Hausmeister?",
+            "correct": "Der Wasserhahn in der Küche tropft und die Heizung im Schlafzimmer wird kaum warm.",
+            "options": [
+              "Der Wasserhahn in der Küche tropft und die Heizung im Schlafzimmer wird kaum warm.",
+              "Der Aufzug und die Klingel sind kaputt.",
+              "Im Keller gibt es kein Licht."
+            ],
+            "whyDe": "Er meldet den tropfenden Wasserhahn und die kalte Heizung im Schlafzimmer.",
+            "why": "صنبور المطبخ ينقط ماءً والتدفئة في غرفة النوم لا تسخن جيداً."
+          },
+          {
+            "stem": "Wann kommt Herr Schulz vorbei?",
+            "correct": "Morgen Vormittag um zehn Uhr.",
+            "options": [
+              "Morgen Vormittag um zehn Uhr.",
+              "Heute Nacht um 22 Uhr.",
+              "Erst nächste Woche."
+            ],
+            "whyDe": "Der Hausmeister kündigt sich für morgen um 10 Uhr an.",
+            "why": "غداً صباحاً الساعة العاشرة."
+          },
+          {
+            "stem": "Warum ist Omar morgen Vormittag zu Hause?",
+            "correct": "Er hat morgen frei.",
+            "options": [
+              "Er hat morgen frei.",
+              "Er arbeitet im Homeoffice.",
+              "Er zieht morgen aus."
+            ],
+            "whyDe": "Er sagt: „morgen habe ich frei“.",
+            "why": "لأن لديه يوم إجازة غداً."
+          }
+        ]
+      }
+    ],
+    "extraWriting": [
+      {
+        "title": "Schadensmeldung per E-Mail an den Vermieter / Hausmeister",
+        "prompt": "اكتب بريداً رسمياً قصيراً (55–75 كلمة) إلى المؤجر أو مشرف العمارة للإبلاغ عن عطل في التدفئة أو تسريب بسيط في صنبور المطبخ، واقترح وقتين متاحين لزيارة الصيانة.",
+        "model": "Sehr geehrter Herr Lindner, seit gestern Abend funktioniert die Heizung in unserem Schlafzimmer leider nicht mehr richtig und bleibt fast kalt. Außerdem tropft der Wasserhahn in der Küche leicht. Könnten Sie bitte den Hausmeister oder einen Handwerker vorbeischicken, um beides zu prüfen? Diese Woche bin ich am Mittwochvormittag bis 13 Uhr sowie am Freitag ab 15 Uhr zu Hause. Vielen Dank im Voraus für Ihre Unterstützung! Mit freundlichen Grüßen, Omar Salem (Wohnung 3B)",
+        "check": "وصف واضح للعطل · طلب مهذب بـ Könnten Sie · ذكر وقتين مناسبين · رقم الشقة."
+      },
+      {
+        "title": "Beschreibung deiner Traumwohnung (mit Wechselpräpositionen)",
+        "prompt": "اكتب فقرة (65–85 كلمة) تصف فيها شقتك المثالية وترتيب الأثاث فيها باستخدام 4 جمل بـ `stehen / liegen / hängen` مع `Dativ` وجملة موصولة بـ `die` أو `der`.",
+        "model": "Meine Traumwohnung ist eine helle Dreizimmerwohnung, die in einer ruhigen Seitenstraße nahe einem Park liegt. Im Wohnzimmer steht ein gemütliches Sofa an der rechten Wand, und darüber hängt ein großes Bild von den Bergen. Ein weicher Teppich liegt unter dem Holztisch, und auf der sonnigen Fensterbank stehen viele grüne Pflanzen. Besonders wichtig ist mir ein kleines Arbeitszimmer, in dem mein Schreibtisch direkt vor dem Fenster steht.",
+        "check": "استخدام stehen/liegen/hängen + Dativ · استخدام جملة موصولة صحيحة."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Fragen bei der Wohnungsbesichtigung",
+        "prompt": "تدرّب بصوت عالٍ على 5 أسئلة مهذبة تسألها للمؤجّر أثناء معاينة شقة حقيقية في ألمانيا (عن `Nebenkosten`, `Kaution`, `Einbauküche`, `Keller/Fahrrad`, `Kündigungsfrist`).",
+        "model": "Vielen Dank, dass ich die Wohnung besichtigen darf – sie gefällt mir wirklich sehr! Darf ich noch kurz ein paar Fragen stellen? Sind die Heizkosten schon in den Nebenkosten enthalten? Wie hoch ist die Kaution, und bleibt die Einbauküche in der Wohnung? Gibt es außerdem einen Kellerraum oder einen Fahrradplatz im Hinterhof? Und ab wann genau könnte man einziehen?",
+        "check": "أسئلة مهذبة وواضحة تغطي التكاليف والتجهيز والتأمين وتاريخ السكن."
+      },
+      {
+        "title": "Wohin? vs. Wo? — Lautes Schnelltraining",
+        "prompt": "انطق 4 ثنائيات سريعة بصوت عالٍ للتمييز الآلي بين Akkusativ وDativ: (stellen/stehen · legen/liegen · setzen/sitzen · hängen/hängen).",
+        "model": "Ich stelle die Lampe neben den Sessel — jetzt steht die Lampe neben dem Sessel. Ich lege den Schlüssel auf die Kommode — jetzt liegt der Schlüssel auf der Kommode. Ich hänge den Spiegel an die Wand — jetzt hängt der Spiegel an der Wand. Ich setze mich auf den Stuhl — jetzt sitze ich auf dem Stuhl!",
+        "check": "نطق واضح للفرق بين den/dem و die/der مع كل ثنائي."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Wohnungssuche",
+      "form": "Sg.",
+      "ar": "البحث عن شقة",
+      "example": "In beliebten Großstädten braucht man bei der Wohnungssuche viel Geduld.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Wohnungsanzeige",
+      "form": "die Wohnungsanzeigen",
+      "ar": "إعلان شقة للإيجار",
+      "example": "In der Wohnungsanzeige stehen Größe, Lage und Nebenkosten genau.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Besichtigung",
+      "form": "die Besichtigungen",
+      "ar": "معاينة الشقة",
+      "example": "Morgen um 16 Uhr habe ich eine Besichtigung für eine Zweizimmerwohnung.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Mietvertrag",
+      "form": "die Mietverträge",
+      "ar": "عقد الإيجار",
+      "example": "Lies den Mietvertrag vor der Unterschrift in Ruhe von Anfang bis Ende.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Kaltmiete",
+      "form": "die Kaltmieten",
+      "ar": "الإيجار الأساسي بدون فواتير/تدفئة",
+      "example": "Die Kaltmiete beträgt 550 Euro pro Monat ohne Heizung und Wasser.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Warmmiete",
+      "form": "die Warmmieten",
+      "ar": "الإيجار الشامل للتدفئة والتكاليف الإضافية",
+      "example": "Mit Heizung und Nebenkosten liegt die Warmmiete bei 690 Euro.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Nebenkosten",
+      "form": "Plural",
+      "ar": "التكاليف الإضافية (ماء/قمامة/تدفئة)",
+      "example": "Sind Heizung und Wasser schon in den Nebenkosten enthalten?",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Kaution",
+      "form": "die Kautionen",
+      "ar": "تأمين الشقة المسترد",
+      "example": "In Deutschland darf die Kaution höchstens drei Kaltmieten betragen.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Vermieter",
+      "form": "die Vermieter",
+      "ar": "المؤجّر / صاحب الشقة",
+      "example": "Unser Vermieter reagiert bei kleinen Reparaturen immer sehr schnell.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Vermieterin",
+      "form": "die Vermieterinnen",
+      "ar": "المؤجّرة / صاحبة الشقة",
+      "example": "Die Vermieterin möchte gern eine Gehaltsabrechnung und eine Schufa-Auskunft sehen.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Mieter",
+      "form": "die Mieter",
+      "ar": "المستأجر",
+      "example": "Als Mieter muss man die Hausordnung beachten und pünktlich Miete zahlen.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Wohngemeinschaft (WG)",
+      "form": "die Wohngemeinschaften",
+      "ar": "سكن مشترك بين عدة أشخاص",
+      "example": "Viele Studierende und Auszubildende wohnen in einer gemütlichen WG.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Mitbewohner",
+      "form": "die Mitbewohner",
+      "ar": "زميل السكن",
+      "example": "Mein neuer Mitbewohner studiert Medizin und kocht hervorragend.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Kündigungsfrist",
+      "form": "die Kündigungsfristen",
+      "ar": "مهلة إخطار إنهاء عقد الإيجار",
+      "example": "Die normale gesetzliche Kündigungsfrist für Mieter beträgt drei Monate.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Hausordnung",
+      "form": "die Hausordnungen",
+      "ar": "لائحة نظام العمارة",
+      "example": "Laut Hausordnung beginnt die Nachtruhe im Haus um 22 Uhr.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Ruhezeit",
+      "form": "die Ruhezeiten",
+      "ar": "أوقات الهدوء في المبنى",
+      "example": "Während der Mittags- und Nachtruhezeit sollte man nicht bohren oder laut Musik hören.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Hausmeister",
+      "form": "die Hausmeister",
+      "ar": "مشرف الصيانة/بواب العمارة",
+      "example": "Wenn das Licht im Treppenhaus kaputt ist, informieren wir den Hausmeister.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Übergabeprotokoll",
+      "form": "die Übergabeprotokolle",
+      "ar": "محضر استلام/تسليم الشقة",
+      "example": "Im Übergabeprotokoll notiert man alle Zählerstände und eventuelle Schäden.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Stromzähler",
+      "form": "die Stromzähler",
+      "ar": "عداد الكهرباء",
+      "example": "Am Tag des Einzugs haben wir sofort den Stand des Stromzählers fotografiert.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Wohnfläche",
+      "form": "die Wohnflächen",
+      "ar": "مساحة السكن بالمتر المربع",
+      "example": "Die helle Zweizimmerwohnung hat eine Wohnfläche von 58 Quadratmetern.",
+      "category": "Wohnungssuche & Miete · البحث عن سكن والإيجار",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Erdgeschoss",
+      "form": "die Erdgeschosse",
+      "ar": "الطابق الأرضي",
+      "example": "Die Wohnung im Erdgeschoss hat sogar eine kleine Terrasse.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Dachgeschoss",
+      "form": "die Dachgeschosse",
+      "ar": "الطابق العلوي تحت السقف",
+      "example": "Im Dachgeschoss ist es sehr hell, allerdings im Sommer ziemlich warm.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Stockwerk",
+      "form": "die Stockwerke",
+      "ar": "طابق / دور",
+      "example": "Unsere neue Wohnung liegt im dritten Stockwerk – zum Glück mit Aufzug!",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Aufzug",
+      "form": "die Aufzüge",
+      "ar": "مصعد (أسانسير)",
+      "example": "Mit dem Aufzug war es viel leichter, die schweren Kartons hochzutragen.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Treppenhaus",
+      "form": "die Treppenhäuser",
+      "ar": "بير السلم / الدرج",
+      "example": "Im Treppenhaus dürfen aus Brandschutzgründen keine großen Kartons stehen.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Keller",
+      "form": "die Keller",
+      "ar": "القبو / المخزن السفلي",
+      "example": "Unsere Winterreifen und Koffer lagern ordentlich im Keller.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Balkon",
+      "form": "die Balkone",
+      "ar": "شرفة / بلكونة",
+      "example": "Auf dem sonnigen Balkon stehen zwei Stühle und viele Blumen.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Flur",
+      "form": "die Flure",
+      "ar": "الممر / الطرقة الداخلية",
+      "example": "Im Flur hängt ein großer Spiegel direkt neben der Garderobe.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Arbeitszimmer",
+      "form": "die Arbeitszimmer",
+      "ar": "غرفة مكتب/مذاكرة",
+      "example": "Im kleinen Arbeitszimmer steht mein Schreibtisch direkt unter dem Fenster.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Einbauküche (EBK)",
+      "form": "die Einbauküchen",
+      "ar": "مطبخ مجهز بالكامل",
+      "example": "Zum Glück gehört eine moderne Einbauküche schon zur Wohnung.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Altbau",
+      "form": "die Altbauten",
+      "ar": "مبنى قديم (أسقف عالية)",
+      "example": "Viele Menschen lieben einen Altbau wegen der hohen Decken und Holzböden.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Neubau",
+      "form": "die Neubauten",
+      "ar": "مبنى حديث البناء",
+      "example": "Ein Neubau ist meistens besser isoliert und verbraucht weniger Heizung.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Heizung",
+      "form": "die Heizungen",
+      "ar": "التدفئة / الدفاية",
+      "example": "Im Winter muss man regelmäßig lüften und die Heizung richtig einstellen.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Wasserhahn",
+      "form": "die Wasserhähne",
+      "ar": "صنبور الماء / الحنفية",
+      "example": "Der Wasserhahn in der Küche tropft – ich rufe den Hausmeister an.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Steckdose",
+      "form": "die Steckdosen",
+      "ar": "مقبس كهرباء (فيشة الحائط)",
+      "example": "Neben dem Bett gibt es leider nur eine einzige Steckdose.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Wand",
+      "form": "die Wände",
+      "ar": "حائط / جدار",
+      "example": "Ich hänge das große Bild an die weiße Wand über das Sofa.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Decke",
+      "form": "die Decken",
+      "ar": "سقف الغرفة / بطانية",
+      "example": "Über dem Esstisch hängt eine warme Lampe an der Decke.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Fußboden",
+      "form": "die Fußböden",
+      "ar": "أرضية الغرفة",
+      "example": "Im Wohnzimmer liegt ein heller Holzboden und ein weicher Teppich.",
+      "category": "Räume & Gebäude · الغرف والمبنى والتجهيزات",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Umzug",
+      "form": "die Umzüge",
+      "ar": "الانتقال إلى سكن جديد",
+      "example": "Unser Umzug am Samstag war anstrengend, aber mit Freunden schnell geschafft.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Umzugskarton",
+      "form": "die Umzugskartons",
+      "ar": "كرتونة نقل الأثاث",
+      "example": "Ich habe schon fünfzehn Umzugskartons gepackt und beschriftet.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Transporter",
+      "form": "die Transporter",
+      "ar": "عربة نقل صغيرة (فان)",
+      "example": "Für das Sofa und den Kleiderschrank haben wir einen Transporter gemietet.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Umzugsfirma",
+      "form": "die Umzugsfirmen",
+      "ar": "شركة نقل أثاث",
+      "example": "Eine Umzugsfirma spart viel Kraft, kostet aber deutlich mehr.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Einrichtung",
+      "form": "die Einrichtungen",
+      "ar": "الأثاث / التأثيث الداخلي",
+      "example": "Unsere Einrichtung ist hell, praktisch und nicht zu voll gestellt.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Regal",
+      "form": "die Regale",
+      "ar": "رف / مكتبة أرفف",
+      "example": "Wir stellen das neue Bücherregal zwischen das Fenster und die Tür.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Kleiderschrank",
+      "form": "die Kleiderschränke",
+      "ar": "دولاب ملابس",
+      "example": "Der große Kleiderschrank steht jetzt an der linken Wand im Schlafzimmer.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Kommode",
+      "form": "die Kommoden",
+      "ar": "خزانة أدراج (كومودينو كبير)",
+      "example": "Auf der Kommode im Flur liegen immer meine Schlüssel.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Sessel",
+      "form": "die Sessel",
+      "ar": "كرسي بذراعين مريح",
+      "example": "In der Ecke neben der Stehlampe steht mein gemütlicher Lesesessel.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Teppich",
+      "form": "die Teppiche",
+      "ar": "سجادة",
+      "example": "Ich lege den runden Teppich direkt unter den Wohnzimmertisch.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Vorhang",
+      "form": "die Vorhänge",
+      "ar": "ستارة",
+      "example": "Morgen hängen wir endlich die dunklen Vorhänge im Schlafzimmer auf.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Stehlampe",
+      "form": "die Stehlampen",
+      "ar": "أباجورة أرضية طويلة",
+      "example": "Abends schalte ich statt der Deckenlampe lieber die Stehlampe ein.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Zimmerpflanze",
+      "form": "die Zimmerpflanzen",
+      "ar": "نبتة منزلية",
+      "example": "Ich stelle die grüne Zimmerpflanze auf die helle Fensterbank.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Fensterbank",
+      "form": "die Fensterbänke",
+      "ar": "عتبة الشباك الداخلية",
+      "example": "Auf der Fensterbank stehen drei kleine Kräutertöpfe.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Waschmaschine",
+      "form": "die Waschmaschinen",
+      "ar": "غسالة ملابس",
+      "example": "Die Waschmaschine steht im Badezimmer direkt neben dem Waschbecken.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Werkzeug",
+      "form": "die Werkzeuge",
+      "ar": "أدوات صيانة / عدة",
+      "example": "Für den Aufbau des Regals brauchen wir gutes Werkzeug.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Bohrmaschine",
+      "form": "die Bohrmaschinen",
+      "ar": "شنيور / مثقاب",
+      "example": "Kann ich mir kurz deine Bohrmaschine für zwei Löcher in der Wand leihen?",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Nachsendeauftrag",
+      "form": "die Nachsendeaufträge",
+      "ar": "طلب تحويل البريد للعنوان الجديد",
+      "example": "Bei der Post kann man vor dem Umzug einen Nachsendeauftrag stellen.",
+      "category": "Umzug & Einrichtung · الانتقال وتأثيث المنزل",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "umziehen",
+      "form": "ist umgezogen",
+      "ar": "ينتقل لسكن جديد",
+      "example": "Am ersten April sind wir in eine größere Wohnung umgezogen.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "einziehen",
+      "form": "ist eingezogen",
+      "ar": "يسكن في شقة جديدة",
+      "example": "Wann genau könnt ihr in die neue Wohnung einziehen?",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "ausziehen",
+      "form": "ist ausgezogen",
+      "ar": "يُخلي الشقة القديمة",
+      "example": "Bis zum 31. März müssen wir aus der alten Wohnung ausziehen.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "besichtigen",
+      "form": "hat besichtigt",
+      "ar": "يعاين شقة",
+      "example": "Diese Woche haben wir schon vier verschiedene Wohnungen besichtigt.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "mieten",
+      "form": "hat gemietet",
+      "ar": "يستأجر",
+      "example": "Wir haben eine ruhige Wohnung mit Balkon gemietet.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "vermieten",
+      "form": "hat vermietet",
+      "ar": "يؤجّر (صاحب الملك)",
+      "example": "Herr Braun vermietet die Wohnung nur an Nichtraucher.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "kündigen",
+      "form": "hat gekündigt",
+      "ar": "يُنهي عقد الإيجار",
+      "example": "Vergiss nicht, deinen alten Mietvertrag schriftlich und rechtzeitig zu kündigen!",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "einrichten",
+      "form": "hat eingerichtet",
+      "ar": "يؤثّث / يرتّب الشقة",
+      "example": "Wir haben das Wohnzimmer gemütlich mit warmen Farben eingerichtet.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "renovieren",
+      "form": "hat renoviert",
+      "ar": "يجدّد / يرمّم الشقة",
+      "example": "Vor dem Einzug mussten wir das Schlafzimmer neu renovieren.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "streichen",
+      "form": "hat gestrichen",
+      "ar": "يدهن الحائط",
+      "example": "Am Wochenende streichen wir alle Wände wieder sauber weiß.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "einpacken",
+      "form": "hat eingepackt",
+      "ar": "يحزم / يعبّئ الأغراض في كراتين",
+      "example": "Alle Bücher und Teller sind schon sicher in Kartons eingepackt.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "auspacken",
+      "form": "hat ausgepackt",
+      "ar": "يفرّغ الكراتين بعد الانتقال",
+      "example": "Nach dem Umzug dauerte das Auspacken fast eine ganze Woche.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "aufbauen",
+      "form": "hat aufgebaut",
+      "ar": "يركّب أثاثاً",
+      "example": "Zu zweit haben wir das neue Bett in einer Stunde aufgebaut.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "abbauen",
+      "form": "hat abgebaut",
+      "ar": "يفكّ أثاثاً قبل النقل",
+      "example": "Vor dem Umzug mussten wir den großen Schrank komplett abbauen.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "stellen (Wohin + Akk.)",
+      "form": "hat gestellt",
+      "ar": "يضع عمودياً (واقفاً)",
+      "example": "Ich stelle die Pflanze auf den Tisch.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "stehen (Wo + Dat.)",
+      "form": "hat gestanden",
+      "ar": "يوجد / يقف عمودياً",
+      "example": "Die Pflanze steht auf dem Tisch.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "legen (Wohin + Akk.)",
+      "form": "hat gelegt",
+      "ar": "يضع أفقياً (مسطحاً)",
+      "example": "Ich lege den Schlüssel auf die Kommode.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "liegen (Wo + Dat.)",
+      "form": "hat gelegen",
+      "ar": "يوجد موضوعاً أفقياً",
+      "example": "Der Schlüssel liegt auf der Kommode.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "hängen (Wohin + Akk.)",
+      "form": "hat gehängt",
+      "ar": "يعلّق شيئاً (حركة)",
+      "example": "Ich hänge das Bild an die Wand.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "hängen (Wo + Dat.)",
+      "form": "hat gehangen",
+      "ar": "يكون معلقاً (ثبات)",
+      "example": "Das Bild hängt an der Wand.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "stecken",
+      "form": "hat gesteckt",
+      "ar": "يدخل شيئاً داخل فتحة / يكون مغروساً",
+      "example": "Ich stecke den Stecker in die Steckdose. — Der Schlüssel steckt im Schloss.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "lüften",
+      "form": "hat gelüftet",
+      "ar": "يهوّي الغرفة (يفتح الشباك)",
+      "example": "Im Winter sollte man morgens und abends kurz stoßlüften.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "heizen",
+      "form": "hat geheizt",
+      "ar": "يشغّل التدفئة",
+      "example": "Bei geschlossenem Fenster heizen wir energiesparend auf 20 Grad.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "reparieren",
+      "form": "hat repariert",
+      "ar": "يصلح عطلاً",
+      "example": "Der Hausmeister hat den tropfenden Wasserhahn sofort repariert.",
+      "category": "Verben · أفعال السكن والانتقال والتموضع",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "möbliert",
+      "form": "Adjektiv",
+      "ar": "مفروش",
+      "example": "Für die ersten sechs Monate suche ich ein möbliertes Zimmer.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "unmöbliert",
+      "form": "Adjektiv",
+      "ar": "غير مفروش",
+      "example": "Die meisten Wohnungen in Deutschland werden unmöbliert vermietet.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "hell",
+      "form": "heller",
+      "ar": "مضيء / مشمس",
+      "example": "Durch die großen Südfenster ist das Wohnzimmer wunderbar hell.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "dunkel",
+      "form": "dunkler",
+      "ar": "مظلم / قليل الإضاءة",
+      "example": "Im Erdgeschoss zum Hinterhof war das Zimmer leider ziemlich dunkel.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "geräumig",
+      "form": "geräumiger",
+      "ar": "فسيح / واسع",
+      "example": "Die Küche ist so geräumig, dass ein großer Esstisch hineinpasst.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "eng",
+      "form": "enger",
+      "ar": "ضيق",
+      "example": "Der alte Flur war ziemlich eng für zwei Personen gleichzeitig.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "gemütlich",
+      "form": "gemütlicher",
+      "ar": "مريح ودافئ الجو",
+      "example": "Mit warmem Licht und Pflanzen wirkt das Zimmer sofort gemütlich.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "zentral",
+      "form": "zentraler",
+      "ar": "مركزي (قريب من الوسط)",
+      "example": "Die Wohnung liegt sehr zentral, nur fünf Minuten vom Bahnhof entfernt.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "ruhig",
+      "form": "ruhiger",
+      "ar": "هادئ",
+      "example": "Nach dem Nachtdienst brauche ich ein ruhiges Schlafzimmer zum Hinterhof.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "modern",
+      "form": "moderner",
+      "ar": "عصري / حديث",
+      "example": "Das Badezimmer wurde letztes Jahr komplett modern renoviert.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "renovierungsbedürftig",
+      "form": "Adjektiv",
+      "ar": "يحتاج إلى تجديد/ترميم",
+      "example": "Die Wohnung ist günstig, aber leider etwas renovierungsbedürftig.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "barrierefrei",
+      "form": "Adjektiv",
+      "ar": "بلا عوائق / مجهز بمصعد",
+      "example": "Durch den breiten Aufzug ist das ganze Gebäude barrierefrei.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "befristet",
+      "form": "Adjektiv",
+      "ar": "محدد المدة (عقد مؤقت)",
+      "example": "Das WG-Zimmer ist auf zwölf Monate befristet.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "unbefristet",
+      "form": "Adjektiv",
+      "ar": "غير محدد المدة (عقد مفتوح)",
+      "example": "Wir suchen eine Wohnung mit einem unbefristeten Mietvertrag.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "inklusive",
+      "form": "Präposition",
+      "ar": "شامل / متضمناً",
+      "example": "Das Zimmer kostet 460 Euro inklusive Nebenkosten und WLAN.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "haustierfreundlich",
+      "form": "Adjektiv",
+      "ar": "يسمح بالحيوانات الأليفة",
+      "example": "Leider sind nicht alle Vermieter haustierfreundlich.",
+      "category": "Eigenschaften · صفات السكن والشقق",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Schaden",
+      "form": "die Schäden",
+      "ar": "ضرر / تلف",
+      "example": "Vor dem Einzug fotografieren wir jeden kleinen Schaden im Zimmer.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Schimmel",
+      "form": "Sg.",
+      "ar": "عفن الرطوبة",
+      "example": "Regelmäßiges Stoßlüften verhindert effektiv Schimmel an den Wänden.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Reparatur",
+      "form": "die Reparaturen",
+      "ar": "إصلاح / صيانة",
+      "example": "Größere Reparaturen an der Heizung bezahlt in Deutschland der Vermieter.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Schlüssel",
+      "form": "die Schlüssel",
+      "ar": "مفتاح",
+      "example": "Bei der Übergabe bekamen wir drei Wohnungsschlüssel und einen Briefkastenschlüssel.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Klingel",
+      "form": "die Klingeln",
+      "ar": "جرس الباب",
+      "example": "Am ersten Tag kleben wir unseren Namen ordentlich an die Klingel.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Namensschild",
+      "form": "die Namensschilder",
+      "ar": "لافتة الاسم على الجرس/البريد",
+      "example": "Ohne Namensschild am Briefkasten kann die Post keine Briefe zustellen.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Stromanbieter",
+      "form": "die Stromanbieter",
+      "ar": "شركة مزوّد الكهرباء",
+      "example": "Nach dem Einzug muss man sich selbst bei einem Stromanbieter anmelden.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Internetanschluss",
+      "form": "die Internetanschlüsse",
+      "ar": "وصلة الإنترنت المنزلي",
+      "example": "Bestelle den Internetanschluss am besten schon drei Wochen vor dem Umzug!",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Hinterhof",
+      "form": "die Hinterhöfe",
+      "ar": "الفناء الخلفي للعمارة",
+      "example": "Im ruhigen Hinterhof gibt es überdachte Fahrradständer.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Stellplatz",
+      "form": "die Stellplätze",
+      "ar": "موقف سيارة مخصص للشقة",
+      "example": "Ein eigener Stellplatz kostet zusätzlich vierzig Euro im Monat.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "das Haustier",
+      "form": "die Haustiere",
+      "ar": "حيوان أليف",
+      "example": "Im Mietvertrag steht genau, ob Haustiere erlaubt sind.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Gehaltsabrechnung",
+      "form": "die Gehaltsabrechnungen",
+      "ar": "كشف الراتب الشهري",
+      "example": "Zur Wohnungsbesichtigung bringe ich die letzten drei Gehaltsabrechnungen mit.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Einweihungsparty",
+      "form": "die Einweihungspartys",
+      "ar": "حفلة افتتاح السكن الجديد",
+      "example": "Sobald alle Kartons ausgepackt sind, feiern wir eine kleine Einweihungsparty.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "der Quadratmeter",
+      "form": "die Quadratmeter",
+      "ar": "متر مربع (m²)",
+      "example": "Die Wohnung ist 62 Quadratmeter groß und hat einen Südbalkon.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Lage",
+      "form": "die Lagen",
+      "ar": "الموقع (جغرافياً داخل المدينة)",
+      "example": "Die ruhige Lage nahe der S-Bahn macht die Wohnung sehr attraktiv.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    },
+    {
+      "de": "die Zwischenmiete",
+      "form": "Sg.",
+      "ar": "إيجار فرعي مؤقت",
+      "example": "Für mein Praktikum in Hamburg habe ich ein Zimmer zur Zwischenmiete gefunden.",
+      "category": "Wohnalltag & Mängel · تفاصيل السكن والأعطال",
+      "source": "Spektrum/A2-Themen · Kapitel 10"
+    }
+  ]
 }

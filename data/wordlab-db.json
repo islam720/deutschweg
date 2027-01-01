@@ -797,17 +797,15 @@
   },
   "ausziehen": {
     "root": "zieh",
-    "parts": "aus + zieh + en",
+    "parts": "aus + ziehen",
     "type": "sep",
     "forms": "zieht aus · zog aus · ist ausgezogen",
-    "prep": "aus + Dat.",
-    "example": "Er zieht am Monatsende aus der alten WG aus.",
-    "tip": "عند الحديث عن مغادرة السكن يأخذ sein في Perfekt، وهو فعل منفصل.",
+    "prep": "aus + Dat. ausziehen",
+    "example": "Ende März sind wir aus unserer alten WG ausgezogen.",
+    "tip": "بمعنى إخلاء السكن يأخذ sein (ist ausgezogen) وaus + Dativ.",
     "related": [
-      "ausziehen — يترك السكن",
-      "der Auszug — المغادرة",
-      "einziehen — يدخل السكن",
-      "umziehen — ينتقل"
+      "einziehen — يسكن الجديد",
+      "der Auszug — إخلاء السكن"
     ]
   },
   "umziehen": {
@@ -1570,17 +1568,15 @@
   },
   "besichtigen": {
     "root": "sicht",
-    "parts": "be + sicht + ig + en",
+    "parts": "be + sicht + igen",
     "type": "non",
     "forms": "besichtigt · besichtigte · hat besichtigt",
-    "prep": "etwas (Akk.) besichtigen",
-    "example": "Morgen um 16 Uhr besichtigen wir die Wohnung.",
-    "tip": "البادئة be- غير منفصلة، فلا نضيف ge- في Perfekt (hat besichtigt).",
+    "prep": "eine Wohnung (Akk.) besichtigen",
+    "example": "Morgen besichtigen wir eine helle Wohnung im zweiten Stock.",
+    "tip": "البادئة be- غير منفصلة ← hat besichtigt (بدون ge-).",
     "related": [
-      "besichtigen — يعاين",
       "die Besichtigung — المعاينة",
-      "die Wohnungsbesichtigung — معاينة الشقة",
-      "die Sicht — الرؤية"
+      "der Besichtigungstermin — موعد المعاينة"
     ]
   },
   "verkaufen": {
@@ -5019,17 +5015,16 @@
   },
   "einziehen": {
     "root": "zieh",
-    "parts": "ein + zieh + en",
+    "parts": "ein + ziehen",
     "type": "sep",
     "forms": "zieht ein · zog ein · ist eingezogen",
-    "prep": "in + Akk.",
-    "example": "Am ersten Juni ziehen wir in die neue Wohnung ein.",
-    "tip": "فعل منفصل يدل على تغيير المكان لذلك يأخذ sein في Perfekt.",
+    "prep": "in + Akk. einziehen",
+    "example": "Am 1. Mai ziehen wir in unsere neue Wohnung ein.",
+    "tip": "فعل منفصل شاذ يأخذ sein في Perfekt، وعكسه ausziehen (يُخلي السكن).",
     "related": [
-      "einziehen — يدخل سكنًا جديدًا",
-      "der Einzug — الانتقال للدخول",
-      "ausziehen — يغادر السكن",
-      "umziehen — ينتقل"
+      "ausziehen — يترك السكن",
+      "umziehen — ينتقل لسكن آخر",
+      "der Einzug — دخول السكن"
     ]
   },
   "vermieten": {
@@ -5247,16 +5242,15 @@
   },
   "erdgeschoss": {
     "root": "geschoss",
-    "parts": "Erd + geschoss",
+    "parts": "Erd + Geschoss",
     "type": "noun",
     "forms": "das Erdgeschoss · die Erdgeschosse",
     "prep": "im Erdgeschoss (EG)",
-    "example": "Die Wohnung im Erdgeschoss hat eine Terrasse.",
-    "tip": "في الإعلانات يُختصر إلى EG، أما الطوابق العليا فتُختصر إلى OG (Obergeschoss).",
+    "example": "Die Wohnung im Erdgeschoss hat einen kleinen Garten.",
+    "tip": "يأخذ أداة das Geschoss ← محايد، واختصاره في الإعلانات EG.",
     "related": [
-      "das Erdgeschoss — الدور الأرضي",
-      "das Obergeschoss — الدور العلوي",
-      "das Dachgeschoss — الدور الأخير/السطح"
+      "das Dachgeschoss — الطابق العلوي (DG)",
+      "das Stockwerk — الطابق"
     ]
   },
   "wohnungssuche": {
@@ -6298,6 +6292,216 @@
     "related": [
       "abwechslungsreich — متنوع",
       "wechseln — يبدّل/يغيّر"
+    ]
+  },
+  "aufwärmen": {
+    "root": "wärm",
+    "parts": "auf + wärmen",
+    "type": "sep",
+    "forms": "wärmt sich auf · wärmte sich auf · hat sich aufgewärmt",
+    "prep": "sich vor + Dat. aufwärmen",
+    "example": "Vor jedem Lauf wärmen wir uns zehn Minuten auf.",
+    "tip": "فعل منفصل انعكاسي أساسي في الرياضة بمعنى \"يقوم بالإحماء\".",
+    "related": [
+      "warm — دافئ",
+      "die Wärme — الدفء",
+      "sich dehnen — يتمدد"
+    ]
+  },
+  "durchhalten": {
+    "root": "halt",
+    "parts": "durch + halten",
+    "type": "sep",
+    "forms": "hält durch · hielt durch · hat durchgehalten",
+    "prep": "bis + Ziel durchhalten",
+    "example": "Obwohl der Lauf schwer war, habe ich durchgehalten.",
+    "tip": "فعل منفصل شاذ يعني \"يصمد ويستمر حتى النهاية\" رغم التعب.",
+    "related": [
+      "halten — يمسك/يصمد",
+      "aufgeben — يستسلم"
+    ]
+  },
+  "zustimmen": {
+    "root": "stimm",
+    "parts": "zu + stimmen",
+    "type": "sep",
+    "forms": "stimmt zu · stimmte zu · hat zugestimmt",
+    "prep": "jemandem / einer Meinung (Dat.) zustimmen",
+    "example": "In diesem Punkt stimme ich dir vollkommen zu!",
+    "tip": "فعل منفصل يأخذ دائماً Dativ (للشخص أو الرأي).",
+    "related": [
+      "die Zustimmung — الموافقة",
+      "widersprechen — يعارض"
+    ]
+  },
+  "widersprechen": {
+    "root": "sprech",
+    "parts": "wider + sprechen",
+    "type": "non",
+    "forms": "widerspricht · widersprach · hat widersprochen",
+    "prep": "jemandem (Dat.) widersprechen",
+    "example": "Da muss ich dir leider freundlich widersprechen.",
+    "tip": "البادئة wider- هنا غير منفصلة (بدون ge-) ويأخذ الفعل Dativ دائماً.",
+    "related": [
+      "der Widerspruch — الاعتراض/التناقض",
+      "sprechen — يتحدث"
+    ]
+  },
+  "mannschaft": {
+    "root": "mann",
+    "parts": "Mann + schaft",
+    "type": "noun",
+    "forms": "die Mannschaft · die Mannschaften",
+    "prep": "in einer Mannschaft spielen",
+    "example": "Unsere Mannschaft hat heute hervorragend zusammengespielt.",
+    "tip": "كل الأسماء المنتهية بـ -schaft مؤنثة دائماً (die).",
+    "related": [
+      "der Mannschaftssport — الرياضة الجماعية",
+      "der Teamgeist — روح الفريق"
+    ]
+  },
+  "niederlage": {
+    "root": "lag",
+    "parts": "Nieder + lage",
+    "type": "noun",
+    "forms": "die Niederlage · die Niederlagen",
+    "prep": "eine Niederlage einstecken",
+    "example": "Aus einer Niederlage kann man oft mehr lernen als aus einem Sieg.",
+    "tip": "مؤنثة (die)، وعكسها der Sieg (الفوز).",
+    "related": [
+      "der Sieg — الفوز",
+      "verlieren — يخسر"
+    ]
+  },
+  "vorbild": {
+    "root": "bild",
+    "parts": "Vor + Bild",
+    "type": "noun",
+    "forms": "das Vorbild · die Vorbilder",
+    "prep": "ein Vorbild für + Akk. sein",
+    "example": "Faire Sportler sind wichtige Vorbilder für Kinder.",
+    "tip": "تأخذ أداة الجزء الأخير das Bild ← محايد، والجمع die Vorbilder.",
+    "related": [
+      "das Bild — الصورة",
+      "vorbildlich — مثالي / قدوة"
+    ]
+  },
+  "verletzung": {
+    "root": "letz",
+    "parts": "Ver + letz + ung",
+    "type": "noun",
+    "forms": "die Verletzung · die Verletzungen",
+    "prep": "wegen einer Verletzung pausieren",
+    "example": "Wegen einer Knieverletzung musste er drei Wochen pausieren.",
+    "tip": "تنتهي بـ -ung فهي مؤنثة (die) ومهمة جداً في الرياضة والتمريض.",
+    "related": [
+      "sich verletzen — يُصاب",
+      "verletzt — مصاب"
+    ]
+  },
+  "muskelkater": {
+    "root": "kater",
+    "parts": "Muskel + Kater",
+    "type": "noun",
+    "forms": "der Muskelkater · Sg.",
+    "prep": "Muskelkater haben",
+    "example": "Nach dem ersten Training hatte ich starken Muskelkater.",
+    "tip": "كلمة ألمانية طريفة مذكرها der Kater وتعني ألم العضلات بعد المجهود.",
+    "related": [
+      "der Muskel — العضلة",
+      "sich dehnen — يتمدد"
+    ]
+  },
+  "standpunkt": {
+    "root": "punkt",
+    "parts": "Stand + Punkt",
+    "type": "noun",
+    "forms": "der Standpunkt · die Standpunkte",
+    "prep": "auf dem Standpunkt stehen",
+    "example": "Ich verstehe deinen Standpunkt, sehe es aber etwas anders.",
+    "tip": "يأخذ أداة der Punkt ← مذكر، ومرادف لـ die Ansicht و die Meinung.",
+    "related": [
+      "die Meinung — الرأي",
+      "die Ansicht — وجهة النظر"
+    ]
+  },
+  "kündigen": {
+    "root": "kund",
+    "parts": "künd + igen",
+    "type": "reg",
+    "forms": "kündigt · kündigte · hat gekündigt",
+    "prep": "den Mietvertrag (Akk.) kündigen",
+    "example": "Wir müssen den alten Mietvertrag drei Monate vorher schriftlich kündigen.",
+    "tip": "فعل أساسي لعقود السكن والعمل والاشتراكات في ألمانيا.",
+    "related": [
+      "die Kündigung — إنهاء العقد",
+      "die Kündigungsfrist — مهلة الإخطار"
+    ]
+  },
+  "einrichten": {
+    "root": "richt",
+    "parts": "ein + richten",
+    "type": "sep",
+    "forms": "richtet ein · richtete ein · hat eingerichtet",
+    "prep": "eine Wohnung (Akk.) einrichten",
+    "example": "Wir haben das Wohnzimmer hell und gemütlich eingerichtet.",
+    "tip": "فعل منفصل منتظم يعني \"يؤثث ويرتب الشقة\".",
+    "related": [
+      "die Einrichtung — الأثاث والتأثيث",
+      "aufbauen — يركّب أثاثاً"
+    ]
+  },
+  "mietvertrag": {
+    "root": "trag",
+    "parts": "Miet + Vertrag",
+    "type": "noun",
+    "forms": "der Mietvertrag · die Mietverträge",
+    "prep": "einen Mietvertrag unterschreiben",
+    "example": "Lies den Mietvertrag vor der Unterschrift sorgfältig durch.",
+    "tip": "يأخذ أداة الجزء الأخير der Vertrag ← مذكر، والجمع بأوملاوت Verträge.",
+    "related": [
+      "die Miete — الإيجار",
+      "der Vertrag — العقد",
+      "der Vermieter — المؤجر"
+    ]
+  },
+  "nebenkosten": {
+    "root": "kost",
+    "parts": "Neben + Kosten",
+    "type": "noun",
+    "forms": "die Nebenkosten · Plural",
+    "prep": "inklusive / zuzüglich Nebenkosten",
+    "example": "Wie hoch sind die monatlichen Nebenkosten für Heizung und Wasser?",
+    "tip": "تُستخدم دائماً بصيغة الجمع (die Nebenkosten) للتكاليف الإضافية بجانب Kaltmiete.",
+    "related": [
+      "die Kaltmiete — الإيجار الأساسي",
+      "die Warmmiete — الإيجار الشامل"
+    ]
+  },
+  "kaution": {
+    "root": "kaution",
+    "parts": "Kaution",
+    "type": "noun",
+    "forms": "die Kaution · die Kautionen",
+    "prep": "Kaution zahlen / zurückbekommen",
+    "example": "Die Kaution darf höchstens drei Kaltmieten betragen.",
+    "tip": "تنتهي بـ -tion فهي مؤنثة دائماً (die).",
+    "related": [
+      "die Kaltmiete — الإيجار الأساسي",
+      "das Übergabeprotokoll — محضر الاستلام"
+    ]
+  },
+  "übergabeprotokoll": {
+    "root": "protokoll",
+    "parts": "Übergabe + Protokoll",
+    "type": "noun",
+    "forms": "das Übergabeprotokoll · die Übergabeprotokolle",
+    "prep": "im Übergabeprotokoll notieren",
+    "example": "Alle Zählerstände stehen sauber im Übergabeprotokoll.",
+    "tip": "يأخذ أداة الجزء الأخير das Protokoll ← محايد؛ وثيقة تحميك عند استرداد التأمين.",
+    "related": [
+      "die Übergabe — التسليم",
+      "der Stromzähler — عداد الكهرباء"
     ]
   }
 }

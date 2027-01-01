@@ -268,6 +268,29 @@ header .brand,html[data-theme=dark] header .brand,header .brand:hover,html[data-
   .courseLevel b{font-size:12px;overflow-wrap:break-word;hyphens:auto}
 }
 
+/* UI Milestone 4: Unified SVG Nav Icons, Subtle 3px German Accent, Flashcard Flip & Progressive CEFR Badges */
+.navIc{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+nav button{grid-template-columns:22px 1fr;gap:9px;align-items:center}
+.mobileBar button{gap:4px}
+.mobileBar .navIc{width:20px;height:20px}
+.logo{position:relative;overflow:hidden;padding-bottom:2px}
+.logo:after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,#18181B 0 33.33%,#DC2626 33.33% 66.66%,#EAB308 66.66% 100%)}
+@keyframes dwCardFlip{0%{opacity:.55;transform:perspective(700px) rotateX(8deg) translateY(5px)}100%{opacity:1;transform:perspective(700px) rotateX(0deg) translateY(0)}}
+.flash,.richFlash{animation:dwCardFlip .22s cubic-bezier(.22,1,.36,1);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.flash:hover,.richFlash:hover{box-shadow:0 12px 30px rgba(13,59,54,.1)}
+.sound{min-width:46px;min-height:46px;border-radius:12px;transition:transform .12s ease,background .15s ease}
+.sound:active{transform:scale(.94)}
+.courseLevels .courseLevel{position:relative;overflow:hidden;transition:transform .14s ease,border-color .15s ease,box-shadow .15s ease}
+.courseLevels .courseLevel:hover{transform:translateY(-2px)}
+.courseLevels .courseLevel:before{content:"";position:absolute;inset:0 0 auto 0;height:3.5px;background:var(--accent);opacity:.38}
+.courseLevels .courseLevel:nth-child(1):before{background:#64748B;opacity:.55}
+.courseLevels .courseLevel:nth-child(2):before{background:#0D9488;opacity:.7}
+.courseLevels .courseLevel:nth-child(3):before{background:#0F766E;opacity:.9}
+.courseLevels .courseLevel:nth-child(4):before{background:#0369A1;opacity:.85}
+.courseLevels .courseLevel:nth-child(5):before{background:#4338CA;opacity:.85}
+.courseLevels .courseLevel.chosen:before{opacity:1;background:#5EEAD4}
+@media(prefers-reduced-motion:reduce){.flash,.richFlash{animation:none!important}}
+
 
 
 
