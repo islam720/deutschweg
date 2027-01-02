@@ -1968,41 +1968,89 @@
     "B1-1": [
       {
         "id": "B1-1-red-0",
-        "use": "سرد تجربة",
-        "de": "Besonders beeindruckt hat mich …",
-        "example": "Besonders beeindruckt hat mich die Landschaft."
+        "use": "وصف الروتين وتنظيم اليوم",
+        "de": "Mein typischer Tagesablauf beginnt damit, dass …",
+        "example": "Mein typischer Tagesablauf beginnt damit, dass ich dreißig Minuten ruhig frühstücke.",
+        "source": "Spektrum Deutsch B1+ · K1"
       },
       {
         "id": "B1-1-red-1",
-        "use": "مقارنة تجربة",
-        "de": "Im Vergleich zu …",
-        "example": "Im Vergleich zu meiner letzten Reise war es günstiger."
+        "use": "تقديم نصيحة مهذبة للتعامل مع الضغط",
+        "de": "Aus eigener Erfahrung kann ich dir empfehlen, … zu …",
+        "example": "Aus eigener Erfahrung kann ich dir empfehlen, morgens nur drei Prioritäten festzulegen.",
+        "source": "Spektrum Deutsch B1+ · K1"
       },
       {
         "id": "B1-1-red-2",
-        "use": "توصية",
-        "de": "Ich kann … empfehlen, weil …",
-        "example": "Ich kann die Unterkunft empfehlen, weil sie ruhig liegt."
+        "use": "تأجيل موعد بأسلوب رسمي مهذب",
+        "de": "Leider muss ich unseren Termin kurzfristig verschieben, da …",
+        "example": "Leider muss ich unseren Termin kurzfristig verschieben, da ich eine Spätschicht übernehmen muss.",
+        "source": "Spektrum Deutsch B1+ · K1"
+      },
+      {
+        "id": "B1-1-red-3",
+        "use": "التعبير عن التناقض والالتزام",
+        "de": "Obwohl ich wenig Zeit habe, gelingt es mir, …",
+        "example": "Obwohl ich wenig Zeit habe, gelingt es mir, täglich zwanzig Minuten Deutsch zu üben.",
+        "source": "Spektrum Deutsch B1+ · K1"
+      },
+      {
+        "id": "B1-1-red-4",
+        "use": "طلب تبديل وردية بأدب مع عرض بديل",
+        "de": "Könntest du vielleicht … übernehmen? Im Gegenzug übernehme ich gern …",
+        "example": "Könntest du vielleicht am Donnerstag meinen Spätdienst übernehmen? Im Gegenzug übernehme ich gern deinen Samstag.",
+        "source": "Spektrum Deutsch B1+ · K1"
+      },
+      {
+        "id": "B1-1-red-5",
+        "use": "الموازنة والاستدراك في الرأي",
+        "de": "Der Plan ist grundsätzlich sinnvoll; allerdings sollten wir …",
+        "example": "Der Plan ist grundsätzlich sinnvoll; allerdings sollten wir genug Pufferzeit einplanen.",
+        "source": "Spektrum Deutsch B1+ · K1"
       }
     ],
     "B1-2": [
       {
         "id": "B1-2-red-0",
-        "use": "عرض ميزة",
+        "use": "الموازنة بين خيارين غذائيين",
         "de": "Einerseits …, andererseits …",
-        "example": "Einerseits spart die Technik Zeit, andererseits kostet sie Geld."
+        "example": "Einerseits sparen Fertiggerichte Zeit, andererseits enthalten sie oft zu viel Salz.",
+        "source": "Spektrum Deutsch B1+ · K2"
       },
       {
         "id": "B1-2-red-1",
-        "use": "اقتراح",
-        "de": "Es wäre sinnvoll, … zu …",
-        "example": "Es wäre sinnvoll, das Gerät zuerst zu testen."
+        "use": "تبرير عادة غذائية بالهدف",
+        "de": "Ich koche am Wochenende vor, um unter der Woche … zu …",
+        "example": "Ich koche am Wochenende vor, um unter der Woche gesünder und günstiger zu essen.",
+        "source": "Spektrum Deutsch B1+ · K2"
       },
       {
         "id": "B1-2-red-2",
-        "use": "تعليل",
-        "de": "Das liegt daran, dass …",
-        "example": "Das liegt daran, dass die Bedienung einfacher ist."
+        "use": "السؤال عن الحساسية والمكونات في المطعم",
+        "de": "Ich vertrage keine/keinen … Welches Gericht wird ohne … zubereitet?",
+        "example": "Ich vertrage keine Laktose. Welches warme Gericht wird ohne Sahne zubereitet?",
+        "source": "Spektrum Deutsch B1+ · K2"
+      },
+      {
+        "id": "B1-2-red-3",
+        "use": "الاعتراض المهذب على طبق في المطعم",
+        "de": "Entschuldigen Sie bitte, das Gericht schmeckt gut, aber es ist leider … Wäre es möglich, …?",
+        "example": "Entschuldigen Sie bitte, die Suppe schmeckt gut, aber sie ist leider kalt. Wäre es möglich, sie kurz aufzuwärmen?",
+        "source": "Spektrum Deutsch B1+ · K2"
+      },
+      {
+        "id": "B1-2-red-4",
+        "use": "وصف بديل صحي بـ statt … zu",
+        "de": "Statt … zu …, bereite ich mir lieber … zu.",
+        "example": "Statt mittags Fastfood zu kaufen, bereite ich mir lieber eine frische Gemüsepfanne zu.",
+        "source": "Spektrum Deutsch B1+ · K2"
+      },
+      {
+        "id": "B1-2-red-5",
+        "use": "توجيه نصيحة لتقليل هدر الطعام",
+        "de": "Man sollte kein Produkt wegwerfen, ohne vorher … zu …",
+        "example": "Man sollte keinen Joghurt wegwerfen, ohne vorher daran zu riechen und ihn zu probieren.",
+        "source": "Spektrum Deutsch B1+ · K2"
       }
     ],
     "B1-3": [

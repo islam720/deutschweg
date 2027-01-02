@@ -3,89 +3,82 @@
     "id": "B2-2",
     "num": 2,
     "level": "B2",
-    "title": "Kommunikation und Körpersprache",
-    "ar": "التواصل ولغة الجسد",
+    "title": "Sprich mit mir!",
+    "ar": "تحدث معي: التواصل ولغة الجسد",
     "topics": [],
-    "rule": "Passiversatz: sich lassen + Infinitiv يعبر عن إمكانية (Das Problem lässt sich lösen = kann gelöst werden). لا تفترض دلالة واحدة للإيماءة دون سياق؛ اشرح ملاحظاتك ورأيك بلغة دقيقة.",
+    "rule": "Vergleichssätze, Konjunktiv II (Gegenwart & Vergangenheit), Modalpartikeln. (Kommunikation, Körpersprache, Missverständnisse & Rhetorik)",
     "words": [
-      {
-        "de": "die Mimik",
-        "ar": "تعابير الوجه"
-      },
-      {
-        "de": "die Gestik",
-        "ar": "الإيماءات"
-      },
-      {
-        "de": "das Missverständnis",
-        "ar": "سوء فهم"
-      },
       {
         "de": "die Körpersprache",
         "ar": "لغة الجسد"
       },
       {
-        "de": "nachvollziehbar",
-        "ar": "مفهوم"
+        "de": "das Missverständnis",
+        "ar": "سوء الفهم"
+      },
+      {
+        "de": "die Gesprächsführung",
+        "ar": "إدارة الحوار"
+      },
+      {
+        "de": "der Tonfall",
+        "ar": "نبرة الصوت"
+      },
+      {
+        "de": "auf den Punkt bringen",
+        "ar": "يلخّص الفكرة بدقة"
       }
     ],
     "examples": [
       {
-        "de": "Ein Missverständnis lässt sich oft durch eine Rückfrage klären.",
-        "ar": "يمكن توضيح سوء الفهم غالبًا بسؤال إضافي."
+        "de": "Das hättest du mir doch ruhig früher sagen können!",
+        "ar": "كان بإمكانك أن تخبرني بذلك مبكرًا! (Konjunktiv II + Modalpartikeln)"
       },
       {
-        "de": "Die Geste kann unterschiedlich verstanden werden.",
-        "ar": "قد تُفهم الإيماءة بطرق مختلفة."
+        "de": "Ein offener Blickkontakt wirkt vertrauenswürdiger als verschränkte Arme.",
+        "ar": "التواصل البصري المفتوح يبدو أكثر ثقة من تكتيف الذراعين."
       }
     ],
     "quiz": [
       {
-        "stem": "Das Problem lässt sich leicht ___.",
-        "correct": "lösen",
+        "stem": "Er tat so, als ___ er das Problem überhaupt nicht bemerkt.",
+        "correct": "hätte",
         "options": [
-          "lösen",
-          "gelöst",
-          "zu lösen"
+          "hätte",
+          "hat",
+          "würde"
         ],
-        "why": "sich lassen + Infinitiv بلا zu."
-      },
-      {
-        "stem": "Die Information ___ überprüft werden.",
-        "correct": "kann",
-        "options": [
-          "kann",
-          "lässt",
-          "hat"
-        ],
-        "why": "Modalverb + Partizip II + werden."
+        "whyDe": "Irreale Vergleichssätze mit „als“ verlangen Konjunktiv II ohne „ob“ (Verb direkt nach „als“).",
+        "why": "جمل المقارنة غير الواقعية مع als تأخذ Konjunktiv II مباشرة بعدها."
       }
     ],
-    "speaking": "اشرح كيف يمكن تجنب سوء الفهم في التواصل العابر للثقافات.",
-    "writing": "اكتب تعليقًا يوازن أهمية الكلام ولغة الجسد.",
-    "model": "Körpersprache ist hilfreich, lässt sich jedoch nicht immer eindeutig interpretieren. Deshalb sollte man bei Unklarheiten nachfragen, statt vorschnell zu urteilen.",
-    "listening": "Eine Geste kann in einem Land Zustimmung und in einem anderen Ablehnung bedeuten. Eine freundliche Rückfrage hilft häufig, Missverständnisse zu vermeiden.",
+    "speaking": "Erläutern Sie anhand eines Beispiels, wie ein Missverständnis konstruktiv geklärt werden kann.",
+    "writing": "Schreiben Sie eine sachliche Stellungnahme zu guter Kommunikation im Gesundheitswesen.",
+    "model": "Klare Kommunikation im Team spart Zeit und verhindert Fehler. Wenn man Beobachtungen sachlich beschreibt und aktiv nachfragt, lassen sich Missverständnisse schnell auflösen.",
+    "listening": "Bei einem Konfliktgespräch im Team empfiehlt es sich, Ich-Botschaften zu formulieren statt pauschaler Vorwürfe.",
     "listenQ": {
-      "stem": "Welche Schlussfolgerung ist sinnvoll?",
-      "correct": "Gesten sollten im Kontext interpretiert werden.",
+      "stem": "Was wird für Konfliktgespräche im Team empfohlen?",
+      "correct": "Ich-Botschaften zu formulieren",
       "options": [
-        "Gesten sollten im Kontext interpretiert werden.",
-        "Gesten bedeuten überall dasselbe.",
-        "Rückfragen sind grundsätzlich unhöflich."
+        "Ich-Botschaften zu formulieren",
+        "Pauschale Vorwürfe zu machen",
+        "Das Gespräch abzubrechen"
       ],
-      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+      "whyDe": "Ich-Botschaften werden als konstruktive Methode genannt.",
+      "why": "يُوصى باستخدام رسائل \"أنا\" بدل الاتهامات العامة."
     },
     "reading": {
-      "text": "In Gesprächen per Video fehlen manchmal wesentliche nonverbale Hinweise. Um Fehlinterpretationen vorzubeugen, empfiehlt es sich, Erwartungen ausdrücklich zu formulieren und bei Unsicherheit nachzufragen.",
+      "text": "In professionellen Gesprächen entscheidet nicht allein die Wortwahl, sondern auch aktives Zuhören. Wer Rückfragen stellt und zusammenfasst, beugt Missverständnissen wirksam vor.",
       "q": {
-        "stem": "Welche Strategie wird empfohlen?",
-        "correct": "Erwartungen klären und bei Unsicherheit nachfragen.",
+        "stem": "Wie beugt man laut Text Missverständnissen vor?",
+        "correct": "Durch aktives Zuhören, Rückfragen und Zusammenfassen",
         "options": [
-          "Erwartungen klären und bei Unsicherheit nachfragen.",
-          "Alle Gesten ignorieren.",
-          "Auf Videogespräche verzichten."
+          "Durch aktives Zuhören, Rückfragen und Zusammenfassen",
+          "Durch möglichst schnelles Sprechen",
+          "Indem man Rückfragen vermeidet"
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Aktives Zuhören, Rückfragen und Zusammenfassen werden ausdrücklich genannt.",
+        "why": "الاستماع النشط وطرح الأسئلة التوضيحية والتلخيص."
       }
     }
   },

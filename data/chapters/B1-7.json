@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-7",
+    "num": 7,
+    "level": "B1",
+    "title": "Wie wir leben",
+    "ar": "كيف نعيش: الأسرة والعلاقات والثقافة",
+    "topics": [],
+    "rule": "Relativsätze (alle Kasus inkl. Genitiv dessen/deren), Konzessivsätze. (Familienformen, Nachbarschaft, kulturelle Gepflogenheiten)",
+    "words": [
+      {
+        "de": "die Nachbarschaft",
+        "ar": "الجيرة / الحي"
+      },
+      {
+        "de": "das Zusammenleben",
+        "ar": "التعايش المشترك"
+      },
+      {
+        "de": "die Rücksicht",
+        "ar": "المراعاة / الاحترام"
+      },
+      {
+        "de": "der Konflikt",
+        "ar": "الخلاف / النزاع"
+      },
+      {
+        "de": "die Tradition",
+        "ar": "التقليد"
+      },
+      {
+        "de": "respektieren",
+        "ar": "يحترم"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Das ist die Nachbarin, deren Tochter im selben Haus wohnt.",
+        "ar": "هذه هي الجارة التي تسكن ابنتها في نفس المبنى."
+      },
+      {
+        "de": "Obwohl wir unterschiedliche Gewohnheiten haben, verstehen wir uns gut.",
+        "ar": "رغم اختلاف عاداتنا نتفاهم جيدًا."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das ist der Kollege, ___ Auto vor der Tür steht.",
+        "correct": "dessen",
+        "options": [
+          "dessen",
+          "deren",
+          "dem"
+        ],
+        "whyDe": "Relativpronomen im Genitiv für maskuline/neutrale Bezugsnomen lautet „dessen“.",
+        "why": "ضمير الوصل في Genitiv للمذكر والمحايد هو dessen."
+      },
+      {
+        "stem": "Die Familie, ___ Wohnung renoviert wird, zieht vorübergehend um.",
+        "correct": "deren",
+        "options": [
+          "deren",
+          "dessen",
+          "der"
+        ],
+        "whyDe": "Relativpronomen im Genitiv für feminine Bezugsnomen (die Familie) lautet „deren“.",
+        "why": "ضمير الوصل في Genitiv للمؤنث هو deren."
+      }
+    ],
+    "speaking": "Was macht aus Ihrer Sicht eine gute Nachbarschaft aus?",
+    "writing": "Schreiben Sie eine freundliche Nachricht an Ihre Nachbarn wegen einer kurzen Renovierung am Wochenende.",
+    "model": "Liebe Nachbarinnen und Nachbarn, am Samstag zwischen 10 und 13 Uhr müssen wir ein Regal montieren. Wir bitten um Ihr Verständnis für mögliche Geräusche.",
+    "listening": "Unser Nachbarschaftsfest findet am Samstag im Innenhof statt. Alle Hausbewohner sind eingeladen, eine Kleinigkeit zum Buffet mitzubringen.",
+    "listenQ": {
+      "stem": "Wo findet das Nachbarschaftsfest statt?",
+      "correct": "Im Innenhof",
+      "options": [
+        "Im Innenhof",
+        "Im Rathaus",
+        "Am Bahnhof"
+      ],
+      "whyDe": "Im Hörtext heißt es: „am Samstag im Innenhof“.",
+      "why": "ذُكر في النص الصوتي أنه في الفناء الداخلي."
+    },
+    "reading": {
+      "text": "In einem Mehrfamilienhaus erleichtern klare Absprachen das Zusammenleben. Wer Ruhezeiten beachtet und Probleme freundlich anspricht, vermeidet unnötige Missverständnisse.",
+      "q": {
+        "stem": "Wie lassen sich Missverständnisse im Wohnhaus vermeiden?",
+        "correct": "Durch klare Absprachen und freundliche Kommunikation",
+        "options": [
+          "Durch klare Absprachen und freundliche Kommunikation",
+          "Indem man nie mit Nachbarn spricht",
+          "Durch laute Musik am Abend"
+        ],
+        "whyDe": "Der Text betont klare Absprachen, Ruhezeiten und freundliches Ansprechen.",
+        "why": "النص يؤكد على الاتفاقات الواضحة والتواصل الودي."
+      }
+    }
+  },
+  "glossary": null
+}

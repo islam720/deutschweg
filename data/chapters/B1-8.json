@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-8",
+    "num": 8,
+    "level": "B1",
+    "title": "Produkte und Konsum",
+    "ar": "المنتجات والاستهلاك والتسوق الذكي",
+    "topics": [],
+    "rule": "Vergleichssätze (als / wie / je … desto), Adjektivdeklination vertieft. (Konsumverhalten, Werbung, Qualität & Verbraucherrechte)",
+    "words": [
+      {
+        "de": "die Reklamation",
+        "ar": "الشكوى التجارية / الاسترجاع"
+      },
+      {
+        "de": "die Garantie",
+        "ar": "الضمان"
+      },
+      {
+        "de": "die Qualität",
+        "ar": "الجودة"
+      },
+      {
+        "de": "der Verbraucher",
+        "ar": "المستهلك"
+      },
+      {
+        "de": "umtauschen",
+        "ar": "يستبدل (منتجًا)"
+      },
+      {
+        "de": "nachhaltig",
+        "ar": "مستدام"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Je besser die Qualität ist, desto länger hält das Gerät.",
+        "ar": "كلما كانت الجودة أفضل، طال عمر الجهاز."
+      },
+      {
+        "de": "Das Produkt funktioniert nicht wie beschrieben, deshalb möchte ich es umtauschen.",
+        "ar": "المنتج لا يعمل كما هو موصوف، لذلك أود استبداله."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "___ länger ich vergleiche, ___ sicherer treffe ich eine Entscheidung.",
+        "correct": "Je … desto",
+        "options": [
+          "Je … desto",
+          "Sowohl … als",
+          "Entweder … oder"
+        ],
+        "whyDe": "Proportionale Vergleiche bildet man mit „je + Komparativ, desto + Komparativ“.",
+        "why": "المقارنة التناسبية تُصاغ بـ je ... desto."
+      },
+      {
+        "stem": "Dieser Laptop ist genauso schnell ___ das teurere Modell.",
+        "correct": "wie",
+        "options": [
+          "wie",
+          "als",
+          "denn"
+        ],
+        "whyDe": "Bei Gleichheit (Positiv + genauso) verwendet man „wie“.",
+        "why": "عند التساوي نستخدم wie، بينما als للمقارنة بالتفضيل."
+      }
+    ],
+    "speaking": "Vergleichen Sie Einkaufen im Geschäft mit Online-Shopping.",
+    "writing": "Schreiben Sie eine höfliche Reklamation per E-Mail wegen einer beschädigten Online-Bestellung.",
+    "model": "Sehr geehrte Damen und Herren, am 10. Mai habe ich bei Ihnen einen Wasserkocher bestellt. Leider funktioniert der Schalter nicht. Ich bitte um einen kostenlosen Umtausch.",
+    "listening": "Sehr geehrte Kundin, wir bedauern, dass die gelieferte Kaffeemaschine defekt ist. Bitte senden Sie das Gerät mit dem Retourenschein kostenfrei zurück.",
+    "listenQ": {
+      "stem": "Was soll die Kundin mit dem defekten Gerät tun?",
+      "correct": "Es kostenfrei zurücksenden",
+      "options": [
+        "Es kostenfrei zurücksenden",
+        "Es selbst reparieren",
+        "Einen Aufpreis bezahlen"
+      ],
+      "whyDe": "Der Kundenservice bittet um kostenfreie Rücksendung mit Retourenschein.",
+      "why": "خدمة العملاء تطلب إعادة الجهاز مجانًا."
+    },
+    "reading": {
+      "text": "Vor größeren Anschaffungen lesen viele Kunden unabhängige Testberichte. Dabei achten sie nicht nur auf den Preis, sondern auch auf Reparierbarkeit und Energieverbrauch.",
+      "q": {
+        "stem": "Worauf achten Kunden laut Text neben dem Preis?",
+        "correct": "Auf Reparierbarkeit und Energieverbrauch",
+        "options": [
+          "Auf Reparierbarkeit und Energieverbrauch",
+          "Nur auf die Verpackungsfarbe",
+          "Nur auf Fernsehwerbung"
+        ],
+        "whyDe": "Im zweiten Satz stehen Reparierbarkeit und Energieverbrauch ausdrücklich.",
+        "why": "النص يذكر القابلية للإصلاح واستهلاك الطاقة."
+      }
+    }
+  },
+  "glossary": null
+}

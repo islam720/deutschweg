@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-4",
+    "num": 4,
+    "level": "B2",
+    "title": "Zusammen leben",
+    "ar": "العيش معاً: المجتمع والاندماج",
+    "topics": [],
+    "rule": "Feste Nomen-Verb-Verbindungen, Präpositionen mit Genitiv. (Gesellschaft, Generationen, Sport, Ehrenamt & Zusammenhalt)",
+    "words": [
+      {
+        "de": "der Zusammenhalt",
+        "ar": "التماسك الاجتماعي"
+      },
+      {
+        "de": "die Generation",
+        "ar": "الجيل"
+      },
+      {
+        "de": "die Wertschätzung",
+        "ar": "التقدير"
+      },
+      {
+        "de": "eine Entscheidung treffen",
+        "ar": "يتخذ قرارًا"
+      },
+      {
+        "de": "in Betracht ziehen",
+        "ar": "يأخذ بعين الاعتبار"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Die Gemeinde hat eine wichtige Entscheidung getroffen.",
+        "ar": "اتخذت البلدية قرارًا مهمًا (Nomen-Verb-Verbindung)."
+      },
+      {
+        "de": "Aufgrund des demografischen Wandels wächst der Bedarf an Pflegekräften.",
+        "ar": "بسبب التحول الديموغرافي يزداد الاحتياج للتمريض."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wir müssen alle Argumente genau in Betracht ___.",
+        "correct": "ziehen",
+        "options": [
+          "ziehen",
+          "machen",
+          "nehmen"
+        ],
+        "whyDe": "Feste Nomen-Verb-Verbindung: „etwas in Betracht ziehen“ (= berücksichtigen).",
+        "why": "تعبير ثابت: in Betracht ziehen (يأخذ في الاعتبار)."
+      }
+    ],
+    "speaking": "Stellen Sie ein Projekt vor, das den gesellschaftlichen Zusammenhalt fördert.",
+    "writing": "Schreiben Sie einen Beitrag über das Zusammenleben der Generationen in Ihrer Gesellschaft.",
+    "model": "Ein respektvoller Austausch zwischen den Generationen bereichert die gesamte Gesellschaft, weil Erfahrung und neue Ideen direkt aufeinandertreffen.",
+    "listening": "In unserem Stadtteil organisieren Freiwillige wöchentliche Sprachtreffs, bei denen Neuankömmlinge und Einheimische zwanglos ins Gespräch kommen.",
+    "listenQ": {
+      "stem": "Welches Ziel haben die wöchentlichen Sprachtreffs?",
+      "correct": "Zwanglose Begegnung zwischen Neuankömmlingen und Einheimischen",
+      "options": [
+        "Zwanglose Begegnung zwischen Neuankömmlingen und Einheimischen",
+        "Schriftliche Prüfungen",
+        "Verkauf von Lehrbüchern"
+      ],
+      "whyDe": "Sie bringen Neuankömmlinge und Einheimische ins Gespräch.",
+      "why": "توفير لقاء ودي للتعارف والمحادثة بين الجدد والسكان."
+    },
+    "reading": {
+      "text": "Mehrgenerationenhäuser verbinden Kinderbetreuung, Begegnungscafés und Unterstützung für ältere Menschen unter einem Dach. Dadurch profitieren Jung und Alt gleichermaßen voneinander.",
+      "q": {
+        "stem": "Was ist das Konzept eines Mehrgenerationenhauses?",
+        "correct": "Verschiedene Altersgruppen unterstützen sich unter einem Dach",
+        "options": [
+          "Verschiedene Altersgruppen unterstützen sich unter einem Dach",
+          "Nur Senioren dürfen dort wohnen",
+          "Es ist ein reines Bürogebäude"
+        ],
+        "whyDe": "Der Text beschreibt Angebote für Kinder, Familien und ältere Menschen gemeinsam.",
+        "why": "يجمع الأجيال المختلفة للدعم المتبادل تحت سقف واحد."
+      }
+    }
+  },
+  "glossary": null
+}

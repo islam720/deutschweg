@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-4",
+    "num": 4,
+    "level": "B1",
+    "title": "Lernen und Weiterbildung",
+    "ar": "التعلم والتدريب المستمر",
+    "topics": [],
+    "rule": "Passiv (Präsens, Präteritum, Perfekt & mit Modalverben). (Lebenslanges Lernen, Kurse, Prüfungen & digitale Bildung)",
+    "words": [
+      {
+        "de": "die Weiterbildung",
+        "ar": "التدريب المستمر / التأهيل"
+      },
+      {
+        "de": "das Zertifikat",
+        "ar": "الشهادة المعتمدة"
+      },
+      {
+        "de": "die Lernstrategie",
+        "ar": "استراتيجية التعلم"
+      },
+      {
+        "de": "die Prüfung",
+        "ar": "الامتحان"
+      },
+      {
+        "de": "teilnehmen an",
+        "ar": "يشارك في"
+      },
+      {
+        "de": "anerkennen",
+        "ar": "يعترف بـ (شهادة)"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Der Kurs wird von einer erfahrenen Dozentin geleitet.",
+        "ar": "تُدار الدورة من قِبل محاضرة خبيرة."
+      },
+      {
+        "de": "Die Unterlagen müssen bis Freitag eingereicht werden.",
+        "ar": "يجب تسليم المستندات بحلول يوم الجمعة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Die Prüfung ___ nächste Woche geschrieben.",
+        "correct": "wird",
+        "options": [
+          "wird",
+          "hat",
+          "ist"
+        ],
+        "whyDe": "Passiv Präsens bildet man mit „werden + Partizip II“.",
+        "why": "المبني للمجهول في المضارع يُصاغ بـ werden + Partizip II."
+      },
+      {
+        "stem": "Das Zertifikat muss von der Behörde ___ werden.",
+        "correct": "anerkannt",
+        "options": [
+          "anerkannt",
+          "anerkennen",
+          "anerkennt"
+        ],
+        "whyDe": "Passiv mit Modalverb: Modalverb + Partizip II + werden.",
+        "why": "مع الفعل الناقص في المبني للمجهول نضع Partizip II ثم werden."
+      }
+    ],
+    "speaking": "Berichten Sie, welche Lernmethoden Ihnen beim Deutschlernen am meisten helfen.",
+    "writing": "Schreiben Sie eine Anfrage an eine Sprachschule über Termine, Kosten und Prüfungsvorbereitung.",
+    "model": "Sehr geehrte Damen und Herren, ich interessiere mich für Ihren B1-Kurs. Könnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt und wie hoch die Gebühren sind?",
+    "listening": "Unser neuer B1-Intensivkurs beginnt am ersten Mai. Alle Materialien werden digital bereitgestellt und die Anmeldung erfolgt über unsere Website.",
+    "listenQ": {
+      "stem": "Wie werden die Kursmaterialien bereitgestellt?",
+      "correct": "Digital",
+      "options": [
+        "Digital",
+        "Per Postkarte",
+        "Nur nach der Prüfung"
+      ],
+      "whyDe": "Im Hörtext heißt es: „Alle Materialien werden digital bereitgestellt“.",
+      "why": "يُذكر صراحةً أن المواد تُتاح رقميًا."
+    },
+    "reading": {
+      "text": "Lebenslanges Lernen wird im Berufsleben immer wichtiger. Viele Fachkräfte besuchen Abendkurse oder Online-Seminare, damit ihre Qualifikationen aktuell bleiben.",
+      "q": {
+        "stem": "Warum besuchen viele Fachkräfte Abendkurse?",
+        "correct": "Um ihre Qualifikationen aktuell zu halten",
+        "options": [
+          "Um ihre Qualifikationen aktuell zu halten",
+          "Weil sie keine Arbeit haben",
+          "Weil Online-Kurse verboten sind"
+        ],
+        "whyDe": "Im Text steht: „damit ihre Qualifikationen aktuell bleiben“.",
+        "why": "النص يوضح أن الهدف هو بقاء المؤهلات محدّثة."
+      }
+    }
+  },
+  "glossary": null
+}

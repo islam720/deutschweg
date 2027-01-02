@@ -3,91 +3,2178 @@
     "id": "B1-2",
     "num": 2,
     "level": "B1",
-    "title": "Alltag, Technik und Veränderungen",
-    "ar": "الحياة اليومية والتكنولوجيا",
+    "title": "Essen und Essgewohnheiten",
+    "ar": "الطعام وعادات الأكل والتغذية",
     "topics": [],
-    "rule": "so … dass يوضح نتيجة مرتبطة بدرجة الصفة؛ obwohl للتناقض (الفعل آخرًا). Genitiv يدل على الملكية: das Dach des Hauses؛ مؤنث der Frau.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "تحدث واكتب بطلاقة بمستوى B1 عن عادات الأكل، التغذية الصحية، ثقافة الطعام، وتقليل هدر الغذاء باستخدام تراكيب المصدر (Infinitiv mit zu / um … zu / ohne … zu / statt … zu) والصفات والمقارنة الدقيقة.",
+    "rule": "تراكيب المصدر مع zu ركيزة أساسية في B1: بعد أفعال مثل versuchen, planen, beschließen, vergessen, anfangen أو تعبيرات مثل es ist wichtig / ich habe keine Zeit نضع „zu + Infinitiv“ في آخر الجملة (مع الفعل المنفصل: vorzubereiten، ومع Modalverb بلا zu). للتعبير عن الغرض نستخدم um … zu، وللنفي بدون فعل الشيء ohne … zu، وللبديل statt … zu (بشرط وحدة الفاعل).",
     "words": [
       {
-        "de": "das Lastenrad",
-        "ar": "دراجة شحن"
+        "de": "die Ernährung",
+        "ar": "التغذية / النظام الغذائي"
       },
       {
-        "de": "höhenverstellbar",
-        "ar": "قابل لتعديل الارتفاع"
+        "de": "die Essgewohnheit",
+        "ar": "عادة الأكل"
       },
       {
-        "de": "die Erleichterung",
-        "ar": "تسهيل"
+        "de": "die Esskultur",
+        "ar": "ثقافة الطعام"
       },
       {
-        "de": "die Folge",
-        "ar": "نتيجة"
+        "de": "die Mahlzeit",
+        "ar": "الوجبة"
       },
       {
-        "de": "die Gewohnheit",
-        "ar": "عادة"
+        "de": "das Lebensmittel",
+        "ar": "المادة الغذائية / الطعام"
+      },
+      {
+        "de": "die Zutat",
+        "ar": "المكوّن (في وصفة)"
+      },
+      {
+        "de": "das Gewürz",
+        "ar": "التوابل / البهارات"
+      },
+      {
+        "de": "der Geschmack",
+        "ar": "المذاق / الذوق"
+      },
+      {
+        "de": "der Appetit",
+        "ar": "الشهية"
+      },
+      {
+        "de": "der Heißhunger",
+        "ar": "الجوع المفاجئ الشديد"
+      },
+      {
+        "de": "die Portion",
+        "ar": "الحصة / الكمية في الطبق"
+      },
+      {
+        "de": "die Beilage",
+        "ar": "الطبق الجانبي"
+      },
+      {
+        "de": "die Vorspeise",
+        "ar": "المقبلات"
+      },
+      {
+        "de": "das Hauptgericht",
+        "ar": "الطبق الرئيسي"
+      },
+      {
+        "de": "die Nachspeise",
+        "ar": "التحلية / الحلوى"
+      },
+      {
+        "de": "das Fertiggericht",
+        "ar": "الوجبة الجاهزة المصنّعة"
+      },
+      {
+        "de": "die Kantine",
+        "ar": "كافتيريا العمل / المستشفى"
+      },
+      {
+        "de": "der Imbiss",
+        "ar": "مطعم الوجبات السريعة الصغير"
+      },
+      {
+        "de": "die Ernährungsweise",
+        "ar": "نمط التغذية"
+      },
+      {
+        "de": "der Vegetarier",
+        "ar": "الشخص النباتي"
+      },
+      {
+        "de": "die Unverträglichkeit",
+        "ar": "عدم التحمل الغذائي (مثل اللاكتوز)"
+      },
+      {
+        "de": "die Allergie",
+        "ar": "الحساسية الغذائية"
+      },
+      {
+        "de": "der Nährstoff",
+        "ar": "العنصر الغذائي"
+      },
+      {
+        "de": "die Kalorie",
+        "ar": "السُعرة الحرارية"
+      },
+      {
+        "de": "das Vollkornbrot",
+        "ar": "خبز الحبوب الكاملة"
+      },
+      {
+        "de": "das Gemüse",
+        "ar": "الخضروات"
+      },
+      {
+        "de": "das Obst",
+        "ar": "الفاكهة"
+      },
+      {
+        "de": "die Hülsenfrucht",
+        "ar": "البقوليات (عدس/حمص/فاصوليا)"
+      },
+      {
+        "de": "das Kraut",
+        "ar": "الأعشاب العطرية"
+      },
+      {
+        "de": "das Olivenöl",
+        "ar": "زيت الزيتون"
+      },
+      {
+        "de": "der Knoblauch",
+        "ar": "الثوم"
+      },
+      {
+        "de": "die Zwiebel",
+        "ar": "البصلة"
+      },
+      {
+        "de": "das Milchprodukt",
+        "ar": "منتج الألبان"
+      },
+      {
+        "de": "das Eiweiß",
+        "ar": "البروتين / بياض البيض"
+      },
+      {
+        "de": "das Kohlenhydrat",
+        "ar": "الكربوهيدرات"
+      },
+      {
+        "de": "das Fett",
+        "ar": "الدهون"
+      },
+      {
+        "de": "der Zucker",
+        "ar": "السكر"
+      },
+      {
+        "de": "das Salz",
+        "ar": "الملح"
+      },
+      {
+        "de": "das Rezept",
+        "ar": "وصفة الطبخ (أو الروشتة)"
+      },
+      {
+        "de": "die Zubereitung",
+        "ar": "طريقة التحضير"
+      },
+      {
+        "de": "die Pfanne",
+        "ar": "المقلاة"
+      },
+      {
+        "de": "der Kochtopf",
+        "ar": "قدر الطبخ"
+      },
+      {
+        "de": "der Backofen",
+        "ar": "الفرن"
+      },
+      {
+        "de": "das Schneidebrett",
+        "ar": "لوح التقطيع"
+      },
+      {
+        "de": "die Nachhaltigkeit",
+        "ar": "الاستدامة البيئية"
+      },
+      {
+        "de": "die Verschwendung",
+        "ar": "الإهدار / التبذير"
+      },
+      {
+        "de": "das Mindesthaltbarkeitsdatum",
+        "ar": "تاريخ أفضل جودة (MHD)"
+      },
+      {
+        "de": "das Verfallsdatum",
+        "ar": "تاريخ انتهاء الصلاحية الصارم"
+      },
+      {
+        "de": "die Verpackung",
+        "ar": "التغليف / العبوة"
+      },
+      {
+        "de": "der Wochenmarkt",
+        "ar": "السوق الأسبوعي للمنتجات الطازجة"
+      },
+      {
+        "de": "die Herkunft",
+        "ar": "المصدر / بلد المنشأ"
+      },
+      {
+        "de": "das Etikett",
+        "ar": "ملصق البيانات الغذائية"
+      },
+      {
+        "de": "der Bio-Laden",
+        "ar": "متجر المنتجات العضوية"
+      },
+      {
+        "de": "der Vorrat",
+        "ar": "المخزون المنزلي من الطعام"
+      },
+      {
+        "de": "der Rest",
+        "ar": "البقايا (بقايا الطعام)"
+      },
+      {
+        "de": "die Qualität",
+        "ar": "الجودة"
+      },
+      {
+        "de": "der Preisunterschied",
+        "ar": "فارق السعر"
+      },
+      {
+        "de": "die Saison",
+        "ar": "الموسم"
+      },
+      {
+        "de": "die Lieferung",
+        "ar": "التوصيل (طلب الطعام)"
+      },
+      {
+        "de": "die Rechnung",
+        "ar": "الفاتورة"
+      },
+      {
+        "de": "das Trinkgeld",
+        "ar": "الإكرامية / البقشيش"
+      },
+      {
+        "de": "die Reservierung",
+        "ar": "الحجز المسبق"
+      },
+      {
+        "de": "die Speisekarte",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "de": "die Empfehlung",
+        "ar": "التوصية / الطبق المقترح"
+      },
+      {
+        "de": "zubereiten",
+        "ar": "يُحضّر (وجبة)"
+      },
+      {
+        "de": "schneiden",
+        "ar": "يقطّع بالسكين"
+      },
+      {
+        "de": "schälen",
+        "ar": "يقشّر"
+      },
+      {
+        "de": "braten",
+        "ar": "يقلي / يشوي في المقلاة"
+      },
+      {
+        "de": "dünsten",
+        "ar": "يطهو على البخار/نار هادئة"
+      },
+      {
+        "de": "backen",
+        "ar": "يخبز في الفرن"
+      },
+      {
+        "de": "würzen",
+        "ar": "يتبّل الطعام"
+      },
+      {
+        "de": "rühren",
+        "ar": "يقلّب / يحرّك"
+      },
+      {
+        "de": "probieren",
+        "ar": "يتذوق / يجرّب"
+      },
+      {
+        "de": "schmecken",
+        "ar": "له مذاق / يعجب (+ Dat.)"
+      },
+      {
+        "de": "satt werden",
+        "ar": "يشبع"
+      },
+      {
+        "de": "verzichten auf",
+        "ar": "يستغني عن / يمتنع عن"
+      },
+      {
+        "de": "ernähren (sich)",
+        "ar": "يتغذى"
+      },
+      {
+        "de": "vorbereiten",
+        "ar": "يُعدّ مسبقًا"
+      },
+      {
+        "de": "aufwärmen",
+        "ar": "يسخّن (طعامًا مطبوخًا)"
+      },
+      {
+        "de": "einfrieren",
+        "ar": "يجمّد في الفريزر"
+      },
+      {
+        "de": "wegwerfen",
+        "ar": "يرمي في القمامة"
+      },
+      {
+        "de": "entsorgen",
+        "ar": "يتخلص من (النفايات)"
+      },
+      {
+        "de": "bestellen",
+        "ar": "يطلب (في مطعم/أونلاين)"
+      },
+      {
+        "de": "empfehlen",
+        "ar": "يوصي بـ / ينصح بـ"
+      },
+      {
+        "de": "reklamieren",
+        "ar": "يعترض / يشتكي من طبق أو منتج"
+      },
+      {
+        "de": "auslassen",
+        "ar": "يفوّت (وجبة)"
+      },
+      {
+        "de": "enthalten",
+        "ar": "يحتوي على"
+      },
+      {
+        "de": "achten auf",
+        "ar": "ينتبه إلى"
+      },
+      {
+        "de": "überzeugen",
+        "ar": "يُقنع"
+      },
+      {
+        "de": "vertragen",
+        "ar": "يتحمل (طعامًا) دون أذى"
+      },
+      {
+        "de": "ausgewogen",
+        "ar": "متوازن (غذائيًا)"
+      },
+      {
+        "de": "frisch",
+        "ar": "طازج"
+      },
+      {
+        "de": "regional",
+        "ar": "محلي (من نفس المنطقة)"
+      },
+      {
+        "de": "saisonal",
+        "ar": "موسمي"
+      },
+      {
+        "de": "pflanzlich",
+        "ar": "نباتي المصدر"
+      },
+      {
+        "de": "vegetarisch",
+        "ar": "نباتي (بلا لحم أو سمك)"
+      },
+      {
+        "de": "vegan",
+        "ar": "نباتي صرف (بلا أي منتج حيواني)"
+      },
+      {
+        "de": "gesund",
+        "ar": "صحي"
+      },
+      {
+        "de": "ungesund",
+        "ar": "غير صحي"
+      },
+      {
+        "de": "nahrhaft",
+        "ar": "مغذٍ ومشبع"
+      },
+      {
+        "de": "leicht",
+        "ar": "خفيف على المعدة"
+      },
+      {
+        "de": "deftig",
+        "ar": "دسم / ثقيل ومشبع"
+      },
+      {
+        "de": "würzig",
+        "ar": "متبّل بغنى / ذو نكهة قوية"
+      },
+      {
+        "de": "scharf",
+        "ar": "حارّ (فلفل)"
+      },
+      {
+        "de": "mild",
+        "ar": "خفيف النكهة / غير حار"
+      },
+      {
+        "de": "knackig",
+        "ar": "مقرمش / طازج متماسك"
+      },
+      {
+        "de": "knusprig",
+        "ar": "مقرمش (خبز/تحمير)"
+      },
+      {
+        "de": "fade",
+        "ar": "بلا طعم / ناقص التتبيل"
+      },
+      {
+        "de": "versalzen",
+        "ar": "مالح أكثر من اللازم"
+      },
+      {
+        "de": "genießbar",
+        "ar": "صالح للأكل / مستساغ"
+      },
+      {
+        "de": "verdorben",
+        "ar": "فاسد (طعام)"
+      },
+      {
+        "de": "hausgemacht",
+        "ar": "منزلي الصنع"
+      },
+      {
+        "de": "bewusst",
+        "ar": "بشكل واعٍ"
+      },
+      {
+        "de": "preiswert",
+        "ar": "ذو سعر مناسب ومجزٍ"
       }
+    ],
+    "grammarSections": [
+      [
+        "1. Infinitiv mit „zu“ nach Verben & Ausdrücken",
+        "Nach Verben wie versuchen, planen, beschließen, empfehlen, vergessen, vermeiden sowie nach „es ist + Adjektiv“ und „Zeit/Lust haben“ folgt ein Infinitivsatz mit „zu“ (Komma vor dem Infinitivsatz ist empfohlen).",
+        "Ich versuche, unter der Woche weniger Zucker zu essen. | Es ist wichtig, genügend Wasser zu trinken. | Sie hat beschlossen, öfter selbst zu kochen."
+      ],
+      [
+        "2. Trennbare Verben & Reflexivverben mit „zu“",
+        "Bei trennbaren Verben steht „zu“ direkt zwischen Präfix und Verbstamm (einzukaufen, vorzubereiten, aufzuwärmen). Bei Reflexivverben steht „sich“ am Anfang der Infinitivgruppe.",
+        "Ich habe vor, sonntags zwei Gerichte vorzubereiten. | Er versucht, sich gesünder zu ernähren. | Vergiss nicht, die Reste einzufrieren!"
+      ],
+      [
+        "3. Verben OHNE „zu“ (Modalverben, gehen, lassen, sehen/hören)",
+        "Nach Modalverben (können, müssen, wollen…), Bewegungsverben (gehen, fahren, kommen), lassen, bleiben sowie Wahrnehmungsverben (sehen, hören) steht der reine Infinitiv OHNE „zu“.",
+        "Ich möchte heute Abend frisch kochen. (nicht: zu kochen!) | Wir gehen auf dem Markt Obst einkaufen. | Ich lasse die Suppe noch fünf Minuten kochen."
+      ],
+      [
+        "4. Final: „um … zu“ vs. „damit“",
+        "Beide drücken ein Ziel/einen Zweck aus. Bei gleichem Subjekt wählt man bevorzugt „um … zu + Infinitiv“; bei zwei verschiedenen Subjekten MUSS man „damit + Nebensatz“ verwenden.",
+        "Ich koche sonntags vor, um unter der Woche Zeit zu sparen. (gleiches Subjekt) | Ich koche mild, damit auch die Kinder das Curry gern essen. (verschiedene Subjekte)"
+      ],
+      [
+        "5. „ohne … zu“ und „statt … zu“ (Alternativen & fehlende Begleithandlung)",
+        "„ohne … zu“ bedeutet „und nicht / ohne dass“; „statt … zu“ bedeutet „anstelle von“. Beide setzen dasselbe Subjekt in Haupt- und Nebensatz voraus.",
+        "Viele gehen aus dem Haus, ohne zu frühstücken. | Statt ein Fertiggericht aufzuwärmen, brät er frisches Gemüse an. | Wirf den Joghurt nicht weg, ohne ihn vorher zu probieren!"
+      ],
+      [
+        "6. Adjektivdeklination im kulinarischen Kontext",
+        "Nach Nullartikel übernimmt das Adjektiv das Signal des Artikels (frischer Salat, kaltes Wasser, knackige Möhren); nach unbestimmtem Artikel steht die gemischte Deklination (ein frischer Salat, eine warme Suppe).",
+        "Frisches Obst und knackiges Gemüse gehören täglich auf den Tisch. | Ich hätte gern eine heiße Linsensuppe und einen kleinen gemischten Salat."
+      ],
+      [
+        "7. Vergleiche & Meinungsbildung rund ums Essen",
+        "Für differenzierte Argumentation nutzt man Komparativ + als, genauso … wie, immer + Komparativ sowie je … desto.",
+        "Selbst gekochtes Essen ist meistens gesünder als Fastfood. | Je frischer die Zutaten sind, desto besser schmeckt das Gericht. | Pflanzliche Ernährung wird immer beliebter."
+      ]
+    ],
+    "verbTable": [
+      [
+        "zubereiten",
+        "bereitete zu · hat zubereitet",
+        "يُحضّر وجبة"
+      ],
+      [
+        "vorbereiten",
+        "bereitete vor · hat vorbereitet",
+        "يُعدّ مسبقًا"
+      ],
+      [
+        "aufwärmen",
+        "wärmte auf · hat aufgewärmt",
+        "يسخّن الطعام"
+      ],
+      [
+        "einfrieren",
+        "fror ein · hat eingefroren",
+        "يجمّد"
+      ],
+      [
+        "wegwerfen",
+        "warf weg · hat weggeworfen",
+        "يرمي"
+      ],
+      [
+        "auslassen",
+        "ließ aus · hat ausgelassen",
+        "يفوّت وجبة"
+      ],
+      [
+        "einkaufen",
+        "kaufte ein · hat eingekauft",
+        "يتسوق"
+      ],
+      [
+        "schneiden",
+        "schnitt · hat geschnitten",
+        "يقطّع"
+      ],
+      [
+        "schälen",
+        "schälte · hat geschält",
+        "يقشّر"
+      ],
+      [
+        "braten",
+        "briet · hat gebraten",
+        "يقلي / يشوي"
+      ],
+      [
+        "dünsten",
+        "dünstete · hat gedünstet",
+        "يطهو على البخار"
+      ],
+      [
+        "backen",
+        "backte · hat gebacken",
+        "يخبز"
+      ],
+      [
+        "würzen",
+        "würzte · hat gewürzt",
+        "يتبّل"
+      ],
+      [
+        "rühren",
+        "rührte · hat gerührt",
+        "يقلّب"
+      ],
+      [
+        "probieren",
+        "probierte · hat probiert",
+        "يتذوق / يجرّب"
+      ],
+      [
+        "schmecken",
+        "schmeckte · hat geschmeckt",
+        "يعجب مذاقه (+ Dat.)"
+      ],
+      [
+        "bestellen",
+        "bestellte · hat bestellt",
+        "يطلب طعامًا"
+      ],
+      [
+        "empfehlen",
+        "empfahl · hat empfohlen",
+        "يوصي بـ"
+      ],
+      [
+        "reklamieren",
+        "reklamierte · hat reklamiert",
+        "يشتكي من طلب/طبق"
+      ],
+      [
+        "verzichten (auf)",
+        "verzichtete · hat verzichtet",
+        "يستغني عن"
+      ],
+      [
+        "sich ernähren",
+        "ernährte sich · hat sich ernährt",
+        "يتغذى"
+      ],
+      [
+        "enthalten",
+        "enthielt · hat enthalten",
+        "يحتوي على"
+      ],
+      [
+        "vertragen",
+        "vertrug · hat vertragen",
+        "يتحمل (معدة/حساسية)"
+      ],
+      [
+        "entsorgen",
+        "entsorgte · hat entsorgt",
+        "يتخلص من"
+      ],
+      [
+        "sparen",
+        "sparte · hat gespart",
+        "يوفر"
+      ],
+      [
+        "beschließen",
+        "beschloss · hat beschlossen",
+        "يقرر"
+      ],
+      [
+        "versuchen",
+        "versuchte · hat versucht",
+        "يحاول"
+      ],
+      [
+        "vermeiden",
+        "vermied · hat vermieden",
+        "يتجنب"
+      ]
     ],
     "examples": [
       {
-        "de": "Der Tisch ist so hoch, dass ich im Stehen arbeiten kann.",
-        "ar": "الطاولة مرتفعة لدرجة أنني أستطيع العمل واقفًا."
+        "de": "Statt mittags schnell ein Fertiggericht zu kaufen, bringe ich mir eine selbst gekochte Box mit.",
+        "ar": "بدلًا من شراء وجبة جاهزة سريعًا ظهرًا، أحضر معي علبة طعام مطبوخة منزليًا."
       },
       {
-        "de": "Die Farbe des Fahrrads gefällt mir.",
-        "ar": "يعجبني لون الدراجة."
+        "de": "Er verlässt morgens nie das Haus, ohne vorher etwas gegessen zu haben.",
+        "ar": "لا يغادر المنزل صباحًا أبدًا دون أن يأكل شيئًا أولًا."
+      },
+      {
+        "de": "Ich kaufe gern auf dem Wochenmarkt ein, um regionale Landwirte zu unterstützen.",
+        "ar": "أحب التسوق في السوق الأسبوعي لكي أدعم المزارعين المحليين."
+      },
+      {
+        "de": "Wir würzen die Suppe mild, damit auch unsere Gäste mit empfindlichem Magen sie vertragen.",
+        "ar": "نتبّل الشوربة بشكل خفيف لكي يتحملها ضيوفنا ذوو المعدة الحساسة أيضًا."
       }
     ],
     "quiz": [
       {
-        "stem": "Das Gerät ist so teuer, ___ ich es nicht kaufe.",
-        "correct": "dass",
+        "stem": "Ich habe beschlossen, unter der Woche weniger Süßigkeiten ___.",
+        "correct": "zu essen",
         "options": [
-          "dass",
-          "ob",
-          "denn"
+          "zu essen",
+          "essen zu",
+          "gegessen"
         ],
-        "why": "so … dass للنتيجة."
+        "whyDe": "Nach „beschließen“ steht der Infinitivsatz mit „zu + Infinitiv“ am Ende.",
+        "why": "بعد beschließen نستخدم zu + Infinitiv."
       },
       {
-        "stem": "Die Tür ___ Hauses ist offen.",
-        "correct": "des",
+        "stem": "Sie hat vor, am Sonntag drei gesunde Mahlzeiten ___. (vorbereiten)",
+        "correct": "vorzubereiten",
         "options": [
-          "des",
-          "dem",
-          "den"
+          "vorzubereiten",
+          "zu vorbereiten",
+          "vorbereiten zu"
         ],
-        "why": "Genitiv من das Haus = des Hauses."
+        "whyDe": "Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm: vor-zu-bereiten.",
+        "why": "مع الفعل المنفصل توضع zu بين البادئة والفعل: vorzubereiten."
+      },
+      {
+        "stem": "Ich möchte heute Abend ein leichtes Gemüsegericht ___.",
+        "correct": "kochen",
+        "options": [
+          "kochen",
+          "zu kochen",
+          "gekocht"
+        ],
+        "whyDe": "Nach Modalverben („möchte“) steht der reine Infinitiv OHNE „zu“.",
+        "why": "بعد الأفعال الناقصة مثل möchte يأتي المصدر بدون zu."
+      },
+      {
+        "stem": "Er geht samstags auf den Markt, ___ frisches saisonales Gemüse einzukaufen.",
+        "correct": "um",
+        "options": [
+          "um",
+          "damit",
+          "ohne"
+        ],
+        "whyDe": "Zweck/Ziel bei gleichem Subjekt + Infinitiv mit „zu“ verlangt „um … zu“.",
+        "why": "للغرض مع نفس الفاعل والمصدر نستخدم um ... zu."
+      },
+      {
+        "stem": "Ich koche die Soße ohne Nüsse, ___ meine Freundin sie problemlos vertragen kann.",
+        "correct": "damit",
+        "options": [
+          "damit",
+          "um",
+          "statt"
+        ],
+        "whyDe": "Zwei verschiedene Subjekte (ich / meine Freundin) verlangen einen Finalsatz mit „damit“.",
+        "why": "اختلاف الفاعل في الجملتين يفرض استخدام damit."
+      },
+      {
+        "stem": "Viele Menschen verlassen morgens das Haus, ___ überhaupt zu frühstücken.",
+        "correct": "ohne",
+        "options": [
+          "ohne",
+          "statt",
+          "um"
+        ],
+        "whyDe": "„ohne … zu“ drückt aus, dass eine erwartete Handlung nicht stattfindet.",
+        "why": "ohne ... zu تعني \"دون أن يفعل كذا\"."
+      },
+      {
+        "stem": "___ teure Fertiggerichte zu bestellen, kocht er in zwanzig Minuten eine Linsensuppe.",
+        "correct": "Statt",
+        "options": [
+          "Statt",
+          "Ohne",
+          "Um"
+        ],
+        "whyDe": "„Statt … zu“ nennt eine bewusste Alternative.",
+        "why": "Statt ... zu تعبر عن بديل مقصود (بدلًا من أن ...)."
+      },
+      {
+        "stem": "Wir gehen jetzt zusammen im Bio-Laden ___.",
+        "correct": "einkaufen",
+        "options": [
+          "einkaufen",
+          "einzukaufen",
+          "eingekauft"
+        ],
+        "whyDe": "Nach dem Bewegungsverb „gehen“ steht der Infinitiv OHNE „zu“.",
+        "why": "بعد فعل الحركة gehen يأتي المصدر بدون zu."
+      },
+      {
+        "stem": "Es ist gar nicht schwer, sich im Alltag ausgewogen ___. (sich ernähren)",
+        "correct": "zu ernähren",
+        "options": [
+          "zu ernähren",
+          "ernähren zu",
+          "geernährt"
+        ],
+        "whyDe": "„ernähren“ ist untrennbar → „zu ernähren“.",
+        "why": "الفعل ernähren غير منفصل فتأتي zu قبله منفصلة."
+      },
+      {
+        "stem": "Unter der Woche verzichte ich meistens ___ süße Limonaden.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "von",
+          "über"
+        ],
+        "whyDe": "Das Verb lautet fest „verzichten auf + Akkusativ“.",
+        "why": "الفعل verzichten يأخذ حرف الجر auf + Akkusativ."
+      },
+      {
+        "stem": "Vergiss bitte nicht, die übrige Soße heute Abend ___! (einfrieren)",
+        "correct": "einzufrieren",
+        "options": [
+          "einzufrieren",
+          "zu einfrieren",
+          "eingefroren"
+        ],
+        "whyDe": "Trennbares Verb mit „zu“: ein-zu-frieren.",
+        "why": "فعل منفصل مع zu ← einzufrieren."
+      },
+      {
+        "stem": "Man sollte keinen Joghurt wegwerfen, ___ vorher kurz daran zu riechen.",
+        "correct": "ohne",
+        "options": [
+          "ohne",
+          "um",
+          "damit"
+        ],
+        "whyDe": "„ohne vorher daran zu riechen“ = und dabei nicht vorher riechen.",
+        "why": "ohne ... zu تعني دون أن تشمه أولًا."
+      },
+      {
+        "stem": "___ frischer die Zutaten sind, ___ weniger künstliche Soßen braucht man.",
+        "correct": "Je … desto",
+        "options": [
+          "Je … desto",
+          "Sowohl … als auch",
+          "Weder … noch"
+        ],
+        "whyDe": "Proportionale Steigerung bildet man mit „je + Komparativ, desto + Komparativ“.",
+        "why": "العلاقة الطردية تُصاغ بـ je ... desto."
+      },
+      {
+        "stem": "Ich hätte gern ___ kleinen gemischten Salat ohne Zwiebeln.",
+        "correct": "einen",
+        "options": [
+          "einen",
+          "ein",
+          "einem"
+        ],
+        "whyDe": "„haben / hätten gern“ verlangt Akkusativ; „der Salat“ → „einen kleinen Salat“.",
+        "why": "الفعل يطلب Akkusativ مع الاسم المذكر der Salat ← einen."
+      },
+      {
+        "stem": "___ Gemüse vom Wochenmarkt schmeckt im Sommer besonders aromatisch.",
+        "correct": "Frisches",
+        "options": [
+          "Frisches",
+          "Frischer",
+          "Frische"
+        ],
+        "whyDe": "Nullartikel + Neutrum Nominativ („das Gemüse“): Adjektivendung „-es“.",
+        "why": "بدون أداة مع اسم محايد مرفوع نضع النهاية -es ← Frisches."
+      },
+      {
+        "stem": "Könnten Sie mir bitte ein leichtes vegetarisches Hauptgericht ___?",
+        "correct": "empfehlen",
+        "options": [
+          "empfehlen",
+          "entsorgen",
+          "schälen"
+        ],
+        "whyDe": "Im Restaurant fragt man den Kellner nach einer Empfehlung: „empfehlen“.",
+        "why": "طلب اقتراح طبق في المطعم يستخدم الفعل empfehlen."
+      },
+      {
+        "stem": "Leider war meine Suppe heute fast kalt, deshalb habe ich sie höflich ___.",
+        "correct": "reklamiert",
+        "options": [
+          "reklamiert",
+          "gebacken",
+          "gedünstet"
+        ],
+        "whyDe": "Einen Mangel im Restaurant freundlich melden heißt „reklamieren“.",
+        "why": "الشكوى المهذبة من طبق بارد تعني reklamieren."
+      },
+      {
+        "stem": "Welches Wort passt? „Nach dem ___ ist der Joghurt oft noch einige Tage genießbar.“",
+        "correct": "Mindesthaltbarkeitsdatum",
+        "options": [
+          "Mindesthaltbarkeitsdatum",
+          "Schneidebrett",
+          "Trinkgeld"
+        ],
+        "whyDe": "Das Mindesthaltbarkeitsdatum (MHD) ist kein sofortiges Verfallsdatum.",
+        "why": "المقصود هو تاريخ أفضل جودة (Mindesthaltbarkeitsdatum)."
+      },
+      {
+        "stem": "Er brät das Gemüse kurz an — wie lautet der Infinitiv?",
+        "correct": "anbraten",
+        "options": [
+          "anbraten",
+          "anbrechen",
+          "anbieten"
+        ],
+        "whyDe": "„brät … an“ ist die 3. Person Singular Präsens (Vokalwechsel a→ä) von „anbraten“.",
+        "why": "المصدر هو anbraten مع تغير الحرف الصوتي a إلى ä."
+      },
+      {
+        "stem": "Sie ___ sehr scharfes Essen abends leider nicht gut. (vertragen)",
+        "correct": "verträgt",
+        "options": [
+          "verträgt",
+          "vertragt",
+          "vertrugt"
+        ],
+        "whyDe": "„vertragen“ hat im Präsens Umlaut (a→ä): sie verträgt.",
+        "why": "الفعل vertragen يأخذ Umlaut مع er/sie/es ← verträgt."
+      },
+      {
+        "stem": "Das Produkt ___ weder künstliche Farbstoffe noch zugesetzten Zucker. (enthalten)",
+        "correct": "enthält",
+        "options": [
+          "enthält",
+          "enthalt",
+          "enthalte"
+        ],
+        "whyDe": "„enthalten“ hat im Präsens Umlaut (a→ä): es enthält.",
+        "why": "الفعل enthalten يأخذ Umlaut ← enthält."
+      },
+      {
+        "stem": "Die Suppe war leider ohne Gewürze etwas ___.",
+        "correct": "fade",
+        "options": [
+          "fade",
+          "knusprig",
+          "saisonal"
+        ],
+        "whyDe": "„fade“ beschreibt Essen, dem Geschmack oder Gewürze fehlen.",
+        "why": "fade تعني طعامًا ناقص النكهة أو بلا طعم واضح."
+      },
+      {
+        "stem": "Aus ___ Resten von gestern koche ich heute eine schnelle Gemüsepfanne.",
+        "correct": "den",
+        "options": [
+          "den",
+          "die",
+          "der"
+        ],
+        "whyDe": "„aus“ verlangt den Dativ; Plural Dativ lautet „den Resten“.",
+        "why": "حرف الجر aus يطلب Dativ وفي الجمع نستخدم den + n."
+      },
+      {
+        "stem": "Wegen ihrer Laktose___ trinkt sie ihren Kaffee mit Hafermilch.",
+        "correct": "unverträglichkeit",
+        "options": [
+          "unverträglichkeit",
+          "reservierung",
+          "verschwendung"
+        ],
+        "whyDe": "Laktoseunverträglichkeit = fehlende Verträglichkeit von Milchzucker.",
+        "why": "عدم تحمل اللاكتوز هو Laktoseunverträglichkeit."
+      },
+      {
+        "stem": "Ich lasse die Linsen noch zehn Minuten bei kleiner Hitze ___.",
+        "correct": "köcheln",
+        "options": [
+          "köcheln",
+          "zu köcheln",
+          "geköchelt"
+        ],
+        "whyDe": "Nach „lassen“ steht der reine Infinitiv OHNE „zu“.",
+        "why": "بعد الفعل lassen يأتي المصدر بدون zu."
+      },
+      {
+        "stem": "Welcher Artikel ist korrekt? „___ Zutat für die Soße fehlt uns noch.“",
+        "correct": "Die",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "whyDe": "Es heißt „die Zutat“ (Plural: die Zutaten).",
+        "why": "الأداة الصحيحة هي die (die Zutat)."
+      },
+      {
+        "stem": "Welcher Artikel ist korrekt? „___ Gewürz riecht wunderbar aromatisch.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "Es heißt „das Gewürz“ (Plural: die Gewürze).",
+        "why": "الأداة الصحيحة هي das (das Gewürz)."
+      },
+      {
+        "stem": "Er empfiehlt mir, abends nicht zu spät schwer ___.",
+        "correct": "zu essen",
+        "options": [
+          "zu essen",
+          "essen",
+          "gegessen"
+        ],
+        "whyDe": "Nach „empfehlen“ folgt der Infinitivsatz mit „zu“.",
+        "why": "بعد الفعل empfehlen نستخدم صيغة المصدر مع zu."
       }
     ],
-    "speaking": "اعرض رأيك في جهاز يسهّل الحياة، مع مثال ونتيجة.",
-    "writing": "اكتب تعليقًا عن تغيير تقني مفيد أو غير مفيد.",
-    "model": "Ich finde höhenverstellbare Tische praktisch, weil man zwischen Sitzen und Stehen wechseln kann. Allerdings sind sie oft teuer.",
-    "listening": "Seit Kurzem benutzt Jana ein Lastenrad. Sie findet es so praktisch, dass sie ihr Auto kaum noch braucht. Bei starkem Regen nimmt sie aber den Bus.",
-    "listenQ": {
-      "stem": "Wann nimmt Jana den Bus?",
-      "correct": "Bei starkem Regen.",
-      "options": [
-        "Bei starkem Regen.",
-        "Bei Sonnenschein.",
-        "Immer am Wochenende."
-      ],
-      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
-    },
     "reading": {
-      "text": "Der Arbeitgeber hat höhenverstellbare Tische eingeführt, sodass Mitarbeiter während der Arbeit zwischen Sitzen und Stehen wechseln können. Einige benötigen noch Zeit, um sich daran zu gewöhnen.",
-      "q": {
-        "stem": "Welchen Vorteil bietet die Änderung?",
-        "correct": "Man kann die Körperhaltung wechseln.",
-        "options": [
-          "Man kann die Körperhaltung wechseln.",
-          "Man muss immer stehen.",
-          "Die Arbeitszeit wird kürzer."
-        ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      "text": "Wie wir essen — und wie sich Essgewohnheiten verändern\nVor fünfzig Jahren saßen viele Familien mittags gemeinsam am Tisch und aßen ein warmes, selbst gekochtes Gericht. Heute sieht der Alltag ganz anders aus: Berufstätige pendeln, arbeiten im Schichtdienst oder essen mittags in der Kantine. Deshalb greifen viele Menschen unter Zeitdruck zu schnellen Snacks oder Fertiggerichten.\nGleichzeitig wächst jedoch ein deutlicher Gegentrend. Immer mehr Menschen achten bewusst darauf, sich ausgewogen und nachhaltig zu ernähren. Statt täglich Fleisch zu essen, probieren sie pflanzliche Rezepte mit Hülsenfrüchten, Vollkorn und saisonalem Gemüse aus. Auch das sogenannte „Meal-Prep“ — also das Vorkochen mehrerer Portionen am Wochenende — wird immer beliebter, um unter der Woche Zeit und Geld zu sparen, ohne auf frische Zutaten verzichten zu müssen.\nErnährungswissenschaftler betonen, dass gesunde Ernährung nicht perfekt sein muss. Entscheidend sei es, regelmäßig zu essen, langsam zu kauen und beim Einkauf kurz auf das Etikett zu schauen, statt blind nach der buntesten Verpackung zu greifen.",
+      "questions": [
+        {
+          "stem": "Warum greifen heute viele Berufstätige laut Text zu Fertiggerichten?",
+          "correct": "Wegen Zeitdruck, Pendeln und veränderter Arbeitszeiten",
+          "options": [
+            "Wegen Zeitdruck, Pendeln und veränderter Arbeitszeiten",
+            "Weil es keine Wochenmärkte mehr gibt",
+            "Weil niemand mehr kochen darf"
+          ],
+          "whyDe": "Im ersten Absatz werden Pendeln, Schichtdienst und Zeitdruck als Gründe genannt.",
+          "why": "الفقرة الأولى تذكر التنقل ونظام الورديات وضغط الوقت."
+        },
+        {
+          "stem": "Was versteht der Text unter „Meal-Prep“?",
+          "correct": "Das Vorkochen mehrerer Portionen am Wochenende",
+          "options": [
+            "Das Vorkochen mehrerer Portionen am Wochenende",
+            "Das tägliche Bestellen im Restaurant",
+            "Den Verzicht auf Frühstück"
+          ],
+          "whyDe": "Im zweiten Absatz wird Meal-Prep direkt als „das Vorkochen mehrerer Portionen am Wochenende“ erklärt.",
+          "why": "النص يفسره بالطبخ المسبق لعدة وجبات في عطلة نهاية الأسبوع."
+        },
+        {
+          "stem": "Welche zwei Vorteile nennt der Text für das Vorkochen?",
+          "correct": "Man spart Zeit und Geld, ohne auf frische Zutaten zu verzichten.",
+          "options": [
+            "Man spart Zeit und Geld, ohne auf frische Zutaten zu verzichten.",
+            "Man braucht keinen Kühlschrank mehr.",
+            "Man muss nie wieder einkaufen gehen."
+          ],
+          "whyDe": "Im zweiten Absatz steht: „um unter der Woche Zeit und Geld zu sparen, ohne auf frische Zutaten verzichten zu müssen“.",
+          "why": "يوفر الوقت والمال دون التنازل عن المكونات الطازجة."
+        },
+        {
+          "stem": "Was raten Ernährungswissenschaftler am Ende des Textes?",
+          "correct": "Regelmäßig essen, langsam kauen und kurz aufs Etikett schauen",
+          "options": [
+            "Regelmäßig essen, langsam kauen und kurz aufs Etikett schauen",
+            "Nur noch teure Spezialprodukte kaufen",
+            "Jede Mahlzeit genau nach Kalorien verbieten"
+          ],
+          "whyDe": "Im dritten Absatz werden genau diese drei praktischen Empfehlungen genannt.",
+          "why": "الأكل بانتظام والمضغ ببطء وقراءة ملصق المكونات."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Lesetext 2 · Mindesthaltbarkeitsdatum oder Verfallsdatum?",
+        "text": "Jeder Mensch in Deutschland wirft im Durchschnitt rund 75 Kilogramm Lebensmittel pro Jahr in den Müll — ein großer Teil davon wäre noch problemlos genießbar. Häufig liegt der Grund in einem einfachen Missverständnis: Das Mindesthaltbarkeitsdatum (MHD) auf Joghurt, Nudeln oder Haferflocken bedeutet nicht „danach sofort giftig“, sondern lediglich, dass der Hersteller bis zu diesem Tag optimale Farbe, Konsistenz und Geschmack garantiert.\nVerbraucherzentralen empfehlen deshalb die Drei-Sinne-Regel: Erst anschauen, dann riechen und schließlich eine kleine Menge probieren. Wenn alles normal aussieht und riecht, kann man das Produkt meistens noch genießen. Anders ist es beim Verfallsdatum („zu verbrauchen bis“), das auf leicht verderblichen Waren wie rohem Hackfleisch oder frischem Fisch steht: Dieses Datum muss aus Gründen der Lebensmittelsicherheit tatsächlich streng eingehalten werden.",
+        "questions": [
+          {
+            "stem": "Was garantiert das Mindesthaltbarkeitsdatum (MHD) laut Text?",
+            "correct": "Optimale Qualität (Farbe, Konsistenz, Geschmack) bis zu diesem Datum",
+            "options": [
+              "Optimale Qualität (Farbe, Konsistenz, Geschmack) bis zu diesem Datum",
+              "Dass das Produkt ab dem nächsten Tag giftig ist",
+              "Dass der Preis halbiert wird"
+            ],
+            "whyDe": "Im ersten Absatz steht, dass der Hersteller bis dahin optimale Farbe, Konsistenz und Geschmack garantiert.",
+            "why": "يضمن أفضل جودة وطعم وقوام حتى ذلك التاريخ فقط."
+          },
+          {
+            "stem": "Wie funktioniert die Drei-Sinne-Regel?",
+            "correct": "Anschauen, riechen und eine kleine Menge probieren",
+            "options": [
+              "Anschauen, riechen und eine kleine Menge probieren",
+              "Kochen, einfrieren und wegwerfen",
+              "Wiegen, messen und verpacken"
+            ],
+            "whyDe": "Im zweiten Absatz heißt es: „Erst anschauen, dann riechen und schließlich eine kleine Menge probieren.“",
+            "why": "النظر ثم الشم ثم تذوق كمية صغيرة."
+          },
+          {
+            "stem": "Bei welchen Produkten muss man das Verfallsdatum streng einhalten?",
+            "correct": "Bei leicht verderblichen Waren wie rohem Hackfleisch oder frischem Fisch",
+            "options": [
+              "Bei leicht verderblichen Waren wie rohem Hackfleisch oder frischem Fisch",
+              "Bei trockenen Nudeln und Reis",
+              "Bei Salz und Gewürzen"
+            ],
+            "whyDe": "Im letzten Satz werden rohes Hackfleisch und frischer Fisch genannt.",
+            "why": "مع الأطعمة سريعة التلف كاللحم المفروم النيء والسمك الطازج."
+          }
+        ]
+      },
+      {
+        "title": "Lesetext 3 · Gesunde Verpflegung im Krankenhaus-Schichtdienst",
+        "text": "Wer im Krankenhaus arbeitet, kennt die Herausforderung: Im Frühdienst fehlt um fünf Uhr morgens oft der Appetit, während im Spät- oder Nachtdienst die Kantine längst geschlossen ist. Viele Pflegekräfte greifen dann schnell zu Keksen aus dem Pausenraum oder trinken zu viel Kaffee auf leeren Magen. Das gibt zwar für zwanzig Minuten Energie, führt danach aber oft zu Müdigkeit und Magenbeschwerden.\nEine Ernährungsexpertin einer Münchner Klinik schlägt einfache Lösungen vor: Eine kleine Dose mit ungesalzenen Nüssen, Naturjoghurt mit Haferflocken oder ein Vollkornbrot mit Käse und Gurke lässt sich in fünf Minuten vorbereiten. Im Nachtdienst sind leichte, warme Gerichte wie eine klare Gemüsesuppe deutlich verträglicher als fettige Pizza. Und das Wichtigste bleibt schlichtes Wasser oder ungesüßter Tee — denn oft verwechselt unser Körper Durst mit Hunger.",
+        "questions": [
+          {
+            "stem": "Welche Folge haben Kekse und viel Kaffee auf leeren Magen laut Text?",
+            "correct": "Kurze Energie, danach Müdigkeit und Magenbeschwerden",
+            "options": [
+              "Kurze Energie, danach Müdigkeit und Magenbeschwerden",
+              "Acht Stunden stabile Konzentration",
+              "Weniger Durst während der Schicht"
+            ],
+            "whyDe": "Im ersten Absatz steht: „führt danach aber oft zu Müdigkeit und Magenbeschwerden“.",
+            "why": "طاقة مؤقتة يتبعها تعب واضطرابات في المعدة."
+          },
+          {
+            "stem": "Was empfiehlt die Expertin besonders für den Nachtdienst?",
+            "correct": "Leichte, warme Gerichte wie eine Gemüsesuppe",
+            "options": [
+              "Leichte, warme Gerichte wie eine Gemüsesuppe",
+              "Sehr fettige Pizza um drei Uhr morgens",
+              "Überhaupt nichts zu trinken"
+            ],
+            "whyDe": "Im zweiten Absatz empfiehlt sie leichte, warme Gerichte wie klare Gemüsesuppe.",
+            "why": "أطباق دافئة وخفيفة مثل شوربة الخضار."
+          },
+          {
+            "stem": "Warum betont der Text Wasser und ungesüßten Tee?",
+            "correct": "Weil der Körper Durst oft mit Hunger verwechselt.",
+            "options": [
+              "Weil der Körper Durst oft mit Hunger verwechselt.",
+              "Weil Tee teurer ist als Kaffee.",
+              "Weil Wasser viele Kalorien hat."
+            ],
+            "whyDe": "Im letzten Satz steht: „denn oft verwechselt unser Körper Durst mit Hunger“.",
+            "why": "لأن الجسم كثيرًا ما يخلط بين العطش والجوع."
+          }
+        ]
       }
-    }
+    ],
+    "listening": "Kellner: Guten Abend! Haben Sie schon gewählt oder darf ich Ihnen etwas empfehlen? Gast: Guten Abend! Ich habe eine Frage zur Speisekarte: Ich vertrage keine Laktose. Welche warmen Gerichte können Sie mir empfehlen? Kellner: Unsere orientalische Linsensuppe und die gebratene Gemüsepfanne mit Kichererbsen und Reis werden komplett mit Olivenöl zubereitet — ganz ohne Sahne oder Butter. Gast: Das klingt hervorragend! Dann nehme ich die Linsensuppe als Vorspeise, die Gemüsepfanne als Hauptgericht und dazu ein stilles Wasser.",
+    "listenQ": {
+      "stem": "Warum fragt der Gast nach einer Empfehlung?",
+      "correct": "Er verträgt keine Laktose.",
+      "options": [
+        "Er verträgt keine Laktose.",
+        "Er möchte nur Nachtisch essen.",
+        "Er hat nur fünf Minuten Zeit."
+      ],
+      "whyDe": "Der Gast sagt: „Ich vertrage keine Laktose.“",
+      "why": "لأن الضيف لديه عدم تحمل للاكتوز."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Warum fragt der Gast nach einer Empfehlung?",
+        "correct": "Er verträgt keine Laktose.",
+        "options": [
+          "Er verträgt keine Laktose.",
+          "Er möchte nur Nachtisch essen.",
+          "Er hat nur fünf Minuten Zeit."
+        ],
+        "whyDe": "Der Gast erwähnt ausdrücklich seine Laktoseunverträglichkeit.",
+        "why": "ذكر صراحةً أنه لا يتحمل اللاكتوز."
+      },
+      {
+        "stem": "Womit werden Linsensuppe und Gemüsepfanne zubereitet?",
+        "correct": "Mit Olivenöl ohne Sahne oder Butter",
+        "options": [
+          "Mit Olivenöl ohne Sahne oder Butter",
+          "Mit viel Sahne und Käse",
+          "Mit fertigen Soßen aus der Dose"
+        ],
+        "whyDe": "Der Kellner sagt: „komplett mit Olivenöl zubereitet — ganz ohne Sahne oder Butter“.",
+        "why": "تُحضّر بزيت الزيتون بالكامل دون كريمة أو زبدة."
+      },
+      {
+        "stem": "Was bestellt der Gast zu trinken?",
+        "correct": "Ein stilles Wasser",
+        "options": [
+          "Ein stilles Wasser",
+          "Einen Milchkaffee",
+          "Eine süße Limonade"
+        ],
+        "whyDe": "Am Ende bestellt er ausdrücklich ein stilles Wasser.",
+        "why": "طلب ماءً غير فوار (stilles Wasser)."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2 · Auf dem Wochenmarkt (Saisonal einkaufen)",
+        "text": "Verkäuferin: Guten Morgen! Was darf es heute sein? Kunde: Guten Morgen! Ich möchte heute eine bunte Gemüsepfanne kochen. Was hat denn gerade Saison? Verkäuferin: Ganz frisch vom Feld haben wir heute grüne Bohnen, Zucchini und aromatische Tomaten aus der Region. Außerdem sind die neuen Kartoffeln wunderbar festkochend. Kunde: Perfekt! Ich nehme ein Kilo Kartoffeln, zwei Zucchini und ein Bund frische Petersilie. Und könnten Sie mir noch einen Tipp geben, womit ich das Gericht am besten würze? Verkäuferin: Einfach mit Olivenöl, etwas Knoblauch, Pfeffer und frischer Petersilie — mehr braucht gutes Gemüse gar nicht!",
+        "questions": [
+          {
+            "stem": "Welche Gemüsesorten empfiehlt die Verkäuferin als frisch aus der Region?",
+            "correct": "Grüne Bohnen, Zucchini, Tomaten und neue Kartoffeln",
+            "options": [
+              "Grüne Bohnen, Zucchini, Tomaten und neue Kartoffeln",
+              "Importierte Mangos und Ananas",
+              "Nur Tiefkühlpizza"
+            ],
+            "whyDe": "Sie nennt Bohnen, Zucchini, regionale Tomaten und neue Kartoffeln.",
+            "why": "ذكرت الفاصوليا والكوسة والطماطم المحلية والبطاطس الجديدة."
+          },
+          {
+            "stem": "Welches frische Kraut kauft der Kunde?",
+            "correct": "Petersilie",
+            "options": [
+              "Petersilie",
+              "Minze",
+              "Zimt"
+            ],
+            "whyDe": "Der Kunde kauft „ein Bund frische Petersilie“.",
+            "why": "اشترى حزمة بقدونس طازج (Petersilie)."
+          },
+          {
+            "stem": "Welchen Würztipp gibt die Verkäuferin?",
+            "correct": "Olivenöl, etwas Knoblauch, Pfeffer und Petersilie",
+            "options": [
+              "Olivenöl, etwas Knoblauch, Pfeffer und Petersilie",
+              "Zucker und Ketchup",
+              "Nur viel Salz"
+            ],
+            "whyDe": "Sie empfiehlt Olivenöl, Knoblauch, Pfeffer und frische Petersilie.",
+            "why": "نصحت بزيت الزيتون والثوم والفلفل والبقدونس."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3 · Radio-Kurzbeitrag: Lebensmittel retten im Alltag",
+        "text": "Sprecherin: Wer beim Einkaufen Geld sparen und gleichzeitig die Umwelt schützen möchte, sollte vor dem Supermarktbesuch kurz in den eigenen Kühlschrank schauen. Oft liegen dort noch Gemüse oder Milchprodukte, die bald verbraucht werden müssen. Ein einfacher Tipp aus unserer Redaktion: Planen Sie einmal pro Woche einen „Reste-Tag“ ein, an dem aus vorhandenen Zutaten eine kreative Suppe oder Pfanne gekocht wird. So werfen Sie deutlich weniger weg und entdecken ganz nebenbei neue Lieblingsrezepte.",
+        "questions": [
+          {
+            "stem": "Was sollte man vor dem Einkauf im Supermarkt tun?",
+            "correct": "Kurz in den eigenen Kühlschrank schauen",
+            "options": [
+              "Kurz in den eigenen Kühlschrank schauen",
+              "Alle Reste sofort wegwerfen",
+              "Ohne Einkaufszettel hungrig einkaufen"
+            ],
+            "whyDe": "Die Sprecherin rät, vorher in den eigenen Kühlschrank zu schauen.",
+            "why": "إلقاء نظرة سريعة على الثلاجة لمعرفة الموجود قبل الشراء."
+          },
+          {
+            "stem": "Was ist ein „Reste-Tag“ laut Beitrag?",
+            "correct": "Ein Tag pro Woche, an dem man aus vorhandenen Zutaten kocht",
+            "options": [
+              "Ein Tag pro Woche, an dem man aus vorhandenen Zutaten kocht",
+              "Ein Tag ohne Essen",
+              "Ein Tag im Fastfood-Restaurant"
+            ],
+            "whyDe": "Am Reste-Tag kocht man aus vorhandenen Zutaten eine Suppe oder Pfanne.",
+            "why": "يوم في الأسبوع للطبخ من المكونات المتبقية في المنزل."
+          },
+          {
+            "stem": "Welche zwei Vorteile nennt der Beitrag insgesamt?",
+            "correct": "Geld sparen und weniger wegwerfen (Umweltschutz)",
+            "options": [
+              "Geld sparen und weniger wegwerfen (Umweltschutz)",
+              "Mehr Verpackungen sammeln",
+              "Immer dasselbe Fertiggericht essen"
+            ],
+            "whyDe": "Am Anfang nennt sie Geld sparen und Umwelt schützen, am Ende weniger wegwerfen.",
+            "why": "توفير المال وتقليل الهدر وحماية البيئة."
+          }
+        ]
+      }
+    ],
+    "writing": "Schreiben Sie einen strukturierten Beitrag (ca. 80–100 Wörter) zum Thema „Meine Essgewohnheiten im Alltag“: Beschreiben Sie, was Sie an Arbeitstagen und am Wochenende essen, wie Sie gesunde Ernährung trotz wenig Zeit umsetzen, und nutzen Sie mindestens einmal „um … zu“, „ohne … zu“ und „statt … zu“.",
+    "speaking": "Sprechen Sie 2 Minuten lang über Ihre Esskultur und ein Gericht, das Sie gern selbst zubereiten. Erklären Sie kurz die Zutaten, die Zubereitung und warum Sie dieses Gericht mögen.",
+    "model": "In meinem Berufsalltag versuche ich, mich möglichst ausgewogen zu ernähren, obwohl ich oft wenig Zeit habe. Statt mittags ein Fertiggericht zu kaufen, bereite ich am Sonntag gern eine große Portion Linsensuppe oder Ofengemüse vor, um unter der Woche Zeit zu sparen.\nMorgens gehe ich fast nie aus dem Haus, ohne wenigstens ein Vollkornbrot oder einen Joghurt mit Obst gegessen zu haben. Am Wochenende koche ich am liebsten frisch mit Freunden und probiere neue Gewürze aus. So bleibt das Essen nicht nur gesund, sondern macht auch richtig Freude.",
+    "extraWriting": [
+      {
+        "title": "Mein Lieblingsrezept kurz erklären (Anleitung)",
+        "prompt": "اشرح طريقة تحضير طبق صحي سريع (60–80 كلمة) مع ذكر المكونات وخطوات التحضير بأسلوب واضح (Zuerst … Dann … Danach … Zum Schluss …).",
+        "model": "Mein schnelles Lieblingsgericht ist eine mediterrane Gemüsepfanne mit Kichererbsen. Dafür braucht man eine Zucchini, eine Paprika, eine Zwiebel, gekochte Kichererbsen, Olivenöl und frische Kräuter. Zuerst schneide ich das Gemüse in kleine Würfel. Dann erhitze ich zwei Löffel Olivenöl in der Pfanne und brate die Zwiebeln kurz an. Danach gebe ich das übrige Gemüse und die Kichererbsen dazu und dünste alles zehn Minuten. Zum Schluss würze ich mit Pfeffer, Zitronensaft und frischer Petersilie.",
+        "check": "ذكر المكونات · خطوات متسلسلة واضحة · أفعال مطبخ دقيقة (schneiden, erhitzen, anbraten, dünsten, würzen)."
+      },
+      {
+        "title": "Höfliche Rückmeldung an ein Restaurant oder die Kantine",
+        "prompt": "اكتب رسالة مهذبة (65–85 كلمة) لإدارة الكافتيريا تشكرهم فيها على تنوع السلطات وتقترح إضافة وجبة نباتية ساخنة وتوضيح مسببات الحساسية على القائمة.",
+        "model": "Sehr geehrtes Kantinenteam,\n\nvielen Dank für das stets frische Salatbuffet in unserer Klinik, das ich fast täglich gern nutze. Ich möchte heute einen kleinen Verbesserungsvorschlag machen: Da viele Kolleginnen und Kollegen sich bewusster ernähren möchten, wäre es wunderbar, täglich mindestens ein warmes vegetarisches Gericht mit Hülsenfrüchten anzubieten. Außerdem wäre es für Gäste mit Unverträglichkeiten sehr hilfreich, alle Allergene klar auf dem Speiseplan zu kennzeichnen.\n\nMit freundlichen Grüßen\nIslam",
+        "check": "شكر مهذب أولًا · اقتراحان محددان وواقعيان · استخدام Konjunktiv II (wäre) وأسلوب رسمي."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Im Restaurant: Nach Zutaten fragen & höflich reklamieren",
+        "prompt": "مثّل حوارًا في مطعم: اسأل عن طبق خالٍ من اللاكتوز أو غير حار، ثم اعتذر بلطف وأخبر النادل أن الشوربة جاءت باردة واطلب تسخينها.",
+        "model": "Entschuldigung, könnten Sie mir kurz helfen? Ich vertrage keine Laktose und esse abends lieber etwas Leichtes. Welches Gericht auf der Karte wird ohne Sahne zubereitet? … Vielen Dank, dann nehme ich gern die Gemüsepfanne! — Entschuldigen Sie bitte noch einmal: Die Suppe schmeckt sehr gut, aber sie ist leider schon fast kalt. Wäre es möglich, sie noch einmal kurz aufzuwärmen? Vielen Dank!",
+        "check": "سؤال واضح ومهذب · شكر قبل الشكوى (Sandwich-Methode) · طلب الحل بأدب بـ Wäre es möglich…"
+      },
+      {
+        "title": "Diskussion: Fertiggerichte vs. Selbst kochen",
+        "prompt": "تحدث لمدة دقيقتين موازنًا بين إيجابيات وسلبيات الوجبات الجاهزة مقابل الطبخ المنزلي، واختم بتوصية عملية.",
+        "model": "Einerseits sind Fertiggerichte praktisch, wenn man nach einer langen Schicht kaum noch Energie hat. Andererseits enthalten viele dieser Produkte zu viel Salz und Zucker und verursachen unnötigen Verpackungsmüll. Deshalb halte ich eine realistische Mischung für am besten: Wer am Wochenende einfache Gerichte vorkocht, spart unter der Woche genauso viel Zeit, isst aber deutlich gesünder und günstiger.",
+        "check": "توازن منطقي (Einerseits … andererseits) · حجة صحية وبيئية · خلاصة وتوصية عملية."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "die Ernährung",
+      "form": "nur Sg.",
+      "ar": "التغذية / النظام الغذائي",
+      "example": "Eine ausgewogene Ernährung liefert dem Körper wichtige Vitamine und Energie.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Essgewohnheit",
+      "form": "die Essgewohnheiten",
+      "ar": "عادة الأكل",
+      "example": "Unsere Essgewohnheiten hängen stark vom Arbeitsrhythmus ab.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Esskultur",
+      "form": "die Esskulturen",
+      "ar": "ثقافة الطعام",
+      "example": "Gemeinsames Essen am Abend ist ein wichtiger Teil vieler Esskulturen.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Mahlzeit",
+      "form": "die Mahlzeiten",
+      "ar": "الوجبة",
+      "example": "Regelmäßige Mahlzeiten verhindern Heißhunger am späten Abend.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Lebensmittel",
+      "form": "die Lebensmittel",
+      "ar": "المادة الغذائية / الطعام",
+      "example": "Frische Lebensmittel vom Wochenmarkt schmecken oft intensiver.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Zutat",
+      "form": "die Zutaten",
+      "ar": "المكوّن (في وصفة)",
+      "example": "Für diese Suppe braucht man nur fünf einfache Zutaten.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Gewürz",
+      "form": "die Gewürze",
+      "ar": "التوابل / البهارات",
+      "example": "Mit frischen Kräutern und Gewürzen braucht man deutlich weniger Salz.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Geschmack",
+      "form": "die Geschmäcker",
+      "ar": "المذاق / الذوق",
+      "example": "Über Geschmack lässt sich bekanntlich nicht streiten.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Appetit",
+      "form": "nur Sg.",
+      "ar": "الشهية",
+      "example": "Der Duft von frisch gebackenem Brot macht sofort Appetit.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Heißhunger",
+      "form": "nur Sg.",
+      "ar": "الجوع المفاجئ الشديد",
+      "example": "Wer das Frühstück auslässt, bekommt mittags oft Heißhunger auf Süßes.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Portion",
+      "form": "die Portionen",
+      "ar": "الحصة / الكمية في الطبق",
+      "example": "Ich koche sonntags gern doppelte Portionen und friere die Hälfte ein.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Beilage",
+      "form": "die Beilagen",
+      "ar": "الطبق الجانبي",
+      "example": "Als Beilage hätte ich gern Reis oder gebratenes Gemüse statt Pommes.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Vorspeise",
+      "form": "die Vorspeisen",
+      "ar": "المقبلات",
+      "example": "Als Vorspeise bestellten wir eine warme Linsensuppe.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Hauptgericht",
+      "form": "die Hauptgerichte",
+      "ar": "الطبق الرئيسي",
+      "example": "Das vegetarische Hauptgericht war hervorragend gewürzt.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Nachspeise",
+      "form": "die Nachspeisen",
+      "ar": "التحلية / الحلوى",
+      "example": "Nach dem schweren Essen verzichtete ich auf eine Nachspeise.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Fertiggericht",
+      "form": "die Fertiggerichte",
+      "ar": "الوجبة الجاهزة المصنّعة",
+      "example": "Viele Fertiggerichte enthalten versteckten Zucker und viel Salz.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Kantine",
+      "form": "die Kantinen",
+      "ar": "كافتيريا العمل / المستشفى",
+      "example": "In unserer Klinikkantine gibt es täglich mindestens ein frisches Gemüsegericht.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Imbiss",
+      "form": "die Imbisse",
+      "ar": "مطعم الوجبات السريعة الصغير",
+      "example": "Mittags holen sich viele Berufstätige schnell etwas am Imbiss.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Ernährungsweise",
+      "form": "die Ernährungsweisen",
+      "ar": "نمط التغذية",
+      "example": "Immer mehr junge Menschen interessieren sich für eine pflanzliche Ernährungsweise.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Vegetarier",
+      "form": "die Vegetarier",
+      "ar": "الشخص النباتي",
+      "example": "Als Vegetarier isst er kein Fleisch und keinen Fisch.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Unverträglichkeit",
+      "form": "die Unverträglichkeiten",
+      "ar": "عدم التحمل الغذائي (مثل اللاكتوز)",
+      "example": "Wegen einer Laktoseunverträglichkeit trinkt sie Hafermilch.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Allergie",
+      "form": "die Allergien",
+      "ar": "الحساسية الغذائية",
+      "example": "Bitte informieren Sie das Personal im Restaurant über mögliche Allergien.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Nährstoff",
+      "form": "die Nährstoffe",
+      "ar": "العنصر الغذائي",
+      "example": "Hülsenfrüchte und Vollkornprodukte sind reich an wertvollen Nährstoffen.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Kalorie",
+      "form": "die Kalorien",
+      "ar": "السُعرة الحرارية",
+      "example": "Zuckerhaltige Getränke liefern viele Kalorien, machen aber kaum satt.",
+      "category": "Ernährung & Essgewohnheiten · التغذية وعادات الأكل",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Vollkornbrot",
+      "form": "die Vollkornbrote",
+      "ar": "خبز الحبوب الكاملة",
+      "example": "Vollkornbrot hält deutlich länger satt als Weißbrot.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Gemüse",
+      "form": "nur Sg.",
+      "ar": "الخضروات",
+      "example": "Gedünstetes Gemüse behält mehr Vitamine als lange gekochtes.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Obst",
+      "form": "nur Sg.",
+      "ar": "الفاكهة",
+      "example": "Ein Stück frisches Obst ist der ideale Snack für die Pause.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Hülsenfrucht",
+      "form": "die Hülsenfrüchte",
+      "ar": "البقوليات (عدس/حمص/فاصوليا)",
+      "example": "Linsen und Kichererbsen sind hervorragende pflanzliche Hülsenfrüchte.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Kraut",
+      "form": "die Kräuter (meist Pl.)",
+      "ar": "الأعشاب العطرية",
+      "example": "Frische Kräuter wie Petersilie und Basilikum verfeinern jedes Gericht.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Olivenöl",
+      "form": "die Olivenöle",
+      "ar": "زيت الزيتون",
+      "example": "Kaltgepresstes Olivenöl passt hervorragend zu knackigen Salaten.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Knoblauch",
+      "form": "nur Sg.",
+      "ar": "الثوم",
+      "example": "Eine Zehe Knoblauch verleiht der Tomatensoße ein kräftiges Aroma.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Zwiebel",
+      "form": "die Zwiebeln",
+      "ar": "البصلة",
+      "example": "Zuerst schneiden wir die Zwiebeln fein und dünsten sie kurz an.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Milchprodukt",
+      "form": "die Milchprodukte",
+      "ar": "منتج الألبان",
+      "example": "Naturjoghurt und Quark sind beliebte Milchprodukte zum Frühstück.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Eiweiß",
+      "form": "die Eiweiße",
+      "ar": "البروتين / بياض البيض",
+      "example": "Fisch, Eier und Hülsenfrüchte liefern hochwertiges Eiweiß.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Kohlenhydrat",
+      "form": "die Kohlenhydrate",
+      "ar": "الكربوهيدرات",
+      "example": "Komplexe Kohlenhydrate geben gleichmäßige Energie über mehrere Stunden.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Fett",
+      "form": "die Fette",
+      "ar": "الدهون",
+      "example": "Nüsse und Avocado enthalten gesunde ungesättigte Fette.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Zucker",
+      "form": "nur Sg.",
+      "ar": "السكر",
+      "example": "Ich versuche, meinen täglichen Verbrauch an weißem Zucker zu reduzieren.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Salz",
+      "form": "die Salze",
+      "ar": "الملح",
+      "example": "Zu viel Salz kann langfristig den Blutdruck erhöhen.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Rezept",
+      "form": "die Rezepte",
+      "ar": "وصفة الطبخ (أو الروشتة)",
+      "example": "Dieses schnelle Pfannenrezept gelingt in zwanzig Minuten.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Zubereitung",
+      "form": "die Zubereitungen",
+      "ar": "طريقة التحضير",
+      "example": "Die Zubereitung dauert kaum länger als das Aufwärmen einer Tiefkühlpizza.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Pfanne",
+      "form": "die Pfannen",
+      "ar": "المقلاة",
+      "example": "Erhitzen Sie etwas Öl in einer großen Pfanne.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Kochtopf",
+      "form": "die Kochtöpfe",
+      "ar": "قدر الطبخ",
+      "example": "Bringen Sie das Wasser im Kochtopf zum Kochen.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Backofen",
+      "form": "die Backöfen",
+      "ar": "الفرن",
+      "example": "Das Ofengemüse wird bei 190 Grad im Backofen gegart.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Schneidebrett",
+      "form": "die Schneidebretter",
+      "ar": "لوح التقطيع",
+      "example": "Für Fleisch und Gemüse benutze ich aus Hygienegründen getrennte Schneidebretter.",
+      "category": "Lebensmittel, Küche & Zubereitung · المكونات والمطبخ والتحضير",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Nachhaltigkeit",
+      "form": "nur Sg.",
+      "ar": "الاستدامة البيئية",
+      "example": "Beim Lebensmitteleinkauf spielt Nachhaltigkeit eine immer größere Rolle.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Verschwendung",
+      "form": "nur Sg.",
+      "ar": "الإهدار / التبذير",
+      "example": "Durch kluge Wochenplanung lässt sich Lebensmittelverschwendung vermeiden.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Mindesthaltbarkeitsdatum",
+      "form": "die Mindesthaltbarkeitsdaten",
+      "ar": "تاريخ أفضل جودة (MHD)",
+      "example": "Viele Produkte sind auch nach dem Mindesthaltbarkeitsdatum noch gut genießbar.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Verfallsdatum",
+      "form": "die Verfallsdaten",
+      "ar": "تاريخ انتهاء الصلاحية الصارم",
+      "example": "Bei frischem Fisch muss das Verfallsdatum streng beachtet werden.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Verpackung",
+      "form": "die Verpackungen",
+      "ar": "التغليف / العبوة",
+      "example": "Auf dem Wochenmarkt kaufe ich Obst ohne unnötige Plastikverpackung.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Wochenmarkt",
+      "form": "die Wochenmärkte",
+      "ar": "السوق الأسبوعي للمنتجات الطازجة",
+      "example": "Samstags gehe ich gern über den Wochenmarkt und kaufe regional ein.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Herkunft",
+      "form": "nur Sg.",
+      "ar": "المصدر / بلد المنشأ",
+      "example": "Auf dem Etikett prüfe ich oft die Herkunft von Obst und Gemüse.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Etikett",
+      "form": "die Etiketten",
+      "ar": "ملصق البيانات الغذائية",
+      "example": "Ein kurzer Blick aufs Etikett zeigt sofort den Zuckergehalt.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Bio-Laden",
+      "form": "die Bio-Läden",
+      "ar": "متجر المنتجات العضوية",
+      "example": "Im Bio-Laden sind manche Produkte teurer, dafür aber oft regional erzeugt.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Vorrat",
+      "form": "die Vorräte",
+      "ar": "المخزون المنزلي من الطعام",
+      "example": "Mit einem kleinen Vorrat an Linsen und Nudeln kann man immer spontan kochen.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Rest",
+      "form": "die Reste",
+      "ar": "البقايا (بقايا الطعام)",
+      "example": "Aus den Resten vom Abendessen mache ich mir am nächsten Tag eine Lunchbox.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Qualität",
+      "form": "die Qualitäten",
+      "ar": "الجودة",
+      "example": "Ich kaufe lieber weniger, achte dafür aber auf gute Qualität.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "der Preisunterschied",
+      "form": "die Preisunterschiede",
+      "ar": "فارق السعر",
+      "example": "Zwischen saisonalem und importiertem Gemüse gibt es große Preisunterschiede.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Saison",
+      "form": "die Saisons",
+      "ar": "الموسم",
+      "example": "Erdbeeren schmecken am besten, wenn sie im Sommer Saison haben.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Lieferung",
+      "form": "die Lieferungen",
+      "ar": "التوصيل (طلب الطعام)",
+      "example": "Statt einer teuren Lieferung koche ich mir lieber schnell ein Omelett.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Rechnung",
+      "form": "die Rechnungen",
+      "ar": "الفاتورة",
+      "example": "Entschuldigung, könnten wir bitte getrennt zahlen und die Rechnung bekommen?",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "das Trinkgeld",
+      "form": "die Trinkgelder",
+      "ar": "الإكرامية / البقشيش",
+      "example": "Bei gutem Service gibt man in Deutschland üblicherweise 5 bis 10 Prozent Trinkgeld.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Reservierung",
+      "form": "die Reservierungen",
+      "ar": "الحجز المسبق",
+      "example": "Für Samstagabend empfiehlt sich im Restaurant unbedingt eine Reservierung.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Speisekarte",
+      "form": "die Speisekarten",
+      "ar": "قائمة الطعام",
+      "example": "Auf der Speisekarte sind alle Allergene mit kleinen Buchstaben markiert.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "die Empfehlung",
+      "form": "die Empfehlungen",
+      "ar": "التوصية / الطبق المقترح",
+      "example": "Die Tagesempfehlung des Kochs war heute gebratener Lachs mit Spinat.",
+      "category": "Einkauf, Nachhaltigkeit & Qualität · التسوق والاستدامة والجودة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "zubereiten",
+      "form": "bereitet zu · bereitete zu · hat zubereitet",
+      "ar": "يُحضّر (وجبة)",
+      "example": "Abends bereite ich mein Mittagessen für die Klinik schon im Voraus zu.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "schneiden",
+      "form": "schneidet · schnitt · hat geschnitten",
+      "ar": "يقطّع بالسكين",
+      "example": "Schneiden Sie die Paprika und die Zucchini in gleichmäßige Würfel.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "schälen",
+      "form": "schält · schälte · hat geschält",
+      "ar": "يقشّر",
+      "example": "Vor dem Kochen muss man die Kartoffeln waschen und schälen.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "braten",
+      "form": "brät · briet · hat gebraten",
+      "ar": "يقلي / يشوي في المقلاة",
+      "example": "Er brät das Gemüse kurz bei hoher Hitze in Olivenöl an.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "dünsten",
+      "form": "dünstet · dünstete · hat gedünstet",
+      "ar": "يطهو على البخار/نار هادئة",
+      "example": "Gedünsteter Brokkoli bleibt knackig und vitaminreich.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "backen",
+      "form": "bäckt/backt · backte · hat gebacken",
+      "ar": "يخبز في الفرن",
+      "example": "Sonntags backen wir manchmal unser eigenes Vollkornbrot.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "würzen",
+      "form": "würzt · würzte · hat gewürzt",
+      "ar": "يتبّل الطعام",
+      "example": "Würzen Sie die Soße mit Pfeffer, Oregano und etwas Zitronensaft.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "rühren",
+      "form": "rührt · rührte · hat gerührt",
+      "ar": "يقلّب / يحرّك",
+      "example": "Bitte regelmäßig umrühren, damit die Suppe nicht anbrennt.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "probieren",
+      "form": "probiert · probierte · hat probiert",
+      "ar": "يتذوق / يجرّب",
+      "example": "Im Urlaub probiere ich immer gern regionale Spezialitäten.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "schmecken",
+      "form": "schmeckt · schmeckte · hat geschmeckt",
+      "ar": "له مذاق / يعجب (+ Dat.)",
+      "example": "Die hausgemachte Linsensuppe hat allen Gästen wunderbar geschmeckt.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "satt werden",
+      "form": "wird satt · wurde satt · ist satt geworden",
+      "ar": "يشبع",
+      "example": "Von einem kleinen Salat allein werde ich nach der Schicht nicht satt.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "verzichten auf",
+      "form": "verzichtet auf + Akk. · hat verzichtet",
+      "ar": "يستغني عن / يمتنع عن",
+      "example": "Unter der Woche verzichte ich weitgehend auf süße Limonaden.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "ernähren (sich)",
+      "form": "ernährt sich · ernährte sich · hat sich ernährt",
+      "ar": "يتغذى",
+      "example": "Wie kann man sich trotz Schichtdienst gesund ernähren?",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "vorbereiten",
+      "form": "bereitet vor · bereitete vor · hat vorbereitet",
+      "ar": "يُعدّ مسبقًا",
+      "example": "Ich bereite am Sonntag mehrere gesunde Mahlzeiten für die Woche vor.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "aufwärmen",
+      "form": "wärmt auf · wärmte auf · hat aufgewärmt",
+      "ar": "يسخّن (طعامًا مطبوخًا)",
+      "example": "In der Pause muss ich mein Essen nur kurz in der Mikrowelle aufwärmen.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "einfrieren",
+      "form": "friert ein · fror ein · hat eingefroren",
+      "ar": "يجمّد في الفريزر",
+      "example": "Übrige Soße lässt sich portionsweise problemlos einfrieren.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "wegwerfen",
+      "form": "wirft weg · warf weg · hat weggeworfen",
+      "ar": "يرمي في القمامة",
+      "example": "Man sollte keine Lebensmittel wegwerfen, ohne vorher daran zu riechen.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "entsorgen",
+      "form": "entsorgt · entsorgte · hat entsorgt",
+      "ar": "يتخلص من (النفايات)",
+      "example": "Verdorbene Speisen gehören in die Biotonne und müssen sicher entsorgt werden.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "bestellen",
+      "form": "bestellt · bestellte · hat bestellt",
+      "ar": "يطلب (في مطعم/أونلاين)",
+      "example": "Darf ich schon die Getränke bestellen?",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "empfehlen",
+      "form": "empfiehlt · empfahl · hat empfohlen",
+      "ar": "يوصي بـ / ينصح بـ",
+      "example": "Was können Sie heute als leichtes Abendessen empfehlen?",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "reklamieren",
+      "form": "reklamiert · reklamierte · hat reklamiert",
+      "ar": "يعترض / يشتكي من طبق أو منتج",
+      "example": "Als die Suppe kalt ankam, reklamierte der Gast sie freundlich.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "auslassen",
+      "form": "lässt aus · ließ aus · hat ausgelassen",
+      "ar": "يفوّت (وجبة)",
+      "example": "Das Frühstück lasse ich ungern aus, weil mir sonst Energie fehlt.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "enthalten",
+      "form": "enthält · enthielt · hat enthalten",
+      "ar": "يحتوي على",
+      "example": "Dieses Produkt enthält weder künstliche Farbstoffe noch Palmöl.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "achten auf",
+      "form": "achtet auf + Akk. · hat geachtet",
+      "ar": "ينتبه إلى",
+      "example": "Viele Kunden achten beim Einkauf auf regionale Herkunft.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "überzeugen",
+      "form": "überzeugt · überzeugte · hat überzeugt",
+      "ar": "يُقنع",
+      "example": "Der frische Geschmack hat selbst skeptische Gäste überzeugt.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "vertragen",
+      "form": "verträgt · vertrug · hat vertragen",
+      "ar": "يتحمل (طعامًا) دون أذى",
+      "example": "Ich vertrage sehr scharfes Essen abends leider nicht besonders gut.",
+      "category": "Verben rund ums Kochen, Essen & Bestellen · أفعال الطبخ والأكل والطلب",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "ausgewogen",
+      "form": "ausgewogener · am ausgewogensten",
+      "ar": "متوازن (غذائيًا)",
+      "example": "Ein ausgewogenes Mittagessen kombiniert Gemüse, Eiweiß und Vollkorn.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "frisch",
+      "form": "frischer · am frischsten",
+      "ar": "طازج",
+      "example": "Frische Zutaten machen selbst ein einfaches Gericht besonders lecker.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "regional",
+      "form": "Adjektiv",
+      "ar": "محلي (من نفس المنطقة)",
+      "example": "Regionale Äpfel haben deutlich kürzere Transportwege.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "saisonal",
+      "form": "Adjektiv",
+      "ar": "موسمي",
+      "example": "Saisonales Gemüse ist oft günstiger und aromatischer.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "pflanzlich",
+      "form": "Adjektiv",
+      "ar": "نباتي المصدر",
+      "example": "Pflanzliche Eiweißquellen wie Linsen werden immer beliebter.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "vegetarisch",
+      "form": "Adjektiv",
+      "ar": "نباتي (بلا لحم أو سمك)",
+      "example": "Die Kantine bietet jeden Tag zwei vegetarische Menüs an.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "vegan",
+      "form": "Adjektiv",
+      "ar": "نباتي صرف (بلا أي منتج حيواني)",
+      "example": "Für unsere vegane Kollegin haben wir einen Kuchen ohne Ei gebacken.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "gesund",
+      "form": "gesünder · am gesündesten",
+      "ar": "صحي",
+      "example": "Selbst zu kochen ist meistens gesünder und günstiger als Fastfood.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "ungesund",
+      "form": "ungesünder · am ungesündesten",
+      "ar": "غير صحي",
+      "example": "Ständiges Essen unter Zeitdruck gilt als ungesund.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "nahrhaft",
+      "form": "nahrhafter · am nahrhaftesten",
+      "ar": "مغذٍ ومشبع",
+      "example": "Haferflocken mit Obst und Nüssen sind ein sehr nahrhaftes Frühstück.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "leicht",
+      "form": "leichter · am leichtesten",
+      "ar": "خفيف على المعدة",
+      "example": "Abends esse ich lieber etwas Leichtes wie eine Gemüsesuppe.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "deftig",
+      "form": "deftiger · am deftigsten",
+      "ar": "دسم / ثقيل ومشبع",
+      "example": "Nach einer Winterwanderung schmeckt ein deftiger Eintopf besonders gut.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "würzig",
+      "form": "würziger · am würzigsten",
+      "ar": "متبّل بغنى / ذو نكهة قوية",
+      "example": "Die orientalische Gewürzmischung macht das Gericht herrlich würzig.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "scharf",
+      "form": "schärfer · am schärfsten",
+      "ar": "حارّ (فلفل)",
+      "example": "Könnten Sie das Curry bitte nicht zu scharf zubereiten?",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "mild",
+      "form": "milder · am mildesten",
+      "ar": "خفيف النكهة / غير حار",
+      "example": "Kinder bevorzugen meistens milde Soßen.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "knackig",
+      "form": "knackiger · am knackigsten",
+      "ar": "مقرمش / طازج متماسك",
+      "example": "Der Salat war wunderbar frisch und knackig.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "knusprig",
+      "form": "knuspriger · am knusprigsten",
+      "ar": "مقرمش (خبز/تحمير)",
+      "example": "Das Brot kam noch warm und knusprig aus dem Ofen.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "fade",
+      "form": "fader · am fadesten",
+      "ar": "بلا طعم / ناقص التتبيل",
+      "example": "Ohne Kräuter und Salz schmeckte die Suppe etwas fade.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "versalzen",
+      "form": "Adjektiv",
+      "ar": "مالح أكثر من اللازم",
+      "example": "Leider war die Soße heute etwas versalzen.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "genießbar",
+      "form": "Adjektiv",
+      "ar": "صالح للأكل / مستساغ",
+      "example": "Joghurt ist nach dem Mindesthaltbarkeitsdatum oft noch tagelang genießbar.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "verdorben",
+      "form": "Adjektiv",
+      "ar": "فاسد (طعام)",
+      "example": "Verdorbene Milch erkennt man sofort am säuerlichen Geruch.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "hausgemacht",
+      "form": "Adjektiv",
+      "ar": "منزلي الصنع",
+      "example": "Die hausgemachte Limonade enthält deutlich weniger Zucker.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "bewusst",
+      "form": "Adverb / Adjektiv",
+      "ar": "بشكل واعٍ",
+      "example": "Wer bewusst isst und langsam kaut, spürt rechtzeitig, wann er satt ist.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    },
+    {
+      "de": "preiswert",
+      "form": "preiswerter · am preiswertesten",
+      "ar": "ذو سعر مناسب ومجزٍ",
+      "example": "Saisonales Gemüse vom Markt ist überraschend preiswert.",
+      "category": "Adjektive für Geschmack, Frische & Ernährung · صفات الطعم والتغذية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 2"
+    }
+  ]
 }

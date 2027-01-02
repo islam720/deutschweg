@@ -3204,19 +3204,15 @@
   },
   "zubereiten": {
     "root": "bereit",
-    "parts": "zu + bereit + en",
+    "parts": "zu + bereiten",
     "type": "sep",
     "forms": "bereitet zu · bereitete zu · hat zubereitet",
-    "prep": "etwas (Akk.) zubereiten",
-    "example": "Wir bereiten das Essen zu.",
-    "tip": "رغم انفصال zu، لا ge- لأن الأساس bereiten يبدأ بـ be-.",
+    "prep": "ein Gericht / eine Mahlzeit zubereiten",
+    "example": "Abends bereite ich mein Essen für die nächste Schicht zu.",
+    "tip": "فعل منفصل لكنه يحتوي على بادئة غير منفصلة داخله (be-) فلا نضيف ge- (zubereitet).",
     "related": [
-      "bereit — جاهز",
-      "bereiten — يهيئ",
-      "vorbereiten — يحضّر مسبقًا",
-      "zubereiten — يجهز طعامًا",
       "die Zubereitung — التحضير",
-      "die Vorbereitung — التحضير المسبق"
+      "vorbereiten — يعد مسبقًا"
     ]
   },
   "schmecken": {
@@ -5586,11 +5582,11 @@
     "type": "non",
     "forms": "empfiehlt · empfahl · hat empfohlen",
     "prep": "jemandem (Dat.) etwas (Akk.) empfehlen",
-    "example": "Welche Lernmethode kannst du mir empfehlen?",
-    "tip": "فعل غير منفصل قوي (e → ie مع du/er: du empfiehlst).",
+    "example": "Der Kellner empfahl uns die hausgemachte Linsensuppe.",
+    "tip": "فعل قوي غير منفصل (e→ie في المضارع) ويأخذ Dativ للشخص.",
     "related": [
-      "empfehlen — ينصح/يوصي",
-      "die Empfehlung — التوصية"
+      "die Empfehlung — التوصية",
+      "empfehlenswert — جدير بالتوصية"
     ]
   },
   "übernehmen": {
@@ -6677,6 +6673,188 @@
     "related": [
       "der Glückwunsch — التهنئة",
       "bestehen — يجتاز امتحاناً"
+    ]
+  },
+  "tagesablauf": {
+    "root": "Tag + Ablauf",
+    "parts": "Tag + es + ab + lauf",
+    "type": "compound",
+    "forms": "der Tagesablauf · die Tagesabläufe",
+    "prep": "im Tagesablauf",
+    "example": "Ein strukturierter Tagesablauf reduziert Stress im Schichtdienst.",
+    "tip": "اسم مركب يأخذ جنس الجزء الأخير: der Ablauf ← der Tagesablauf.",
+    "related": [
+      "der Alltag — الحياة اليومية",
+      "ablaufen — يجري / يسير"
+    ]
+  },
+  "zeitdruck": {
+    "root": "Zeit + Druck",
+    "parts": "Zeit + Druck",
+    "type": "compound",
+    "forms": "der Zeitdruck (nur Sg.)",
+    "prep": "unter Zeitdruck stehen / arbeiten",
+    "example": "Unter Zeitdruck vergisst man leichter kleine Details.",
+    "tip": "يُستخدم كثيرًا مع حرف الجر unter + Dativ: unter Zeitdruck.",
+    "related": [
+      "der Zeitmangel — ضيق الوقت",
+      "drücken — يضغط"
+    ]
+  },
+  "aufschieben": {
+    "root": "schieb",
+    "parts": "auf + schieben",
+    "type": "sep",
+    "forms": "schiebt auf · schob auf · hat aufgeschoben",
+    "prep": "etwas (Akk.) aufschieben",
+    "example": "Schieb die Prüfungsvorbereitung nicht bis zur letzten Woche auf!",
+    "tip": "فعل منفصل قوي: auf- في نهاية الجملة و -ge- في الوسط (aufgeschoben).",
+    "related": [
+      "verschieben — يؤجل موعدًا",
+      "der Aufschub — التأجيل"
+    ]
+  },
+  "einhalten": {
+    "root": "halt",
+    "parts": "ein + halten",
+    "type": "sep",
+    "forms": "hält ein · hielt ein · hat eingehalten",
+    "prep": "eine Frist / Regel / Pause einhalten",
+    "example": "Wir sollten unsere Pausen und Termine zuverlässig einhalten.",
+    "tip": "فعل منفصل قوي بتغير a→ä مع du/er/sie/es (hält ein).",
+    "related": [
+      "die Frist — المهلة",
+      "halten — يحفظ / يمسك"
+    ]
+  },
+  "gewöhnen": {
+    "root": "gewohn",
+    "parts": "ge + wöhn + en",
+    "type": "non",
+    "forms": "gewöhnt sich · gewöhnte sich · hat sich gewöhnt",
+    "prep": "sich an + Akk. gewöhnen",
+    "example": "Nach zwei Wochen habe ich mich an den Frühdienst gewöhnt.",
+    "tip": "دائمًا انعكاسي مع an + Akkusativ عند الحديث عن التعود على شيء.",
+    "related": [
+      "die Gewohnheit — العادة",
+      "ungewohnt — غير مألوف"
+    ]
+  },
+  "erholen": {
+    "root": "hol",
+    "parts": "er + hol + en",
+    "type": "non",
+    "forms": "erholt sich · erholte sich · hat sich erholt",
+    "prep": "sich von + Dat. erholen",
+    "example": "Am Sonntag erhole ich mich von der langen Arbeitswoche.",
+    "tip": "البادئة er- غير منفصلة، لذا لا نضيف ge- في Perfekt (hat sich erholt).",
+    "related": [
+      "die Erholung — الراحة والتعافي",
+      "erholsam — مريح"
+    ]
+  },
+  "verlassen": {
+    "root": "lass",
+    "parts": "ver + lass + en",
+    "type": "non",
+    "forms": "verlässt sich · verließ sich · hat sich verlassen",
+    "prep": "sich auf + Akk. verlassen",
+    "example": "Du kannst dich hundertprozentig auf deine Kollegen verlassen.",
+    "tip": "مع sich + auf يعني \"يعتمد على\"، وبدون sich يعني \"يغادر مكانًا\".",
+    "related": [
+      "zuverlässig — موثوق",
+      "die Zuverlässigkeit — الموثوقية"
+    ]
+  },
+  "bewältigen": {
+    "root": "walt/gewalt",
+    "parts": "be + wält + ig + en",
+    "type": "non",
+    "forms": "bewältigt · bewältigte · hat bewältigt",
+    "prep": "Stress / Aufgaben (Akk.) bewältigen",
+    "example": "Mit guter Planung lässt sich auch eine volle Woche bewältigen.",
+    "tip": "فعل B1 ممتاز للتعبير عن إدارة والتغلب على الأعباء والضغوط.",
+    "related": [
+      "die Bewältigung — التغلب / الإدارة",
+      "schaffen — ينجز"
+    ]
+  },
+  "ernährung": {
+    "root": "nähr",
+    "parts": "er + nähr + ung",
+    "type": "non",
+    "forms": "die Ernährung (nur Sg.)",
+    "prep": "sich ausgewogen ernähren",
+    "example": "Gesunde Ernährung stärkt Konzentration und Immunsystem.",
+    "tip": "كل اسم ينتهي بـ -ung مؤنث دائمًا (die).",
+    "related": [
+      "sich ernähren — يتغذى",
+      "der Nährstoff — العنصر الغذائي",
+      "nahrhaft — مغذٍ"
+    ]
+  },
+  "verzichten": {
+    "root": "zicht",
+    "parts": "ver + zicht + en",
+    "type": "non",
+    "forms": "verzichtet · verzichtete · hat verzichtet",
+    "prep": "auf + Akk. verzichten",
+    "example": "Ich verzichte abends auf Kaffee, um besser zu schlafen.",
+    "tip": "يأخذ دائمًا حرف الجر auf + Akkusativ ولا يأخذ ge- في Perfekt.",
+    "related": [
+      "der Verzicht — الاستغناء / الامتناع"
+    ]
+  },
+  "unverträglichkeit": {
+    "root": "trag",
+    "parts": "un + ver + träg + lich + keit",
+    "type": "non",
+    "forms": "die Unverträglichkeit · die Unverträglichkeiten",
+    "prep": "eine Unverträglichkeit gegen + Akk.",
+    "example": "Bei einer Laktoseunverträglichkeit wählt man pflanzliche Milch.",
+    "tip": "النهاية -keit تجعل الاسم مؤنثًا دائمًا (die).",
+    "related": [
+      "vertragen — يتحمل طعامًا",
+      "verträglich — سهل الهضم / محتمل"
+    ]
+  },
+  "mindesthaltbarkeitsdatum": {
+    "root": "mindest + haltbar + Datum",
+    "parts": "Mindest + halt + bar + keits + Datum",
+    "type": "compound",
+    "forms": "das Mindesthaltbarkeitsdatum · -daten",
+    "prep": "nach dem Mindesthaltbarkeitsdatum",
+    "example": "Das Mindesthaltbarkeitsdatum ist kein sofortiges Verfallsdatum.",
+    "tip": "اسم مركب شهير في الحياة اليومية بألمانيا (اختصاره MHD) وجنسه محايد حسب das Datum.",
+    "related": [
+      "das Verfallsdatum — تاريخ انتهاء الصلاحية",
+      "haltbar — قابل للحفظ"
+    ]
+  },
+  "wegwerfen": {
+    "root": "werf",
+    "parts": "weg + werfen",
+    "type": "sep",
+    "forms": "wirft weg · warf weg · hat weggeworfen",
+    "prep": "Lebensmittel (Akk.) wegwerfen",
+    "example": "Wir sollten weniger genießbare Lebensmittel wegwerfen.",
+    "tip": "فعل منفصل قوي بتغير e→i مع du/er/sie/es (wirft weg).",
+    "related": [
+      "werfen — يرمي",
+      "die Verschwendung — الإهدار"
+    ]
+  },
+  "einfrieren": {
+    "root": "frier",
+    "parts": "ein + frieren",
+    "type": "sep",
+    "forms": "friert ein · fror ein · hat eingefroren",
+    "prep": "Portionen (Akk.) einfrieren",
+    "example": "Du kannst die übrige Suppe einfach portionsweise einfrieren.",
+    "tip": "فعل منفصل قوي: ein-zu-frieren في المصدر، و eingefroren في Perfekt.",
+    "related": [
+      "frieren — يبرد / يتجمد",
+      "tiefgekühlt — مجمّد"
     ]
   }
 }

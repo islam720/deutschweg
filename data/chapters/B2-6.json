@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-6",
+    "num": 6,
+    "level": "B2",
+    "title": "Fit für …",
+    "ar": "جاهز للمستقبل: الصحة واللياقة الرقمية",
+    "topics": [],
+    "rule": "Subjektive Bedeutung der Modalverben, Vermutungen ausdrücken. (Gesundheit, Ernährung, digitale Kompetenz & Medien)",
+    "words": [
+      {
+        "de": "die Medienkompetenz",
+        "ar": "الكفاءة الإعلامية والرقمية"
+      },
+      {
+        "de": "die Belastung",
+        "ar": "العبء / الضغط"
+      },
+      {
+        "de": "die Erholung",
+        "ar": "التعافي / الراحة"
+      },
+      {
+        "de": "vermutlich",
+        "ar": "على الأرجح"
+      },
+      {
+        "de": "ausgeglichen",
+        "ar": "متوازن نفسيًا"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Er dürfte den Artikel bereits gelesen haben.",
+        "ar": "لا بد أنه قد قرأ المقال بالفعل (subjektives Modalverb)."
+      },
+      {
+        "de": "Digitale Pausen fördern die Konzentration und Schlafqualität.",
+        "ar": "الاستراحات الرقمية تعزز التركيز وجودة النوم."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Vermutung (ca. 80 % sicher): Sie ___ das Treffen vergessen haben.",
+        "correct": "dürfte",
+        "options": [
+          "dürfte",
+          "soll",
+          "darf"
+        ],
+        "whyDe": "„dürfte + Infinitiv“ drückt eine wahrscheinliche Vermutung aus.",
+        "why": "dürfte بالتصريف الشرطي تعبر عن ترجيح قوي."
+      }
+    ],
+    "speaking": "Diskutieren Sie, ob Arbeitgeber nach Feierabend noch Nachrichten senden sollten.",
+    "writing": "Schreiben Sie einen B2-Diskussionsbeitrag zum Thema „Digitale Balance im Alltag“.",
+    "model": "Digitale Werkzeuge erleichtern den Alltag enorm, können aber ohne bewusste Grenzen zu Dauerstress führen. Deshalb halte ich feste bildschirmfreie Zeiten für sinnvoll.",
+    "listening": "Wer abends eine Stunde vor dem Schlafen auf Bildschirme verzichtet, schläft häufig schneller ein und fühlt sich morgens ausgeruhter.",
+    "listenQ": {
+      "stem": "Welchen Tipp gibt der Hörtext für besseren Schlaf?",
+      "correct": "Eine Stunde vor dem Schlafen auf Bildschirme verzichten",
+      "options": [
+        "Eine Stunde vor dem Schlafen auf Bildschirme verzichten",
+        "Spät abends Kaffee trinken",
+        "Bis Mitternacht E-Mails beantworten"
+      ],
+      "whyDe": "Der Verzicht auf Bildschirme eine Stunde vor dem Schlafen wird empfohlen.",
+      "why": "الابتعاد عن الشاشات قبل النوم بساعة."
+    },
+    "reading": {
+      "text": "Ständige Erreichbarkeit per Smartphone erschwert vielen Berufstätigen das Abschalten nach Feierabend. Klare digitale Grenzen schützen sowohl die mentale Gesundheit als auch die Leistungsfähigkeit.",
+      "q": {
+        "stem": "Was erschwert laut Text das Abschalten nach Feierabend?",
+        "correct": "Ständige Erreichbarkeit per Smartphone",
+        "options": [
+          "Ständige Erreichbarkeit per Smartphone",
+          "Spaziergänge im Park",
+          "Ausreichender Schlaf"
+        ],
+        "whyDe": "Im ersten Satz wird die ständige Erreichbarkeit genannt.",
+        "why": "البقاء المتاح دائمًا عبر الهاتف يصعّب فصل الذهن بعد العمل."
+      }
+    }
+  },
+  "glossary": null
+}

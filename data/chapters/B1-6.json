@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-6",
+    "num": 6,
+    "level": "B1",
+    "title": "Gesundheit und Fitness",
+    "ar": "الصحة واللياقة والطب والوقاية",
+    "topics": [],
+    "rule": "Adjektive & Partizipien als Attribute, Finalsätze (damit / um … zu). (Medizin, Prävention, Stress, Krankenhaus & gesunde Lebensweise)",
+    "words": [
+      {
+        "de": "die Vorsorge",
+        "ar": "الوقاية / الفحص الوقائي"
+      },
+      {
+        "de": "die Beschwerde",
+        "ar": "الشَكوى الصحية / العَرَض"
+      },
+      {
+        "de": "die Behandlung",
+        "ar": "العلاج"
+      },
+      {
+        "de": "der Blutdruck",
+        "ar": "ضغط الدم"
+      },
+      {
+        "de": "die Entspannung",
+        "ar": "الاسترخاء"
+      },
+      {
+        "de": "vorbeugen",
+        "ar": "يقي من (+ Dativ)"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich mache regelmäßig Sport, damit mein Kreislauf stabil bleibt.",
+        "ar": "أمارس الرياضة بانتظام لكي تبقى دورتي الدموية مستقرة."
+      },
+      {
+        "de": "Eine ausgewogene Ernährung beugt vielen Krankheiten vor.",
+        "ar": "التغذية المتوازنة تقي من أمراض كثيرة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Er geht spazieren, ___ er den Stress abbauen kann.",
+        "correct": "damit",
+        "options": [
+          "damit",
+          "um",
+          "weil"
+        ],
+        "whyDe": "Finalsatz mit Subjekt und konjugiertem Verb am Ende braucht „damit“.",
+        "why": "الجملة الغائية ذات الفاعل والفعل المصرف تستخدم damit."
+      },
+      {
+        "stem": "Sie schläft acht Stunden, ___ am nächsten Tag konzentriert zu arbeiten.",
+        "correct": "um",
+        "options": [
+          "um",
+          "damit",
+          "obwohl"
+        ],
+        "whyDe": "Bei gleichem Subjekt nutzt man die Konstruktion „um … zu + Infinitiv“.",
+        "why": "مع نفس الفاعل والمصدر مع zu نستخدم um ... zu."
+      }
+    ],
+    "speaking": "Diskutieren Sie, wie man trotz Schichtdienst gesund bleiben kann.",
+    "writing": "Geben Sie einem gestressten Kollegen in einer E-Mail drei praktische Tipps für mehr Gesundheit im Alltag.",
+    "model": "Lieber Tariq, ich habe gemerkt, dass du in letzter Zeit viel arbeitest. Ich rate dir, feste Schlafenszeiten einzuhalten und in der Pause kurz an die frische Luft zu gehen.",
+    "listening": "Bei anhaltenden Rückenschmerzen empfehlen Physiotherapeuten gezielte Übungen und regelmäßige Bewegungspausen am Arbeitsplatz statt dauerhafter Bettruhe.",
+    "listenQ": {
+      "stem": "Was empfehlen Physiotherapeuten bei Rückenschmerzen?",
+      "correct": "Gezielte Übungen und Bewegungspausen",
+      "options": [
+        "Gezielte Übungen und Bewegungspausen",
+        "Wochenlange Bettruhe",
+        "Keinen Sport mehr"
+      ],
+      "whyDe": "Der Text empfiehlt ausdrücklich Übungen und Bewegungspausen.",
+      "why": "ينصح المعالجون بتمارين موجهة واستراحات حركية."
+    },
+    "reading": {
+      "text": "Ausreichender Schlaf, tägliche Bewegung und bewusste Pausen stärken das Immunsystem. Wer dauerhaft unter Stress steht, riskiert Konzentrationsprobleme und Erschöpfung.",
+      "q": {
+        "stem": "Was kann laut Text durch dauerhaften Stress entstehen?",
+        "correct": "Konzentrationsprobleme und Erschöpfung",
+        "options": [
+          "Konzentrationsprobleme und Erschöpfung",
+          "Besserer Schlaf",
+          "Stärkere Muskeln"
+        ],
+        "whyDe": "Im zweiten Satz nennt der Text Konzentrationsprobleme und Erschöpfung.",
+        "why": "الجملة الثانية تذكر صراحةً مشاكل التركيز والإرهاق."
+      }
+    }
+  },
+  "glossary": null
+}

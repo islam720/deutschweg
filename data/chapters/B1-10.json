@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-10",
+    "num": 10,
+    "level": "B1",
+    "title": "Medien und Aktuelles",
+    "ar": "الإعلام والأخبار الراهنة",
+    "topics": [],
+    "rule": "Indirekte Rede (Einführung), zweigliedrige Konnektoren (sowohl … als auch, weder … noch). (Journalismus, Nachrichten, digitale Welt & Meinungsbildung)",
+    "words": [
+      {
+        "de": "die Berichterstattung",
+        "ar": "التغطية الإعلامية"
+      },
+      {
+        "de": "die Quelle",
+        "ar": "المصدر"
+      },
+      {
+        "de": "die Schlagzeile",
+        "ar": "العنوان الرئيسي"
+      },
+      {
+        "de": "der Datenschutz",
+        "ar": "حماية البيانات"
+      },
+      {
+        "de": "überprüfen",
+        "ar": "يتحقق من"
+      },
+      {
+        "de": "glaubwürdig",
+        "ar": "موثوق / ذو مصداقية"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich informiere mich sowohl über Podcasts als auch über Tageszeitungen.",
+        "ar": "أتابع الأخبار عبر البودكاست والصحف اليومية معًا."
+      },
+      {
+        "de": "Weder die Quelle noch das Datum der Meldung war angegeben.",
+        "ar": "لم يُذكر لا المصدر ولا تاريخ الخبر."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Sie liest ___ Online-Artikel ___ gedruckte Zeitungen.",
+        "correct": "sowohl … als auch",
+        "options": [
+          "sowohl … als auch",
+          "weder … noch",
+          "zwar … aber"
+        ],
+        "whyDe": "„sowohl … als auch“ verbindet zwei positive Angaben gleichwertig.",
+        "why": "sowohl ... als auch تربط بين شيئين بالإيجاب."
+      },
+      {
+        "stem": "Die Nachricht enthielt ___ eine Quellenangabe ___ ein Datum.",
+        "correct": "weder … noch",
+        "options": [
+          "weder … noch",
+          "entweder … oder",
+          "je … desto"
+        ],
+        "whyDe": "„weder … noch“ verneint beide Elemente gleichzeitig.",
+        "why": "weder ... noch تنفي الأمرين معًا (لا ... ولا ...)."
+      }
+    ],
+    "speaking": "Stellen Sie vor, welche Medien Sie täglich nutzen und warum.",
+    "writing": "Schreiben Sie einen kurzen Forumsbeitrag zum Thema: Wie prüfen Sie Nachrichten im Internet?",
+    "model": "Meiner Meinung nach sind digitale Nachrichten sehr praktisch, weil man sofort informiert ist. Trotzdem überprüfe ich wichtige Meldungen immer bei öffentlich-rechtlichen Sendern.",
+    "listening": "In den heutigen Kurznachrichten: Der öffentliche Nahverkehr erweitert sein Nachtangebot am Wochenende, und das Wetter bleibt im gesamten Norden trocken und sonnig.",
+    "listenQ": {
+      "stem": "Was ändert sich laut den Kurznachrichten am Wochenende?",
+      "correct": "Das Nachtangebot im Nahverkehr wird erweitert",
+      "options": [
+        "Das Nachtangebot im Nahverkehr wird erweitert",
+        "Alle Züge fallen aus",
+        "Es wird stark regnen"
+      ],
+      "whyDe": "In den Nachrichten wird die Erweiterung des Nachtangebots angekündigt.",
+      "why": "الخبر يعلن توسيع خدمة المواصلات الليلية في عطلة نهاية الأسبوع."
+    },
+    "reading": {
+      "text": "In sozialen Netzwerken verbreiten sich Meldungen oft innerhalb von Minuten. Fachleute raten deshalb dazu, sensationelle Überschriften kritisch zu prüfen und mindestens eine zweite seriöse Quelle heranzuziehen.",
+      "q": {
+        "stem": "Was empfehlen Fachleute bei sensationellen Meldungen?",
+        "correct": "Eine zweite seriöse Quelle prüfen",
+        "options": [
+          "Eine zweite seriöse Quelle prüfen",
+          "Sofort ohne Lesen teilen",
+          "Nachrichten ganz vermeiden"
+        ],
+        "whyDe": "Der Text rät, eine zweite seriöse Quelle heranzuziehen.",
+        "why": "ينصح الخبراء بالتحقق من مصدر ثانٍ موثوق."
+      }
+    }
+  },
+  "glossary": null
+}

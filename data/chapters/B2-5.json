@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-5",
+    "num": 5,
+    "level": "B2",
+    "title": "Wer Wissen schafft, macht Wissenschaft",
+    "ar": "العلم والبحث والاكتشاف",
+    "topics": [],
+    "rule": "Partizip I und II als Adjektive, erweiterte Partizipialattribute. (Wissenschaft, Medizin, Technik, Studien & kritisches Denken)",
+    "words": [
+      {
+        "de": "die Studie",
+        "ar": "الدراسة العلمية"
+      },
+      {
+        "de": "die Erkenntnis",
+        "ar": "الاكتشاف / النتيجة العلمية"
+      },
+      {
+        "de": "der Beleg",
+        "ar": "الدليل / الإثبات"
+      },
+      {
+        "de": "evidenzbasiert",
+        "ar": "مبني على الدليل"
+      },
+      {
+        "de": "hinterfragen",
+        "ar": "يتساءل نقديًا حول"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Die kürzlich veröffentlichte Studie bestätigt die Wirksamkeit der Maßnahme.",
+        "ar": "الدراسة المنشورة حديثًا تؤكد فعالية الإجراء (Partizipialattribut)."
+      },
+      {
+        "de": "Wissenschaftliche Aussagen sollten stets durch nachprüfbare Daten belegt werden.",
+        "ar": "ينبغي دائمًا دعم التصريحات العلمية ببيانات قابلة للتحقق."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Die von den Forschern ___ Ergebnisse wurden weltweit diskutiert.",
+        "correct": "vorgestellten",
+        "options": [
+          "vorgestellten",
+          "vorstellenden",
+          "vorstellen"
+        ],
+        "whyDe": "Passivische Vorzeitigkeit als Attribut nutzt das Partizip II („die vorgestellten Ergebnisse“).",
+        "why": "الصفة المشتقة بمعنى المبني للمجهول تستخدم Partizip II."
+      }
+    ],
+    "speaking": "Erläutern Sie ein Beispiel für einen wissenschaftlichen Fortschritt in der Medizin.",
+    "writing": "Fassen Sie in eigenen Worten zusammen, warum kritisches Prüfen von Studien im Alltag wichtig ist.",
+    "model": "Wissenschaftliche Erkenntnisse helfen uns, fundierte Entscheidungen zu treffen. Entscheidend ist jedoch, die Methodik und Stichprobengröße einer Studie kritisch zu betrachten.",
+    "listening": "In der medizinischen Forschung sind klinische Studien unverzichtbar, um Nutzen und mögliche Nebenwirkungen neuer Therapien objektiv zu bewerten.",
+    "listenQ": {
+      "stem": "Wozu dienen klinische Studien laut Hörtext?",
+      "correct": "Um Nutzen und Nebenwirkungen objektiv zu bewerten",
+      "options": [
+        "Um Nutzen und Nebenwirkungen objektiv zu bewerten",
+        "Um Werbung zu drehen",
+        "Um Laborwerte zu raten"
+      ],
+      "whyDe": "Objektive Bewertung von Nutzen und Nebenwirkungen wird direkt genannt.",
+      "why": "لتقييم الفائدة والآثار الجانبية بموضوعية."
+    },
+    "reading": {
+      "text": "Evidenzbasierte Forschung prüft Hypothesen systematisch mit kontrollierten Studien. Ein einzelnes Experiment reicht selten aus; erst wiederholbare Ergebnisse schaffen belastbare Sicherheit.",
+      "q": {
+        "stem": "Wann gelten Forschungsergebnisse laut Text als belastbar?",
+        "correct": "Wenn sie wiederholbar sind",
+        "options": [
+          "Wenn sie wiederholbar sind",
+          "Nach einer einzigen persönlichen Meinung",
+          "Wenn sie geheim bleiben"
+        ],
+        "whyDe": "Im zweiten Satz steht: „erst wiederholbare Ergebnisse schaffen belastbare Sicherheit“.",
+        "why": "فقط النتائج القابلة للتكرار تمنح موثوقية علمية."
+      }
+    }
+  },
+  "glossary": null
+}

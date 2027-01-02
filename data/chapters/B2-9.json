@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-9",
+    "num": 9,
+    "level": "B2",
+    "title": "Mit viel Gefühl",
+    "ar": "بمشاعر عميقة: النفس والعلاقات",
+    "topics": [],
+    "rule": "Kausale, konzessive, konsekutive & modale Satzverbindungen. (Emotionen, Psychologie, Empathie & Konfliktlösung)",
+    "words": [
+      {
+        "de": "das Mitgefühl",
+        "ar": "التعاطف"
+      },
+      {
+        "de": "die Belastbarkeit",
+        "ar": "القدرة على التحمل"
+      },
+      {
+        "de": "die Konfliktlösung",
+        "ar": "حل النزاعات"
+      },
+      {
+        "de": "einfühlsam",
+        "ar": "متعاطف / مرهف الحس"
+      },
+      {
+        "de": "verarbeiten",
+        "ar": "يستوعب نفسيًا"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Obwohl die Situation emotional fordernd war, blieb sie ruhig und sachlich.",
+        "ar": "رغم أن الموقف كان مرهقًا عاطفيًا، بقيت هادئة وموضوعية."
+      },
+      {
+        "de": "Indem man Gefühle offen benennt, senkt man oft die Spannung im Gespräch.",
+        "ar": "من خلال تسمية المشاعر بصراحة، نخفف غالبًا التوتر في الحوار."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Er beruhigte die aufgeregte Angehörige, ___ er geduldig zuhörte.",
+        "correct": "indem",
+        "options": [
+          "indem",
+          "obwohl",
+          "damit"
+        ],
+        "whyDe": "„indem“ beschreibt das Mittel oder die Art und Weise (modaler Nebensatz).",
+        "why": "indem تبيّن الوسيلة أو الكيفية (من خلال أن ...)."
+      }
+    ],
+    "speaking": "Berichten Sie über eine Strategie, die Ihnen hilft, in stressigen Momenten ruhig zu bleiben.",
+    "writing": "Erörtern Sie, wie man Empathie und professionelle Distanz im Arbeitsalltag verbindet.",
+    "model": "Einfühlsames Handeln schafft Vertrauen, besonders bei Menschen in schwierigen Lebenslagen. Indem man sich im Team austauscht und Pausen ernst nimmt, bleibt man langfristig belastbar.",
+    "listening": "In einer Supervision können Teams herausfordernde Situationen im geschützten Rahmen reflektieren und gemeinsam tragfähige Lösungen entwickeln.",
+    "listenQ": {
+      "stem": "Wozu dient eine Supervision im Team?",
+      "correct": "Herausfordernde Situationen reflektieren und Lösungen entwickeln",
+      "options": [
+        "Herausfordernde Situationen reflektieren und Lösungen entwickeln",
+        "Urlaubspläne genehmigen",
+        "Prüfungsnoten vergeben"
+      ],
+      "whyDe": "Reflektion und gemeinsame Lösungsentwicklung werden direkt genannt.",
+      "why": "تأمل المواقف الصعبة وتطوير حلول عملية جماعيًا."
+    },
+    "reading": {
+      "text": "Empathie ist in helfenden Berufen eine Schlüsselkompetenz. Gleichzeitig ist professionelle Abgrenzung notwendig, damit man belastende Erlebnisse gesund verarbeiten kann.",
+      "q": {
+        "stem": "Was braucht man laut Text neben Empathie in helfenden Berufen?",
+        "correct": "Professionelle Abgrenzung",
+        "options": [
+          "Professionelle Abgrenzung",
+          "Völlige Gleichgültigkeit",
+          "Verzicht auf Gespräche"
+        ],
+        "whyDe": "Professionelle Abgrenzung wird im zweiten Satz als notwendig hervorgehoben.",
+        "why": "التوازن المهني وحماية النفس عاطفيًا بجانب التعاطف."
+      }
+    }
+  },
+  "glossary": null
+}

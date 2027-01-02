@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-11",
+    "num": 11,
+    "level": "B1",
+    "title": "Geschichte und Politik",
+    "ar": "التاريخ والسياسة والمجتمع",
+    "topics": [],
+    "rule": "Passiv Präteritum, Nominalisierung, kausale & konsekutive Verbindungen. (Historische Ereignisse, Demokratie, Ehrenamt & Europa)",
+    "words": [
+      {
+        "de": "die Gesellschaft",
+        "ar": "المجتمع"
+      },
+      {
+        "de": "das Ehrenamt",
+        "ar": "العمل التطوعي"
+      },
+      {
+        "de": "die Wahl",
+        "ar": "الانتخابات / الاختيار"
+      },
+      {
+        "de": "die Demokratie",
+        "ar": "الديمقراطية"
+      },
+      {
+        "de": "das Ereignis",
+        "ar": "الحدث التاريخي"
+      },
+      {
+        "de": "sich engagieren",
+        "ar": "ينخرط / يتطوع"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Die Berliner Mauer wurde im November 1989 geöffnet.",
+        "ar": "فُتح جدار برلين في نوفمبر 1989."
+      },
+      {
+        "de": "Viele Bürger engagieren sich ehrenamtlich in Vereinen.",
+        "ar": "يتطوع كثير من المواطنين في الجمعيات."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das historische Rathaus ___ im Jahr 1952 wieder aufgebaut.",
+        "correct": "wurde",
+        "options": [
+          "wurde",
+          "wird",
+          "hat"
+        ],
+        "whyDe": "Passiv Präteritum für abgeschlossene historische Ereignisse nutzt „wurde + Partizip II“.",
+        "why": "المبني للمجهول في الماضي للأحداث التاريخية يُصاغ بـ wurde + Partizip II."
+      },
+      {
+        "stem": "Viele Menschen engagieren sich ___ soziale Projekte.",
+        "correct": "für",
+        "options": [
+          "für",
+          "auf",
+          "mit"
+        ],
+        "whyDe": "Das Verb lautet „sich engagieren für + Akkusativ“.",
+        "why": "الفعل sich engagieren يأخذ حرف الجر für."
+      }
+    ],
+    "speaking": "Warum ist freiwilliges Engagement für eine Gesellschaft wichtig?",
+    "writing": "Beschreiben Sie kurz ein wichtiges Ereignis oder ein ehrenamtliches Projekt, das Sie beeindruckt hat.",
+    "model": "Ich finde ehrenamtliches Engagement sehr wertvoll, weil dadurch Menschen unterstützt werden, die im Alltag Hilfe brauchen. Gleichzeitig lernt man neue Perspektiven kennen.",
+    "listening": "Am kommenden Sonntag findet im Stadtmuseum eine kostenlose Führung zur Geschichte der Region im zwanzigsten Jahrhundert statt.",
+    "listenQ": {
+      "stem": "Worum geht es in der Führung im Stadtmuseum?",
+      "correct": "Um die Geschichte der Region im 20. Jahrhundert",
+      "options": [
+        "Um die Geschichte der Region im 20. Jahrhundert",
+        "Um moderne Kochrezepte",
+        "Um Weltraumforschung"
+      ],
+      "whyDe": "Der Text nennt die Geschichte der Region im 20. Jahrhundert.",
+      "why": "الجولة تتناول تاريخ المنطقة في القرن العشرين."
+    },
+    "reading": {
+      "text": "Ehrenamtliche Arbeit stärkt den Zusammenhalt in vielen Gemeinden. Ob in der Freiwilligen Feuerwehr, im Sportverein oder in der Nachbarschaftshilfe: Freiwillige übernehmen wichtige Aufgaben für das Gemeinwohl.",
+      "q": {
+        "stem": "Wozu trägt ehrenamtliche Arbeit laut Text bei?",
+        "correct": "Sie stärkt den Zusammenhalt in Gemeinden",
+        "options": [
+          "Sie stärkt den Zusammenhalt in Gemeinden",
+          "Sie ersetzt alle Berufe",
+          "Sie ist nur für Rentner gedacht"
+        ],
+        "whyDe": "Im ersten Satz steht: „stärkt den Zusammenhalt in vielen Gemeinden“.",
+        "why": "الجملة الأولى تذكر أنه يقوّي التماسك في المجتمعات المحلية."
+      }
+    }
+  },
+  "glossary": null
+}

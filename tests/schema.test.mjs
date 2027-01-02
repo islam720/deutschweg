@@ -10,12 +10,12 @@ const readJson = (rel) => JSON.parse(read(rel));
 
 test('build source structure: src/, data/chapters/, and build.cjs exist', () => {
   assert.ok(fs.existsSync(path.join(root, 'build.cjs')));
-  for (const f of ['index.html', 'style.css', 'language.js', 'wordlab.js', 'course.js', 'resources.js', 'shadow.js', 'app.js']) {
+  for (const f of ['index.html', 'style.css', 'language.js', 'wordlab.js', 'course.js', 'resources.js', 'shadow.js', 'goethe.js', 'app.js']) {
     assert.ok(fs.existsSync(path.join(root, 'src', f)), `missing src/${f}`);
     assert.ok(fs.existsSync(path.join(root, 'dist', f)), `missing dist/${f}`);
   }
   const index = readJson('data/chapters-index.json');
-  assert.equal(index.length, 33);
+  assert.equal(index.length, 49);
   for (const id of index) {
     assert.ok(fs.existsSync(path.join(root, 'data/chapters', `${id}.json`)), `missing chapter JSON ${id}`);
   }
@@ -195,6 +195,40 @@ test('v8 P1–P3: official Spektrum/Aspekte curriculum map, 24 placement explana
   assert.ok(courseJs.includes('Lösungen &amp; Begründungen im Überblick') && courseJs.includes('Grenzen des Tests'), 'v8 placement disclaimer/review missing');
   assert.ok(shadowJs.includes('shSourcePills') && shadowJs.includes('Natürliches Audio') && shadowJs.includes('Datenschutz &amp; Grenzen'), 'v8 shadow.js audio separation & privacy disclosure missing');
   assert.ok(indexHtml.includes('arHelpToggleMobile') && indexHtml.includes('themeToggleMobile') && indexHtml.includes('navPrefs'), 'v8 mobile header drawer controls missing');
+});
+
+test('M6 Goethe-Prüfung Simulator + 49-chapter expansion + B1-1 & B1-2 rich chapters', () => {
+  const index = readJson('data/chapters-index.json');
+  assert.equal(index.filter(id => id.startsWith('B1-')).length, 12);
+  assert.equal(index.filter(id => id.startsWith('B2-')).length, 10);
+
+  for (const id of ['B1-1', 'B1-2']) {
+    const entry = readJson(`data/chapters/${id}.json`);
+    assert.equal(entry.chapter.rich, true, `${id} should be rich`);
+    assert.ok(Array.isArray(entry.glossary) && entry.glossary.length >= 110, `${id} should have >=110 words`);
+    assert.ok(entry.chapter.grammarSections.length >= 6, `${id} should have >=6 grammar sections`);
+    assert.ok(entry.chapter.verbTable.length >= 25, `${id} should have >=25 verbs`);
+    assert.ok(entry.chapter.quiz.length >= 25, `${id} should have >=25 quiz qs`);
+    assert.equal(entry.chapter.extraReading.length, 2, `${id} should have 3 reading texts total`);
+    assert.equal(entry.chapter.extraListening.length, 2, `${id} should have 3 listening texts total`);
+    for (const q of entry.chapter.quiz) {
+      assert.ok(q.options.includes(q.correct), `Option mismatch in ${id}: ${q.stem}`);
+      assert.ok(q.whyDe && q.why, `Missing bilingual rationale in ${id}: ${q.stem}`);
+    }
+  }
+
+  const goethe = readJson('data/goethe-exams.json');
+  for (const lv of ['A2', 'B1']) {
+    assert.ok(goethe[lv], `Missing Goethe exam set ${lv}`);
+    assert.equal(goethe[lv].modules.lesen.parts.length, 4);
+    assert.equal(goethe[lv].modules.hoeren.parts.length, 4);
+    assert.equal(goethe[lv].modules.schreiben.tasks.length, 2);
+    assert.equal(goethe[lv].modules.sprechen.tasks.length, 3);
+  }
+  const indexHtml = read('dist/index.html');
+  const goetheJs = read('dist/goethe.js');
+  assert.ok(indexHtml.includes('data-view=goethe') && indexHtml.includes('goethe-data.js') && indexHtml.includes('goethe.js'), 'M6 Goethe simulator scripts/nav missing');
+  assert.ok(goetheJs.includes('goetheClock') && goetheJs.includes('Bewertungskriterien') && goetheJs.includes('Redemittel'), 'M6 Goethe simulator UI missing');
 });
 
 test('public privacy & copyright hygiene: no Google Drive URLs or bundled textbook audio in dist/', () => {

@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-8",
+    "num": 8,
+    "level": "B2",
+    "title": "Das macht(e) Geschichte",
+    "ar": "أحداث صنعت التاريخ",
+    "topics": [],
+    "rule": "Indirekte Rede (Konjunktiv I), Textzusammenhang & Verweiswörter. (Zeitgeschichte, Erinnerung, Politik & Wendepunkte)",
+    "words": [
+      {
+        "de": "der Wendepunkt",
+        "ar": "نقطة التحول"
+      },
+      {
+        "de": "die Erinnerung",
+        "ar": "الذاكرة / الذكرى"
+      },
+      {
+        "de": "der Zeitzeuge",
+        "ar": "شاهد العيان التاريخي"
+      },
+      {
+        "de": "berichten",
+        "ar": "يروي / ينقل خبرًا"
+      },
+      {
+        "de": "behaupten",
+        "ar": "يدّعي"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Die Historikerin erklärte, das Dokument sei erst vor Kurzem entdeckt worden.",
+        "ar": "أوضحت المؤرخة أن الوثيقة قد اكتُشفت مؤخرًا فقط (Konjunktiv I)."
+      },
+      {
+        "de": "Zeitzeugenberichte machen abstrakte Jahreszahlen lebendig.",
+        "ar": "شهادات شهود العيان تجعل التواريخ المجردة حيّة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Indirekte Rede: Der Sprecher sagte, die Ausstellung ___ sehr erfolgreich.",
+        "correct": "sei",
+        "options": [
+          "sei",
+          "ist",
+          "war"
+        ],
+        "whyDe": "Für die neutrale indirekte Rede verwendet man im B2-Standard den Konjunktiv I („sei“).",
+        "why": "الكلام غير المباشر الرسمي يستخدم Konjunktiv I وهو sei مع sein."
+      }
+    ],
+    "speaking": "Warum ist die Beschäftigung mit Geschichte für die Gegenwart wichtig?",
+    "writing": "Geben Sie einen kurzen Zeitungsbericht neutral in indirekter Rede (Konjunktiv I) wieder.",
+    "model": "Dem Bericht zufolge habe die Ausstellung über zehntausend Besucher angezogen. Die Veranstalter erklärten, das Interesse junger Menschen sei deutlich gestiegen.",
+    "listening": "Der Historiker betonte in seinem Vortrag, dass kritische Quellenarbeit die Grundlage jeder seriösen Geschichtsschreibung sei.",
+    "listenQ": {
+      "stem": "Was bezeichnete der Historiker als Grundlage seriöser Geschichtsschreibung?",
+      "correct": "Kritische Quellenarbeit",
+      "options": [
+        "Kritische Quellenarbeit",
+        "Schnelle Vermutungen",
+        "Mündliche Gerüchte"
+      ],
+      "whyDe": "Kritische Quellenarbeit wird ausdrücklich genannt.",
+      "why": "العمل النقدي على المصادر التاريخية."
+    },
+    "reading": {
+      "text": "Die Auseinandersetzung mit der Zeitgeschichte hilft, gegenwärtige politische Entwicklungen besser einzuordnen. Museen verbinden heute Originaldokumente mit digitalen Biografien.",
+      "q": {
+        "stem": "Wie präsentieren moderne Museen laut Text Zeitgeschichte?",
+        "correct": "Durch Originaldokumente und digitale Biografien",
+        "options": [
+          "Durch Originaldokumente und digitale Biografien",
+          "Ohne jede Erklärung",
+          "Nur durch reine Zahlenlisten"
+        ],
+        "whyDe": "Im zweiten Satz wird die Verbindung aus Dokumenten und digitalen Biografien genannt.",
+        "why": "تجمع بين الوثائق الأصلية والسير الذاتية الرقمية."
+      }
+    }
+  },
+  "glossary": null
+}

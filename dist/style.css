@@ -369,6 +369,12 @@ html[data-theme=dark] .stMastered{background:#064E3B!important;color:#A7F3D0!imp
 html[data-theme=dark] .stComplete{background:#134E4A!important;color:#99F6E4!important;border-color:#14B8A6!important}
 html[data-theme=dark] .stAvail{background:#451A03!important;color:#FCD34D!important;border-color:#B45309!important}
 html[data-theme=dark] .privacyNote{background:#0D2A26;border-color:#1F5951;color:#CCFBF1}
+/* Feature Milestone 6: Goethe-Prüfung Exam Simulator */
+.goetheTimerBar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.goetheClock{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);font-weight:800;font-size:16px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.goetheRed{margin:12px 0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper)}
+html[data-theme=dark] .goetheRed{background:#0E1A18;border-color:var(--line)}
+html[data-theme=dark] .goetheClock{background:#133531;border-color:#1F5951;color:#5EEAD4}
 
 
 

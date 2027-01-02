@@ -164,16 +164,16 @@
         "speaking": "Empfiehl 90 Sekunden lang ein Konzert, eine Ausstellung oder ein Straßenfest mit mindestens zwei korrekten Relativsätzen und einem Passiv-Satz (wird organisiert / wird angeboten)."
       },
       "B1-1": {
-        "intro": "Reisen und Erfahrungen",
-        "rule": "Infinitiv mit zu nach versuchen, planen, beschließen und vorhaben. Bei trennbaren Verben: anzufangen. Nach Modalverben kein zu.",
-        "writing": "Schreibe einem Freund über eine geplante Reise.",
-        "speaking": "Vergleiche zwei Reisearten und begründe deine Meinung mit Erfahrungen."
+        "intro": "Strukturiere deinen Alltag sprachlich sicher auf B1-Niveau: Du verbindest Präsens, Perfekt und Präteritum, setzt Nebensätze mit obwohl, weil und während sowie Hauptsatz-Konnektoren (trotzdem, deshalb) präzise ein und beherrschst wichtige reflexive Alltagsverben mit festen Präpositionen.",
+        "rule": "Nach Subjunktionen (weil, da, obwohl, während) steht das konjugierte Verb am Satzende. Nach Konjunktionaladverbien (trotzdem, deshalb, allerdings, anschließend) auf Position 1 folgt das Verb sofort auf Position 2 (Inversion). Beachte zudem TeKaMoLo und feste Präpositionen wie sich gewöhnen an (+Akk.) und sich erholen von (+Dat.).",
+        "writing": "Schreiben Sie eine E-Mail (ca. 80–100 Wörter) an eine Freundin oder einen Freund über Ihren aktuellen Alltag: Beschreiben Sie Ihren Tagesablauf, erklären Sie, was Ihnen bei Stress hilft (nutzen Sie mindestens einmal „obwohl“, „während“ und „deshalb“), und schlagen Sie ein entspanntes Treffen am Wochenende vor.",
+        "speaking": "Berichten Sie 2 Minuten lang über Ihren typischen Werktag im Vergleich zu einem freien Tag. Gehen Sie auf Routinen, Zeitdruck, Pausen und einen persönlichen Tipp für mehr Gelassenheit ein."
       },
       "B1-2": {
-        "intro": "Technik und Veränderungen",
-        "rule": "so … dass drückt eine Folge aus, obwohl einen Gegensatz; beide Nebensätze mit Verb am Ende. Genitiv zeigt Zugehörigkeit: das Dach des Hauses, der Frau.",
-        "writing": "Schreibe einen Kommentar über eine technische Veränderung.",
-        "speaking": "Erkläre mit Beispiel und Folge, welches Gerät das Leben erleichtert."
+        "intro": "Sprich und schreibe differenziert über Ernährung, Essgewohnheiten und Nachhaltigkeit: Du beherrschst Infinitivsätze mit zu sowie um … zu, ohne … zu und statt … zu, vermeidest typische Fehler bei Verben ohne zu und argumentierst überzeugend über gesundes Essen im Berufsalltag.",
+        "rule": "Infinitiv mit „zu“ folgt nach Verben wie versuchen, beschließen, planen und Ausdrücken wie „es ist wichtig“ (trennbar: vorzubereiten; Modalverben & gehen/lassen ohne zu). Nutze „um … zu“ für Ziele bei gleichem Subjekt, „damit“ bei verschiedenen Subjekten sowie „ohne … zu“ und „statt … zu“.",
+        "writing": "Schreiben Sie einen strukturierten Beitrag (ca. 80–100 Wörter) zum Thema „Meine Essgewohnheiten im Alltag“: Beschreiben Sie, was Sie an Arbeitstagen und am Wochenende essen, wie Sie gesunde Ernährung trotz wenig Zeit umsetzen, und nutzen Sie mindestens einmal „um … zu“, „ohne … zu“ und „statt … zu“.",
+        "speaking": "Sprechen Sie 2 Minuten lang über Ihre Esskultur und ein Gericht, das Sie gern selbst zubereiten. Erklären Sie kurz die Zutaten, die Zubereitung und warum Sie dieses Gericht mögen."
       },
       "B1-3": {
         "intro": "Früher und heute",
@@ -1174,6 +1174,50 @@
             "Drei praxisnahe Tipps, korrekte Nebensatzstellung bei wenn, klare Aussprache."
           ]
         ]
+      },
+      "B1-1": {
+        "Writing": [
+          {
+            "prompt": "Schreibe eine formelle E-Mail (65–85 Wörter) an eine Sprachschule oder Praxis, um einen Termin wegen einer kurzfristigen Schichtänderung zu verschieben, und schlage zwei höfliche Alternativen vor.",
+            "check": "Formelle Sie-Anrede · klarer Grund (da/weil) · zwei höfliche Vorschläge mit könnten."
+          },
+          {
+            "prompt": "Schreibe einen Forumsbeitrag (75–95 Wörter) über Ursachen von Zeitdruck und nenne drei bewährte Alltagstipps.",
+            "check": "Eigene Meinung klar begründet · strukturierte Schritte (Erstens/Zweitens/Drittens) · Nebensätze korrekt."
+          }
+        ],
+        "Speaking": [
+          {
+            "prompt": "Bitte eine Kollegin höflich um einen Schichttausch am Donnerstag wegen deines Prüfungstrainings und biete eine faire Gegenschicht am Wochenende an.",
+            "check": "Höfliche Bitte · nachvollziehbarer Grund · faires Gegenangebot (im Gegenzug)."
+          },
+          {
+            "prompt": "Halte eine 2-Minuten-Kurzpräsentation über deinen besten Ausgleich nach einem anstrengenden Arbeitstag.",
+            "check": "Klare Einleitung, Begründung, Vorteil und persönliches Fazit."
+          }
+        ]
+      },
+      "B1-2": {
+        "Writing": [
+          {
+            "prompt": "Erkläre dein schnelles Lieblingsrezept (60–80 Wörter) mit Zutaten und klaren Zubereitungsschritten (Zuerst … Dann … Danach … Zum Schluss …).",
+            "check": "Klare Zutatenliste · logische Schrittfolge · präzise Kochverben."
+          },
+          {
+            "prompt": "Schreibe eine höfliche Rückmeldung (65–85 Wörter) an die Kantine mit einem Lob und zwei konkreten Verbesserungsvorschlägen (vegetarisches Gericht & Allergenhinweise).",
+            "check": "Höfliches Lob zuerst · zwei realistische Vorschläge mit Konjunktiv II (wäre)."
+          }
+        ],
+        "Speaking": [
+          {
+            "prompt": "Übe ein Restaurantgespräch: Frage nach laktosefreien Gerichten und reklamiere höflich eine zu kalte Suppe.",
+            "check": "Höfliche Frage · respektvolle Reklamation · klare Lösung erbitten."
+          },
+          {
+            "prompt": "Diskutiere 2 Minuten lang die Vor- und Nachteile von Fertiggerichten im Vergleich zum Selbstkochen und formuliere eine Empfehlung.",
+            "check": "Einerseits … andererseits · nachvollziehbare Argumente · praxisnahes Fazit."
+          }
+        ]
       }
     },
     "lessons": {
@@ -1785,6 +1829,68 @@
       "Singular (المنتجات)": "Singular (Kosmetikprodukte)",
       "die Papiere (مواد/أوراق)": "die Papiere (Dokumente/Blätter)",
       "die Weisen (Art und Weise غالبًا مفرد)": "die Weisen (Art und Weise meist Singular)"
+    },
+    "topics": {
+      "B1-1": [
+        [
+          "1. Tempora im Alltag: Präsens, Perfekt & Präteritum",
+          "Im gesprochenen Deutsch beschreibt man Vergangenes meistens im Perfekt (habe erledigt, bin aufgestanden). Bei sein, haben, Modalverben (musste, konnte, wollte) und in schriftlichen Berichten verwendet man das Präteritum."
+        ],
+        [
+          "2. Kausale & konzessive Nebensätze: weil, da, obwohl",
+          "Nebensätze mit weil/da (Grund) und obwohl (Gegensatz) schieben das konjugierte Verb ans Ende. Bei Nebensatz am Satzanfang folgt im Hauptsatz sofort das Verb (Verb-Komma-Verb)."
+        ],
+        [
+          "3. Gleichzeitigkeit & Kontrast mit „während“",
+          "Die Subjunktion „während“ verbindet zwei gleichzeitige Handlungen (zeitlich) oder zwei gegensätzliche Aussagen (adversativ). Das Verb steht am Ende des Nebensatzes."
+        ],
+        [
+          "4. Hauptsatz-Konnektoren: trotzdem, deshalb, allerdings",
+          "Konjunktionaladverbien stehen auf Position 1 und ziehen das konjugierte Verb auf Position 2 (Inversion). Sie sind eine elegante B1-Alternative zu Nebensätzen."
+        ],
+        [
+          "5. Reflexive Verben mit festen Präpositionen",
+          "Viele B1-Alltagsverben verlangen ein Reflexivpronomen plus feste Präposition und Kasus: sich gewöhnen an (+Akk.), sich konzentrieren auf (+Akk.), sich erholen von (+Dat.), sich kümmern um (+Akk.), sich verlassen auf (+Akk.)."
+        ],
+        [
+          "6. Trennbare vs. untrennbare Verben im Alltag",
+          "Trennbare Präfixe (auf-, ein-, ab-, statt-) sind betont und bilden das Partizip II mit -ge- dazwischen (aufgeschoben, eingehalten). Untrennbare Präfixe (be-, er-, ver-, unter-) sind unbetont und haben kein ge- (erledigt, vermieden, unterbrochen)."
+        ],
+        [
+          "7. Satzstellung TeKaMoLo & Satzakzent",
+          "Im Mittelfeld gilt die Grundreihenfolge Temporal (wann?) – Kausal (warum?) – Modal (wie?) – Lokal (wo/wohin?). Durch Voranstellung betont man das Wichtigste."
+        ]
+      ],
+      "B1-2": [
+        [
+          "1. Infinitiv mit „zu“ nach Verben & Ausdrücken",
+          "Nach Verben wie versuchen, planen, beschließen, empfehlen, vergessen, vermeiden sowie nach „es ist + Adjektiv“ und „Zeit/Lust haben“ folgt ein Infinitivsatz mit „zu“ (Komma vor dem Infinitivsatz ist empfohlen)."
+        ],
+        [
+          "2. Trennbare Verben & Reflexivverben mit „zu“",
+          "Bei trennbaren Verben steht „zu“ direkt zwischen Präfix und Verbstamm (einzukaufen, vorzubereiten, aufzuwärmen). Bei Reflexivverben steht „sich“ am Anfang der Infinitivgruppe."
+        ],
+        [
+          "3. Verben OHNE „zu“ (Modalverben, gehen, lassen, sehen/hören)",
+          "Nach Modalverben (können, müssen, wollen…), Bewegungsverben (gehen, fahren, kommen), lassen, bleiben sowie Wahrnehmungsverben (sehen, hören) steht der reine Infinitiv OHNE „zu“."
+        ],
+        [
+          "4. Final: „um … zu“ vs. „damit“",
+          "Beide drücken ein Ziel/einen Zweck aus. Bei gleichem Subjekt wählt man bevorzugt „um … zu + Infinitiv“; bei zwei verschiedenen Subjekten MUSS man „damit + Nebensatz“ verwenden."
+        ],
+        [
+          "5. „ohne … zu“ und „statt … zu“ (Alternativen & fehlende Begleithandlung)",
+          "„ohne … zu“ bedeutet „und nicht / ohne dass“; „statt … zu“ bedeutet „anstelle von“. Beide setzen dasselbe Subjekt in Haupt- und Nebensatz voraus."
+        ],
+        [
+          "6. Adjektivdeklination im kulinarischen Kontext",
+          "Nach Nullartikel übernimmt das Adjektiv das Signal des Artikels (frischer Salat, kaltes Wasser, knackige Möhren); nach unbestimmtem Artikel steht die gemischte Deklination (ein frischer Salat, eine warme Suppe)."
+        ],
+        [
+          "7. Vergleiche & Meinungsbildung rund ums Essen",
+          "Für differenzierte Argumentation nutzt man Komparativ + als, genauso … wie, immer + Komparativ sowie je … desto."
+        ]
+      ]
     }
   },
   "streetDe": [

@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-5",
+    "num": 5,
+    "level": "B1",
+    "title": "Städte",
+    "ar": "المدن والحياة الحضرية والعمارة",
+    "topics": [],
+    "rule": "Genitiv (Nomen & Präpositionen wegen/trotz/während/statt). (Stadtentwicklung, Wohnen, Mobilität & Lebensqualität)",
+    "words": [
+      {
+        "de": "die Lebensqualität",
+        "ar": "جودة الحياة"
+      },
+      {
+        "de": "die Infrastruktur",
+        "ar": "البنية التحتية"
+      },
+      {
+        "de": "der Stadtteil",
+        "ar": "الحي السكني"
+      },
+      {
+        "de": "der Wohnungsmarkt",
+        "ar": "سوق السكن"
+      },
+      {
+        "de": "die Sehenswürdigkeit",
+        "ar": "المعلم السياحي"
+      },
+      {
+        "de": "trotz",
+        "ar": "بالرغم من (+ Genitiv)"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Trotz des starken Verkehrs wohnen viele Menschen gern im Zentrum.",
+        "ar": "رغم الزحام الشديد يعيش كثير من الناس بسرور في الوسط."
+      },
+      {
+        "de": "Wegen der hohen Mieten ziehen Familien oft an den Stadtrand.",
+        "ar": "بسبب الإيجارات المرتفعة تنتقل الأسر غالبًا إلى أطراف المدينة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Wegen ___ schlechten Wetters blieb das Straßenfest geschlossen.",
+        "correct": "des",
+        "options": [
+          "des",
+          "dem",
+          "den"
+        ],
+        "whyDe": "„Wegen“ verlangt standardmäßig den Genitiv: das Wetter → des Wetters.",
+        "why": "حرف الجر wegen يتبع بـ Genitiv: das Wetter ← des Wetters."
+      },
+      {
+        "stem": "Trotz ___ hohen Miete hat er die Wohnung genommen.",
+        "correct": "der",
+        "options": [
+          "der",
+          "die",
+          "des"
+        ],
+        "whyDe": "Feminine Nomen stehen im Genitiv mit „der“ (die Miete → der Miete).",
+        "why": "الاسم المؤنث في Genitiv يأخذ الأداة der."
+      }
+    ],
+    "speaking": "Stellen Sie Ihre Heimatstadt oder Wunschstadt vor und beschreiben Sie ihre Infrastruktur.",
+    "writing": "Vergleichen Sie das Leben in einer Großstadt mit dem Leben in einer Kleinstadt (Vor- und Nachteile).",
+    "model": "Das Leben in der Großstadt bietet viele Arbeitsplätze und gute Verkehrsverbindungen. Andererseits sind die Mieten oft hoch und es gibt weniger Ruhe als in einer Kleinstadt.",
+    "listening": "In unserer Stadt wurden im letzten Jahr zwölf Kilometer neue Radwege gebaut. Dadurch fahren heute deutlich mehr Pendler mit dem Fahrrad zur Arbeit.",
+    "listenQ": {
+      "stem": "Welche Folge hatte der Bau neuer Radwege?",
+      "correct": "Mehr Pendler fahren mit dem Fahrrad zur Arbeit",
+      "options": [
+        "Mehr Pendler fahren mit dem Fahrrad zur Arbeit",
+        "Die Busse wurden abgeschafft",
+        "Die Mieten sind halbiert worden"
+      ],
+      "whyDe": "Im Text steht: „Dadurch fahren heute deutlich mehr Pendler mit dem Fahrrad zur Arbeit“.",
+      "why": "النتيجة المذكورة هي زيادة عدد المتنقلين بالدراجة إلى العمل."
+    },
+    "reading": {
+      "text": "Mittelgroße Städte gewinnen an Beliebtheit, weil sie kurze Wege, Grünflächen und bezahlbare Wohnungen bieten. Dennoch bleiben Großstädte wegen ihres vielfältigen Kulturangebots attraktiv.",
+      "q": {
+        "stem": "Was macht mittelgroße Städte laut Text attraktiv?",
+        "correct": "Kurze Wege, Grünflächen und bezahlbare Wohnungen",
+        "options": [
+          "Kurze Wege, Grünflächen und bezahlbare Wohnungen",
+          "Nur Wolkenkratzer",
+          "Keine öffentlichen Verkehrsmittel"
+        ],
+        "whyDe": "Diese drei Vorteile werden direkt im ersten Satz genannt.",
+        "why": "هذه المزايا الثلاث مذكورة نصًا في الجملة الأولى."
+      }
+    }
+  },
+  "glossary": null
+}

@@ -3,89 +3,82 @@
     "id": "B2-3",
     "num": 3,
     "level": "B2",
-    "title": "Ausbildung und Beruf",
-    "ar": "المهن والتطور المهني",
+    "title": "Arbeit ist das halbe Leben",
+    "ar": "العمل نصف الحياة: المسار المهني",
     "topics": [],
-    "rule": "um … zu يعبر عن هدف، ohne … zu عن غياب فعل ملازم، statt … zu البديل؛ عندما يختلف الفاعل في جملة الهدف استخدم damit. اكتب طلبًا مهنيًا واضحًا مع خبرات ودافع.",
+    "rule": "Passiv & Passiversatzformen (sich lassen, -bar, sein + zu). (Arbeitswelt, Bewerbung, Teamführung & Work-Life-Balance)",
     "words": [
       {
-        "de": "die Weiterbildung",
-        "ar": "تدريب مستمر"
+        "de": "die Fachkraft",
+        "ar": "الكادر المتخصص"
       },
       {
-        "de": "die Bewerbung",
-        "ar": "طلب توظيف"
+        "de": "die Work-Life-Balance",
+        "ar": "التوازن بين العمل والحياة"
       },
       {
-        "de": "abwechslungsreich",
-        "ar": "متنوع"
+        "de": "die Teamführung",
+        "ar": "قيادة الفريق"
       },
       {
-        "de": "die Belastung",
-        "ar": "العبء"
+        "de": "die Verantwortung",
+        "ar": "المسؤولية"
       },
       {
-        "de": "die Voraussetzung",
-        "ar": "متطلب"
+        "de": "sich lassen + Infinitiv",
+        "ar": "يمكن فعله (بديل للمبني للمجهول)"
       }
     ],
     "examples": [
       {
-        "de": "Ich besuche eine Weiterbildung, um meine Fachkenntnisse zu vertiefen.",
-        "ar": "أحضر تدريبًا لتطوير معرفتي المتخصصة."
+        "de": "Diese Aufgabe lässt sich im Team deutlich effizienter lösen.",
+        "ar": "يمكن حل هذه المهمة بكفاءة أكبر ضمن الفريق."
       },
       {
-        "de": "Statt lange zu warten, frage ich nach dem Stand meiner Bewerbung.",
-        "ar": "بدل الانتظار طويلًا أستفسر عن حالة طلب التوظيف."
+        "de": "Die Dokumentation ist bis Schichtende vollständig abzuschließen.",
+        "ar": "يجب إنهاء التوثيق بالكامل قبل نهاية الوردية."
       }
     ],
     "quiz": [
       {
-        "stem": "Ich lerne Deutsch, ___ ich im Ausland arbeiten kann.",
-        "correct": "damit",
+        "stem": "Der Fehler ___ sich leicht vermeiden, wenn man die Checkliste nutzt.",
+        "correct": "lässt",
         "options": [
-          "damit",
-          "ohne",
-          "statt"
+          "lässt",
+          "wird",
+          "ist"
         ],
-        "why": "damit + جملة بنتيجة هدف وفعل آخرًا."
-      },
-      {
-        "stem": "Sie ging, ohne sich ___.",
-        "correct": "zu verabschieden",
-        "options": [
-          "zu verabschieden",
-          "verabschiedet",
-          "verabschieden zu"
-        ],
-        "why": "ohne … zu + Infinitiv."
+        "whyDe": "Passiversatzform mit „sich lassen + Infinitiv“ drückt Möglichkeit aus (kann vermieden werden).",
+        "why": "بديل المبني للمجهول للإمكانية: sich lassen + Infinitiv."
       }
     ],
-    "speaking": "اعرض مسارك المهني وخطة التطوير ومخاطرها بطريقة مترابطة.",
-    "writing": "اكتب فقرة دافع للتقديم على تدريب مهني (100 كلمة).",
-    "model": "Durch meine Berufserfahrung habe ich gelernt, Verantwortung zu übernehmen. Um meine Kenntnisse weiterzuentwickeln, möchte ich an Ihrer Weiterbildung teilnehmen. Besonders wichtig ist mir der Austausch mit erfahrenen Fachkräften.",
-    "listening": "Der Beruf kann abwechslungsreich sein, bringt aber neue Anforderungen mit sich. Wer sich kontinuierlich weiterbildet, kann besser auf Veränderungen reagieren. Nicht jede Weiterbildung passt jedoch zu jedem beruflichen Ziel.",
+    "speaking": "Diskutieren Sie Vor- und Nachteile flexibler Arbeitszeiten im Vergleich zu festen Schichten.",
+    "writing": "Schreiben Sie eine formelle Beschwerde oder einen Verbesserungsvorschlag an die Teamleitung.",
+    "model": "Sehr geehrte Teamleitung, um unsere Übergaben noch strukturierter zu gestalten, möchte ich vorschlagen, eine kurze gemeinsame Checkliste einzuführen.",
+    "listening": "Bei einer guten Übergabe werden zunächst die dringendsten Aufgaben genannt und anschließend offene Rückfragen im Team geklärt.",
     "listenQ": {
-      "stem": "Was ist die zentrale Aussage?",
-      "correct": "Weiterbildung sollte zu den beruflichen Zielen passen.",
+      "stem": "Was wird bei einer guten Übergabe zuerst genannt?",
+      "correct": "Die dringendsten Aufgaben",
       "options": [
-        "Weiterbildung sollte zu den beruflichen Zielen passen.",
-        "Alle Weiterbildungen sind gleich nützlich.",
-        "Berufliche Veränderungen sind immer negativ."
+        "Die dringendsten Aufgaben",
+        "Die Urlaubspläne des nächsten Jahres",
+        "Private Anekdoten"
       ],
-      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
+      "whyDe": "Zuerst werden die dringendsten Aufgaben angesprochen.",
+      "why": "يُبدأ دائمًا بالمهام الأكثر إلحاحًا."
     },
     "reading": {
-      "text": "Weiterbildungen sind besonders dann sinnvoll, wenn sie an die tatsächlichen Anforderungen eines Berufs anknüpfen. Statt möglichst viele Zertifikate zu sammeln, sollte man gezielt Kompetenzen ausbauen, die für die weitere Entwicklung relevant sind.",
+      "text": "Flexible Arbeitszeitmodelle und klare Übergabeprozesse gewinnen in vielen Branchen an Bedeutung. Sie tragen dazu bei, Fachkräfte langfristig zu binden und Überlastung zu reduzieren.",
       "q": {
-        "stem": "Was ist die Empfehlung?",
-        "correct": "Passende Kompetenzen gezielt ausbauen.",
+        "stem": "Welche Wirkung haben flexible Arbeitszeitmodelle laut Text?",
+        "correct": "Sie binden Fachkräfte und reduzieren Überlastung",
         "options": [
-          "Passende Kompetenzen gezielt ausbauen.",
-          "Möglichst viele Zertifikate sammeln.",
-          "Weiterbildung ausschließlich vermeiden."
+          "Sie binden Fachkräfte und reduzieren Überlastung",
+          "Sie verlängern die Arbeitswoche",
+          "Sie ersetzen Teamarbeit"
         ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+        "whyDe": "Bindung von Fachkräften und Reduzierung von Überlastung stehen im zweiten Satz.",
+        "why": "تساعد في الاحتفاظ بالكفاءات وتقليل الإجهاد."
       }
     }
   },

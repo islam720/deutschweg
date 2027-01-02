@@ -3,91 +3,2178 @@
     "id": "B1-1",
     "num": 1,
     "level": "B1",
-    "title": "Reisen und Erfahrungen",
-    "ar": "السفر والتجارب",
+    "title": "Alltag",
+    "ar": "الحياة اليومية وتنظيم الوقت",
     "topics": [],
-    "rule": "Infinitiv mit zu بعد أفعال مثل versuchen, planen, beschließen, vorhaben. مع الفعل المنفصل داخل البادئة: anzufangen. بعد Modalverb بلا zu.",
+    "rich": true,
+    "vocabularyExpanded": true,
+    "studyGoal": "أتقن مستوى B1 في وصف روتينك اليومي وضغط العمل والتوازن النفسي باستخدام الأزمنة الثلاثة (Präsens / Perfekt / Präteritum)، والروابط المعقدة (weil / obwohl / während / trotzdem)، والأفعال المنفصلة والانعكاسية بحروف جر ثابتة.",
+    "rule": "في B1 تربط بين الجمل بدقة: بعد الروابط التابعة (weil, obwohl, während, dass) يذهب الفعل المصرف إلى آخر الجملة. أما الروابط الظرفية (trotzdem, deshalb, anschließend) فتحتل الموقع الأول ويأتي الفعل المصرف مباشرة في الموقع الثاني (Inversion). انتبه أيضًا لترتيب المكملات TeKaMoLo (زمن ← سبب ← كيفية ← مكان) وللأفعال الانعكاسية مع حروف الجر الثابتة مثل sich gewöhnen an (+ Akk.) و sich erholen von (+ Dat.).",
     "words": [
       {
-        "de": "die Unterkunft",
-        "ar": "مكان الإقامة"
+        "de": "der Alltag",
+        "ar": "الحياة اليومية / الروتين"
       },
       {
-        "de": "die Landschaft",
-        "ar": "المنظر الطبيعي"
+        "de": "der Tagesablauf",
+        "ar": "تسلسل اليوم / الجدول اليومي"
       },
       {
-        "de": "vorhaben",
-        "ar": "ينوي"
+        "de": "die Gewohnheit",
+        "ar": "العادة"
       },
       {
-        "de": "sich entscheiden",
-        "ar": "يقرر"
+        "de": "die Routine",
+        "ar": "الروتين الثابت"
+      },
+      {
+        "de": "der Zeitdruck",
+        "ar": "ضغط الوقت"
+      },
+      {
+        "de": "die Zeiteinteilung",
+        "ar": "تنظيم وتوزيع الوقت"
+      },
+      {
+        "de": "der Zeitmangel",
+        "ar": "ضيق الوقت / نقص الوقت"
+      },
+      {
+        "de": "die Priorität",
+        "ar": "الأولوية"
+      },
+      {
+        "de": "die Aufgabe",
+        "ar": "المهمة"
+      },
+      {
+        "de": "die Erledigung",
+        "ar": "إنجاز المعاملات والمشاوير"
+      },
+      {
+        "de": "der Terminkalender",
+        "ar": "مفكرة المواعيد"
+      },
+      {
+        "de": "die Frist",
+        "ar": "المهلة / الموعد النهائي"
+      },
+      {
+        "de": "die Pünktlichkeit",
+        "ar": "الالتزام بالوقت / الدقة"
+      },
+      {
+        "de": "die Verspätung",
+        "ar": "التأخير"
+      },
+      {
+        "de": "die Auszeit",
+        "ar": "فترة استراحة / فصل من الضغط"
+      },
+      {
+        "de": "die Pause",
+        "ar": "الاستراحة"
+      },
+      {
+        "de": "der Feierabend",
+        "ar": "وقت الفراغ بعد انتهاء العمل"
+      },
+      {
+        "de": "der Schichtdienst",
+        "ar": "نظام الورديات"
+      },
+      {
+        "de": "der Frühdienst",
+        "ar": "الوردية الصباحية"
+      },
+      {
+        "de": "der Spätdienst",
+        "ar": "الوردية المسائية"
+      },
+      {
+        "de": "der Nachtdienst",
+        "ar": "الوردية الليلية"
+      },
+      {
+        "de": "der Haushalt",
+        "ar": "شؤون المنزل / الأسرة"
+      },
+      {
+        "de": "der Einkaufszettel",
+        "ar": "قائمة التسوق"
+      },
+      {
+        "de": "der Arbeitsweg",
+        "ar": "الطريق إلى العمل"
+      },
+      {
+        "de": "die Hektik",
+        "ar": "العجلة والاضطراب"
+      },
+      {
+        "de": "der Stress",
+        "ar": "التوتر / الإجهاد"
+      },
+      {
+        "de": "die Belastung",
+        "ar": "العبء / الضغط النفسي أو الجسدي"
+      },
+      {
+        "de": "die Überforderung",
+        "ar": "الإرهاق فوق الطاقة"
+      },
+      {
+        "de": "die Erschöpfung",
+        "ar": "الإنهاك الشديد"
+      },
+      {
+        "de": "die Erholung",
+        "ar": "التعافي والراحة"
+      },
+      {
+        "de": "die Entspannung",
+        "ar": "الاسترخاء"
+      },
+      {
+        "de": "das Gleichgewicht",
+        "ar": "التوازن"
+      },
+      {
+        "de": "die Ausgeglichenheit",
+        "ar": "الاتزان النفسي"
+      },
+      {
+        "de": "die Konzentration",
+        "ar": "التركيز"
+      },
+      {
+        "de": "die Ablenkung",
+        "ar": "التشتت / الإلهاء"
+      },
+      {
+        "de": "die Motivation",
+        "ar": "الدافعية / الحماس"
+      },
+      {
+        "de": "die Disziplin",
+        "ar": "الانضباط"
+      },
+      {
+        "de": "der Ausgleich",
+        "ar": "التوازن / النشاط المعوض للضغط"
+      },
+      {
+        "de": "die Lebensqualität",
+        "ar": "جودة الحياة"
+      },
+      {
+        "de": "der Schlafrhythmus",
+        "ar": "إيقاع النوم"
+      },
+      {
+        "de": "die Müdigkeit",
+        "ar": "التعب / النعاس"
+      },
+      {
+        "de": "die Gelassenheit",
+        "ar": "الهدوء والسكينة"
+      },
+      {
+        "de": "der Vorsatz",
+        "ar": "العزم / القرار الشخصي"
+      },
+      {
+        "de": "das Ziel",
+        "ar": "الهدف"
+      },
+      {
+        "de": "die Absprache",
+        "ar": "الاتفاق / التنسيق"
+      },
+      {
+        "de": "die Vereinbarung",
+        "ar": "الاتفاقية / الموعد المتفق عليه"
+      },
+      {
+        "de": "das Missverständnis",
+        "ar": "سوء الفهم"
+      },
+      {
+        "de": "die Rückmeldung",
+        "ar": "الرد / التغذية الراجعة"
+      },
+      {
+        "de": "der Ratschlag",
+        "ar": "النصيحة"
+      },
+      {
+        "de": "der Hinweis",
+        "ar": "الملاحظة / التوجيه"
+      },
+      {
+        "de": "die Bitte",
+        "ar": "الرجاء / الطلب المهذب"
+      },
+      {
+        "de": "die Zusage",
+        "ar": "الموافقة / تأكيد الحضور"
+      },
+      {
+        "de": "die Absage",
+        "ar": "الاعتذار / الرفض"
+      },
+      {
+        "de": "die Geduld",
+        "ar": "الصبر"
+      },
+      {
+        "de": "das Verständnis",
+        "ar": "التفهم"
+      },
+      {
+        "de": "die Rücksicht",
+        "ar": "المراعاة"
+      },
+      {
+        "de": "die Unterstützung",
+        "ar": "الدعم والمساندة"
+      },
+      {
+        "de": "der Austausch",
+        "ar": "التبادل / الحوار"
+      },
+      {
+        "de": "die Gewohnheitssache",
+        "ar": "مسألة تعوّد"
+      },
+      {
+        "de": "die Kleinigkeit",
+        "ar": "التفصيلة الصغيرة / الشيء البسيط"
+      },
+      {
+        "de": "der Zufall",
+        "ar": "الصدفة"
+      },
+      {
+        "de": "die Ausnahme",
+        "ar": "الاستثناء"
+      },
+      {
+        "de": "der Unterschied",
+        "ar": "الفرق"
       },
       {
         "de": "die Erfahrung",
-        "ar": "تجربة"
+        "ar": "التجربة / الخبرة"
+      },
+      {
+        "de": "bewältigen",
+        "ar": "يتغلب على / ينجز (عبئًا)"
+      },
+      {
+        "de": "erledigen",
+        "ar": "ينجز / ينهي (مهمة)"
+      },
+      {
+        "de": "aufschieben",
+        "ar": "يؤجل / يماطل"
+      },
+      {
+        "de": "einhalten",
+        "ar": "يلتزم بـ (موعد/قاعدة)"
+      },
+      {
+        "de": "verpassen",
+        "ar": "يفوته (قطار/فرصة)"
+      },
+      {
+        "de": "schaffen",
+        "ar": "ينجح في إنجاز / يلحق"
+      },
+      {
+        "de": "sich gewöhnen an",
+        "ar": "يتعود على"
+      },
+      {
+        "de": "sich konzentrieren auf",
+        "ar": "يركز على"
+      },
+      {
+        "de": "sich erholen von",
+        "ar": "يتعافى / يستريح من"
+      },
+      {
+        "de": "sich verlassen auf",
+        "ar": "يعتمد على / يثق بـ"
+      },
+      {
+        "de": "sich ärgern über",
+        "ar": "ينزعج / يغضب من"
+      },
+      {
+        "de": "sich freuen auf",
+        "ar": "يتطلع بشوق إلى (المستقبل)"
+      },
+      {
+        "de": "sich kümmern um",
+        "ar": "يهتم بـ / يعتني بـ"
+      },
+      {
+        "de": "einteilen",
+        "ar": "يقسّم / ينظّم (الوقت)"
+      },
+      {
+        "de": "abschalten",
+        "ar": "يفصل ذهنه عن العمل / يغلق جهازًا"
+      },
+      {
+        "de": "unterbrechen",
+        "ar": "يقاطع / يوقف مؤقتًا"
+      },
+      {
+        "de": "vermeiden",
+        "ar": "يتجنب"
+      },
+      {
+        "de": "vereinbaren",
+        "ar": "يتفق على / يحدد موعدًا"
+      },
+      {
+        "de": "verschieben",
+        "ar": "يؤجل (موعدًا)"
+      },
+      {
+        "de": "absagen",
+        "ar": "يلغي (موعدًا)"
+      },
+      {
+        "de": "teilnehmen an",
+        "ar": "يشارك في"
+      },
+      {
+        "de": "umgehen mit",
+        "ar": "يتعامل مع (الضغط/المشكلات)"
+      },
+      {
+        "de": "achten auf",
+        "ar": "ينتبه إلى / يراعي"
+      },
+      {
+        "de": "bevorzugen",
+        "ar": "يفضّل"
+      },
+      {
+        "de": "gelingen",
+        "ar": "ينجح في (مع Dativ للشخص)"
+      },
+      {
+        "de": "stattfinden",
+        "ar": "يُقام / يحدث"
+      },
+      {
+        "de": "hektisch",
+        "ar": "محموم / متسارع ومضغوط"
+      },
+      {
+        "de": "entspannt",
+        "ar": "مسترخٍ / هادئ"
+      },
+      {
+        "de": "zuverlässig",
+        "ar": "موثوق / يُعتمد عليه"
+      },
+      {
+        "de": "strukturiert",
+        "ar": "منظّم / ممنهج"
+      },
+      {
+        "de": "anstrengend",
+        "ar": "مُرهق / شاق"
+      },
+      {
+        "de": "ausgeglichen",
+        "ar": "متوازن / هادئ النفس"
+      },
+      {
+        "de": "flexibel",
+        "ar": "مرن"
+      },
+      {
+        "de": "dringend",
+        "ar": "عاجل / ملحّ"
+      },
+      {
+        "de": "regelmäßig",
+        "ar": "بانتظام"
+      },
+      {
+        "de": "gelegentlich",
+        "ar": "أحيانًا / بين الحين والآخر"
+      },
+      {
+        "de": "inzwischen",
+        "ar": "في الأثناء / حاليًا"
+      },
+      {
+        "de": "zunächst",
+        "ar": "في البداية / أولًا"
+      },
+      {
+        "de": "anschließend",
+        "ar": "بعد ذلك مباشرة"
+      },
+      {
+        "de": "während",
+        "ar": "بينما / في حين أن"
+      },
+      {
+        "de": "obwohl",
+        "ar": "بالرغم من أن"
+      },
+      {
+        "de": "trotzdem",
+        "ar": "مع ذلك / رغم ذلك"
+      },
+      {
+        "de": "deshalb",
+        "ar": "لذلك"
+      },
+      {
+        "de": "allerdings",
+        "ar": "إلا أن / لكن"
+      },
+      {
+        "de": "rechtzeitig",
+        "ar": "في الوقت المناسب"
+      },
+      {
+        "de": "kurzfristig",
+        "ar": "على نحو مفاجئ / بمهلة قصيرة"
+      },
+      {
+        "de": "langfristig",
+        "ar": "على المدى الطويل"
+      },
+      {
+        "de": "bewusst",
+        "ar": "بشكل واعٍ / متعمّد"
+      },
+      {
+        "de": "stets",
+        "ar": "دائمًا / باستمرار"
+      },
+      {
+        "de": "spürbar",
+        "ar": "ملحوظ / ملموس"
       }
+    ],
+    "grammarSections": [
+      [
+        "1. Tempora im Alltag: Präsens, Perfekt & Präteritum",
+        "Im gesprochenen Deutsch beschreibt man Vergangenes meistens im Perfekt (habe erledigt, bin aufgestanden). Bei sein, haben, Modalverben (musste, konnte, wollte) und in schriftlichen Berichten verwendet man das Präteritum.",
+        "Gestern hatte ich Frühdienst und musste um fünf Uhr aufstehen. | Danach habe ich eine kurze Pause gemacht und mich gut erholt. | Früher arbeitete sie im Büro, heute arbeitet sie in einer Klinik."
+      ],
+      [
+        "2. Kausale & konzessive Nebensätze: weil, da, obwohl",
+        "Nebensätze mit weil/da (Grund) und obwohl (Gegensatz) schieben das konjugierte Verb ans Ende. Bei Nebensatz am Satzanfang folgt im Hauptsatz sofort das Verb (Verb-Komma-Verb).",
+        "Obwohl der Dienst sehr lang war, hat sie abends noch Deutsch geübt. | Ich plane meine Woche sonntags, weil ich unter der Woche wenig Zeit habe. | Da der Zug Verspätung hatte, kam er zehn Minuten zu spät."
+      ],
+      [
+        "3. Gleichzeitigkeit & Kontrast mit „während“",
+        "Die Subjunktion „während“ verbindet zwei gleichzeitige Handlungen (zeitlich) oder zwei gegensätzliche Aussagen (adversativ). Das Verb steht am Ende des Nebensatzes.",
+        "Während ich Kaffee koche, höre ich die Nachrichten auf Deutsch. | Während mein Kollege den Frühdienst bevorzugt, arbeite ich lieber spät."
+      ],
+      [
+        "4. Hauptsatz-Konnektoren: trotzdem, deshalb, allerdings",
+        "Konjunktionaladverbien stehen auf Position 1 und ziehen das konjugierte Verb auf Position 2 (Inversion). Sie sind eine elegante B1-Alternative zu Nebensätzen.",
+        "Ich war sehr müde; trotzdem habe ich mein Tagesziel geschafft. | Morgen habe ich eine Prüfung, deshalb gehe ich heute früh schlafen. | Der Kurs ist intensiv; allerdings sind die Erklärungen sehr klar."
+      ],
+      [
+        "5. Reflexive Verben mit festen Präpositionen",
+        "Viele B1-Alltagsverben verlangen ein Reflexivpronomen plus feste Präposition und Kasus: sich gewöhnen an (+Akk.), sich konzentrieren auf (+Akk.), sich erholen von (+Dat.), sich kümmern um (+Akk.), sich verlassen auf (+Akk.).",
+        "Er gewöhnt sich langsam an den Schichtdienst. | Am Sonntag erholen wir uns von der anstrengenden Woche. | Du kannst dich jederzeit auf meine Hilfe verlassen."
+      ],
+      [
+        "6. Trennbare vs. untrennbare Verben im Alltag",
+        "Trennbare Präfixe (auf-, ein-, ab-, statt-) sind betont und bilden das Partizip II mit -ge- dazwischen (aufgeschoben, eingehalten). Untrennbare Präfixe (be-, er-, ver-, unter-) sind unbetont und haben kein ge- (erledigt, vermieden, unterbrochen).",
+        "Schieb wichtige Aufgaben nicht auf! — Ich habe nichts aufgeschoben. | Wir halten jede Frist ein. — Die Frist wurde eingehalten. | Sie vermeidet Stress. — Sie hat unnötigen Stress vermieden."
+      ],
+      [
+        "7. Satzstellung TeKaMoLo & Satzakzent",
+        "Im Mittelfeld gilt die Grundreihenfolge Temporal (wann?) – Kausal (warum?) – Modal (wie?) – Lokal (wo/wohin?). Durch Voranstellung betont man das Wichtigste.",
+        "Ich fahre morgens (T) wegen des Verkehrs (K) entspannt (M) mit dem Zug zur Arbeit (L). | Wegen des Verkehrs fahre ich morgens lieber mit dem Zug."
+      ]
+    ],
+    "verbTable": [
+      [
+        "aufstehen",
+        "stand auf · ist aufgestanden",
+        "يستيقظ / ينهض"
+      ],
+      [
+        "aufschieben",
+        "schob auf · hat aufgeschoben",
+        "يؤجل / يماطل"
+      ],
+      [
+        "einhalten",
+        "hielt ein · hat eingehalten",
+        "يلتزم بـ"
+      ],
+      [
+        "einteilen",
+        "teilte ein · hat eingeteilt",
+        "يقسّم / ينظم"
+      ],
+      [
+        "abschalten",
+        "schaltete ab · hat abgeschaltet",
+        "يفصل ذهنه / يطفئ"
+      ],
+      [
+        "absagen",
+        "sagte ab · hat abgesagt",
+        "يلغي موعدًا"
+      ],
+      [
+        "stattfinden",
+        "fand statt · hat stattgefunden",
+        "يُقام / ينعقد"
+      ],
+      [
+        "teilnehmen",
+        "nahm teil · hat teilgenommen",
+        "يشارك في"
+      ],
+      [
+        "umgehen (mit)",
+        "ging um · ist umgegangen",
+        "يتعامل مع"
+      ],
+      [
+        "erledigen",
+        "erledigte · hat erledigt",
+        "ينجز مهمة"
+      ],
+      [
+        "bewältigen",
+        "bewältigte · hat bewältigt",
+        "يتغلب على / يدير عبئًا"
+      ],
+      [
+        "vermeiden",
+        "vermied · hat vermieden",
+        "يتجنب"
+      ],
+      [
+        "verpassen",
+        "verpasste · hat verpasst",
+        "يفوته"
+      ],
+      [
+        "vereinbaren",
+        "vereinbarte · hat vereinbart",
+        "يحدد موعدًا / يتفق"
+      ],
+      [
+        "verschieben",
+        "verschob · hat verschoben",
+        "يؤجل موعدًا"
+      ],
+      [
+        "unterbrechen",
+        "unterbrach · hat unterbrochen",
+        "يقاطع / يوقف"
+      ],
+      [
+        "gelingen",
+        "gelang · ist gelungen",
+        "ينجح في (+ Dat.)"
+      ],
+      [
+        "schaffen",
+        "schaffte · hat geschafft",
+        "ينجح في إنجاز"
+      ],
+      [
+        "bevorzugen",
+        "bevorzugte · hat bevorzugt",
+        "يفضّل"
+      ],
+      [
+        "achten (auf)",
+        "achtete · hat geachtet",
+        "ينتبه إلى"
+      ],
+      [
+        "sich gewöhnen (an)",
+        "gewöhnte sich · hat sich gewöhnt",
+        "يتعود على"
+      ],
+      [
+        "sich erholen (von)",
+        "erholte sich · hat sich erholt",
+        "يستريح / يتعافى من"
+      ],
+      [
+        "sich konzentrieren (auf)",
+        "konzentrierte sich · hat sich konzentriert",
+        "يركز على"
+      ],
+      [
+        "sich verlassen (auf)",
+        "verließ sich · hat sich verlassen",
+        "يعتمد على"
+      ],
+      [
+        "sich kümmern (um)",
+        "kümmerte sich · hat sich gekümmert",
+        "يهتم بـ"
+      ],
+      [
+        "sich ärgern (über)",
+        "ärgerte sich · hat sich geärgert",
+        "ينزعج من"
+      ],
+      [
+        "sich freuen (auf)",
+        "freute sich · hat sich gefreut",
+        "يتطلع إلى"
+      ],
+      [
+        "entspannen",
+        "entspannte · hat entspannt",
+        "يسترخي"
+      ]
     ],
     "examples": [
       {
-        "de": "Wir haben vor, die Umgebung zu erkunden.",
-        "ar": "نعتزم استكشاف المنطقة."
+        "de": "Obwohl mein Arbeitstag zehn Stunden gedauert hat, nehme ich mir abends zwanzig Minuten für Deutsch.",
+        "ar": "رغم أن يوم عملي استمر عشر ساعات، أخصص مساءً عشرين دقيقة للألمانية."
       },
       {
-        "de": "Sie versucht, früher aufzustehen.",
-        "ar": "تحاول الاستيقاظ مبكرًا."
+        "de": "Während ich auf den Bus warte, wiederhole ich zehn schwierige Artikel im Wortlabor.",
+        "ar": "بينما أنتظر الحافلة، أراجع عشر أدوات صعبة في مختبر الكلمات."
+      },
+      {
+        "de": "Morgen habe ich Frühdienst; deshalb bereite ich meine Tasche schon heute Abend vor.",
+        "ar": "غدًا لديّ وردية صباحية؛ لذلك أجهز حقيبتي منذ هذا المساء."
+      },
+      {
+        "de": "Ich habe mich inzwischen gut an die neue Tagesstruktur gewöhnt.",
+        "ar": "لقد تعوّدت جيدًا في الأثناء على النظام اليومي الجديد."
       }
     ],
     "quiz": [
       {
-        "stem": "Ich habe vor, einen Kurs ___.",
-        "correct": "zu besuchen",
+        "stem": "___ ich gestern sehr müde war, habe ich meine Wochenplanung fertiggestellt.",
+        "correct": "Obwohl",
         "options": [
-          "zu besuchen",
-          "besuchen zu",
-          "besucht"
+          "Obwohl",
+          "Trotzdem",
+          "Deshalb"
         ],
-        "why": "vorhaben + zu + Infinitiv."
+        "whyDe": "„Obwohl“ leitet einen konzessiven Nebensatz ein (Verb „war“ am Ende).",
+        "why": "obwohl رابط تابع بمعنى \"رغم أن\" ويضع الفعل المصرف في آخر الجملة."
       },
       {
-        "stem": "Er versucht, jeden Morgen ___. (aufstehen)",
-        "correct": "aufzustehen",
+        "stem": "Der Zug hatte zwanzig Minuten Verspätung; ___ habe ich den Termin noch geschafft.",
+        "correct": "trotzdem",
         "options": [
-          "aufzustehen",
-          "zu aufstehen",
-          "aufstehen zu"
+          "trotzdem",
+          "obwohl",
+          "weil"
         ],
-        "why": "الفعل المنفصل: auf + zu + stehen."
+        "whyDe": "Auf Position 1 vor dem finiten Verb „habe“ steht das Konjunktionaladverb „trotzdem“.",
+        "why": "trotzdem رابط ظرفي في الموقع الأول يتبعه الفعل مباشرة."
+      },
+      {
+        "stem": "___ ich mein Frühstück zubereite, höre ich immer einen deutschen Podcast.",
+        "correct": "Während",
+        "options": [
+          "Während",
+          "Deshalb",
+          "Trotzdem"
+        ],
+        "whyDe": "Für zwei gleichzeitige Handlungen im Nebensatz verwendet man „während“.",
+        "why": "während تعبّر عن حدثين متزامنين وتضع الفعل في النهاية."
+      },
+      {
+        "stem": "In den ersten Wochen musste ich mich erst ___ den Schichtdienst gewöhnen.",
+        "correct": "an",
+        "options": [
+          "an",
+          "auf",
+          "über"
+        ],
+        "whyDe": "Das Verb lautet fest „sich gewöhnen an + Akkusativ“.",
+        "why": "الفعل sich gewöhnen يأخذ دائمًا حرف الجر an + Akkusativ."
+      },
+      {
+        "stem": "Am Sonntag erhole ich mich ___ der anstrengenden Arbeitswoche.",
+        "correct": "von",
+        "options": [
+          "von",
+          "aus",
+          "über"
+        ],
+        "whyDe": "Richtig ist „sich erholen von + Dativ“.",
+        "why": "الفعل sich erholen يأخذ حرف الجر von + Dativ."
+      },
+      {
+        "stem": "In einem guten Team kann man sich immer ___ seine Kollegen verlassen.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "an",
+          "für"
+        ],
+        "whyDe": "Die feste Präposition ist „sich verlassen auf + Akkusativ“.",
+        "why": "الفعل sich verlassen يأخذ حرف الجر auf + Akkusativ."
+      },
+      {
+        "stem": "Er hat gestern alle wichtigen Aufgaben rechtzeitig ___. (erledigen)",
+        "correct": "erledigt",
+        "options": [
+          "erledigt",
+          "geerledigt",
+          "erledigen"
+        ],
+        "whyDe": "„erledigen“ hat die untrennbare Vorsilbe „er-“ → kein „ge-“ im Partizip II.",
+        "why": "الفعل erledigen يبدأ ببادئة غير منفصلة er- فلا نضيف ge-."
+      },
+      {
+        "stem": "Warum hast du den Arzttermin schon wieder ___? (aufschieben)",
+        "correct": "aufgeschoben",
+        "options": [
+          "aufgeschoben",
+          "geaufschoben",
+          "aufschiebt"
+        ],
+        "whyDe": "Trennbares starkes Verb: auf + ge + schoben.",
+        "why": "فعل منفصل قوي: نضع ge بين البادئة والفعل ← aufgeschoben."
+      },
+      {
+        "stem": "Wann ___ die nächste Teambesprechung ___? (stattfinden)",
+        "correct": "findet … statt",
+        "options": [
+          "findet … statt",
+          "stattfindet … —",
+          "fand … stattgefunden"
+        ],
+        "whyDe": "„stattfinden“ ist im Präsens trennbar: das Präfix „statt“ steht am Satzende.",
+        "why": "الفعل stattfinden منفصل في المضارع: findet ... statt."
+      },
+      {
+        "stem": "Es ist mir heute endlich ___, ohne Hektik in den Tag zu starten. (gelingen)",
+        "correct": "gelungen",
+        "options": [
+          "gelungen",
+          "gegelingt",
+          "gelingt"
+        ],
+        "whyDe": "„gelingen“ ist untrennbar und stark: ist gelungen.",
+        "why": "الفعل gelingen غير منفصل وقوي وتصريفه الثالث gelungen مع sein."
+      },
+      {
+        "stem": "Bitte achte im Alltag bewusst ___ regelmäßige Pausen!",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "an",
+          "mit"
+        ],
+        "whyDe": "Festes Verb: „achten auf + Akkusativ“.",
+        "why": "الفعل achten يأخذ حرف الجر auf + Akkusativ."
+      },
+      {
+        "stem": "Sie kann in hektischen Situationen sehr ruhig ___ Stress umgehen.",
+        "correct": "mit",
+        "options": [
+          "mit",
+          "über",
+          "bei"
+        ],
+        "whyDe": "Die feste Verbindung lautet „umgehen mit + Dativ“.",
+        "why": "التعبير الصحيح هو umgehen mit + Dativ (يتعامل مع)."
+      },
+      {
+        "stem": "Ich habe morgen Frühdienst, ___ stelle ich den Wecker auf halb fünf.",
+        "correct": "deshalb",
+        "options": [
+          "deshalb",
+          "weil",
+          "obwohl"
+        ],
+        "whyDe": "„deshalb“ drückt die Folge im Hauptsatz aus (Verb direkt danach auf Pos. 2).",
+        "why": "deshalb تعبر عن النتيجة ويأتي بعدها الفعل في الموقع الثاني."
+      },
+      {
+        "stem": "Da ich keinen Terminkalender dabei ___, konnte ich den Tag nicht sofort bestätigen.",
+        "correct": "hatte",
+        "options": [
+          "hatte",
+          "habe gehabt",
+          "bin"
+        ],
+        "whyDe": "Im Nebensatz mit „da“ steht „hatte“ (Präteritum von haben) am Ende.",
+        "why": "في الجملة التابعة مع da يذهب الفعل hatte إلى النهاية."
+      },
+      {
+        "stem": "Welche Reihenfolge entspricht TeKaMoLo? „Ich fahre ___ zur Klinik.“",
+        "correct": "morgens wegen des Staus entspannt mit dem Zug",
+        "options": [
+          "morgens wegen des Staus entspannt mit dem Zug",
+          "mit dem Zug entspannt morgens wegen des Staus",
+          "wegen des Staus mit dem Zug morgens entspannt"
+        ],
+        "whyDe": "Temporal (morgens) – Kausal (wegen des Staus) – Modal (entspannt) – Lokal/Instrument (mit dem Zug).",
+        "why": "ترتيب TeKaMoLo: زمن ← سبب ← كيفية ← وسيلة/مكان."
+      },
+      {
+        "stem": "Könnten wir die Besprechung wegen einer dringenden Aufgabe auf Donnerstag ___?",
+        "correct": "verschieben",
+        "options": [
+          "verschieben",
+          "verpassen",
+          "vermeiden"
+        ],
+        "whyDe": "Einen Termin auf ein späteres Datum legen heißt „verschieben“.",
+        "why": "تأجيل موعد ليوم آخر يعني verschieben."
+      },
+      {
+        "stem": "Wenn ich lerne, schalte ich Benachrichtigungen aus, um ___ zu vermeiden.",
+        "correct": "Ablenkungen",
+        "options": [
+          "Ablenkungen",
+          "Zusagen",
+          "Verspätungen"
+        ],
+        "whyDe": "Benachrichtigungen sind typische „Ablenkungen“ beim Lernen.",
+        "why": "الإشعارات تُعد مصادر تشتيت (Ablenkungen)."
+      },
+      {
+        "stem": "Nach Feierabend fällt es mir manchmal schwer, mental wirklich ___.",
+        "correct": "abzuschalten",
+        "options": [
+          "abzuschalten",
+          "zu abschalten",
+          "abschalten zu"
+        ],
+        "whyDe": "Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm: ab-zu-schalten.",
+        "why": "مع الفعل المنفصل توضع zu بين البادئة وأصل الفعل: abzuschalten."
+      },
+      {
+        "stem": "Ich freue mich schon sehr ___ das ruhige Wochenende am See.",
+        "correct": "auf",
+        "options": [
+          "auf",
+          "über",
+          "von"
+        ],
+        "whyDe": "Für etwas Zukünftiges verwendet man „sich freuen auf + Akkusativ“.",
+        "why": "للتطلع لشيء قادم في المستقبل نستخدم sich freuen auf."
+      },
+      {
+        "stem": "Er ärgert sich heute sehr ___ die kurzfristige Absage.",
+        "correct": "über",
+        "options": [
+          "über",
+          "auf",
+          "mit"
+        ],
+        "whyDe": "Das Verb lautet „sich ärgern über + Akkusativ“.",
+        "why": "الفعل sich ärgern يأخذ حرف الجر über + Akkusativ."
+      },
+      {
+        "stem": "Wer kümmert sich heute Abend ___ den Einkauf?",
+        "correct": "um",
+        "options": [
+          "um",
+          "für",
+          "über"
+        ],
+        "whyDe": "Die feste Präposition ist „sich kümmern um + Akkusativ“.",
+        "why": "الفعل sich kümmern يأخذ حرف الجر um + Akkusativ."
+      },
+      {
+        "stem": "Nimmst du nächste Woche ___ dem neuen B1-Konversationskurs teil?",
+        "correct": "an",
+        "options": [
+          "an",
+          "in",
+          "auf"
+        ],
+        "whyDe": "„teilnehmen an + Dativ“: an + dem = am / an dem.",
+        "why": "الفعل teilnehmen يأخذ حرف الجر an + Dativ."
+      },
+      {
+        "stem": "___ lese ich die E-Mails, ___ beginne ich mit dem Bericht.",
+        "correct": "Zunächst … anschließend",
+        "options": [
+          "Zunächst … anschließend",
+          "Obwohl … trotzdem",
+          "Während … weil"
+        ],
+        "whyDe": "„Zunächst … anschließend“ ordnet zwei Schritte klar nacheinander.",
+        "why": "Zunächst ... anschließend ترتب الخطوات زمنيًا (أولًا ... ثم بعد ذلك)."
+      },
+      {
+        "stem": "Der neue Dienstplan ist fair; ___ fehlen am Wochenende noch zwei Pflegekräfte.",
+        "correct": "allerdings",
+        "options": [
+          "allerdings",
+          "deshalb",
+          "damit"
+        ],
+        "whyDe": "„allerdings“ schränkt eine positive Aussage höflich ein (Position 1 + Inversion).",
+        "why": "allerdings تفيد الاستدراك المهذب (إلا أن / لكن)."
+      },
+      {
+        "stem": "Die Frist für die Anmeldung wurde von allen Teilnehmenden ___.",
+        "correct": "eingehalten",
+        "options": [
+          "eingehalten",
+          "geeinhalten",
+          "einhaltet"
+        ],
+        "whyDe": "Partizip II von „einhalten“ (trennbar, stark): eingehalten.",
+        "why": "التصريف الثالث من الفعل المنفصل einhalten هو eingehalten."
+      },
+      {
+        "stem": "Welcher Artikel ist korrekt? „___ Gleichgewicht zwischen Beruf und Freizeit ist wichtig.“",
+        "correct": "Das",
+        "options": [
+          "Das",
+          "Der",
+          "Die"
+        ],
+        "whyDe": "Es heißt „das Gleichgewicht“ (Neutral, wie „das Gewicht“).",
+        "why": "الأداة الصحيحة هي das لأن الكلمة الأساسية das Gewicht محايدة."
+      },
+      {
+        "stem": "Welcher Artikel ist korrekt? „___ Ratschlag meiner Kollegin war sehr hilfreich.“",
+        "correct": "Der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "whyDe": "Es heißt „der Ratschlag“ (Plural: die Ratschläge).",
+        "why": "الأداة الصحيحة هي der (der Ratschlag)."
+      },
+      {
+        "stem": "Er hat den Termin leider nicht wahrnehmen können und ihn deshalb rechtzeitig ___.",
+        "correct": "abgesagt",
+        "options": [
+          "abgesagt",
+          "abgesprechen",
+          "abgeschieben"
+        ],
+        "whyDe": "Einen Termin offiziell stornieren heißt „absagen“ → Partizip II: abgesagt.",
+        "why": "إلغاء موعد يُعبر عنه بالفعل absagen وتصريفه abgesagt."
       }
     ],
-    "speaking": "قارن نوعين من الرحلات وادعم رأيك بتجربة.",
-    "writing": "اكتب بريدًا إلى صديق عن رحلة تنوي القيام بها.",
-    "model": "Ich plane, im Frühjahr nach Dresden zu fahren. Ich möchte dort Museen besuchen. Wenn du Zeit hast, können wir zusammen reisen.",
-    "listening": "Jana hat vor, im Sommer an der Küste Urlaub zu machen. Sie versucht, eine günstige Unterkunft zu finden, weil sie nicht viel Geld ausgeben möchte.",
-    "listenQ": {
-      "stem": "Warum sucht Jana eine günstige Unterkunft?",
-      "correct": "Sie möchte Geld sparen.",
-      "options": [
-        "Sie möchte Geld sparen.",
-        "Sie hat Angst vor dem Meer.",
-        "Sie arbeitet im Hotel."
-      ],
-      "why": "اقرأ أو استمع إلى المعنى العام ثم تحقق من التفاصيل."
-    },
     "reading": {
-      "text": "Viele Reisende buchen Unterkünfte frühzeitig, um Preise vergleichen zu können. Manche bevorzugen jedoch spontane Reisen, da sie flexibel bleiben möchten.",
-      "q": {
-        "stem": "Warum entscheiden sich einige für spontane Reisen?",
-        "correct": "Sie möchten flexibel bleiben.",
-        "options": [
-          "Sie möchten flexibel bleiben.",
-          "Sie wollen nicht verreisen.",
-          "Frühbuchung ist verboten."
-        ],
-        "why": "استخرج العبارة الداعمة من النص، ولا تستنتج معلومة غير مكتوبة."
+      "text": "Vom Dauerstress zur klaren Tagesstruktur\nViele Berufstätige kennen das Gefühl: Der Wecker klingelt, der Blick geht sofort aufs Smartphone und schon vor dem Frühstück beginnt die Hektik. Auch die Krankenpflegerin Samira (31) aus Köln erlebte monatelang genau diesen Ablauf. Weil sie im Wechsel zwischen Früh- und Spätdienst arbeitete, fühlte sie sich ständig erschöpft und schob private Erledigungen sowie ihren B1-Lernplan immer wieder auf.\nVor drei Monaten entschied sie sich für drei einfache Regeln. Erstens prüft sie morgens in den ersten dreißig Minuten keine Nachrichten, sondern frühstückt in Ruhe. Zweitens schreibt sie am Sonntagabend einen realistischen Wochenplan mit höchstens drei Prioritäten pro Tag — bewusst mit Pufferzeit für Unvorhergesehenes. Drittens nutzt sie feste Kurzfenster: zwanzig Minuten Deutsch auf dem Arbeitsweg im Zug und eine kurze Pause an der frischen Luft nach der Schicht.\nDas Ergebnis war schon nach vier Wochen spürbar: Obwohl sich ihre Arbeitsstunden nicht verändert haben, fühlt sich Samira deutlich ausgeglichener. „Perfekte Tage gibt es selten“, sagt sie, „aber wenn ich meine Zeit aktiv einteile, bestimmt nicht mehr der Zeitdruck meinen Alltag.“",
+      "questions": [
+        {
+          "stem": "Warum schob Samira früher private Erledigungen und das Deutschlernen auf?",
+          "correct": "Weil sie durch den Schichtdienst ständig erschöpft war.",
+          "options": [
+            "Weil sie durch den Schichtdienst ständig erschöpft war.",
+            "Weil sie keinen Zug zur Arbeit hatte.",
+            "Weil sie keinen Deutschkurs besuchen wollte."
+          ],
+          "whyDe": "Im ersten Absatz steht, dass sie wegen des Wechsels zwischen Früh- und Spätdienst ständig erschöpft war.",
+          "why": "الفقرة الأولى تذكر أنها كانت مرهقة باستمرار بسبب تبدل الورديات."
+        },
+        {
+          "stem": "Was macht Samira morgens in den ersten dreißig Minuten nach ihrer neuen Regel?",
+          "correct": "Sie frühstückt in Ruhe und prüft keine Nachrichten.",
+          "options": [
+            "Sie frühstückt in Ruhe und prüft keine Nachrichten.",
+            "Sie beantwortet sofort alle Dienst-E-Mails.",
+            "Sie schreibt ihren gesamten Wochenplan."
+          ],
+          "whyDe": "Im zweiten Absatz steht: „prüft sie morgens in den ersten dreißig Minuten keine Nachrichten, sondern frühstückt in Ruhe“.",
+          "why": "تتناول الفطور بهدوء ولا تفتح الرسائل أول 30 دقيقة."
+        },
+        {
+          "stem": "Wie plant Samira ihre täglichen Aufgaben am Sonntagabend?",
+          "correct": "Höchstens drei Prioritäten pro Tag plus Pufferzeit",
+          "options": [
+            "Höchstens drei Prioritäten pro Tag plus Pufferzeit",
+            "Mindestens zehn Aufgaben ohne Pause",
+            "Nur Aufgaben für den Sonntag"
+          ],
+          "whyDe": "Der Text nennt „höchstens drei Prioritäten pro Tag — bewusst mit Pufferzeit“.",
+          "why": "تضع 3 أولويات بحد أقصى يوميًا مع وقت احتياطي."
+        },
+        {
+          "stem": "Was hat sich nach vier Wochen verändert, obwohl ihre Arbeitsstunden gleich blieben?",
+          "correct": "Sie fühlt sich spürbar ausgeglichener.",
+          "options": [
+            "Sie fühlt sich spürbar ausgeglichener.",
+            "Sie arbeitet nur noch halbtags.",
+            "Sie hat den Beruf gewechselt."
+          ],
+          "whyDe": "Im letzten Absatz steht: „Obwohl sich ihre Arbeitsstunden nicht verändert haben, fühlt sich Samira deutlich ausgeglichener.“",
+          "why": "أصبحت تشعر بتوازن نفسي أوضح رغم ثبات ساعات عملها."
+        }
+      ]
+    },
+    "extraReading": [
+      {
+        "title": "Lesetext 2 · Warum Multitasking Zeit kostet statt spart",
+        "text": "Viele Menschen glauben, sie seien besonders produktiv, wenn sie gleichzeitig E-Mails schreiben, Nachrichten beantworten und nebenbei einen Bericht lesen. Studien aus der Arbeitspsychologie zeigen jedoch das Gegenteil: Unser Gehirn arbeitet Aufgaben nicht wirklich parallel ab, sondern springt blitzschnell hin und her. Jeder kleine Wechsel kostet wertvolle Konzentrationszeit — oft mehrere Minuten, bis man wieder tief im Thema ist.\nWer dagegen nach der sogenannten Fokusblock-Methode arbeitet, erledigt eine einzelne Aufgabe 25 bis 45 Minuten lang ohne Unterbrechung und macht anschließend eine echte fünfminütige Pause. In dieser Pause sollte man kurz aufstehen, Wasser trinken oder aus dem Fenster schauen, statt wieder aufs Handy zu blicken. Viele Berufstätige berichten, dass sie mit dieser einfachen Umstellung am Abend weniger müde sind und trotzdem mehr geschafft haben.",
+        "questions": [
+          {
+            "stem": "Was passiert laut Arbeitspsychologie beim sogenannten Multitasking?",
+            "correct": "Das Gehirn springt hin und her und verliert Konzentrationszeit.",
+            "options": [
+              "Das Gehirn springt hin und her und verliert Konzentrationszeit.",
+              "Man erledigt alle Aufgaben doppelt so schnell ohne Fehler.",
+              "Das Gehirn schaltet Ablenkungen automatisch aus."
+            ],
+            "whyDe": "Im ersten Absatz steht: „springt blitzschnell hin und her. Jeder kleine Wechsel kostet wertvolle Konzentrationszeit“.",
+            "why": "الدماغ يقفز بين المهام ويفقد وقت تركيز ثمين مع كل انتقال."
+          },
+          {
+            "stem": "Wie lange dauert ein typischer Fokusblock laut Text?",
+            "correct": "25 bis 45 Minuten ohne Unterbrechung",
+            "options": [
+              "25 bis 45 Minuten ohne Unterbrechung",
+              "Drei Stunden ohne Pause",
+              "Fünf Minuten"
+            ],
+            "whyDe": "Im zweiten Absatz werden 25 bis 45 Minuten genannt.",
+            "why": "الفقرة الثانية تحدد المدة بين 25 و45 دقيقة بلا مقاطعة."
+          },
+          {
+            "stem": "Was empfiehlt der Text für die fünfminütige Pause?",
+            "correct": "Aufstehen, Wasser trinken oder aus dem Fenster schauen",
+            "options": [
+              "Aufstehen, Wasser trinken oder aus dem Fenster schauen",
+              "Schnell soziale Netzwerke am Handy prüfen",
+              "Sofort die nächste E-Mail beantworten"
+            ],
+            "whyDe": "Der Text empfiehlt ausdrücklich, nicht aufs Handy zu blicken, sondern aufzustehen oder Wasser zu trinken.",
+            "why": "ينصح بالنهوض أو شرب الماء أو النظر من النافذة بدل الهاتف."
+          }
+        ]
+      },
+      {
+        "title": "Lesetext 3 · E-Mail an die Teamleitung: Schichttausch & Weiterbildung",
+        "text": "Betreff: Bitte um Schichttausch am Donnerstag, den 14. Mai\nSehr geehrte Frau Hoffmann,\nich wende mich heute mit einer kurzen Bitte bezüglich des Dienstplans für kommende Woche an Sie. Am Donnerstag, den 14. Mai, bin ich derzeit für den Spätdienst eingeteilt. An genau diesem Nachmittag findet jedoch die mündliche Prüfungsvorbereitung meines B1-Sprachkurses statt, an der ich sehr gern teilnehmen möchte.\nIch habe bereits mit meinem Kollegen Herrn Weber gesprochen. Er wäre bereit, am Donnerstag meinen Spätdienst zu übernehmen, während ich im Gegenzug am Samstag seinen Frühdienst übernehme. Alle Aufgaben auf Station 4B bleiben damit vollständig abgedeckt. Wären Sie mit diesem Tausch einverstanden? Über eine kurze Rückmeldung bis Dienstag freue ich mich sehr.\nMit freundlichen Grüßen\nYoussef El-Sayed",
+        "questions": [
+          {
+            "stem": "Warum bittet Youssef um einen Schichttausch am 14. Mai?",
+            "correct": "Weil nachmittags seine B1-Prüfungsvorbereitung stattfindet.",
+            "options": [
+              "Weil nachmittags seine B1-Prüfungsvorbereitung stattfindet.",
+              "Weil er in den Urlaub fährt.",
+              "Weil Herr Weber krank ist."
+            ],
+            "whyDe": "Youssef schreibt, dass an diesem Nachmittag die mündliche Prüfungsvorbereitung seines B1-Kurses stattfindet.",
+            "why": "لأن التحضير الشفهي لامتحان B1 يُعقد بعد ظهر ذلك اليوم."
+          },
+          {
+            "stem": "Was hat Youssef vor seiner E-Mail an die Teamleitung bereits organisiert?",
+            "correct": "Er hat den Tausch schon mit Herrn Weber abgesprochen.",
+            "options": [
+              "Er hat den Tausch schon mit Herrn Weber abgesprochen.",
+              "Er hat den Kurs abgesagt.",
+              "Er hat den Dienstplan selbst geändert."
+            ],
+            "whyDe": "Er schreibt: „Ich habe bereits mit meinem Kollegen Herrn Weber gesprochen.“",
+            "why": "نسّق مسبقًا مع زميله هير فيبر لتبديل الوردية."
+          },
+          {
+            "stem": "Welche Schicht übernimmt Youssef im Gegenzug für Herrn Weber?",
+            "correct": "Den Frühdienst am Samstag",
+            "options": [
+              "Den Frühdienst am Samstag",
+              "Den Nachtdienst am Montag",
+              "Den Spätdienst am Sonntag"
+            ],
+            "whyDe": "Im Text steht: „während ich im Gegenzug am Samstag seinen Frühdienst übernehme“.",
+            "why": "سيتولى وردية الصباح يوم السبت بدلًا منه."
+          }
+        ]
       }
-    }
+    ],
+    "listening": "Moderator: Hallo zusammen! Heute sprechen wir im Alltags-Podcast mit Tim, der seit zwei Jahren als Physiotherapeut arbeitet und nebenbei eine Weiterbildung macht. Tim, wie schaffst du das zeitlich?\nTim: Ehrlich gesagt war der erste Monat sehr hektisch. Ich habe versucht, abends um neun noch zwei Stunden zu lernen, aber vor Müdigkeit habe ich kaum etwas behalten. Inzwischen stehe ich dreißig Minuten früher auf und lerne morgens mit frischem Kopf. Außerdem bereite ich sonntags meine Arbeitskleidung und Mahlzeiten vor. Seitdem bin ich unter der Woche viel entspannter.",
+    "listenQ": {
+      "stem": "Warum hat Tim abends kaum etwas behalten?",
+      "correct": "Wegen der Müdigkeit am Abend",
+      "options": [
+        "Wegen der Müdigkeit am Abend",
+        "Weil seine Bücher fehlten",
+        "Weil er keinen Kurs gefunden hat"
+      ],
+      "whyDe": "Tim sagt: „vor Müdigkeit habe ich kaum etwas behalten“.",
+      "why": "لأنه كان متعبًا جدًا في المساء."
+    },
+    "listenQuestions": [
+      {
+        "stem": "Warum hat Tim abends kaum etwas behalten?",
+        "correct": "Wegen der Müdigkeit am Abend",
+        "options": [
+          "Wegen der Müdigkeit am Abend",
+          "Weil seine Bücher fehlten",
+          "Weil er keinen Kurs gefunden hat"
+        ],
+        "whyDe": "Tim erklärt ausdrücklich, dass er abends vor Müdigkeit kaum etwas behalten hat.",
+        "why": "ذكر صراحةً أن التعب المسائي منعه من التركيز والحفظ."
+      },
+      {
+        "stem": "Wann lernt Tim jetzt nach seiner Umstellung?",
+        "correct": "Morgens dreißig Minuten früher mit frischem Kopf",
+        "options": [
+          "Morgens dreißig Minuten früher mit frischem Kopf",
+          "Immer um Mitternacht",
+          "Nur im Urlaub"
+        ],
+        "whyDe": "Er steht dreißig Minuten früher auf und lernt morgens.",
+        "why": "يستيقظ أبكر بنصف ساعة ويتعلم صباحًا بذهن صافٍ."
+      },
+      {
+        "stem": "Was bereitet Tim bereits am Sonntag vor?",
+        "correct": "Seine Arbeitskleidung und Mahlzeiten",
+        "options": [
+          "Seine Arbeitskleidung und Mahlzeiten",
+          "Seine Urlaubskoffer",
+          "Neue Prüfungsfragen"
+        ],
+        "whyDe": "Er sagt: „bereite ich sonntags meine Arbeitskleidung und Mahlzeiten vor“.",
+        "why": "يجهز ملابس العمل والوجبات يوم الأحد."
+      }
+    ],
+    "extraListening": [
+      {
+        "title": "Hörtext 2 · Telefonische Terminverschiebung in der Praxis",
+        "text": "Praxis: Gemeinschaftspraxis am Park, guten Tag! Patient: Guten Tag, hier spricht Nadia Haddad. Ich habe am Mittwoch um vierzehn Uhr einen Termin bei Frau Doktor Lindner. Leider muss ich kurzfristig eine Spätschicht übernehmen und kann den Termin nicht einhalten. Könnten wir ihn auf Freitagvormittag verschieben? Praxis: Einen Moment bitte … Am Freitag um neun Uhr fünfzehn ist noch etwas frei. Passt Ihnen das? Patient: Ja, wunderbar! Vielen Dank für Ihr Verständnis.",
+        "questions": [
+          {
+            "stem": "Warum muss Frau Haddad ihren Termin am Mittwoch verschieben?",
+            "correct": "Sie muss kurzfristig eine Spätschicht übernehmen.",
+            "options": [
+              "Sie muss kurzfristig eine Spätschicht übernehmen.",
+              "Sie hat den Weg vergessen.",
+              "Die Ärztin ist im Urlaub."
+            ],
+            "whyDe": "Sie sagt: „Leider muss ich kurzfristig eine Spätschicht übernehmen“.",
+            "why": "اضطرت بشكل مفاجئ لتولي وردية مسائية."
+          },
+          {
+            "stem": "Wann ist der neue vereinbarte Termin?",
+            "correct": "Am Freitag um 9:15 Uhr",
+            "options": [
+              "Am Freitag um 9:15 Uhr",
+              "Am Mittwoch um 14:00 Uhr",
+              "Am Donnerstag um 11:00 Uhr"
+            ],
+            "whyDe": "Die Praxis bietet Freitag um neun Uhr fünfzehn an und Frau Haddad stimmt zu.",
+            "why": "الموعد الجديد يوم الجمعة الساعة 9:15 صباحًا."
+          },
+          {
+            "stem": "Wie reagiert Frau Haddad auf den Terminvorschlag?",
+            "correct": "Sie nimmt ihn dankend an.",
+            "options": [
+              "Sie nimmt ihn dankend an.",
+              "Sie sagt komplett ab.",
+              "Sie bittet um nächsten Monat."
+            ],
+            "whyDe": "Sie antwortet „Ja, wunderbar! Vielen Dank für Ihr Verständnis.“",
+            "why": "وافقت عليه وشكرَت العيادة على التفهم."
+          }
+        ]
+      },
+      {
+        "title": "Hörtext 3 · Gespräch unter Freunden über Zeitdruck & Ausgleich",
+        "text": "Klara: Du wirkst heute viel entspannter als letzte Woche, Tariq! Was ist dein Geheimnis? Tariq: Ich habe endlich eine kleine Regel eingeführt: Nach Feierabend gehe ich zwanzig Minuten zu Fuß nach Hause, statt direkt in die volle U-Bahn zu steigen. Während ich gehe, lasse ich die Musik aus und ordne einfach meine Gedanken. Klara: Das klingt richtig gut! Ich schaffe es nach der Arbeit oft nicht einmal, mein Handy wegzulegen. Vielleicht probiere ich deinen Spaziergang morgen auch aus.",
+        "questions": [
+          {
+            "stem": "Wie kommt Tariq seit Kurzem nach Feierabend nach Hause?",
+            "correct": "Er geht zwanzig Minuten zu Fuß.",
+            "options": [
+              "Er geht zwanzig Minuten zu Fuß.",
+              "Er nimmt immer ein Taxi.",
+              "Er fährt mit dem Motorrad."
+            ],
+            "whyDe": "Tariq geht zwanzig Minuten zu Fuß statt in die volle U-Bahn zu steigen.",
+            "why": "يمشي عشرين دقيقة سيرًا على الأقدام."
+          },
+          {
+            "stem": "Was macht Tariq während seines Spaziergangs?",
+            "correct": "Er lässt die Musik aus und ordnet seine Gedanken.",
+            "options": [
+              "Er lässt die Musik aus und ordnet seine Gedanken.",
+              "Er telefoniert mit Kollegen.",
+              "Er beantwortet Dienst-E-Mails."
+            ],
+            "whyDe": "Er sagt ausdrücklich: „lasse ich die Musik aus und ordne einfach meine Gedanken“.",
+            "why": "يغلق الموسيقى ويرتب أفكاره بهدوء."
+          },
+          {
+            "stem": "Wie reagiert Klara auf Tariqs Idee?",
+            "correct": "Sie findet sie gut und will sie morgen ausprobieren.",
+            "options": [
+              "Sie findet sie gut und will sie morgen ausprobieren.",
+              "Sie hält Spaziergänge für Zeitverschwendung.",
+              "Sie hat keine Zeit für Freunde."
+            ],
+            "whyDe": "Klara sagt: „Vielleicht probiere ich deinen Spaziergang morgen auch aus.“",
+            "why": "أعجبتها الفكرة وتنوي تجربتها غدًا."
+          }
+        ]
+      }
+    ],
+    "writing": "Schreiben Sie eine E-Mail (ca. 80–100 Wörter) an eine Freundin oder einen Freund über Ihren aktuellen Alltag: Beschreiben Sie Ihren Tagesablauf, erklären Sie, was Ihnen bei Stress hilft (nutzen Sie mindestens einmal „obwohl“, „während“ und „deshalb“), und schlagen Sie ein entspanntes Treffen am Wochenende vor.",
+    "speaking": "Berichten Sie 2 Minuten lang über Ihren typischen Werktag im Vergleich zu einem freien Tag. Gehen Sie auf Routinen, Zeitdruck, Pausen und einen persönlichen Tipp für mehr Gelassenheit ein.",
+    "model": "Liebe Miriam,\nwie geht es dir? In den letzten Wochen war mein Alltag ziemlich hektisch, weil ich neben der Arbeit intensiv für B1 lerne. Obwohl ich abends oft müde bin, halte ich an einer festen Routine fest: Morgens frühstücke ich ohne Handy, und während ich mit dem Zug fahre, wiederhole ich zwanzig Minuten neue Wörter.\nAm wichtigsten für mich sind kurze Pausen an der frischen Luft; deshalb gehe ich nach Feierabend fast immer eine Runde im Park spazieren. Hast du am Sonntag Lust auf einen ruhigen Kaffee?\nHerzliche Grüße\nIslam",
+    "extraWriting": [
+      {
+        "title": "Formelle E-Mail: Terminverschiebung wegen Arbeitszeit",
+        "prompt": "اكتب بريدًا رسميًا (65–85 كلمة) إلى مدرسة اللغة أو العيادة لتأجيل موعد يوم الأربعاء بسبب تغيير مفاجئ في وردية العمل، واقترح موعدين بديلين بأسلوب مهذب بـ Konjunktiv II.",
+        "model": "Sehr geehrte Damen und Herren,\n\nleider muss ich meinen vereinbarten Termin am Mittwoch, den 12. Mai, um 14:00 Uhr kurzfristig verschieben, da ich unerwartet eine Spätschicht übernehmen muss. Könnten wir den Termin stattdessen auf Donnerstagvormittag oder Freitag ab 10:00 Uhr verlegen? Ich bitte vielmals um Entschuldigung für die Umstände und danke Ihnen im Voraus für Ihre freundliche Rückmeldung.\n\nMit freundlichen Grüßen\nIslam",
+        "check": "أسلوب رسمي Sie · ذكر السبب بوضوح (da/weil) · اقتراح بديلين مهذبين بـ könnten."
+      },
+      {
+        "title": "Forumsbeitrag: Tipps gegen Zeitdruck im Alltag",
+        "prompt": "اكتب مشاركة في منتدى ألماني (75–95 كلمة) تعرض فيها رأيك حول سبب الشعور بضغط الوقت وتقدم 3 حلول عملية مجربة.",
+        "model": "Meiner Meinung nach entsteht Zeitdruck oft dadurch, dass wir zu viele Aufgaben gleichzeitig erledigen wollen. Aus eigener Erfahrung helfen drei einfache Schritte: Erstens sollte man morgens nur die drei wichtigsten Prioritäten aufschreiben. Zweitens lohnt es sich, Benachrichtigungen am Smartphone während wichtiger Phasen auszuschalten. Drittens braucht jeder Tag eine kurze Pause ohne Bildschirm. Obwohl diese Regeln sehr einfach klingen, machen sie meinen Alltag spürbar ruhiger.",
+        "check": "رأي واضح (Meiner Meinung nach) · 3 خطوات مرتبة (Erstens/Zweitens/Drittens) · استخدام obwohl/dass بشكل صحيح."
+      }
+    ],
+    "extraSpeaking": [
+      {
+        "title": "Rollenspiel: Schichttausch mit einer Kollegin absprechen",
+        "prompt": "اطلب من زميلتك بأدب تبديل وردية يوم الخميس لأن لديك اختبارًا مهمًا، وقدّم لها بديلًا عادلًا في نهاية الأسبوع وتفقا على إبلاغ المسؤولة.",
+        "model": "Hallo Anna, hast du kurz eine Minute? Ich habe eine große Bitte: Am Donnerstag habe ich meinen Spätdienst, aber genau dann findet mein Deutsch-Prüfungstraining statt. Könntest du vielleicht am Donnerstag mit mir tauschen? Im Gegenzug übernehme ich sehr gern deinen Frühdienst am Samstag. Wenn das für dich passt, schreibe ich gleich unserer Stationsleitung.",
+        "check": "افتتاح مهذب · سبب واضح · عرض بديل عادل (im Gegenzug) · خطوة ختامية واضحة."
+      },
+      {
+        "title": "Kurzpräsentation: Mein bester Ausgleich nach einem langen Tag",
+        "prompt": "تحدث لمدة دقيقتين عن أفضل نشاط يساعدك على استعادة توازنك بعد يوم شاق: ما هو، متى تمارسه، ولماذا يناسبك أكثر من غيره.",
+        "model": "Heute möchte ich kurz darüber sprechen, wie ich nach einem langen Arbeitstag abschalte. Für mich ist ein zwanzigminütiger Spaziergang im Park der beste Ausgleich. Während ich gehe, lasse ich mein Smartphone in der Tasche und atme bewusst tief durch. Ein großer Vorteil ist, dass man dafür weder Geld noch besondere Ausrüstung braucht. Danach schlafe ich deutlich besser und starte am nächsten Morgen motivierter in den Tag.",
+        "check": "بداية منظمة · ذكر السبب والميزة · استخدام während / weder...noch / deutlich besser."
+      }
+    ]
   },
-  "glossary": null
+  "glossary": [
+    {
+      "de": "der Alltag",
+      "form": "nur Sg.",
+      "ar": "الحياة اليومية / الروتين",
+      "example": "Im hektischen Alltag helfen feste Routinen, ruhig zu bleiben.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Tagesablauf",
+      "form": "die Tagesabläufe",
+      "ar": "تسلسل اليوم / الجدول اليومي",
+      "example": "Mein Tagesablauf ändert sich stark, wenn ich Spätdienst habe.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Gewohnheit",
+      "form": "die Gewohnheiten",
+      "ar": "العادة",
+      "example": "Eine gute Gewohnheit entsteht durch tägliche Wiederholung.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Routine",
+      "form": "die Routinen",
+      "ar": "الروتين الثابت",
+      "example": "Eine klare Morgenroutine spart mir jeden Tag zwanzig Minuten.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Zeitdruck",
+      "form": "nur Sg.",
+      "ar": "ضغط الوقت",
+      "example": "Unter Zeitdruck passieren im Beruf schneller Flüchtigkeitsfehler.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Zeiteinteilung",
+      "form": "die Zeiteinteilungen",
+      "ar": "تنظيم وتوزيع الوقت",
+      "example": "Mit einer realistischen Zeiteinteilung schaffe ich Arbeit und Sprachkurs.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Zeitmangel",
+      "form": "nur Sg.",
+      "ar": "ضيق الوقت / نقص الوقت",
+      "example": "Aus Zeitmangel verschieben viele Menschen regelmäßigen Sport.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Priorität",
+      "form": "die Prioritäten",
+      "ar": "الأولوية",
+      "example": "Morgens lege ich zuerst die drei wichtigsten Prioritäten fest.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Aufgabe",
+      "form": "die Aufgaben",
+      "ar": "المهمة",
+      "example": "Dringende Aufgaben erledige ich noch vor der Mittagspause.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Erledigung",
+      "form": "die Erledigungen",
+      "ar": "إنجاز المعاملات والمشاوير",
+      "example": "Samstagvormittag nutze ich für Einkäufe und wichtige Erledigungen.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Terminkalender",
+      "form": "die Terminkalender",
+      "ar": "مفكرة المواعيد",
+      "example": "Ohne meinen Terminkalender würde ich leicht einen Arzttermin vergessen.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Frist",
+      "form": "die Fristen",
+      "ar": "المهلة / الموعد النهائي",
+      "example": "Bitte halten Sie die Frist für die Anmeldung unbedingt ein.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Pünktlichkeit",
+      "form": "nur Sg.",
+      "ar": "الالتزام بالوقت / الدقة",
+      "example": "In Deutschland gilt Pünktlichkeit im Beruf als Zeichen von Respekt.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Verspätung",
+      "form": "die Verspätungen",
+      "ar": "التأخير",
+      "example": "Wegen einer Baustelle kam die Straßenbahn mit zehn Minuten Verspätung.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Auszeit",
+      "form": "die Auszeiten",
+      "ar": "فترة استراحة / فصل من الضغط",
+      "example": "Nach einer langen Arbeitswoche brauche ich am Sonntag eine kleine Auszeit.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Pause",
+      "form": "die Pausen",
+      "ar": "الاستراحة",
+      "example": "Kurze Pausen alle neunzig Minuten steigern die Konzentration spürbar.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Feierabend",
+      "form": "die Feierabende",
+      "ar": "وقت الفراغ بعد انتهاء العمل",
+      "example": "Nach Feierabend schalte ich mein Diensthandy konsequent aus.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Schichtdienst",
+      "form": "die Schichtdienste",
+      "ar": "نظام الورديات",
+      "example": "Im Schichtdienst muss man Schlaf und Mahlzeiten besonders gut planen.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Frühdienst",
+      "form": "die Frühdienste",
+      "ar": "الوردية الصباحية",
+      "example": "Beim Frühdienst klingelt mein Wecker schon um halb fünf.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Spätdienst",
+      "form": "die Spätdienste",
+      "ar": "الوردية المسائية",
+      "example": "Vor dem Spätdienst habe ich vormittags Zeit für den Deutschkurs.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Nachtdienst",
+      "form": "die Nachtdienste",
+      "ar": "الوردية الليلية",
+      "example": "Nach drei Nächten im Nachtdienst brauche ich einen ruhigen Erholungstag.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Haushalt",
+      "form": "die Haushalte",
+      "ar": "شؤون المنزل / الأسرة",
+      "example": "Wir teilen uns alle Aufgaben im Haushalt gerecht auf.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Einkaufszettel",
+      "form": "die Einkaufszettel",
+      "ar": "قائمة التسوق",
+      "example": "Mit einem Einkaufszettel kaufe ich schneller und bewusster ein.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Arbeitsweg",
+      "form": "die Arbeitswege",
+      "ar": "الطريق إلى العمل",
+      "example": "Auf meinem Arbeitsweg im Zug höre ich regelmäßig deutsche Podcasts.",
+      "category": "Tagesablauf & Zeitmanagement · الروتين وإدارة الوقت",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Hektik",
+      "form": "nur Sg.",
+      "ar": "العجلة والاضطراب",
+      "example": "Morgens versuche ich, ohne Hektik in den Tag zu starten.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Stress",
+      "form": "nur Sg.",
+      "ar": "التوتر / الإجهاد",
+      "example": "Dauerhafter Stress wirkt sich negativ auf Schlaf und Stimmung aus.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Belastung",
+      "form": "die Belastungen",
+      "ar": "العبء / الضغط النفسي أو الجسدي",
+      "example": "Körperliche Belastung im Beruf erfordert gezielten Ausgleich.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Überforderung",
+      "form": "die Überforderungen",
+      "ar": "الإرهاق فوق الطاقة",
+      "example": "Zu viele gleichzeitige Aufgaben führen rasch zur Überforderung.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Erschöpfung",
+      "form": "nur Sg.",
+      "ar": "الإنهاك الشديد",
+      "example": "Nach zehn Stunden Dienst spürte sie deutliche Erschöpfung.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Erholung",
+      "form": "nur Sg.",
+      "ar": "التعافي والراحة",
+      "example": "Spaziergänge im Grünen bieten mir die beste Erholung.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Entspannung",
+      "form": "nur Sg.",
+      "ar": "الاسترخاء",
+      "example": "Atemübungen helfen abends sehr bei der Entspannung.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "das Gleichgewicht",
+      "form": "nur Sg.",
+      "ar": "التوازن",
+      "example": "Das Gleichgewicht zwischen Beruf und Privatleben ist mir sehr wichtig.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Ausgeglichenheit",
+      "form": "nur Sg.",
+      "ar": "الاتزان النفسي",
+      "example": "Ausreichender Schlaf sorgt für Ruhe und Ausgeglichenheit.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Konzentration",
+      "form": "nur Sg.",
+      "ar": "التركيز",
+      "example": "Ständige Benachrichtigungen am Handy stören meine Konzentration.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Ablenkung",
+      "form": "die Ablenkungen",
+      "ar": "التشتت / الإلهاء",
+      "example": "Beim Lernen lege ich das Smartphone als mögliche Ablenkung in ein anderes Zimmer.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Motivation",
+      "form": "die Motivationen",
+      "ar": "الدافعية / الحماس",
+      "example": "Kleine tägliche Fortschritte halten meine Motivation hoch.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Disziplin",
+      "form": "nur Sg.",
+      "ar": "الانضباط",
+      "example": "Mit etwas Disziplin lernt man auch an müden Tagen zwanzig Minuten.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Ausgleich",
+      "form": "die Ausgleiche",
+      "ar": "التوازن / النشاط المعوض للضغط",
+      "example": "Schwimmen ist für mich der ideale Ausgleich zum Arbeitsalltag.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Lebensqualität",
+      "form": "nur Sg.",
+      "ar": "جودة الحياة",
+      "example": "Weniger Pendelzeit bedeutet für viele Menschen mehr Lebensqualität.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Schlafrhythmus",
+      "form": "die Schlafrhythmen",
+      "ar": "إيقاع النوم",
+      "example": "Ein stabiler Schlafrhythmus verbessert Gedächtnis und Laune.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Müdigkeit",
+      "form": "nur Sg.",
+      "ar": "التعب / النعاس",
+      "example": "Gegen die Müdigkeit am Nachmittag hilft frische Luft besser als viel Kaffee.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Gelassenheit",
+      "form": "nur Sg.",
+      "ar": "الهدوء والسكينة",
+      "example": "Mit mehr Gelassenheit reagiert man in schwierigen Situationen klüger.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Vorsatz",
+      "form": "die Vorsätze",
+      "ar": "العزم / القرار الشخصي",
+      "example": "Mein Vorsatz für diesen Monat ist es, jeden Tag laut Deutsch zu sprechen.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "das Ziel",
+      "form": "die Ziele",
+      "ar": "الهدف",
+      "example": "Wer ein klares Ziel vor Augen hat, plant seine Woche strukturierter.",
+      "category": "Stress, Balance & Wohlbefinden · التوازن والضغط والراحة",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Absprache",
+      "form": "die Absprachen",
+      "ar": "الاتفاق / التنسيق",
+      "example": "Eine klare Absprache im Team verhindert doppelte Arbeit.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Vereinbarung",
+      "form": "die Vereinbarungen",
+      "ar": "الاتفاقية / الموعد المتفق عليه",
+      "example": "Wir halten uns alle an die gemeinsame Vereinbarung.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "das Missverständnis",
+      "form": "die Missverständnisse",
+      "ar": "سوء الفهم",
+      "example": "Ein kurzes Telefonat klärt manches Missverständnis sofort.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Rückmeldung",
+      "form": "die Rückmeldungen",
+      "ar": "الرد / التغذية الراجعة",
+      "example": "Vielen Dank für Ihre schnelle Rückmeldung per E-Mail!",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Ratschlag",
+      "form": "die Ratschläge",
+      "ar": "النصيحة",
+      "example": "Der Ratschlag meiner Kollegin hat mir in der ersten Woche sehr geholfen.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Hinweis",
+      "form": "die Hinweise",
+      "ar": "الملاحظة / التوجيه",
+      "example": "Beachten Sie bitte den Hinweis am schwarzen Brett.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Bitte",
+      "form": "die Bitten",
+      "ar": "الرجاء / الطلب المهذب",
+      "example": "Ich habe eine kurze Bitte: Könntest du morgen meine Schicht übernehmen?",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Zusage",
+      "form": "die Zusagen",
+      "ar": "الموافقة / تأكيد الحضور",
+      "example": "Über deine Zusage zum Treffen am Samstag freue ich mich sehr.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Absage",
+      "form": "die Absagen",
+      "ar": "الاعتذار / الرفض",
+      "example": "Bei einer kurzfristigen Absage sollte man möglichst bald anrufen.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Geduld",
+      "form": "nur Sg.",
+      "ar": "الصبر",
+      "example": "Beim Erlernen einer neuen Sprache braucht man vor allem Geduld.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "das Verständnis",
+      "form": "nur Sg.",
+      "ar": "التفهم",
+      "example": "Ich danke Ihnen herzlich für Ihr Verständnis.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Rücksicht",
+      "form": "nur Sg.",
+      "ar": "المراعاة",
+      "example": "Im Mehrfamilienhaus nehmen die Nachbarn abends Rücksicht aufeinander.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Unterstützung",
+      "form": "die Unterstützungen",
+      "ar": "الدعم والمساندة",
+      "example": "Ohne die Unterstützung meiner Familie wäre der Umzug schwerer gewesen.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Austausch",
+      "form": "nur Sg.",
+      "ar": "التبادل / الحوار",
+      "example": "Der tägliche Austausch mit Kollegen stärkt den Zusammenhalt.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Gewohnheitssache",
+      "form": "nur Sg.",
+      "ar": "مسألة تعوّد",
+      "example": "Früh aufzustehen ist nach zwei Wochen reine Gewohnheitssache.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Kleinigkeit",
+      "form": "die Kleinigkeiten",
+      "ar": "التفصيلة الصغيرة / الشيء البسيط",
+      "example": "Oft machen kleine Kleinigkeiten einen großen Unterschied im Alltag.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Zufall",
+      "form": "die Zufälle",
+      "ar": "الصدفة",
+      "example": "Durch Zufall traf ich gestern meinen alten Sprachlehrer im Bus.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Ausnahme",
+      "form": "die Ausnahmen",
+      "ar": "الاستثناء",
+      "example": "Normalerweise lerne ich abends, aber heute mache ich eine Ausnahme.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "der Unterschied",
+      "form": "die Unterschiede",
+      "ar": "الفرق",
+      "example": "Zwischen Plan und Wirklichkeit gibt es manchmal deutliche Unterschiede.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "die Erfahrung",
+      "form": "die Erfahrungen",
+      "ar": "التجربة / الخبرة",
+      "example": "Aus jeder neuen Erfahrung lernt man etwas Nützliches für später.",
+      "category": "Kommunikation & Zwischenmenschliches · التواصل والعلاقات اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "bewältigen",
+      "form": "bewältigt · bewältigte · hat bewältigt",
+      "ar": "يتغلب على / ينجز (عبئًا)",
+      "example": "Gemeinsam können wir auch stressige Tage gut bewältigen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "erledigen",
+      "form": "erledigt · erledigte · hat erledigt",
+      "ar": "ينجز / ينهي (مهمة)",
+      "example": "Ich habe bereits alle Einkäufe für das Wochenende erledigt.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "aufschieben",
+      "form": "schiebt auf · schob auf · hat aufgeschoben",
+      "ar": "يؤجل / يماطل",
+      "example": "Unangenehme Aufgaben sollte man nicht ständig aufschieben.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "einhalten",
+      "form": "hält ein · hielt ein · hat eingehalten",
+      "ar": "يلتزم بـ (موعد/قاعدة)",
+      "example": "Wir müssen die vereinbarten Pausen unbedingt einhalten.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "verpassen",
+      "form": "verpasst · verpasste · hat verpasst",
+      "ar": "يفوته (قطار/فرصة)",
+      "example": "Heute Morgen habe ich leider knapp den ersten Bus verpasst.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "schaffen",
+      "form": "schafft · schaffte · hat geschafft",
+      "ar": "ينجح في إنجاز / يلحق",
+      "example": "Wenn wir strukturiert arbeiten, schaffen wir das Pensum rechtzeitig.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich gewöhnen an",
+      "form": "gewöhnt sich an + Akk. · hat sich gewöhnt",
+      "ar": "يتعود على",
+      "example": "Ich habe mich inzwischen gut an das frühe Aufstehen gewöhnt.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich konzentrieren auf",
+      "form": "konzentriert sich auf + Akk. · hat sich konzentriert",
+      "ar": "يركز على",
+      "example": "Morgens kann ich mich am besten auf schwierige Grammatik konzentrieren.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich erholen von",
+      "form": "erholt sich von + Dat. · hat sich erholt",
+      "ar": "يتعافى / يستريح من",
+      "example": "Am Wochenende erhole ich mich von der anstrengenden Woche.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich verlassen auf",
+      "form": "verlässt sich auf + Akk. · hat sich verlassen",
+      "ar": "يعتمد على / يثق بـ",
+      "example": "In unserem Team kann man sich wirklich aufeinander verlassen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich ärgern über",
+      "form": "ärgert sich über + Akk. · hat sich geärgert",
+      "ar": "ينزعج / يغضب من",
+      "example": "Ich ärgere mich oft über unpünktliche Züge.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich freuen auf",
+      "form": "freut sich auf + Akk. · hat sich gefreut",
+      "ar": "يتطلع بشوق إلى (المستقبل)",
+      "example": "Ich freue mich schon sehr auf das freie Wochenende.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "sich kümmern um",
+      "form": "kümmert sich um + Akk. · hat sich gekümmert",
+      "ar": "يهتم بـ / يعتني بـ",
+      "example": "Heute Abend kümmere ich mich um die Steuerunterlagen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "einteilen",
+      "form": "teilt ein · teilte ein · hat eingeteilt",
+      "ar": "يقسّم / ينظّم (الوقت)",
+      "example": "Wer seine Lernzeit sinnvoll einteilt, lernt entspannter.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "abschalten",
+      "form": "schaltet ab · schaltete ab · hat abgeschaltet",
+      "ar": "يفصل ذهنه عن العمل / يغلق جهازًا",
+      "example": "Nach Feierabend hilft mir Musik dabei, richtig abzuschalten.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "unterbrechen",
+      "form": "unterbricht · unterbrach · hat unterbrochen",
+      "ar": "يقاطع / يوقف مؤقتًا",
+      "example": "Entschuldigen Sie, dass ich Sie kurz unterbreche.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "vermeiden",
+      "form": "vermeidet · vermied · hat vermieden",
+      "ar": "يتجنب",
+      "example": "Durch gute Planung lassen sich unnötige Stresssituationen vermeiden.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "vereinbaren",
+      "form": "vereinbart · vereinbarte · hat vereinbart",
+      "ar": "يتفق على / يحدد موعدًا",
+      "example": "Ich möchte gern einen neuen Termin für nächste Woche vereinbaren.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "verschieben",
+      "form": "verschiebt · verschob · hat verschoben",
+      "ar": "يؤجل (موعدًا)",
+      "example": "Könnten wir unser Treffen auf Freitag verschieben?",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "absagen",
+      "form": "sagt ab · sagte ab · hat abgesagt",
+      "ar": "يلغي (موعدًا)",
+      "example": "Wegen einer Erkältung musste er den Termin leider absagen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "teilnehmen an",
+      "form": "nimmt teil an + Dat. · hat teilgenommen",
+      "ar": "يشارك في",
+      "example": "Jeden Dienstag nehme ich am Online-Konversationskurs teil.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "umgehen mit",
+      "form": "geht um mit + Dat. · ist umgegangen",
+      "ar": "يتعامل مع (الضغط/المشكلات)",
+      "example": "Jeder lernt mit der Zeit, ruhiger mit Stress umzugehen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "achten auf",
+      "form": "achtet auf + Akk. · hat geachtet",
+      "ar": "ينتبه إلى / يراعي",
+      "example": "Ich achte bewusst auf ausreichend Schlaf und regelmäßige Pausen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "bevorzugen",
+      "form": "bevorzugt · bevorzugte · hat bevorzugt",
+      "ar": "يفضّل",
+      "example": "Viele Pendler bevorzugen den Zug gegenüber dem eigenen Auto.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "gelingen",
+      "form": "gelingt · gelang · ist gelungen (+ Dat.)",
+      "ar": "ينجح في (مع Dativ للشخص)",
+      "example": "Es ist mir heute endlich gelungen, pünktlich Schluss zu machen.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "stattfinden",
+      "form": "findet statt · fand statt · hat stattgefunden",
+      "ar": "يُقام / يحدث",
+      "example": "Die nächste Teambesprechung findet am Donnerstag um zehn Uhr statt.",
+      "category": "Wichtige B1-Verben im Alltag · أفعال أساسية في الحياة اليومية",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "hektisch",
+      "form": "hektischer · am hektischsten",
+      "ar": "محموم / متسارع ومضغوط",
+      "example": "Montagmorgens ist es in der Praxis oft besonders hektisch.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "entspannt",
+      "form": "entspannter · am entspanntesten",
+      "ar": "مسترخٍ / هادئ",
+      "example": "Nach dem Spaziergang fühle ich mich viel entspannter.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "zuverlässig",
+      "form": "zuverlässiger · am zuverlässigsten",
+      "ar": "موثوق / يُعتمد عليه",
+      "example": "Eine zuverlässige Kollegin ist im Schichtdienst Gold wert.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "strukturiert",
+      "form": "strukturierter · am strukturiertesten",
+      "ar": "منظّم / ممنهج",
+      "example": "Wer strukturiert arbeitet, verliert selten den Überblick.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "anstrengend",
+      "form": "anstrengender · am anstrengendsten",
+      "ar": "مُرهق / شاق",
+      "example": "Die zwölfstündige Schicht war zwar anstrengend, aber lehrreich.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "ausgeglichen",
+      "form": "ausgeglichener · am ausgeglichensten",
+      "ar": "متوازن / هادئ النفس",
+      "example": "Seit ich regelmäßig Sport mache, bin ich deutlich ausgeglichener.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "flexibel",
+      "form": "flexibler · am flexibelsten",
+      "ar": "مرن",
+      "example": "Dank flexibler Arbeitszeiten kann ich meinen Kurs gut besuchen.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "dringend",
+      "form": "dringender · am dringendsten",
+      "ar": "عاجل / ملحّ",
+      "example": "Diese E-Mail muss ich noch heute dringend beantworten.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "regelmäßig",
+      "form": "Adverb / Adjektiv",
+      "ar": "بانتظام",
+      "example": "Regelmäßiges Wiederholen festigt neue Wörter dauerhaft.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "gelegentlich",
+      "form": "Adverb / Adjektiv",
+      "ar": "أحيانًا / بين الحين والآخر",
+      "example": "Gelegentlich gönne ich mir nach der Arbeit ein Stück Kuchen.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "inzwischen",
+      "form": "Adverb",
+      "ar": "في الأثناء / حاليًا",
+      "example": "Am Anfang war alles ungewohnt, aber inzwischen komme ich gut zurecht.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "zunächst",
+      "form": "Adverb",
+      "ar": "في البداية / أولًا",
+      "example": "Zunächst erledige ich die wichtigsten Aufgaben, danach die E-Mails.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "anschließend",
+      "form": "Adverb",
+      "ar": "بعد ذلك مباشرة",
+      "example": "Wir trinken kurz Kaffee und beginnen anschließend mit der Übergabe.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "während",
+      "form": "Subjunktion (Nebensatz)",
+      "ar": "بينما / في حين أن",
+      "example": "Während ich frühstücke, höre ich die Kurznachrichten auf Deutsch.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "obwohl",
+      "form": "Subjunktion (konzessiv)",
+      "ar": "بالرغم من أن",
+      "example": "Obwohl ich müde war, habe ich noch fünfzehn Minuten Vokabeln geübt.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "trotzdem",
+      "form": "Konjunktionaladverb (Pos. 1)",
+      "ar": "مع ذلك / رغم ذلك",
+      "example": "Es hat stark geregnet; trotzdem bin ich mit dem Fahrrad gefahren.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "deshalb",
+      "form": "Konjunktionaladverb (konsekutiv)",
+      "ar": "لذلك",
+      "example": "Morgen habe ich Frühdienst, deshalb gehe ich heute früh ins Bett.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "allerdings",
+      "form": "Konjunktionaladverb",
+      "ar": "إلا أن / لكن",
+      "example": "Der neue Plan ist gut; allerdings brauchen wir etwas mehr Pausenzeit.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "rechtzeitig",
+      "form": "Adverb / Adjektiv",
+      "ar": "في الوقت المناسب",
+      "example": "Wenn wir um sieben losfahren, kommen wir rechtzeitig am Bahnhof an.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "kurzfristig",
+      "form": "Adverb / Adjektiv",
+      "ar": "على نحو مفاجئ / بمهلة قصيرة",
+      "example": "Der Termin musste leider kurzfristig verlegt werden.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "langfristig",
+      "form": "Adverb / Adjektiv",
+      "ar": "على المدى الطويل",
+      "example": "Kleine tägliche Schritte bringen langfristig den größten Erfolg.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "bewusst",
+      "form": "Adverb / Adjektiv",
+      "ar": "بشكل واعٍ / متعمّد",
+      "example": "Ich nehme mir jeden Tag bewusst zwanzig Minuten ohne Bildschirm.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "stets",
+      "form": "Adverb (gehoben/B1)",
+      "ar": "دائمًا / باستمرار",
+      "example": "Im Beruf sollte man stets freundlich und sachlich bleiben.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    },
+    {
+      "de": "spürbar",
+      "form": "Adjektiv / Adverb",
+      "ar": "ملحوظ / ملموس",
+      "example": "Nach zwei Wochen guter Schlafroutine war die Wirkung spürbar.",
+      "category": "Adjektive, Adverbien & Konnektoren · صفات وروابط B1",
+      "source": "Spektrum Deutsch B1+ · Kapitel 1"
+    }
+  ]
 }

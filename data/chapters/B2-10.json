@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-10",
+    "num": 10,
+    "level": "B2",
+    "title": "Ein Blick in die Zukunft",
+    "ar": "نظرة نحو المستقبل",
+    "topics": [],
+    "rule": "Futur I & II, komplexe Argumentationsstrukturen, B2-Prüfungstraining. (Zukunftstrends, Umwelt, Ethik, KI & Goethe-B2-Abschluss)",
+    "words": [
+      {
+        "de": "die Nachhaltigkeit",
+        "ar": "الاستدامة"
+      },
+      {
+        "de": "die Ethik",
+        "ar": "الأخلاقيات"
+      },
+      {
+        "de": "die Künstliche Intelligenz",
+        "ar": "الذكاء الاصطناعي"
+      },
+      {
+        "de": "die Herausforderung",
+        "ar": "التحدي"
+      },
+      {
+        "de": "abwägen",
+        "ar": "يوازن بين الحجج"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Bis zum Ende des Jahrzehnts werden sich viele Berufsbilder deutlich verändert haben.",
+        "ar": "بحلول نهاية العقد ستكون كثير من المهن قد تغيّرت بوضوح (Futur II)."
+      },
+      {
+        "de": "Einerseits spart Automatisierung Zeit, andererseits erfordert sie klare ethische Regeln.",
+        "ar": "من جهة توفر الأتمتة الوقت، ومن جهة أخرى تتطلب قواعد أخلاقية واضحة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Futur II: Bis morgen Abend ___ wir alle Vorbereitungen abgeschlossen haben.",
+        "correct": "werden",
+        "options": [
+          "werden",
+          "haben",
+          "wurden"
+        ],
+        "whyDe": "Futur II bildet man mit „werden + Partizip II + haben/sein“.",
+        "why": "المستقبل التام Futur II يُصاغ بـ werden + Partizip II + haben/sein."
+      }
+    ],
+    "speaking": "Halten Sie einen kurzen B2-Vortrag (3 Minuten) über Chancen und Risiken einer Zukunftstechnologie.",
+    "writing": "Verfassen Sie eine strukturierte B2-Erörterung (Pro/Contra + eigene Position) über KI im Gesundheitswesen.",
+    "model": "Einerseits eröffnet Künstliche Intelligenz große Chancen bei der Früherkennung und Dokumentation. Andererseits darf Technik niemals die menschliche Zuwendung oder die fachliche Prüfung ersetzen.",
+    "listening": "In der Podiumsdiskussion waren sich alle Fachleute einig, dass technologischer Fortschritt immer mit transparenter Ethik und Weiterbildung verbunden sein muss.",
+    "listenQ": {
+      "stem": "Worin waren sich die Fachleute einig?",
+      "correct": "Fortschritt braucht transparente Ethik und Weiterbildung",
+      "options": [
+        "Fortschritt braucht transparente Ethik und Weiterbildung",
+        "Weiterbildung ist überflüssig",
+        "Technik sollte verboten werden"
+      ],
+      "whyDe": "Transparente Ethik und Weiterbildung wurden einstimmig genannt.",
+      "why": "اتفق الخبراء على ضرورة الأخلاقيات الشفافة والتدريب المستمر."
+    },
+    "reading": {
+      "text": "Künstliche Intelligenz unterstützt bereits heute Diagnostik, Übersetzungen und Energieplanung. Entscheidend für die Zukunft bleibt jedoch, dass die letzte Verantwortung bei kompetenten Menschen liegt.",
+      "q": {
+        "stem": "Was bleibt laut Text entscheidend beim Einsatz von KI?",
+        "correct": "Dass die letzte Verantwortung beim Menschen liegt",
+        "options": [
+          "Dass die letzte Verantwortung beim Menschen liegt",
+          "Dass Menschen gar nicht mehr prüfen",
+          "Dass Technik alle Gesetze ersetzt"
+        ],
+        "whyDe": "Der zweite Satz betont ausdrücklich die menschliche Endverantwortung.",
+        "why": "أن تظل المسؤولية النهائية بيد الإنسان المختص."
+      }
+    }
+  },
+  "glossary": null
+}

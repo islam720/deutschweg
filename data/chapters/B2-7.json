@@ -1,0 +1,86 @@
+{
+  "chapter": {
+    "id": "B2-7",
+    "num": 7,
+    "level": "B2",
+    "title": "Kulturwelten",
+    "ar": "عوالم الثقافة والفن والأدب",
+    "topics": [],
+    "rule": "Nominalstil vs. Verbalstil, Relativsätze mit was/wo. (Kunst, Film, Musik, Literatur & kulturelle Vielfalt)",
+    "words": [
+      {
+        "de": "die Vielfalt",
+        "ar": "التنوع"
+      },
+      {
+        "de": "die Aufführung",
+        "ar": "العرض الفني"
+      },
+      {
+        "de": "der Eindruck",
+        "ar": "الانطباع"
+      },
+      {
+        "de": "die Wahrnehmung",
+        "ar": "الإدراك / التصور"
+      },
+      {
+        "de": "prägen",
+        "ar": "يُشكّل / يطبع أثرًا"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Nach dem Besuch der Ausstellung sprachen wir lange über die Eindrücke.",
+        "ar": "بعد زيارة المعرض تحدثنا طويلًا عن الانطباعات (Nominalstil)."
+      },
+      {
+        "de": "Alles, was das Publikum bewegte, wurde im Nachgespräch thematisiert.",
+        "ar": "كل ما أثّر في الجمهور نوقش في الحوار الختامي (Relativsatz mit was)."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Das Beste, ___ mir an dem Film gefallen hat, war die Musik.",
+        "correct": "was",
+        "options": [
+          "was",
+          "das",
+          "welches"
+        ],
+        "whyDe": "Nach substantivierten Superlativen („das Beste“) folgt das Relativpronomen „was“.",
+        "why": "بعد صيغ التفضيل الاسمية مثل das Beste نستخدم ضمير الوصل was."
+      }
+    ],
+    "speaking": "Stellen Sie ein kulturelles Ereignis vor, das Sie besonders beeindruckt hat.",
+    "writing": "Schreiben Sie eine kurze Rezension über ein Buch, einen Film oder eine Ausstellung.",
+    "model": "Besonders beeindruckt hat mich die klare Bildsprache des Films. Alles, was zunächst alltäglich wirkte, bekam im Verlauf der Handlung eine tiefere Bedeutung.",
+    "listening": "Das internationale Filmfestival zeigt in diesem Jahr über sechzig Produktionen aus dreißig Ländern mit anschließenden Publikumsgesprächen.",
+    "listenQ": {
+      "stem": "Was findet nach den Filmvorführungen statt?",
+      "correct": "Publikumsgespräche",
+      "options": [
+        "Publikumsgespräche",
+        "Sportwettbewerbe",
+        "Sprachprüfungen"
+      ],
+      "whyDe": "Im Text werden anschließende Publikumsgespräche erwähnt.",
+      "why": "تُعقد نقاشات مع الجمهور بعد العروض."
+    },
+    "reading": {
+      "text": "Kulturelle Veranstaltungen schaffen Räume für Begegnung und neue Perspektiven. Ob Theater, Literatur oder Film: Kunst regt zum Nachdenken über gesellschaftliche Fragen an.",
+      "q": {
+        "stem": "Welche Rolle spielt Kunst laut Text?",
+        "correct": "Sie regt zum Nachdenken und zu Begegnungen an",
+        "options": [
+          "Sie regt zum Nachdenken und zu Begegnungen an",
+          "Sie dient nur zur Prüfungsvorbereitung",
+          "Sie hat keinen Bezug zur Gesellschaft"
+        ],
+        "whyDe": "Begegnung, neue Perspektiven und Nachdenken werden direkt hervorgehoben.",
+        "why": "تخلق مساحات للتلاقي وتحفّز التفكير في قضايا المجتمع."
+      }
+    }
+  },
+  "glossary": null
+}

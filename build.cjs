@@ -11,7 +11,7 @@ fs.mkdirSync(distDir, { recursive: true });
 const readJson = rel => JSON.parse(fs.readFileSync(path.join(dataDir, rel), 'utf8'));
 
 // 1. Copy static src files to dist/
-for (const f of ['index.html', 'style.css', 'language.js', 'wordlab.js', 'course.js', 'resources.js', 'shadow.js', 'app.js']) {
+for (const f of ['index.html', 'style.css', 'language.js', 'wordlab.js', 'course.js', 'resources.js', 'shadow.js', 'goethe.js', 'app.js']) {
   fs.copyFileSync(path.join(srcDir, f), path.join(distDir, f));
 }
 
@@ -84,8 +84,15 @@ fs.writeFileSync(
   `'use strict';\nconst SHADOW_SOURCE_TRACKS=${JSON.stringify(shadowTracks)};\n`
 );
 
+// 8. Compile goethe-data.js
+const goetheExams = readJson('goethe-exams.json');
+fs.writeFileSync(
+  path.join(distDir, 'goethe-data.js'),
+  `'use strict';\nconst GOETHE_EXAMS=${JSON.stringify(goetheExams)};\n`
+);
+
 // Syntax sanity check on all compiled JS files
-for (const f of ['german-content.js', 'language.js', 'lessons.js', 'chapter-data.js', 'wordlab-data.js', 'redemittel-data.js', 'wordlab.js', 'course.js', 'resources.js', 'shadow-data.js', 'shadow.js', 'app.js']) {
+for (const f of ['german-content.js', 'language.js', 'lessons.js', 'chapter-data.js', 'wordlab-data.js', 'redemittel-data.js', 'wordlab.js', 'course.js', 'resources.js', 'shadow-data.js', 'shadow.js', 'goethe-data.js', 'goethe.js', 'app.js']) {
   new Function(fs.readFileSync(path.join(distDir, f), 'utf8'));
 }
 console.log(`Built DeutschWeg dist/ from src/ + data/ (${chapters.length} chapters, ${Object.keys(wlDb).length} WordLab entries).`);

@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-9",
+    "num": 9,
+    "level": "B1",
+    "title": "Reisen und Verkehr",
+    "ar": "السفر والمرور والمواصلات",
+    "topics": [],
+    "rule": "Plusquamperfekt & Temporalsätze mit nachdem / bevor / seitdem. (Urlaubsformen, Bahn/Flug, Probleme unterwegs & Klimaschutz)",
+    "words": [
+      {
+        "de": "die Verspätung",
+        "ar": "التأخير"
+      },
+      {
+        "de": "der Anschlusszug",
+        "ar": "القطار اللاحق (التحويل)"
+      },
+      {
+        "de": "die Unterkunft",
+        "ar": "مكان الإقامة"
+      },
+      {
+        "de": "der Klimaschutz",
+        "ar": "حماية المناخ"
+      },
+      {
+        "de": "die Beschwerde",
+        "ar": "الشكوى"
+      },
+      {
+        "de": "verpassen",
+        "ar": "يفوته (قطار/موعد)"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Nachdem wir das Gepäck aufgegeben hatten, gingen wir zum Gate.",
+        "ar": "بعد أن سلّمنا الأمتعة توجهنا إلى البوابة."
+      },
+      {
+        "de": "Bevor der Zug abfuhr, kaufte sie noch eine Fahrkarte.",
+        "ar": "قبل أن ينطلق القطار اشترت تذكرة."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "Nachdem er den Koffer gepackt ___, rief er ein Taxi.",
+        "correct": "hatte",
+        "options": [
+          "hatte",
+          "hat",
+          "wird"
+        ],
+        "whyDe": "Nach „nachdem“ steht bei Hauptsatz im Präteritum die Vorzeitigkeit im Plusquamperfekt.",
+        "why": "بعد nachdem ومع الماضي البسيط في الجملة الرئيسية نستخدم Plusquamperfekt."
+      },
+      {
+        "stem": "___ ich in Deutschland lebe, fahre ich viel häufiger mit der Bahn.",
+        "correct": "Seitdem",
+        "options": [
+          "Seitdem",
+          "Bevor",
+          "Nachdem"
+        ],
+        "whyDe": "„Seitdem“ beschreibt einen Zustand, der in der Vergangenheit begann und bis heute andauert.",
+        "why": "seitdem تُعبّر عن حدث بدأ في الماضي ومستمر حتى الآن."
+      }
+    ],
+    "speaking": "Sprechen Sie über umweltfreundliches Reisen und Ihre persönlichen Erfahrungen mit Zug oder Flugzeug.",
+    "writing": "Berichten Sie einem Freund über ein unerwartetes Erlebnis auf Ihrer letzten Reise.",
+    "model": "Hallo Lukas, nachdem unser Zug wegen eines Unwetters Verspätung hatte, mussten wir in Hannover umsteigen. Zum Glück hat das Zugpersonal uns sofort eine gute Verbindung genannt.",
+    "listening": "Achtung am Gleis vier: Der ICE nach Hamburg hat heute zwanzig Minuten Verspätung. Reisende mit Anschluss nach Lübeck erreichen den Regionalzug dennoch auf Gleis sieben.",
+    "listenQ": {
+      "stem": "Wie viel Verspätung hat der ICE nach Hamburg?",
+      "correct": "Zwanzig Minuten",
+      "options": [
+        "Zwanzig Minuten",
+        "Zwei Stunden",
+        "Fünf Minuten"
+      ],
+      "whyDe": "Die Durchsage meldet ausdrücklich zwanzig Minuten Verspätung.",
+      "why": "الإعلان الصوتي يذكر تأخير 20 دقيقة."
+    },
+    "reading": {
+      "text": "Immer mehr Reisende wählen für Strecken innerhalb Europas den Zug statt des Flugzeugs. Zwar dauert die Fahrt manchmal länger, doch sie spart Emissionen und führt direkt ins Stadtzentrum.",
+      "q": {
+        "stem": "Welchen Vorteil nennt der Text für Zugreisen?",
+        "correct": "Weniger Emissionen und Ankunft im Stadtzentrum",
+        "options": [
+          "Weniger Emissionen und Ankunft im Stadtzentrum",
+          "Kostenlose Hotels",
+          "Keine Fahrkarten nötig"
+        ],
+        "whyDe": "Im zweiten Satz werden Emissionsersparnis und das Stadtzentrum genannt.",
+        "why": "النص يذكر تقليل الانبعاثات والوصول مباشرةً لوسط المدينة."
+      }
+    }
+  },
+  "glossary": null
+}

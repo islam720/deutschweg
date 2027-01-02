@@ -1,0 +1,101 @@
+{
+  "chapter": {
+    "id": "B1-12",
+    "num": 12,
+    "level": "B1",
+    "title": "Innovation und Kreativität",
+    "ar": "الابتكار والإبداع والمستقبل",
+    "topics": [],
+    "rule": "Futur I, Konjunktiv II der Vergangenheit, B1-Gesamtprüfungstraining. (Forschung, Erfindungen, Kunst, KI & Zukunft der Arbeit)",
+    "words": [
+      {
+        "de": "die Erfindung",
+        "ar": "الاختراع"
+      },
+      {
+        "de": "die Forschung",
+        "ar": "البحث العلمي"
+      },
+      {
+        "de": "die Zukunft",
+        "ar": "المستقبل"
+      },
+      {
+        "de": "die Kreativität",
+        "ar": "الإبداع"
+      },
+      {
+        "de": "entwickeln",
+        "ar": "يطوّر"
+      },
+      {
+        "de": "voraussichtlich",
+        "ar": "من المتوقع"
+      }
+    ],
+    "examples": [
+      {
+        "de": "In Zukunft werden digitale Assistenten viele Routineaufgaben erleichtern.",
+        "ar": "في المستقبل ستُسهّل المساعدات الرقمية كثيرًا من المهام الروتينية."
+      },
+      {
+        "de": "Hätte das Team früher getestet, wäre der Fehler sofort aufgefallen.",
+        "ar": "لو كان الفريق قد اختبر مبكرًا، لظهر الخطأ فورًا."
+      }
+    ],
+    "quiz": [
+      {
+        "stem": "In zehn Jahren ___ viele Autos elektrisch fahren.",
+        "correct": "werden",
+        "options": [
+          "werden",
+          "wurden",
+          "sind"
+        ],
+        "whyDe": "Futur I für Vermutungen über die Zukunft bildet man mit „werden + Infinitiv“.",
+        "why": "المستقبل Futur I للتوقعات يُصاغ بـ werden + المصدر."
+      },
+      {
+        "stem": "Wenn ich mehr Zeit gehabt ___, hätte ich das Projekt erweitert.",
+        "correct": "hätte",
+        "options": [
+          "hätte",
+          "habe",
+          "hatte"
+        ],
+        "whyDe": "Konjunktiv II der Vergangenheit: „hätte/wäre + Partizip II“.",
+        "why": "الشرط غير الواقعي في الماضي يُصاغ بـ hätte/wäre + Partizip II."
+      }
+    ],
+    "speaking": "Halten Sie eine kurze B1-Präsentation (2 Minuten) über eine Innovation in Ihrem Berufsfeld.",
+    "writing": "Schreiben Sie eine kurze Stellungnahme: Welche Erfindung der letzten zwanzig Jahre finden Sie am nützlichsten?",
+    "model": "In meiner Präsentation spreche ich über digitale Patientenakten. Ein großer Vorteil ist der schnelle Zugriff auf wichtige Befunde, während der Datenschutz stets höchste Priorität haben muss.",
+    "listening": "Auf der jährlichen Innovationsmesse stellen junge Entwicklerinnen neue Ideen für erneuerbare Energien und barrierefreie Technik im Gesundheitswesen vor.",
+    "listenQ": {
+      "stem": "Welche Themen stehen auf der Innovationsmesse im Mittelpunkt?",
+      "correct": "Erneuerbare Energien und barrierefreie Technik",
+      "options": [
+        "Erneuerbare Energien und barrierefreie Technik",
+        "Historische Gemälde",
+        "Wintersportarten"
+      ],
+      "whyDe": "Die Ankündigung nennt genau diese beiden Schwerpunkte.",
+      "why": "المعرض يركز على الطاقة المتجددة والتقنية الميسّرة في الرعاية الصحية."
+    },
+    "reading": {
+      "text": "Technische Innovationen entstehen selten allein im Labor. Oft führen interdisziplinäre Teams aus Medizin, Informatik und Pflege zu Lösungen, die den Alltag spürbar verbessern.",
+      "q": {
+        "stem": "Wie entstehen laut Text wirksame Innovationen?",
+        "correct": "Durch interdisziplinäre Teams",
+        "options": [
+          "Durch interdisziplinäre Teams",
+          "Nur durch Zufall ohne Planung",
+          "Indem man allein arbeitet"
+        ],
+        "whyDe": "Im zweiten Satz betont der Text interdisziplinäre Teams.",
+        "why": "النص يبرز دور الفرق متعددة التخصصات."
+      }
+    }
+  },
+  "glossary": null
+}
